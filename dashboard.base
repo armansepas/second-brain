@@ -1,39 +1,85 @@
 filters:
-  and:
+  or:
     - file.inFolder("notes")
+    - file.inFolder("sources")
+formulas:
+  topic: file.folder.replace("notes/", "")
+  changed: file.mtime.relative()
+  links_out: file.links.length
+properties:
+  formula.topic:
+    displayName: Topic
+  formula.changed:
+    displayName: Changed
+  formula.links_out:
+    displayName: Notes linked
+  review_after:
+    displayName: Review after
 views:
   - type: table
-    name: Due for review
+    name: Topics
     filters:
       and:
-        - review_after < today()
-        - status != "archived"
+        - 'type == "map"'
+    order:
+      - file.name
+      - formula.links_out
+      - status
+      - updated
+  - type: table
+    name: Needs review
+    filters:
+      and:
+        - 'status == "draft"'
+        - 'type != "map"'
+        - 'type != "source"'
+    groupBy:
+      property: formula.topic
+      direction: ASC
     order:
       - file.name
       - type
+      - formula.changed
+  - type: table
+    name: Due or stale
+    filters:
+      or:
+        - 'review_after && review_after <= today()'
+        - 'status == "stale"'
+    order:
+      - file.name
+      - formula.topic
       - status
       - review_after
-      - updated
-    sort:
-      - property: file.name
-        direction: ASC
-      - property: review_after
-        direction: DESC
   - type: table
-    name: Drafts
+    name: Changed this week
     filters:
       and:
-        - status == "draft"
+        - 'file.mtime > now() - "7 days"'
     order:
       - file.name
-      - type
-      - updated
-      - sources
+      - formula.topic
+      - formula.changed
   - type: table
-    name: All by type
+    name: Sources
+    filters:
+      and:
+        - 'type == "source"'
+    order:
+      - file.name
+      - created
+      - formula.changed
+  - type: table
+    name: All notes
+    filters:
+      and:
+        - file.inFolder("notes")
+    groupBy:
+      property: formula.topic
+      direction: ASC
     order:
       - file.name
       - type
       - status
       - updated
-      - tags
+      - review_after

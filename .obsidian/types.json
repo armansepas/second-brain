@@ -1,0 +1,13 @@
+{
+  "types": {
+    "type": "text",
+    "status": "text",
+    "sources": "multitext",
+    "created": "date",
+    "updated": "date",
+    "verified": "date",
+    "review_after": "date",
+    "aliases": "aliases",
+    "tags": "tags"
+  }
+}

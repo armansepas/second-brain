@@ -1,7 +1,7 @@
 # Index
 
 Every topic in the vault, one line each. Start here, then open a topic's map, which lists its notes.
-Live views of drafts and notes due for review are in [[dashboard.base|Dashboard]].
+The human-facing live dashboard is [[Home]].
 
 ## Dev
 
