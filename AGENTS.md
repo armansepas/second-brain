@@ -35,7 +35,7 @@ Source notes are `src YYYY-MM-DD short-title.md`.
 
 ```yaml
 ---
-type: concept | howto | idea | fact | list | person | source | map
+type: concept | howto | scenario | capstone | idea | fact | list | person | source | map
 status: draft | verified | stale | archived
 sources: ["[[src 2026-11-29 rust book ch4]]"]   # or ["me"] for things the human told you
 created: 2026-11-29
@@ -108,15 +108,16 @@ When `review_after` has passed, the note is stale. Use it, but say that it is st
 One line per event, newest at the bottom, so `grep "^- \[" log.md | tail` works:
 `- [2026-11-29] ingest | src 2026-11-29 rust book ch4 → +3 notes, ~1 updated`
 
-## Two kinds of notes
+## Three kinds of notes
 
-| | **Lessons** | **Captures** |
-|---|---|---|
-| For | learning: frameworks, languages, concepts, docs | life and thoughts: gifts, people, habits, ideas, things to remember |
-| Area | Dev (and any learning topic) | Life, Ideas |
-| Size | as long as teaching needs | ~5–20 lines |
-| Style | "Writing notes" below: story, diagrams, code | "Captures" below: my words, properties, next step |
-| Source | usually a raw doc → `sources/` | usually me in chat → `sources: [me]`, no source note |
+| | **Lessons** | **Practice** | **Captures** |
+|---|---|---|---|
+| For | learning a concept or tool | applying it: a real problem worked through (scenario), or a whole project (capstone) | life and thoughts: gifts, people, habits, ideas, reminders |
+| Area | Dev (and any learning topic) | same topic folder as its lessons | Life, Ideas |
+| Size | as long as teaching needs | as long as the build needs | ~5–20 lines |
+| Style | "Writing notes" | "Practice" + "Writing notes" | "Captures" |
+| Template | `Note.md` | `Scenario.md`, `Capstone.md` | `Person`, `Gift`, `Habit`, `Idea`, `Capture` |
+| Source | a raw doc → `sources/` | the topic's lessons and sources | me in chat → `sources: [me]` |
 
 ## Captures: life, ideas, reminders
 
@@ -141,9 +142,31 @@ Quick things I tell you: "gift idea: headphones for Sara", "remember the car ins
 - **No diagrams, no lessons.** Captures are short. A table is fine when comparing options (e.g. three headphones).
 - **These folders are created on first use** with the `organize` "New topic" steps. They don't exist yet.
 
+## Practice: scenarios and capstones
+
+Lessons teach *what* a tool does. Practice teaches *how to think* with it.
+
+- **Scenario** (`type: scenario`): one realistic problem, like an interview question or a work task ("imagine… now you're asked to scale it").
+  It walks the full chain of thought: situation → questions to ask → **all** the options (including ones outside the topic) → reasoning → plan → step-by-step build → bad practices → follow-ups → a 30-second answer.
+- **Capstone** (`type: capstone`): one real project using the whole topic, told as a story.
+  Each chapter goes: we want → first idea → why it breaks → what we do instead → the exact file, with commented code.
+- **Where:** in the topic's folder, named `<Topic> Scenario - <Problem>.md` or `<Topic> Capstone - <Project>.md`, and listed under "Practice" in the entry note.
+  If it depends equally on two or more topics, suggest an integration folder (`notes/<A> with <B>/`) and ask first.
+- **Only use what the vault teaches or cites.** A scenario applies lessons; it doesn't invent new APIs. Facts still need citations, and the reasoning is the agent's (it's practice, so no `[!ai]` box around every opinion).
+- **Supporting tools** (e.g. Zod in a forms scenario) are used the way a real project would, explained in one line, and listed in `uses` and in the "Supporting tools" table. Link their topic if it exists; otherwise write *no topic yet*.
+- **Verify the code** whenever possible: type-check it, and run it if you can. Say what was verified, with versions, in a `[!ai]` "Verified" callout.
+- **Folder trees** may be `text` code blocks (they're listings, not diagrams). Every file in the tree also gets a row in the "file · job · why there" table.
+
+## Supporting topics
+
+When a topic or practice note leans on another tool or concept that has no topic yet (TanStack Form → Zod, Router → TypeScript generics):
+- Mark it *no topic yet* where it's used.
+- **When the topic is finished, ask once:** "This leaned on Zod and X. Want topics for them?" Offer the options; don't create them unasked.
+- Once one exists, replace *no topic yet* with a link (`[[_Zod|Zod]]`) everywhere it's mentioned.
+
 ## Writing notes: teach, visually
 
-This section applies to **lessons**. A lesson is a presentation to my future self, who has forgotten everything. It must be good enough to learn from cold.
+This section applies to **lessons and practice notes**. A lesson is a presentation to my future self, who has forgotten everything. It must be good enough to learn from cold.
 Start every new note from `templates/Note.md`, and every map from `templates/Map.md`.
 
 - **Story before API.** Open with a concrete use case: who is building what, and what hurts. Explain the *why* before the *what*.
@@ -158,6 +181,9 @@ Start every new note from `templates/Note.md`, and every map from `templates/Map
 - **Commented code.** Every snippet carries short `//` comments on the non-obvious lines, saying *what* the line does and *why*. Never show bare code.
 - **Code in layers.** Show the 3–15 essential lines inline. Put full working files in collapsed `> [!example]- path` callouts.
 - **Define terms on first use**, in one plain-English clause.
+- **Nothing vague.** Every code step names its file path and says why the file lives there.
+  Never write "etc.", "and so on", "simply", "just handle it", or "as needed": show the thing, or say plainly that it's out of scope.
+  Every decision names the alternative and why it lost.
 - **End with "Check yourself":** 2–3 collapsed questions, for active recall.
 - **Validate diagrams** before committing:
   `node .agents/tools/mermaid-check/check.mjs "notes/<Topic>/"*.md`
@@ -186,4 +212,5 @@ Load a skill when the task matches its trigger. A small edit or quick answer doe
 | `maintain` | a health check: "what's stale", "lint", "clean up", periodic review |
 | `organize` | structural change: merge, split, move, rename, promote, a new topic or note outside an ingest |
 | `commit` | at the start of a new task (pull), after finishing any change (commit), or when unsure about the format |
+| `practice` | the user wants a scenario, an interview question, a worked problem or a capstone project for a topic |
 | `grill-me` | a request is vague or under-specified; ask the right questions first, then deliver in one shot |
