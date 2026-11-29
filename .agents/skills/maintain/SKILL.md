@@ -13,7 +13,7 @@ Follow `AGENTS.md`. Today's date matters, so get it first.
 - **Drafts:** `status: draft`, oldest first. These need the user's eyes.
 - **Conflicts:** `[!conflict]` blocks that are still open.
 - **Unchecked AI:** `[!ai]` blocks in otherwise verified notes.
-- **Structure:** notes missing from their topic map, topic folders missing from `index.md` (or wrong note counts), `[[links]]` that resolve to nothing, duplicate file names, folders nested deeper than `notes/<Topic>/`, near-duplicate notes (especially a general concept repeated across library topics), missing frontmatter.
+- **Structure:** notes missing from their topic map, topic folders missing from `index.md` (or wrong note counts), `[[links]]` that resolve to nothing, duplicate file names, folders nested deeper than `notes/<Topic>/`, notes that break the writing style (walls of text, no diagram, ASCII diagrams, failing Mermaid check), near-duplicate notes (especially a general concept repeated across library topics), missing frontmatter.
 - **Raw cleanup:** raw/ files ingested more than 30 days ago (per `log.md`) whose source note has the quotes and origin.
 
 Present it as a short checklist with counts. Put the top 5 items first.

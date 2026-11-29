@@ -30,12 +30,12 @@ Do **one operation per commit** (see the `commit` skill).
 
 **New topic:**
 1. Create `notes/<Topic>/`. The name is a broad noun in Title Case (`React`, not `React Hook Tips`).
-2. Create the map `notes/<Topic>/<Topic>.md` (template below).
+2. Create the map `notes/<Topic>/<Topic>.md` from `templates/Map.md`.
 3. Add one line to `index.md` under Dev, Ideas or Life, with its note count.
 4. Add a graph color group to `.obsidian/graph.json` → `colorGroups`: `{"query": "path:\"notes/<Topic>\"", "color": {"a": 1, "rgb": <int>}}`.
    Pick a color not used yet, and append it after the existing topic groups. The `[type:map]`, `path:sources` and `[status:stale]` groups stay first.
 
-**New note:** create `notes/<Topic>/<Descriptive Title>.md` with the frontmatter from `AGENTS.md`. Write a one-paragraph summary first. Add the note to the topic map.
+**New note:** create `notes/<Topic>/<Descriptive Title>.md` from `templates/Note.md`, following "Writing notes" in `AGENTS.md`. Add the note to the topic map.
 
 **Merge A into B:**
 1. Keep the better title, and add the other title to `aliases`.
@@ -56,34 +56,7 @@ grep -rlF "[[Old Name" notes sources index.md | while read f; do
 ```
 
 **After every operation:**
-- Every note is in its map, every topic is in `index.md`, and no link is broken.
+- Every note is in its map, every topic is in `index.md`, no link is broken, and the Mermaid check passes.
 - Append a `log.md` line, e.g. `- [date] organize | merge A → B`.
 - Commit.
 
-## Map template
-
-```markdown
----
-type: map
-status: draft
-sources: []
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-verified:
-review_after:
-aliases: []
-tags: []
----
-
-# <Topic>
-
-One sentence on what this topic covers.
-
-## Reading order
-
-1. [[<Topic> Overview]]: one line
-
-## Reference
-
-## Not digested yet
-```

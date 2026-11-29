@@ -1,0 +1,7 @@
+{
+  "name": "mermaid-check",
+  "private": true,
+  "type": "module",
+  "description": "Validate every ```mermaid block in markdown files. Usage: node .agents/tools/mermaid-check/check.mjs notes/**/*.md",
+  "dependencies": { "jsdom": "^27.0.0", "mermaid": "^11.0.0" }
+}

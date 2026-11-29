@@ -21,7 +21,8 @@ Follow the rules in `AGENTS.md`. They are not repeated here.
    For a big or ambiguous source, show the plan in 3–6 bullets and ask before writing.
 4. **Write the source note** `sources/src YYYY-MM-DD title.md`, with `type: source` and these sections:
    origin (URL, author, published date), a 3-line summary, key quotes (verbatim), and the notes created or updated.
-5. **Write or update notes.** Cite the source on every claim. Put your own additions in `> [!ai]` callouts.
+5. **Write or update notes** from `templates/Note.md`, following "Writing notes" in `AGENTS.md`: story first, a diagram per concept, no walls of text, full code collapsed. Validate the diagrams.
+   Cite the source on every claim. Put your own additions in `> [!ai]` callouts.
    Contradictions get `> [!conflict]`, never a silent overwrite. Changed facts move to `## History`.
    Set `review_after` from the volatility table.
 6. **Wire it up.** Save notes in `notes/<Topic>/` and list each one in that topic's map (`notes/<Topic>/<Topic>.md`).

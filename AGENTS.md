@@ -94,10 +94,25 @@ When `review_after` has passed, the note is stale. Use it, but say that it is st
 One line per event, newest at the bottom, so `grep "^- \[" log.md | tail` works:
 `- [2026-11-29] ingest | src 2026-11-29 rust book ch4 → +3 notes, ~1 updated`
 
-## Style
+## Writing notes: teach, visually
 
-Short notes beat long ones. Plain language. Bullets over prose. The human is learning from these, so write to teach:
-the "why" before the "what", with one example per concept.
+A note is a presentation to my future self, who has forgotten everything. It must be good enough to learn from cold.
+Start every new note from `templates/Note.md`, and every map from `templates/Map.md`.
+
+- **Story before API.** Open with a concrete use case: who is building what, and what hurts. Explain the *why* before the *what*.
+- **One running example per topic** (e.g. one signup form), built up note by note, so the pieces connect.
+- **A picture at every step.** Every concept note needs at least one Mermaid diagram:
+  `flowchart` for flows and decisions, `sequenceDiagram` for who calls what and when, `stateDiagram-v2` for lifecycles.
+  **Never draw ASCII-art diagrams** in code blocks.
+- **Diagrams are claims.** Each diagram matches cited facts and has a one-line caption with a footnote.
+- **No walls.** Paragraphs are at most 3 lines and sections cover one idea each. Use tables to compare things, and callouts for asides:
+  `[!tip]`, `[!warning]`, `[!example]-`, `[!question]-`. Use headings and bold sparingly, as signposts.
+- **Code in layers.** Show the 3–10 essential lines inline. Put full files in collapsed `> [!example]- path` callouts.
+- **Define terms on first use**, in one plain-English clause.
+- **End with "Check yourself":** 2–3 collapsed questions, for active recall.
+- **Validate diagrams** before committing:
+  `node .agents/tools/mermaid-check/check.mjs "notes/<Topic>/"*.md`
+  Run `npm i` in that folder first if `node_modules` is missing. Quote any label that contains symbols: `A["useForm()"]`.
 
 ## Git
 
