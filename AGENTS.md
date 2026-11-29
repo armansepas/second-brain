@@ -147,7 +147,7 @@ Quick things I tell you: "gift idea: headphones for Sara", "remember the car ins
 Lessons teach *what* a tool does. Practice teaches *how to think* with it.
 
 - **Scenario** (`type: scenario`): one realistic problem, like an interview question or a work task ("imagine… now you're asked to scale it").
-  It walks the full chain of thought: situation → questions to ask → **all** the options (including ones outside the topic) → reasoning → plan → step-by-step build → bad practices → follow-ups → a 30-second answer.
+  It walks the chain of thought: situation → the options (including ones outside the topic) → reasoning → build → a 30-second answer. Depth scales with the problem; questions to ask, a plan, bad practices and follow-ups appear when they add something.
 - **Capstone** (`type: capstone`): one real project using the whole topic, told as a story.
   Each chapter goes: we want → first idea → why it breaks → what we do instead → the exact file, with commented code.
 - **Where:** in the topic's folder, named `<Topic> Scenario - <Problem>.md` or `<Topic> Capstone - <Project>.md`, and listed under "Practice" in the entry note.
@@ -169,9 +169,26 @@ When a topic or practice note leans on another tool or concept that has no topic
 This section applies to **lessons and practice notes**. A lesson is a presentation to my future self, who has forgotten everything. It must be good enough to learn from cold.
 Start every new note from `templates/Note.md`, and every map from `templates/Map.md`.
 
+### Templates are a ballpark, not a form
+
+The vault should feel **coherent**: same backbone, same section names, same callouts. But each note is **shaped by its content**, not by the template.
+
+- **The backbone (always):** frontmatter → `[!abstract]` one-breath summary → the core content → `Related` and footnotes.
+- **Optional sections** (marked `%% optional %%` in templates): include them only when they earn their place. Never pad a section to fill it.
+- **New sections are welcome** when a concept needs one the template lacks (e.g. `Performance`, `Migration`, `How it works inside`, `Comparison`).
+  Reuse an existing section name if one fits, so the same idea always has the same heading across the vault.
+- **Scale with complexity:**
+
+| The concept is… | Example | Shape |
+|---|---|---|
+| **tiny** | one option, one flag, a single function | abstract + Pattern/real example + one gotcha, ~20–40 lines. A diagram only if there's a flow. |
+| **normal** | a concept such as validation or reactivity | the template's core sections, plus optional ones that help |
+| **big** | an architecture, a scaling problem, a whole subsystem | the template plus extra sections, or split into several notes linked from the entry note |
+
+The same goes for practice: a simple interview question can be situation → options → answer → a short build. A hard design problem gets the full chain.
 - **Story before API.** Open with a concrete use case: who is building what, and what hurts. Explain the *why* before the *what*.
 - **One running example per topic** (e.g. one signup form), built up note by note, so the pieces connect.
-- **A picture at every step.** Every concept note needs at least one Mermaid diagram:
+- **A picture wherever there's a shape.** Any flow, lifecycle, decision or structure gets a Mermaid diagram (only a truly tiny note may skip it):
   `flowchart` for flows and decisions, `sequenceDiagram` for who calls what and when, `stateDiagram-v2` for lifecycles.
   **Never draw ASCII-art diagrams** in code blocks.
 - **Diagrams are claims.** Each diagram matches cited facts and has a one-line caption with a footnote.

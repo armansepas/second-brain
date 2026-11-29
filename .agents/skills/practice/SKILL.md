@@ -29,11 +29,11 @@ A good capstone: a small but real app whose features map one-to-one onto the top
 
 ## 4. Write it
 
-- Start from `templates/Scenario.md` or `templates/Capstone.md`. Fill **every** section. Delete a section only if it truly doesn't apply (e.g. the integration suggestion).
+- Start from `templates/Scenario.md` or `templates/Capstone.md` as a **ballpark**. Keep the core sections, include optional ones only when they earn their place, and add sections the problem needs (see "Templates are a ballpark" in `AGENTS.md`). Size the note to the problem: a simple question gets a short note.
 - Options: name the honest strengths of the losing options too. The point is to learn the trade-off, not to sell the topic.
 - Thinking: one decision per line, **observation → consequence → decision**.
 - Build: every step names its file and why the file lives there. Show a Pattern snippet, then the real snippet, both commented. Collapse full files.
-- Bad practices: at least one code mistake and one structure or folder mistake.
+- Bad practices (when included): ideally one code mistake and one structure or folder mistake.
 - Supporting tools: realistic use, one-line explanation, listed in `uses`. Link a topic, or write *no topic yet*.
 
 ## 5. Verify
