@@ -12,5 +12,6 @@
   "attachmentFolderPath": "raw/assets",
   "newFileFolderPath": "raw",
   "newFileLocation": "folder",
-  "promptDelete": false
+  "promptDelete": false,
+  "defaultViewMode": "preview"
 }
