@@ -80,6 +80,7 @@ views:
     order:
       - file.name
       - type
+      - levels
       - status
       - updated
       - review_after
@@ -151,3 +152,27 @@ views:
       - formula.topic
       - level
       - status
+  - type: table
+    name: Senior content
+    filters:
+      and:
+        - file.inFolder("notes")
+        - levels.contains("senior")
+    groupBy:
+      property: formula.topic
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - levels
+      - status
+  - type: table
+    name: Nerd notes
+    filters:
+      and:
+        - levels.contains("nerd")
+    order:
+      - file.name
+      - formula.topic
+      - status
+      - updated

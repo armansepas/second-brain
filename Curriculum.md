@@ -86,6 +86,7 @@ Folder names are exact: `notes/<Topic>/`, entry note `_<Topic>.md`. Each topic's
    - **Wire:** `python3 .agents/tools/curriculum/wire.py done.json` (Practice tables, `index.md`, graph colors, Job Board slices), then commit those files **by explicit path, never with a glob** (a glob once committed half-written entry notes).
    - Append to `log.md`, commit, **push**.
 5. **Update this note's Status tables**, commit and push.
+6. **Never write nerd notes in a curriculum run.** Lessons blend junior, mid and senior content ("Levels" in `AGENTS.md`). Nerd notes happen only when the human asks.
 
 ## Lessons learned from the first runs
 

@@ -24,3 +24,4 @@ Append-only. Newest entries at the bottom.
 - [2026-11-30] ingest | src 2026-11-30 programming-fundamentals docs → +Programming Fundamentals topic, 14 lessons + entry note
 - [2026-11-30] ingest | src 2026-11-30 python docs → +Python topic, 15 lessons + entry note (CPython 3.15.2)
 - [2026-11-30] ingest | src 2026-11-30 git docs → +Git topic (new), 13 lessons + entry note (git 2.56.1); practice notes not written (human: no fan-out)
+- [2026-11-30] docs | levels (junior · mid · senior mixed per note, inline #level/ tags) + nerd skill (on request only), Nerd template, dashboard views, level badge CSS

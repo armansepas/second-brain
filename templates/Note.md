@@ -7,6 +7,7 @@ updated: {{date}}
 verified:
 review_after:
 generated_by:         # "<model id> · <effort> · <harness>", see AGENTS.md
+levels: []           # e.g. [junior, mid, senior]; tag higher pieces inline with #level/mid, #level/senior
 aliases: []
 tags: []
 ---

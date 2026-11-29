@@ -39,6 +39,16 @@ flowchart LR
 | Scenario | [[…]] | … |
 | Capstone | [[…]] | the whole topic, in one project |
 
+## Nerd corner
+
+Nerd notes go deep into internals. They're written **only when the human asks** (the `nerd` skill).
+
+| Note | The question it answers |
+|---|---|
+| — | none yet |
+
+**Worth a nerd note someday** (plain text, not written): …
+
 ## Reference
 
 - [[…]]

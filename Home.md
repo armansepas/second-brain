@@ -24,6 +24,19 @@ Scenarios and capstone projects: real problems worked through step by step. Ask 
 
 ![[dashboard.base#Practice]]
 
+## Levels
+
+Notes blend **junior**, **mid** and **senior** content. Higher pieces carry a colored `#level/mid` or `#level/senior` tag where they start. Ask for a different mix ("more senior on Git rebase").
+
+### Senior content
+
+![[dashboard.base#Senior content]]
+
+### Nerd notes
+Deep dives into internals, written only when you ask: "nerd note: how Git packfiles work".
+
+![[dashboard.base#Nerd notes]]
+
 ## Life
 
 ### Gift ideas

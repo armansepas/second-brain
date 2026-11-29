@@ -36,6 +36,14 @@ Follow `AGENTS.md` (trust, freshness, git). **Fetch the latest official docs fir
 - **End with "Check yourself":** 2–3 collapsed questions.
 - **Cite** every claim from the source (`[^n]` → `[[src …]]`). Your own additions go in `[!ai]` callouts.
 
+## Levels
+
+Follow "Levels" in `AGENTS.md`. In short:
+- **Default mix:** junior, mid and senior content blended in one cohesive note, in the proportion the concept needs. A different mix only when the human asks for one.
+- **Never split or reorder for levels.** Write the best lesson first, then mark it.
+- Set `levels` in the frontmatter, and tag the pieces above the note's lowest level inline (`#level/mid`, `#level/senior`) on their heading or at the start of their paragraph.
+- **No nerd content in lessons.** If a subject deserves one, add it as plain text to the entry note's "Nerd corner" and leave it. The human decides.
+
 ## Verify
 
 - **Diagrams:** `node .agents/tools/mermaid-check/check.mjs "notes/<Topic>/"*.md` (run `npm i` in that folder first if needed). Quote labels with symbols: `A["useForm()"]`.

@@ -21,6 +21,7 @@
     "topics": "multitext",
     "uses": "multitext",
     "level": "text",
-    "generated_by": "text"
+    "generated_by": "text",
+    "levels": "multitext"
   }
 }

@@ -1,0 +1,11 @@
+/* Level badges for inline #level/... tags (see "Levels" in AGENTS.md). */
+/* Reading view */
+a.tag[href="#level/junior"] { background: #16a34a26; color: #15803d; }
+a.tag[href="#level/mid"]    { background: #2563eb26; color: #1d4ed8; }
+a.tag[href="#level/senior"] { background: #9333ea26; color: #7e22ce; }
+a.tag[href="#level/nerd"]   { background: #dc262626; color: #b91c1c; }
+/* Live preview (editor) */
+.cm-hashtag.cm-tag-leveljunior { background: #16a34a26; color: #15803d; }
+.cm-hashtag.cm-tag-levelmid    { background: #2563eb26; color: #1d4ed8; }
+.cm-hashtag.cm-tag-levelsenior { background: #9333ea26; color: #7e22ce; }
+.cm-hashtag.cm-tag-levelnerd   { background: #dc262626; color: #b91c1c; }

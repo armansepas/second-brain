@@ -1,4 +1,7 @@
 {
   "showRibbon": false,
-  "cssTheme": "Maple"
+  "cssTheme": "Maple",
+  "enabledCssSnippets": [
+    "levels"
+  ]
 }

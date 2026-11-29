@@ -14,6 +14,7 @@ Lessons teach *what* a tool does. Practice teaches *how to think* with it.
 - **Capstone** (`type: capstone`, `templates/Capstone.md`): one real project using the whole topic, told as a story.
   Each chapter: we want → first idea → why it breaks → what we do instead → the exact file, with commented code.
 - **Where:** in the topic's folder, named `<Topic> Scenario - <Problem>.md` or `<Topic> Capstone - <Project>.md`, and listed under "Practice" in the entry note.
+- **Levels:** set `levels` and tag pieces inline as in the `lesson` skill. `level` stays the question's difficulty.
 - **Reasoning is yours.** It's practice, so no `[!ai]` box around every opinion. Facts and APIs still need citations from the topic's sources.
 - **Folder trees** may be `text` code blocks. Every file in a tree also gets a row in the "file · job · why there" table.
 

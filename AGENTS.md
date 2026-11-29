@@ -49,6 +49,7 @@ updated: 2026-11-29
 verified:            # date the human confirmed it; empty until then
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"   # model · effort · harness that wrote it
+levels: [junior, mid]   # levels of content in the note, see "Levels"
 aliases: []
 tags: []
 ---
@@ -68,6 +69,16 @@ It exists so note quality can be judged, filtered and re-generated later by who 
 - Everything written before this rule (up to 2026-11-29) was written by `claude-opus-5-5 · high · Claude Code (T3 Code)` (the human confirmed it) and is stamped with that.
 - Human-written notes have no `generated_by`.
 - Subagents set it too. The orchestrator tells them the model, effort and harness if they can't tell.
+
+### Levels: `junior` · `mid` · `senior` · `nerd`
+
+Levels say **how advanced a piece of content is**, not how notes are split. Quality and flow come first: **never break a note apart, or reorder it, just to group content by level.**
+
+- **A note is a mix.** By default a lesson blends junior, mid and senior content in whatever proportion teaches the concept best: mostly junior with some mid, say, and a senior aside where it matters. When the human asks for a different mix ("more senior", "junior only", "skip the basics"), follow that.
+- **Frontmatter `levels`** lists every level the note contains, lowest first: `levels: [junior, mid, senior]`.
+- **Mark pieces inline.** Untagged text is at the note's lowest level. A piece above that gets a tag where it starts: on a heading (`### Rebasing shared branches #level/senior`, covering that section) or at the start of a paragraph or callout (`#level/mid Each rebased commit gets a new hash…`). Only tag what really is a level up. A note full of tags is a sign it's split wrong.
+- **Scenarios** keep `level` (how hard the question is) and add `levels` (what their content covers).
+- **`nerd` is a different league.** Internals, source code, specs, the things a senior engineer might not know. Nerd notes are their own notes (`<Topic> Nerd - <Subject>.md`, `levels: [nerd]`), never mixed into lessons. **Agents never write them on their own initiative**: not in curriculum runs, not as a follow-up, not to "complete" a topic. Only the human starts one, by asking for a nerd note on a named subject. The `nerd` skill has the process. Other notes may only list candidate subjects in the entry note's "Nerd corner", as plain text.
 
 Body: a one-paragraph summary first, then sections. Link generously with `[[Note Name]]`.
 Every topic is listed in `index.md`. If a folder has an entry note, every note in that folder is listed in it.
@@ -131,6 +142,7 @@ Each kind of note has its own skill, which holds its folder, template and rules.
 |---|---|---|---|
 | Lesson (learning a framework, language, concept) | `lesson` | `notes/<Topic>/` | `Note.md`, `Map.md` |
 | Practice (scenario, capstone) | `practice` (+ `lesson`) | the topic's folder | `Scenario.md`, `Capstone.md` |
+| Nerd note (internals, only when the human asks) | `nerd` | the topic's folder | `Nerd.md` |
 | Person | `person` | `notes/People/` | `Person.md` |
 | Gift | `gift` | `notes/Gifts/` | `Gift.md` |
 | Habit or goal | `habit` | `notes/Habits/` | `Habit.md` |
@@ -173,6 +185,7 @@ A trivial one-line edit or a quick answer skips skills, but still pulls, commits
 | `ingest` | docs, pastes, URLs or raw/ files to learn from (it routes captures to their skills) |
 | `lesson` | writing or rewriting learning notes for a framework, language or concept |
 | `practice` | a scenario, interview question, worked problem or capstone project for a topic |
+| `nerd` | only when the human explicitly asks for a nerd note on a named subject; never on your own |
 | `person` | details about a specific person |
 | `gift` | a gift idea, a present to buy, an occasion |
 | `habit` | starting, tracking or pausing a habit or goal |
