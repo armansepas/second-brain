@@ -31,10 +31,16 @@ flowchart LR
 ## How it works
 
 ### 1. First step
-One or two sentences, then the smallest code or diagram that shows it.
+One or two sentences on the idea.
 
+**Pattern:** the abstract shape
 ```tsx
-// 3–10 lines, only the part that matters
+doThing({ option })   // what this line does, and why
+```
+
+**In the signup form:** the same thing in the running example
+```tsx
+doThing({ option: realValue })   // why we chose this here
 ```
 
 ### 2. Next step

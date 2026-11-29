@@ -107,7 +107,9 @@ Start every new note from `templates/Note.md`, and every map from `templates/Map
 - **Diagrams are claims.** Each diagram matches cited facts and has a one-line caption with a footnote.
 - **No walls.** Paragraphs are at most 3 lines and sections cover one idea each. Use tables to compare things, and callouts for asides:
   `[!tip]`, `[!warning]`, `[!example]-`, `[!question]-`. Use headings and bold sparingly, as signposts.
-- **Code in layers.** Show the 3–10 essential lines inline. Put full files in collapsed `> [!example]- path` callouts.
+- **Pattern, then real use.** For each concept, show the abstract shape first (**Pattern**), then the same thing in the running example (**In the signup form**, or whatever the topic's example is). Seeing both teaches what is general and what is specific.
+- **Commented code.** Every snippet carries short `//` comments on the non-obvious lines, saying *what* the line does and *why*. Never show bare code.
+- **Code in layers.** Show the 3–15 essential lines inline. Put full working files in collapsed `> [!example]- path` callouts.
 - **Define terms on first use**, in one plain-English clause.
 - **End with "Check yourself":** 2–3 collapsed questions, for active recall.
 - **Validate diagrams** before committing:

@@ -19,9 +19,10 @@ tags: []
 
 ```mermaid
 flowchart LR
-  A["1 · Why"] --> B["2 · Setup"] --> C["3 · Core idea"] --> D["4 · Build it"]
-  click A "obsidian://open?file=..." _self
+  A["Topic Overview"] --> B["Topic Setup"] --> C["Topic Core Concepts"]
+  class A,B,C internal-link
 ```
+*Node text = exact note name + `class … internal-link`, so the nodes are clickable in Obsidian.*
 *The running example used across this topic: …*
 
 ## Reading order
