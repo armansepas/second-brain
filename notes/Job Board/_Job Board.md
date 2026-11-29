@@ -80,6 +80,7 @@ job-board/
 | [[_TypeScript\|TypeScript]] | [[TypeScript Capstone - Job Board Domain and API Client]] |
 | [[_Auth Concepts\|Auth Concepts]] | [[Auth Concepts Capstone - Job Board Token API]] |
 | [[_Caching\|Caching]] | [[Caching Capstone - Jobs API Cache Layer]] |
+| [[_Zod\|Zod]] | [[Zod Capstone - Job Board Shared Validators]] |
 
 *(The other topics' capstones get added here as they're written.)*
 

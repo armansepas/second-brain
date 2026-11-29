@@ -17,3 +17,5 @@ Append-only. Newest entries at the bottom.
 - [2026-11-29] ingest | curriculum run 1 (partial, usage limit): 10 topics with lessons, 7 practice notes; rest resumes later
 - [2026-11-29] ingest | curriculum run 2 (partial, usage limit): Go, System Design, Project Architectures, JavaScript, Networking lessons + 1 scenario
 - [2026-11-29] organize | curriculum paused; remaining work and resume steps in Curriculum.md
+- [2026-11-29] docs | AGENTS.md: generated_by provenance line (model · harness) on agent-written notes; templates + types.json
+- [2026-11-29] practice | Zod → +1 scenario (ATS webhook), +1 capstone (job board shared validators); Zod topic complete; 2 lesson conflicts flagged

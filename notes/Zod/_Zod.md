@@ -55,7 +55,8 @@ flowchart LR
 
 | Kind | Note | Trains |
 |---|---|---|
-| — | none yet | — |
+| Scenario | [[Zod Scenario - Validate Job Postings from an ATS Webhook]] | making an untrusted webhook safe: safeParse at the edge, coercion to numbers and Dates (input vs output), stripping unknown keys, a readable 422 |
+| Capstone | [[Zod Capstone - Job Board Shared Validators]] | packages/validators: enums, create/update schemas from one object, cross-field rules with when, apply steps composed into one schema, coerced query filters, one field-keyed error shape |
 
 ## Used by
 

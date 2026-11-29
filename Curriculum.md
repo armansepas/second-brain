@@ -24,7 +24,7 @@ tags: [plan]
 | Topic | Lessons | Scenario | Capstone |
 |---|---|---|---|
 | TanStack Form | ✅ | ✅ | ✅ |
-| Zod | ✅ | ⬜ | ⬜ |
+| Zod | ✅ | ✅ | ✅ |
 | TypeScript | ✅ | ✅ | ✅ |
 | Auth Concepts | ✅ | ✅ | ✅ |
 | Caching | ✅ | ✅ | ✅ |
@@ -56,6 +56,8 @@ Folder names are exact: `notes/<Topic>/`, entry note `_<Topic>.md`. Each topic's
 ### Also pending
 
 - **TanStack Form:** a lesson on form groups (`form.FormGroup`). The capstone uses it, but there's no lesson yet.
+- **TanStack Form capstone vs the Job Board spec** (found by the Zod capstone, 2026-11-29): it uses `portfolio` and `work.jobs[i].title`, where the spec has `portfolioUrl` and `experience[i].role`, and its `position` step isn't in the spec's `Application`. Decide: rename in the capstone, or add `position` to the spec.
+- **Zod lessons:** two `[!conflict]` callouts are waiting for your call, in [[Zod Refinements and Transforms]] and [[Zod Objects and Arrays]].
 - **Topics the agents suggested** (they wrote *no topic yet* in their notes). Ask before adding any:
   - Tooling: Vite, Vitest + Testing Library, Playwright (testing), Prettier/ESLint (context), GitHub Actions, Docker, pino
   - Web: Content Security Policy and web security, Service Workers and offline, IndexedDB wrappers (idb, Dexie)
