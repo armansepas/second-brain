@@ -33,6 +33,9 @@ Follow the rules in `AGENTS.md`. They are not repeated here.
    A new topic folder follows the `organize` skill's "New topic" steps.
 7. **Commit:** `feat(<topic>): ingest <source>`, per the `commit` skill.
 8. **Report** in under 8 lines: what was created and updated, any conflicts found, any `[!ai]` additions needing a check, and open questions.
+9. **When a lesson topic is finished**, ask once, with options:
+   - "It leaned on <tools with *no topic yet*>. Want topics for them?" (see "Supporting topics" in `AGENTS.md`)
+   - "Want practice? A scenario or a capstone project" (the `practice` skill)
 
 ## Don'ts
 
