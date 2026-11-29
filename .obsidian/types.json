@@ -17,6 +17,9 @@
     "goal": "text",
     "started": "date",
     "relation": "text",
-    "birthday": "date"
+    "birthday": "date",
+    "topics": "multitext",
+    "uses": "multitext",
+    "level": "text"
   }
 }

@@ -18,6 +18,12 @@ Past `review_after`. Ask the agent to "maintain" to re-check these against their
 
 ![[dashboard.base#Due or stale]]
 
+## Practice
+
+Scenarios and capstone projects: real problems worked through step by step. Ask for one: "give me a scenario for <topic>".
+
+![[dashboard.base#Practice]]
+
 ## Life
 
 ### Gift ideas

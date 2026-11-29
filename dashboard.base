@@ -139,3 +139,15 @@ views:
       - file.name
       - relation
       - birthday
+  - type: table
+    name: Practice
+    filters:
+      or:
+        - type == "scenario"
+        - type == "capstone"
+    order:
+      - file.name
+      - type
+      - formula.topic
+      - level
+      - status
