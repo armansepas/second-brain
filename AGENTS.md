@@ -27,6 +27,7 @@ Raw material goes in. Structured, linked, dated notes come out.
 | `notes/<Topic>/_<Topic>.md` | The folder's **entry note** (its map), when it has one. The `_` prefix keeps it pinned at the top of the folder. It links the notes in reading order. | Agent |
 | `index.md` | Lists **topics only**, one line each, grouped by area (Dev / Ideas / Life). Read this first, then the entry note. | Agent |
 | `log.md` | Append-only history of ingests, answers filed, and maintenance | Agent |
+| `Curriculum.md` | The learning plan: which topics are done, what's left, and how to resume the curriculum runs. Read it before continuing the curriculum. | Agent |
 | `Home.md` | The human's live dashboard. It embeds views from `dashboard.base` and updates itself from frontmatter. | Agent |
 | `dashboard.base` | Obsidian Bases views: topics, needs review, due, recently changed, sources | Agent |
 | `.obsidian/graph.json` | Graph colors: maps, sources, and one color group per topic folder | Agent |
