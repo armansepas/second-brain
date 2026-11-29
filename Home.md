@@ -18,6 +18,26 @@ Past `review_after`. Ask the agent to "maintain" to re-check these against their
 
 ![[dashboard.base#Due or stale]]
 
+## Life
+
+### Gift ideas
+Say "gift idea: … for …" and it lands here. Move cards between columns, or tell the agent "bought the headphones".
+
+![[dashboard.base#Gift board]]
+
+### Ideas
+
+![[dashboard.base#Idea board]]
+
+### Habits
+Each habit's `review_after` is its check-in date. When it's due, it shows up under "Due or stale" above.
+
+![[dashboard.base#Habits]]
+
+### People
+
+![[dashboard.base#People]]
+
 ## Changed this week
 
 ![[dashboard.base#Changed this week]]

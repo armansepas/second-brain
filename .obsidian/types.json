@@ -8,6 +8,15 @@
     "verified": "date",
     "review_after": "date",
     "aliases": "aliases",
-    "tags": "tags"
+    "tags": "tags",
+    "state": "text",
+    "for": "text",
+    "occasion": "text",
+    "price": "text",
+    "link": "text",
+    "goal": "text",
+    "started": "date",
+    "relation": "text",
+    "birthday": "date"
   }
 }

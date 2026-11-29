@@ -39,6 +39,9 @@ tags: []
 ---
 ```
 
+Captures add `state` (their lifecycle) plus a few kind-specific properties. See "Captures" below.
+`status` is about **trust** (draft, verified…) and `state` is about **progress** (idea, bought, active…). Never mix them.
+
 Body: a one-paragraph summary first, then sections. Link generously with `[[Note Name]]`.
 Every note is listed in its topic's map. Every topic is listed in `index.md`.
 
@@ -94,9 +97,41 @@ When `review_after` has passed, the note is stale. Use it, but say that it is st
 One line per event, newest at the bottom, so `grep "^- \[" log.md | tail` works:
 `- [2026-11-29] ingest | src 2026-11-29 rust book ch4 → +3 notes, ~1 updated`
 
+## Two kinds of notes
+
+| | **Lessons** | **Captures** |
+|---|---|---|
+| For | learning: frameworks, languages, concepts, docs | life and thoughts: gifts, people, habits, ideas, things to remember |
+| Area | Dev (and any learning topic) | Life, Ideas |
+| Size | as long as teaching needs | ~5–20 lines |
+| Style | "Writing notes" below: story, diagrams, code | "Captures" below: my words, properties, next step |
+| Source | usually a raw doc → `sources/` | usually me in chat → `sources: [me]`, no source note |
+
+## Captures: life, ideas, reminders
+
+Quick things I tell you: "gift idea: headphones for Sara", "remember the car insurance renews in March", "I want to track my workouts".
+
+- **Pick the kind, then its template and folder:**
+
+| Kind | `type` | Folder | Template | `state` values |
+|---|---|---|---|---|
+| Person | `person` | `notes/People/` | `templates/Person.md` | — |
+| Gift idea | `gift` | `notes/Gifts/` | `templates/Gift.md` | idea → planned → bought → given · dropped |
+| Habit or goal | `habit` | `notes/Habits/` | `templates/Habit.md` | active · paused · dropped |
+| Idea | `idea` | `notes/Ideas/` | `templates/Idea.md` | seed → exploring → doing → done · dropped |
+| Fact or reminder | `fact` | `notes/Life/` | `templates/Capture.md` | — |
+
+- **Append before you create.** A fact about a person becomes a dated bullet in their person note. A thought about an existing idea goes in that idea's `## History`. Only create a new note for a new thing.
+- **Link people.** Gifts set `for: "[[Name]]"`. Create the person note if it's missing, with just their name; never invent details about them.
+- **Keep my words.** Write the core of what I said in the abstract callout, close to verbatim. No embellishment, no assumed preferences.
+- **Missing key info** (who the gift is for, a date): write `TBD` and ask me once, in one short question. Don't block on it.
+- **Dated facts:** prices, availability and links get "(as of YYYY-MM)" and `review_after` +1 month. Habits get `review_after` +1 month as a **check-in** date.
+- **No diagrams, no lessons.** Captures are short. A table is fine when comparing options (e.g. three headphones).
+- **These folders are created on first use** with the `organize` "New topic" steps. They don't exist yet.
+
 ## Writing notes: teach, visually
 
-A note is a presentation to my future self, who has forgotten everything. It must be good enough to learn from cold.
+This section applies to **lessons**. A lesson is a presentation to my future self, who has forgotten everything. It must be good enough to learn from cold.
 Start every new note from `templates/Note.md`, and every map from `templates/Map.md`.
 
 - **Story before API.** Open with a concrete use case: who is building what, and what hurts. Explain the *why* before the *what*.

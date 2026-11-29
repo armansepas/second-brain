@@ -83,3 +83,49 @@ views:
       - status
       - updated
       - review_after
+  - type: kanban
+    name: Gift board
+    filters:
+      and:
+        - type == "gift"
+    groupBy:
+      property: state
+      direction: ASC
+    groupOrder: [idea, planned, bought, given, dropped]
+    order:
+      - file.name
+      - for
+      - occasion
+      - price
+  - type: kanban
+    name: Idea board
+    filters:
+      and:
+        - type == "idea"
+    groupBy:
+      property: state
+      direction: ASC
+    groupOrder: [seed, exploring, doing, done, dropped]
+    order:
+      - file.name
+      - formula.changed
+  - type: table
+    name: Habits
+    filters:
+      and:
+        - type == "habit"
+    order:
+      - file.name
+      - state
+      - goal
+      - started
+      - review_after
+  - type: table
+    name: People
+    filters:
+      and:
+        - type == "person"
+    order:
+      - file.name
+      - relation
+      - birthday

@@ -11,7 +11,9 @@ Follow the rules in `AGENTS.md`. They are not repeated here.
 
 1. **Find work.** Use the given files, or the raw/ items not yet named in `log.md`.
    If the user pasted or said the content in chat, save it verbatim as `raw/YYYY-MM-DD short-title.md` first.
-   Quick personal captures ("remember…", "gift idea…") can skip raw and the source note. Cite `me`.
+   **Captures** ("remember…", "gift idea…", "I want to start…", a rough idea) skip raw and the source note, and cite `me`.
+   Follow "Captures" in `AGENTS.md`: pick the kind, append to an existing note when one fits, otherwise use the kind's template.
+   Then jump to step 6. Skip the plan and the lesson style; a capture should take seconds.
 2. **Read fully.** Read the whole item, including any images in raw/assets. If it's a URL, fetch it into raw/ first.
 3. **Plan before writing.** Read `index.md` and grep for existing notes on the same topics. Then decide:
    - Which existing notes to **update**, rather than creating duplicates.
