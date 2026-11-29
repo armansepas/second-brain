@@ -77,6 +77,9 @@ job-board/
 | Topic | Its slice of the job board |
 |---|---|
 | [[_TanStack Form\|TanStack Form]] | [[TanStack Form Capstone - Multi-Step Job Application]] (the apply flow) |
+| [[_TypeScript\|TypeScript]] | [[TypeScript Capstone - Job Board Domain and API Client]] |
+| [[_Auth Concepts\|Auth Concepts]] | [[Auth Concepts Capstone - Job Board Token API]] |
+| [[_Caching\|Caching]] | [[Caching Capstone - Jobs API Cache Layer]] |
 
 *(The other topics' capstones get added here as they're written.)*
 

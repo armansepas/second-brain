@@ -65,11 +65,10 @@ flowchart LR
 
 ## Practice
 
-*Coming next.*
-
 | Kind | Note | Trains |
 |---|---|---|
-| — | none yet | — |
+| Scenario | [[Auth Concepts Scenario - Revoke Access Immediately]] | Revoking access on the next request: stale JWT permission claims vs DB-fresh authorization, a per-user auth_version counter for "sign out everywhere", refresh-family revocation and the in-flight refresh race |
+| Capstone | [[Auth Concepts Capstone - Job Board Token API]] | Building the job board API's mobile sign-in end to end in Hono + jose: a 10-min ES256 access token, a rotating refresh token with atomic claim, reuse detection that revokes the family, logout and idle expiry, and deny-by-default RBAC with ownership checks. All of it proven by 19 tests against real PostgreSQL. |
 
 ## Reference
 

@@ -58,7 +58,8 @@ flowchart LR
 
 | Kind | Note | Trains |
 |---|---|---|
-| — | coming next | — |
+| Scenario | [[Caching Scenario - Salary Insights Under a Staleness Budget]] | Spending a 15-minute staleness budget across layers: TTL-only freshness, key design with every input, stampede protection on cold and stale paths (single-flight, Redis lock, serve-stale, jitter), a Redis-down fallback, and Cache-Control/ETag for the CDN. Compared against an index, a materialized view, in-process caching, prefetch and CDN-only. |
+| Capstone | [[Caching Capstone - Jobs API Cache Layer]] | Building the job board's jobs API cache layer end to end: L1 lru-cache plus Valkey/Redis cache-aside with negative entries, versioned search keys, invalidation on write, a stampede lock, serve-stale stats, and Cache-Control and ETag/304 per route |
 
 ## Related topics
 

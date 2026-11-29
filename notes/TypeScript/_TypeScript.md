@@ -65,11 +65,10 @@ flowchart LR
 
 ## Practice
 
-*Coming next.*
-
 | Kind | Note | Trains |
 |---|---|---|
-| — | none yet | — |
+| Scenario | [[TypeScript Scenario - Type-Safe Analytics Events]] | Typing ~40 analytics events from one EventMap: a generic track() with keyof and indexed access, a mapped-type AnyEvent discriminated union with exhaustive narrowing, and a Zod schema catalog typed against the map (annotation vs satisfies) |
+| Capstone | [[TypeScript Capstone - Job Board Domain and API Client]] | Building the job board's shared packages/validators in 10 story chapters: as const lists, the entities, utility-type DTOs with StrictOmit, an Application discriminated union with assertNever, Result<T, E>, legal status moves, Serialized<T>, a schema-checked API client, and a no-build Node/bundler tsconfig |
 
 ## Used by
 

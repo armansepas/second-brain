@@ -62,8 +62,7 @@ flowchart LR
 
 | Kind | Note | Trains |
 |---|---|---|
-| Scenario | coming next | — |
-| Capstone | coming next | the whole topic, in one project |
+| Scenario | [[Web Platform Scenario - Sign-In Works in Postman but Not in the Browser]] | Debugging a cross-origin sign-in: fetch credentials, credentialed CORS and preflight, HttpOnly __Host- session cookie, same-site vs same-origin, and an Origin guard against CSRF (vs proxy and localStorage-token alternatives) |
 
 ## Related topics
 
