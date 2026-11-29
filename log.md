@@ -6,3 +6,4 @@ Append-only. Newest entries at the bottom.
 - [2026-11-29] ingest | src 2026-11-29 tanstack form docs → +9 notes, +1 map; example type-checked (tsc) and run in jsdom; 1 conflict (comparison table vs devtools)
 - [2026-11-29] restructure | notes/ → one folder per topic, map as folder note; maps/ removed; index lists topics only
 - [2026-11-29] chore | Home dashboard, graph color groups, property types; skills moved to .agents/skills
+- [2026-11-29] organize | rewrote 9 TanStack Form notes + map in visual teaching style (20 mermaid diagrams, pattern + real use, commented code)

@@ -12,46 +12,142 @@ tags: [react, forms, tanstack, reference]
 
 # TanStack Form Options Cheatsheet
 
-The options and APIs **that the guides demonstrate** (v1.33.6, 2026-11). This isn't the full API reference. For everything else, see https://tanstack.com/form/latest/docs/reference. Map: [[TanStack Form]]
+> [!abstract] In one breath
+> Every option and API **that the guides demonstrate** (v1.33.6, 2026-11), each with where it shows up in the signup form. This is not the full API reference: https://tanstack.com/form/latest/docs/reference
 
-## `useForm` / `useAppForm` / `formOptions`
+## The picture: the API surface
 
-| Option | Does |
+```mermaid
+flowchart TD
+  OPTS["formOptions({ … })<br/>shared config"] --> FORM["form<br/>useForm / useAppForm"]
+  FORM --> FIELD["form.Field / form.AppField<br/>one value"]
+  FORM --> SUB["form.Subscribe<br/>reactive UI slice"]
+  FORM --> APPFORM["form.AppForm<br/>form components"]
+  FORM --> FG["form.FormGroup<br/>sub-form / stepper"]
+  FORM --> STORE["form.store<br/>for useSelector"]
+  FIELD --> FAPI["field API<br/>state · handleChange · handleBlur"]
+  FIELD --> ARR["mode='array'<br/>pushValue · removeValue …"]
+```
+*Options go in, the form comes out, and everything you render hangs off `form`.*[^1]
+
+## Form options (`useForm`, `useAppForm`, `formOptions`)
+
+| Option | Does | In the signup form |
+|---|---|---|
+| `defaultValues` | Initial values. **Types are inferred from this** | `signupFormOpts.defaultValues` (all empty, `age: 0`) |
+| `onSubmit({ value, meta })` | Runs after all validation passes | Logs the email, then `form.reset()` |
+| `onSubmitMeta` | Default meta. Override it per button: `handleSubmit({ action })` | Not used (one submit button) |
+| `onSubmitInvalid()` | Runs when submit is blocked, e.g. to focus the first invalid input | Not used |
+| `validators` | `onChange` · `onBlur` · `onSubmit` · `onMount` · `…Async` · `onDynamic` | `onDynamic: signupSchema` + `onSubmitAsync` (server) |
+| `validationLogic` | `revalidateLogic({ mode, modeAfterSubmission })`, needed for `onDynamic` | `revalidateLogic()`: on submit first, then on change |
+| `listeners` | `onMount` · `onSubmit` · `onChange` · `onBlur` · `on…DebounceMs` | Not used (could autosave) |
+
+[^1][^2]
+
+**Pattern:** a minimal form
+```tsx
+const form = useForm({
+  defaultValues: { email: '' },                  // types come from here: no generics
+  validators: { onChange: schema },              // form-level: errors spread to fields
+  onSubmit: async ({ value }) => save(value),    // only called when valid
+})
+```
+
+## Field props (`form.Field`, `form.AppField`)
+
+| Prop | Does | In the signup form |
+|---|---|---|
+| `name` | Type-checked path: `'a'`, `'a.b'`, `'list[0].x'` | `"email"`, `"country"`; the group sits at `"account"` |
+| `validators` | Same keys as the form, plus `onChangeListenTo` / `onBlurListenTo` | `confirm_password` listens to `password` |
+| `asyncDebounceMs` | Debounce for all async validators on this field | `500` on email |
+| `on…AsyncDebounceMs` | Per-validator debounce override | Not used |
+| `asyncAlways` | Run async validators even when the sync ones fail | Not used (the default skips them) |
+| `listeners` | `onChange` · `onBlur` · `onMount` · `onSubmit` · `onUnmount` · `on…DebounceMs` | country `onChange` → clear province |
+| `mode="array"` | Enables the array helpers | Not used |
+| `disableErrorFlat` | Keep errors per source instead of flattening them | Not used |
+| `children` | Render prop `(field) => …` | `(f) => <f.TextField label="Email" />` |
+
+[^1][^3]
+
+**In the signup form:** a field using four props
+```tsx
+<form.AppField
+  name="email"                         // type-checked against defaultValues
+  asyncDebounceMs={500}                // wait for typing to pause
+  validators={{
+    onChangeAsync: async ({ value }) =>  // runs only if sync validation passed
+      (await isEmailTaken(value)) ? 'Email already registered' : undefined,
+  }}
+>
+  {(f) => <f.TextField label="Email" type="email" />}
+</form.AppField>
+```
+
+## Form API and state
+
+| Method / prop | Does |
 |---|---|
-| `defaultValues` | Initial values. **Types are inferred from this** |
-| `onSubmit({ value, meta })` | Runs after all validation passes |
-| `onSubmitMeta` | Default meta. Override it per button: `form.handleSubmit({ action: 'continue' })` |
-| `onSubmitInvalid()` | Runs when submit is blocked, e.g. to focus the first invalid input |
-| `validators` | `onChange`, `onBlur`, `onSubmit`, `onMount`, `…Async`, `onDynamic`. A function or a schema |
-| `validationLogic` | `revalidateLogic({ mode, modeAfterSubmission })`, needed for `onDynamic` |
-| `listeners` | `onMount`, `onSubmit`, `onChange`, `onBlur`, `on…DebounceMs` |
+| `handleSubmit(meta?)` | Validate, then call `onSubmit` |
+| `reset()` | Back to `defaultValues` (use `type="button"` or `preventDefault`) |
+| `setFieldValue(name, v)` / `getFieldValue(name)` | Write / read a value programmatically |
+| `store` | Pass to `useSelector(form.store, selector)` |
+| `Field` · `AppField` · `Subscribe` · `AppForm` · `FormGroup` | Components bound to this form |
 
-## `form.Field` / `form.AppField` props
-
-| Prop | Does |
+| State (`form.store`, `form.Subscribe`) | Meaning |
 |---|---|
-| `name` | Type-checked path: `'a'`, `'a.b'`, `'list[0].x'` |
-| `validators` | Same keys as above, plus `onChangeListenTo`, `onBlurListenTo`, `on…AsyncDebounceMs` |
-| `asyncDebounceMs` | Debounce for all async validators on this field |
-| `asyncAlways` | Run async validators even when sync ones fail |
-| `listeners` | `onChange`, `onBlur`, `onMount`, `onSubmit`, `onUnmount`, `on…DebounceMs` |
-| `mode="array"` | Enables the array helpers |
-| `disableErrorFlat` | Keep errors per source instead of flattening them (see the custom-errors guide) |
-| `children` | Render prop: `(field) => …` |
+| `values` | Current values |
+| `errorMap` | Form-level errors by validator (`onSubmit`, `onChange`…) |
+| `canSubmit` | `false` once the form is touched and invalid. **`true` before any interaction** |
+| `isSubmitting` | `true` while submit runs |
+| `isValid` · `isPristine` | Overall validity / untouched |
 
-## Form API (what `form` has)
+[^1][^2]
 
-`handleSubmit(meta?)` · `reset()` · `setFieldValue(name, v)` · `getFieldValue(name)` · `store` (for `useSelector`) · `Field` · `Subscribe` · `AppField` · `AppForm` · `FormGroup`
+## Field API and meta
 
-**Form state** (`form.store` / `form.Subscribe`): `values` · `errorMap` · `canSubmit` · `isSubmitting` · `isValid` · `isPristine`
+| Field API | Meta flag | Meaning |
+|---|---|---|
+| `state.value` | `isTouched` | Changed or blurred |
+| `handleChange(v)` | `isBlurred` | Lost focus at least once |
+| `handleBlur()` | `isDirty` | Ever changed (**persistent**) |
+| `name` · `store` · `form` | `isPristine` | Never changed |
+| `parseValueWithSchema(schema)` | `isDefaultValue` | Equals the default *now* |
+| | `errors` · `errorMap` · `isValid` · `isValidating` | Validation results |
 
-## Field API (what `field` has)
-
-`state.value` · `state.meta.{errors, errorMap, isValid, isValidating, isTouched, isBlurred, isDirty, isPristine, isDefaultValue}` · `handleChange(v)` · `handleBlur()` · `name` · `store` · `form` · `parseValueWithSchema(schema)`
-Array fields add `pushValue` · `removeValue` · `insertValue` · `replaceValue` · `swapValues` · `moveValue` · `clearValues`
+Array fields add `pushValue` · `removeValue` · `insertValue` · `replaceValue` · `swapValues` · `moveValue` · `clearValues`.[^1]
 
 ## Exports
 
-`useForm` · `formOptions` · `createFormHook` · `createFormHookContexts` · `createFieldMap` · `useSelector` · `revalidateLogic` · `useStore` (deprecated)
+| Export | Use |
+|---|---|
+| `useForm` · `formOptions` | Make a form / share its config |
+| `createFormHook` · `createFormHookContexts` · `createFieldMap` | Composition: see [[TanStack Form Composition]] |
+| `useSelector` | Subscribe to `form.store` / `field.store` |
+| `revalidateLogic` | `validationLogic` for `onDynamic` |
+| `useStore` | **Deprecated**: use `useSelector` |
 
-All of the above comes from [[src 2026-11-29 tanstack form docs]], across the basic-concepts, validation, dynamic-validation, listeners, submission-handling, reactivity, form-composition, focus-management and custom-errors pages.
+[^1]
+
+## Gotchas
+
+> [!warning] `canSubmit` is `true` on an untouched, invalid form
+> Combine it with `isPristine` to block an empty first submit.[^2]
+
+> [!warning] `isDirty` doesn't reset when you undo a change
+> Use `!isDefaultValue` for "differs from default" (the react-hook-form meaning).[^1]
+
+## Check yourself
+
+> [!question]- Where do you put a 500ms debounce for the email check?
+> `asyncDebounceMs={500}` on the email field, or `onChangeAsyncDebounceMs` inside its `validators`.
+
+> [!question]- Which option makes `onDynamic` actually run?
+> `validationLogic: revalidateLogic()`. Without it, `onDynamic` is ignored.
+
+## Related
+
+[[TanStack Form Core Concepts]] · [[TanStack Form Validation]] · [[TanStack Form Reactivity]] · [[TanStack Form]]
+
+[^1]: [[src 2026-11-29 tanstack form docs]]: basic-concepts, reactivity, form-composition, form-groups, custom-errors
+[^2]: [[src 2026-11-29 tanstack form docs]]: validation, dynamic-validation, submission-handling, focus-management
+[^3]: [[src 2026-11-29 tanstack form docs]]: listeners, linked-fields

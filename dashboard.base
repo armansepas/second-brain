@@ -20,7 +20,7 @@ views:
     name: Topics
     filters:
       and:
-        - 'type == "map"'
+        - type == "map"
     order:
       - file.name
       - formula.links_out
@@ -30,9 +30,9 @@ views:
     name: Needs review
     filters:
       and:
-        - 'status == "draft"'
-        - 'type != "map"'
-        - 'type != "source"'
+        - status == "draft"
+        - type != "map"
+        - type != "source"
     groupBy:
       property: formula.topic
       direction: ASC
@@ -44,8 +44,8 @@ views:
     name: Due or stale
     filters:
       or:
-        - 'review_after && review_after <= today()'
-        - 'status == "stale"'
+        - review_after && review_after <= today()
+        - status == "stale"
     order:
       - file.name
       - formula.topic
@@ -55,7 +55,7 @@ views:
     name: Changed this week
     filters:
       and:
-        - 'file.mtime > now() - "7 days"'
+        - file.mtime > now() - "7 days"
     order:
       - file.name
       - formula.topic
@@ -64,7 +64,7 @@ views:
     name: Sources
     filters:
       and:
-        - 'type == "source"'
+        - type == "source"
     order:
       - file.name
       - created

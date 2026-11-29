@@ -12,25 +12,58 @@ tags: [react, forms, tanstack]
 
 # TanStack Form
 
-A headless, type-inferred form library for React and other frameworks. Captured from the docs at v1.33.6 (2026-11).
+> [!abstract] What this topic is
+> TanStack Form is a headless, type-safe form library for React and other frameworks (v1.33.6, 2026-11).
+> By the end you can build a production signup form: shared inputs, schema validation, async checks and server errors.
+
+## The running example
+
+You're building **the signup page for your side project**. It has name, email, age, country and province, and password plus confirm.
+Every note adds one piece, and the last note puts it all together as tested code.
+
+## The journey
+
+```mermaid
+flowchart LR
+  subgraph why["Why"]
+    A["TanStack Form Overview"]
+  end
+  subgraph basics["Basics"]
+    B["TanStack Form Setup"] --> C["TanStack Form Core Concepts"]
+  end
+  subgraph behavior["Behavior"]
+    D["TanStack Form Validation"] --> E["TanStack Form Reactivity"] --> F["TanStack Form Listeners and Linked Fields"]
+  end
+  subgraph scale["Scale it"]
+    G["TanStack Form Composition"] --> H["TanStack Form Project Structure"]
+  end
+  A --> B
+  C --> D
+  F --> G
+  I["TanStack Form Options Cheatsheet"]
+  class A,B,C,D,E,F,G,H,I internal-link
+```
+*Click any box to open that note. Read left to right; keep the cheatsheet open while you build.*
 
 ## Reading order
 
-1. [[TanStack Form Overview]]: what it is, its philosophy, when to use it
-2. [[TanStack Form Setup]]: packages, devtools, the lint rule
-3. [[TanStack Form Core Concepts]]: options, form, field, state, arrays
-4. [[TanStack Form Validation]]: when, where, how; async; schemas; dynamic
-5. [[TanStack Form Reactivity]]: `useSelector` vs `form.Subscribe`
-6. [[TanStack Form Listeners and Linked Fields]]: side effects vs re-validation
-7. [[TanStack Form Composition]]: `createFormHook`, `withForm`, `withFieldGroup`
-8. [[TanStack Form Project Structure]]: the folder layout and a full tested example
+| # | Note | You'll learn | Signup form gets… |
+|---|---|---|---|
+| 1 | [[TanStack Form Overview]] | why it exists, when to use it | the decision to use it |
+| 2 | [[TanStack Form Setup]] | what to install | packages and devtools |
+| 3 | [[TanStack Form Core Concepts]] | form, field, state, meta | a first bare field |
+| 4 | [[TanStack Form Validation]] | when, where and how to validate | schema, async email check, server errors |
+| 5 | [[TanStack Form Reactivity]] | what re-renders and how to subscribe | a live submit button |
+| 6 | [[TanStack Form Listeners and Linked Fields]] | side effects vs re-validation | the country → province reset, password confirm |
+| 7 | [[TanStack Form Composition]] | one app-wide `useAppForm` | reusable inputs, sections, field groups |
+| 8 | [[TanStack Form Project Structure]] | folders and the full code | the finished, tested form |
 
 ## Reference
 
-- [[TanStack Form Options Cheatsheet]]
+- [[TanStack Form Options Cheatsheet]]: every option and API the guides show, in one place
 
-## Not digested yet (in the source)
+## Not covered yet
 
-SSR adapters · UI libraries · form groups (steppers) · custom errors · focus management · React Native
+SSR adapters · UI libraries (shadcn, MUI…) · form groups (steppers) · custom errors · focus management · React Native
 
 Source: [[src 2026-11-29 tanstack form docs]]
