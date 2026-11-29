@@ -31,6 +31,13 @@ flowchart LR
 |---|---|---|
 | 1 | [[…]] | … |
 
+## Practice
+
+| Kind | Note | Trains |
+|---|---|---|
+| Scenario | [[…]] | … |
+| Capstone | [[…]] | the whole topic, in one project |
+
 ## Reference
 
 - [[…]]
