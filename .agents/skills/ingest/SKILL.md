@@ -10,6 +10,7 @@ Follow the rules in `AGENTS.md`. They are not repeated here.
 ## Steps
 
 1. **Find work.** Use the given files, or the raw/ items not yet named in `log.md`.
+   **Too vague to produce something useful?** Run the `grill-me` skill first, then continue with the answers.
    If the user pasted or said the content in chat, save it verbatim as `raw/YYYY-MM-DD short-title.md` first.
    **Captures** ("remember…", "gift idea…", "I want to start…", a rough idea) skip raw and the source note, and cite `me`.
    Follow "Captures" in `AGENTS.md`: pick the kind, append to an existing note when one fits, otherwise use the kind's template.
