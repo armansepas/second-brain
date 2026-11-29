@@ -1,0 +1,7 @@
+# Log
+
+Append-only. Newest entries at the bottom.
+
+- [2026-11-29] setup | vault structure, AGENTS.md, skills: ingest, ask, maintain
+- [2026-11-29] ingest | src 2026-11-29 tanstack form docs → +9 notes, +1 map; example type-checked (tsc) and run in jsdom; 1 conflict (comparison table vs devtools)
+- [2026-11-29] restructure | notes/ → one folder per topic, map as folder note; maps/ removed; index lists topics only
