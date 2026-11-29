@@ -91,7 +91,12 @@ views:
     groupBy:
       property: state
       direction: ASC
-    groupOrder: [idea, planned, bought, given, dropped]
+    groupOrder:
+      - idea
+      - planned
+      - bought
+      - given
+      - dropped
     order:
       - file.name
       - for
@@ -105,7 +110,12 @@ views:
     groupBy:
       property: state
       direction: ASC
-    groupOrder: [seed, exploring, doing, done, dropped]
+    groupOrder:
+      - seed
+      - exploring
+      - doing
+      - done
+      - dropped
     order:
       - file.name
       - formula.changed
