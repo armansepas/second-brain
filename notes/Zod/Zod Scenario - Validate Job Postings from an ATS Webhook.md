@@ -9,7 +9,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2027-05-29
-generated_by: "claude-opus-5-5 · Claude Code (T3 Code)"
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [ATS webhook scenario, validate untrusted JSON, make the API boundary safe]
 tags: [scenario, zod, validation, api]
 ---

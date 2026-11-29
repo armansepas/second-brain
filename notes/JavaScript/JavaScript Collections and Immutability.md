@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2027-05-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [Map, Set, WeakMap, Set methods, Object.groupBy, Map.groupBy, getOrInsert, toSorted, Array with, structuredClone, Object.freeze, immutability, shallow copy, deep copy]
 tags: [javascript, language]
 ---

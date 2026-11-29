@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2027-05-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [Copy-on-Write, CoW, chained assignment, ChainedAssignmentError, pandas 3 migration, str dtype, pandas 3.1 changes]
 tags: [pandas, python, data-analysis, migration]
 ---

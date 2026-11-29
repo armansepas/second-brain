@@ -48,7 +48,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:            # date the human confirmed it; empty until then
 review_after: 2027-05-29
-generated_by: "claude-opus-5-5 · Claude Code (T3 Code)"   # model · harness that wrote it
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"   # model · effort · harness that wrote it
 aliases: []
 tags: []
 ---
@@ -59,14 +59,15 @@ Captures add `state` (their lifecycle) plus a few kind-specific properties, defi
 
 ### Provenance: `generated_by`
 
-Every `.md` file an agent writes or rewrites (notes, sources, entry notes, captures) carries one line in its frontmatter saying **which model, in which harness**, wrote it:
-`generated_by: "<exact model id> · <harness>"`, e.g. `"claude-opus-5-5 · Claude Code (T3 Code)"` or `"gpt-5.1-codex · Codex CLI"`.
+Every `.md` file an agent writes or rewrites (notes, sources, entry notes, captures) carries one line in its frontmatter saying **which model, at which effort level, in which harness**, wrote it:
+`generated_by: "<exact model id> · <effort> · <harness>"`, e.g. `"claude-opus-5-5 · high · Claude Code (T3 Code)"`.
 It exists so note quality can be judged, filtered and re-generated later by who made it.
 
-- Use your **exact** model id and harness. If you don't know one of them, write `unknown` for that part. Never guess.
+- Use your **exact** model id, effort level (`low` · `medium` · `high` · `xhigh` · `max`, or the harness's own name for it) and harness. If you don't know one of them, write `unknown` for that part. Never guess.
 - **Rewrites** (most of the note's body is yours) replace the line. **Small edits** (a link, a row, a typo) leave it alone.
-- Human-written notes have no `generated_by`. Don't backfill it on old notes: who wrote them is unknown.
-- Subagents set it too. The orchestrator tells them the model and harness if they can't tell.
+- Everything written before this rule (up to 2026-11-29) was written by `claude-opus-5-5 · high · Claude Code (T3 Code)` (the human confirmed it) and is stamped with that.
+- Human-written notes have no `generated_by`.
+- Subagents set it too. The orchestrator tells them the model, effort and harness if they can't tell.
 
 Body: a one-paragraph summary first, then sections. Link generously with `[[Note Name]]`.
 Every topic is listed in `index.md`. If a folder has an entry note, every note in that folder is listed in it.

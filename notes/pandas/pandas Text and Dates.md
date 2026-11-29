@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2027-05-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [str accessor, to_datetime, dt accessor, pandas string methods, pandas parse dates]
 tags: [pandas, python, data-analysis, cleaning]
 ---

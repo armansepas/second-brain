@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2028-11-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [Caching layers, Cache-aside, CDN, Thundering herd, Request coalescing, Negative caching]
 tags: [system-design, caching, cdn, performance]
 ---

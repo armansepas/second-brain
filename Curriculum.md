@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified: 2026-11-29
 review_after:
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [Curriculum Backlog, Resume Plan]
 tags: [plan]
 ---

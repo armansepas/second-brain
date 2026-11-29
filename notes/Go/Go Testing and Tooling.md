@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2027-05-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [go test, table-driven tests, httptest, Go benchmarks, b.Loop, go vet, gofmt, go fix, race detector, synctest]
 tags: [go, golang, testing, tooling]
 ---

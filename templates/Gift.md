@@ -11,7 +11,7 @@ created: {{date}}
 updated: {{date}}
 verified: {{date}}
 review_after:
-generated_by:         # "<model id> · <harness>", see AGENTS.md
+generated_by:         # "<model id> · <effort> · <harness>", see AGENTS.md
 aliases: []
 tags: [gift]
 ---

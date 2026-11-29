@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2026-12-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [System design scenario docs, Email provider limits docs]
 tags: [system-design, email, rate-limiting, idempotency]
 ---

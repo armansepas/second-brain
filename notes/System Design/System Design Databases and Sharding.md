@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2028-11-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [SQL vs NoSQL, Replication, Read replicas, Partitioning, Sharding, Consistent hashing, Database indexes]
 tags: [system-design, databases, replication, sharding, postgresql]
 ---

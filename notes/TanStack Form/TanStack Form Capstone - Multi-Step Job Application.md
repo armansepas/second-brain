@@ -8,6 +8,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2027-05-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [Job application capstone, TanStack Form multi-step form]
 tags: [capstone, tanstack, forms]
 ---

@@ -19,3 +19,4 @@ Append-only. Newest entries at the bottom.
 - [2026-11-29] organize | curriculum paused; remaining work and resume steps in Curriculum.md
 - [2026-11-29] docs | AGENTS.md: generated_by provenance line (model · harness) on agent-written notes; templates + types.json
 - [2026-11-29] practice | Zod → +1 scenario (ATS webhook), +1 capstone (job board shared validators); Zod topic complete; 2 lesson conflicts flagged
+- [2026-11-29] chore | generated_by now includes effort; backfilled 227 notes/sources as claude-opus-5-5 · high · Claude Code (T3 Code) (confirmed by the human)

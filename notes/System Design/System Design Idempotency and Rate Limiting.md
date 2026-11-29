@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2028-11-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [Idempotency, Idempotency key, Idempotent API, Rate limiting, Token bucket, HTTP 429, Load shedder]
 tags: [system-design, idempotency, rate-limiting, api-design, reliability]
 ---

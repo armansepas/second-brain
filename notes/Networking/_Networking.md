@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2027-02-10
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [Networking, Networking map]
 tags: [networking, tcp-ip, dns, http, tls, nginx]
 ---

@@ -6,6 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2028-11-29
+generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 aliases: [closures, lexical scope, let vs var vs const, temporal dead zone, TDZ, hoisting, block scope, factory function]
 tags: [javascript, language]
 ---
