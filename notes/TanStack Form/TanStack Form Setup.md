@@ -136,7 +136,7 @@ npm i -D @tanstack/react-devtools @tanstack/react-form-devtools  # -D: dev depen
 
 ## Related
 
-[[TanStack Form]] · [[TanStack Form Overview]] · [[TanStack Form Core Concepts]] · [[TanStack Form Validation]]
+[[_TanStack Form|TanStack Form]] · [[TanStack Form Overview]] · [[TanStack Form Core Concepts]] · [[TanStack Form Validation]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: installation
 [^2]: [[src 2026-11-29 tanstack form docs]]: basic-concepts

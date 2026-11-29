@@ -6,7 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2027-05-29
-aliases: [TanStack Form, what is TanStack Form]
+aliases: [what is TanStack Form]
 tags: [react, forms, tanstack]
 ---
 
@@ -146,7 +146,7 @@ The official comparison table claims TanStack Form is the only library in its li
 
 ## Related
 
-[[TanStack Form]] · [[TanStack Form Setup]] · [[TanStack Form Core Concepts]] · [[TanStack Form Composition]]
+[[_TanStack Form|TanStack Form]] · [[TanStack Form Setup]] · [[TanStack Form Core Concepts]] · [[TanStack Form Composition]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: overview (motivation)
 [^2]: [[src 2026-11-29 tanstack form docs]]: philosophy

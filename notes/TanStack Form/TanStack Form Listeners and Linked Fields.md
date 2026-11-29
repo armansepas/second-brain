@@ -188,7 +188,7 @@ The snippets in steps 1 and 2 are taken from the tested files. You can read them
 
 ## Related
 
-[[TanStack Form Validation]] · [[TanStack Form Composition]] · [[TanStack Form Project Structure]] · [[TanStack Form]]
+[[TanStack Form Validation]] · [[TanStack Form Composition]] · [[TanStack Form Project Structure]] · [[_TanStack Form|TanStack Form]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: listeners
 [^2]: [[src 2026-11-29 tanstack form docs]]: linked-fields

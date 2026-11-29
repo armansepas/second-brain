@@ -146,7 +146,7 @@ Array fields add `pushValue` · `removeValue` · `insertValue` · `replaceValue`
 
 ## Related
 
-[[TanStack Form Core Concepts]] · [[TanStack Form Validation]] · [[TanStack Form Reactivity]] · [[TanStack Form]]
+[[TanStack Form Core Concepts]] · [[TanStack Form Validation]] · [[TanStack Form Reactivity]] · [[_TanStack Form|TanStack Form]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: basic-concepts, reactivity, form-composition, form-groups, custom-errors
 [^2]: [[src 2026-11-29 tanstack form docs]]: validation, dynamic-validation, submission-handling, focus-management

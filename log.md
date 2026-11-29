@@ -10,3 +10,4 @@ Append-only. Newest entries at the bottom.
 - [2026-11-29] setup | captures: people, gifts, habits, ideas, facts (templates, boards on Home)
 - [2026-11-29] ingest | raw/gift idea.md (capture) → +Gifts topic, +1 note (Gifts for Everyone); who/occasion/budget TBD
 - [2026-11-29] organize | removed Gifts topic and plan note (user request); raw/gift idea.md deleted
+- [2026-11-29] organize | rename map TanStack Form → _TanStack Form (entry notes get _ prefix)

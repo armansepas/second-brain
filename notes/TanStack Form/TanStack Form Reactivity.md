@@ -184,7 +184,7 @@ flowchart TD
 
 ## Related
 
-[[TanStack Form Composition]] · [[TanStack Form Listeners and Linked Fields]] · [[TanStack Form Core Concepts]] · [[TanStack Form]]
+[[TanStack Form Composition]] · [[TanStack Form Listeners and Linked Fields]] · [[TanStack Form Core Concepts]] · [[_TanStack Form|TanStack Form]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: reactivity, basic-concepts
 [^2]: [[src 2026-11-29 tanstack form docs]]: form-composition

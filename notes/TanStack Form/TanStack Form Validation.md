@@ -288,7 +288,7 @@ onSubmitAsync: async ({ value }) => {
 
 ## Related
 
-[[TanStack Form Listeners and Linked Fields]] (cross-field rules) · [[TanStack Form Core Concepts]] · [[TanStack Form Project Structure]] · [[TanStack Form]]
+[[TanStack Form Listeners and Linked Fields]] (cross-field rules) · [[TanStack Form Core Concepts]] · [[TanStack Form Project Structure]] · [[_TanStack Form|TanStack Form]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: validation, basic-concepts
 [^2]: [[src 2026-11-29 tanstack form docs]]: dynamic-validation

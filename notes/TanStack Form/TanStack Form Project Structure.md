@@ -630,7 +630,7 @@ All 12 files, exactly as tested (comments added afterwards).
 
 ## Related
 
-[[TanStack Form Composition]] · [[TanStack Form Validation]] · [[TanStack Form Listeners and Linked Fields]] · [[TanStack Form]]
+[[TanStack Form Composition]] · [[TanStack Form Validation]] · [[TanStack Form Listeners and Linked Fields]] · [[_TanStack Form|TanStack Form]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: form-composition ("Tree-shaking" and "Putting it all together")
 [^2]: [[src 2026-11-29 tanstack form docs]]: validation, submission-handling

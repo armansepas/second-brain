@@ -237,7 +237,7 @@ Helpers: `pushValue`, `removeValue`, `insertValue`, `replaceValue`, `swapValues`
 
 ## Related
 
-[[TanStack Form]] · [[TanStack Form Validation]] · [[TanStack Form Reactivity]] · [[TanStack Form Options Cheatsheet]]
+[[_TanStack Form|TanStack Form]] · [[TanStack Form Validation]] · [[TanStack Form Reactivity]] · [[TanStack Form Options Cheatsheet]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: basic-concepts, quick-start
 [^2]: [[src 2026-11-29 tanstack form docs]]: validation

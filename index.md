@@ -5,7 +5,7 @@ The human-facing live dashboard is [[Home]].
 
 ## Dev
 
-- [[TanStack Form]]: headless, type-inferred React form library; setup, validation, composition, tested example (9 notes, v1.33.6)
+- [[_TanStack Form|TanStack Form]]: headless, type-inferred React form library; setup, validation, composition, tested example (9 notes, v1.33.6)
 
 ## Ideas
 

@@ -6,7 +6,7 @@ created: 2026-11-29
 updated: 2026-11-29
 verified:
 review_after: 2027-05-29
-aliases: [TanStack Form map]
+aliases: [TanStack Form, TanStack Form map]
 tags: [react, forms, tanstack]
 ---
 
