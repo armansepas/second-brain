@@ -13,3 +13,4 @@ Append-only. Newest entries at the bottom.
 - [2026-11-29] organize | rename map TanStack Form → _TanStack Form (entry notes get _ prefix)
 - [2026-11-29] organize | split per-kind rules into skills (lesson, practice, person, gift, habit, idea, remember); AGENTS.md slimmed
 - [2026-11-29] ingest | src 2026-11-29 zod docs → +Zod topic, 6 lessons + entry note
+- [2026-11-29] practice | TanStack Form → +1 scenario (standardize forms), +1 capstone (multi-step job application)

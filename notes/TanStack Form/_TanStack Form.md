@@ -58,12 +58,19 @@ flowchart LR
 | 7 | [[TanStack Form Composition]] | one app-wide `useAppForm` | reusable inputs, sections, field groups |
 | 8 | [[TanStack Form Project Structure]] | folders and the full code | the finished, tested form |
 
+## Practice
+
+| Kind | Note | Trains |
+|---|---|---|
+| Scenario | [[TanStack Form Scenario - Standardize Forms Across an App]] | choosing an approach for 20 messy forms, then rolling out `createFormHook` |
+| Capstone | [[TanStack Form Capstone - Multi-Step Job Application]] | the whole topic in one app: steps, arrays, async and server errors, with [[_Zod\|Zod]] |
+
 ## Reference
 
 - [[TanStack Form Options Cheatsheet]]: every option and API the guides show, in one place
 
 ## Not covered yet
 
-SSR adapters · UI libraries (shadcn, MUI…) · form groups (steppers) · custom errors · focus management · React Native
+SSR adapters · UI libraries (shadcn, MUI…) · form groups (used in the capstone, no lesson yet) · custom errors · focus management · React Native
 
 Source: [[src 2026-11-29 tanstack form docs]]

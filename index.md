@@ -5,7 +5,7 @@ The human-facing live dashboard is [[Home]].
 
 ## Dev
 
-- [[_TanStack Form|TanStack Form]]: headless, type-inferred React form library; setup, validation, composition, tested example (9 notes, v1.33.6)
+- [[_TanStack Form|TanStack Form]]: headless, type-inferred React form library; 9 lessons + a scenario and a capstone (v1.33.6)
 - [[_Zod|Zod]]: TypeScript-first schema validation; parse, infer, objects, refinements, error messages (6 notes, v4.6.7)
 
 ## Ideas
