@@ -7,7 +7,7 @@ description: Answer the user's question from their own vault notes, with citatio
 
 Follow `AGENTS.md`.
 
-1. **Search the vault, never raw/.** Read `index.md`, then the relevant topic maps (`notes/<Topic>/<Topic>.md`), then grep `notes/` and `sources/`. Grep names, aliases, tags, and body text.
+1. **Search the vault, never raw/.** Read `index.md`, then the relevant entry notes (`notes/<Topic>/_<Topic>.md`, where they exist), then grep `notes/` and `sources/`. Grep names, aliases, tags, and body text.
 2. **Check trust** for each note you use: `status`, `updated`, `review_after`, and any `[!conflict]` or `[!ai]` blocks.
 3. **Answer** in this shape:
    - The answer itself, short, with `[[Note]]` citations inline.

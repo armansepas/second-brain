@@ -19,8 +19,8 @@ Raw material goes in. Structured, linked, dated notes come out.
 | `raw/assets/` | Images and attachments for raw items | Human |
 | `sources/` | One note per ingested raw item: what it was, where from, key quotes. **Survives raw deletion**, so citations never break. Flat (split by year past ~500). | Agent |
 | `notes/<Topic>/` | Atomic knowledge: one concept, idea, how-to, fact or list per file. **One folder level only**, one folder per topic (`TanStack Form`, `React`, `Gifts`). | Agent |
-| `notes/<Topic>/<Topic>.md` | The topic's **map** (folder note). It links every note in the folder in reading order. | Agent |
-| `index.md` | Lists **topics only**, one line each, grouped by area (Dev / Ideas / Life). Read this first, then the map. | Agent |
+| `notes/<Topic>/_<Topic>.md` | The folder's **entry note** (its map), when it has one. The `_` prefix keeps it pinned at the top of the folder. It links the notes in reading order. | Agent |
+| `index.md` | Lists **topics only**, one line each, grouped by area (Dev / Ideas / Life). Read this first, then the entry note. | Agent |
 | `log.md` | Append-only history of ingests, answers filed, and maintenance | Agent |
 | `Home.md` | The human's live dashboard. It embeds views from `dashboard.base` and updates itself from frontmatter. | Agent |
 | `dashboard.base` | Obsidian Bases views: topics, needs review, due, recently changed, sources | Agent |
@@ -51,13 +51,16 @@ Captures add `state` (their lifecycle) plus a few kind-specific properties. See 
 `status` is about **trust** (draft, verified…) and `state` is about **progress** (idea, bought, active…). Never mix them.
 
 Body: a one-paragraph summary first, then sections. Link generously with `[[Note Name]]`.
-Every note is listed in its topic's map. Every topic is listed in `index.md`.
+Every topic is listed in `index.md`. If a folder has an entry note, every note in that folder is listed in it.
 
 ### Topics and folders
 
 - **Names stay fully descriptive** even inside a folder (`TanStack Form Validation`, not `Validation`). Obsidian links by file name, so names must be unique.
 - **Shared concepts get their own topic.** Ideas that many sources touch (controlled inputs, schema validation) live once in a broad topic like `React` or `Web`. Library notes link to them instead of repeating them.
-- **A new topic** means a new folder, its map, and a line in `index.md`. Prefer extending an existing topic over creating a narrow new one.
+- **A new topic** means a new folder and a line in `index.md`. Prefer extending an existing topic over creating a narrow new one.
+- **Entry notes (`_<Folder>.md`) only where they help.** The name is the folder name with a `_` prefix (e.g. `notes/TanStack Form/_TanStack Form.md`), so it sorts first and stands out. Link it as `[[_TanStack Form|TanStack Form]]`, and give it the plain topic name as an alias.
+  - **Add one** when the folder has a reading order (lessons), or about 5+ notes that need a guide.
+  - **Skip it** for capture folders (`People`, `Habits`, `Ideas`, `Life`), whose views on `Home` already list them, and for small folders. The `index.md` line then names the folder: `` `notes/People/` ``.
 - **No nesting deeper than `notes/<Topic>/`.** Group areas in `index.md` sections, not folders.
 
 ## Trust rules: accuracy
@@ -94,7 +97,7 @@ When `review_after` has passed, the note is stale. Use it, but say that it is st
 
 ## Answering from the vault
 
-- Look in the vault first: `index.md`, then the topic map, then grep `notes/` and `sources/`. Never answer from `raw/` unless you are ingesting it.
+- Look in the vault first: `index.md`, then the folder's `_<Topic>` entry note if there is one, then grep `notes/` and `sources/`. Never answer from `raw/` unless you are ingesting it.
 - Cite the notes you used as `[[links]]`, and state their status and age when it matters:
   "per [[X]] (draft, 2026-11)".
 - If the vault doesn't cover it, say so plainly, then answer from general knowledge marked as such.

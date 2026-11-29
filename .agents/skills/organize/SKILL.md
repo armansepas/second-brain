@@ -18,8 +18,9 @@ Do **one operation per commit** (see the `commit` skill).
 | A note fits another topic better | **Move** |
 | The title no longer matches the content | **Rename** |
 | ≥ 3 notes would belong to a missing topic, or a clearly distinct area will grow | **New topic** |
+| A folder reaches ~5 notes, or gets a reading order, and has no `_<Topic>` entry note | **Add an entry note** |
 | Fewer than 3 notes | Put them in the closest existing topic instead |
-| A topic map lists > ~25 notes or has two clear sub-themes | **Split the topic** into two sibling topics, never subfolders |
+| An entry note lists > ~25 notes or has two clear sub-themes | **Split the topic** into two sibling topics, never subfolders |
 | A note is wrong | Fix it in place, citing the correction (never delete to fix) |
 | A note is obsolete | `status: archived`, with a `## History` line |
 
@@ -30,12 +31,12 @@ Do **one operation per commit** (see the `commit` skill).
 
 **New topic:**
 1. Create `notes/<Topic>/`. The name is a broad noun in Title Case (`React`, not `React Hook Tips`).
-2. Create the map `notes/<Topic>/<Topic>.md` from `templates/Map.md`.
-3. Add one line to `index.md` under Dev, Ideas or Life, with its note count.
+2. **Only if it needs one** (a reading order, or ~5+ notes), create the entry note `notes/<Topic>/_<Topic>.md` from `templates/Map.md`, with alias `<Topic>`. Capture folders don't get one.
+3. Add one line to `index.md` under Dev, Ideas or Life, with its note count. Link the entry note as `[[_<Topic>|<Topic>]]`, or name the folder if there is none.
 4. Add a graph color group to `.obsidian/graph.json` → `colorGroups`: `{"query": "path:\"notes/<Topic>\"", "color": {"a": 1, "rgb": <int>}}`.
    Pick a color not used yet, and append it after the existing topic groups. The `[type:map]`, `path:sources` and `[status:stale]` groups stay first.
 
-**New note:** create `notes/<Topic>/<Descriptive Title>.md` from `templates/Note.md`, following "Writing notes" in `AGENTS.md`. Add the note to the topic map.
+**New note:** create `notes/<Topic>/<Descriptive Title>.md` from `templates/Note.md`, following "Writing notes" in `AGENTS.md`. If the folder has an entry note, add the note to it.
 
 **Merge A into B:**
 1. Keep the better title, and add the other title to `aliases`.
@@ -56,7 +57,7 @@ grep -rlF "[[Old Name" notes sources index.md | while read f; do
 ```
 
 **After every operation:**
-- Every note is in its map, every topic is in `index.md`, no link is broken, and the Mermaid check passes.
+- Every note is listed in its folder's entry note (if there is one), every topic is in `index.md`, no link is broken, and the Mermaid check passes.
 - Append a `log.md` line, e.g. `- [date] organize | merge A → B`.
 - Commit.
 

@@ -28,7 +28,7 @@ Follow the rules in `AGENTS.md`. They are not repeated here.
    Cite the source on every claim. Put your own additions in `> [!ai]` callouts.
    Contradictions get `> [!conflict]`, never a silent overwrite. Changed facts move to `## History`.
    Set `review_after` from the volatility table.
-6. **Wire it up.** Save notes in `notes/<Topic>/` and list each one in that topic's map (`notes/<Topic>/<Topic>.md`).
+6. **Wire it up.** Save notes in `notes/<Topic>/`. If the folder has an entry note (`_<Topic>.md`), list each new note there.
    For a new topic, add one line to `index.md` under its area, and update that line's note count. Then append to `log.md`.
    A new topic folder follows the `organize` skill's "New topic" steps.
 7. **Commit:** `feat(<topic>): ingest <source>`, per the `commit` skill.
