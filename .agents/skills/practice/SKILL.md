@@ -5,7 +5,17 @@ description: Create practice notes for a topic. A scenario is a realistic proble
 
 # Practice
 
-Follow `AGENTS.md` ("Practice", "Writing notes", "Supporting topics"). Pull first, and commit after each finished note.
+Follow `AGENTS.md` (trust, git) and the writing rules in the `lesson` skill (load it too). Pull first, commit after each finished note, and push when done.
+
+Lessons teach *what* a tool does. Practice teaches *how to think* with it.
+
+- **Scenario** (`type: scenario`, `templates/Scenario.md`): one realistic problem, like an interview question or a work task ("imagine… now you're asked to scale it").
+  The chain of thought: situation → the options (including ones outside the topic) → reasoning → build → a 30-second answer. Depth scales with the problem; questions to ask, a plan, bad practices and follow-ups appear when they add something.
+- **Capstone** (`type: capstone`, `templates/Capstone.md`): one real project using the whole topic, told as a story.
+  Each chapter: we want → first idea → why it breaks → what we do instead → the exact file, with commented code.
+- **Where:** in the topic's folder, named `<Topic> Scenario - <Problem>.md` or `<Topic> Capstone - <Project>.md`, and listed under "Practice" in the entry note.
+- **Reasoning is yours.** It's practice, so no `[!ai]` box around every opinion. Facts and APIs still need citations from the topic's sources.
+- **Folder trees** may be `text` code blocks. Every file in a tree also gets a row in the "file · job · why there" table.
 
 ## 1. Know what you're working with
 
@@ -29,7 +39,7 @@ A good capstone: a small but real app whose features map one-to-one onto the top
 
 ## 4. Write it
 
-- Start from `templates/Scenario.md` or `templates/Capstone.md` as a **ballpark**. Keep the core sections, include optional ones only when they earn their place, and add sections the problem needs (see "Templates are a ballpark" in `AGENTS.md`). Size the note to the problem: a simple question gets a short note.
+- Start from `templates/Scenario.md` or `templates/Capstone.md` as a **ballpark**. Keep the core sections, include optional ones only when they earn their place, and add sections the problem needs (see "Shape" in the `lesson` skill). Size the note to the problem: a simple question gets a short note.
 - Options: name the honest strengths of the losing options too. The point is to learn the trade-off, not to sell the topic.
 - Thinking: one decision per line, **observation → consequence → decision**.
 - Build: every step names its file and why the file lives there. Show a Pattern snippet, then the real snippet, both commented. Collapse full files.
