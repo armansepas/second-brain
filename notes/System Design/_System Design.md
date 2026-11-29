@@ -66,11 +66,9 @@ flowchart LR
 
 ## Practice
 
-Coming next.
-
 | Kind | Note | Trains |
 |---|---|---|
-| — | none yet | — |
+| Scenario | [[System Design Scenario - Daily Job Alert Emails]] | designing a daily job-alert digest for ~250k saved searches: envelope math, exactly-once sending with idempotency keys, rate-limited batching under the email provider quota |
 
 ## Related topics
 

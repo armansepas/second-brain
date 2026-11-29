@@ -111,6 +111,41 @@
         "a": 1,
         "rgb": 959977
       }
+    },
+    {
+      "query": "path:\"notes/Go\"",
+      "color": {
+        "a": 1,
+        "rgb": 14239471
+      }
+    },
+    {
+      "query": "path:\"notes/System Design\"",
+      "color": {
+        "a": 1,
+        "rgb": 2278750
+      }
+    },
+    {
+      "query": "path:\"notes/Project Architectures\"",
+      "color": {
+        "a": 1,
+        "rgb": 16486972
+      }
+    },
+    {
+      "query": "path:\"notes/JavaScript\"",
+      "color": {
+        "a": 1,
+        "rgb": 6583435
+      }
+    },
+    {
+      "query": "path:\"notes/Networking\"",
+      "color": {
+        "a": 1,
+        "rgb": 3003583
+      }
     }
   ],
   "collapse-display": true,

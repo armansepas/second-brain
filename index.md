@@ -17,6 +17,11 @@ The human-facing live dashboard is [[Home]].
 - [[_Web Scraping|Web Scraping]]: fetch with httpx, parse with Beautiful Soup/selectolax, CSS selectors, robots.txt (RFC 9309), throttling, retries with backoff, pagination, Playwright for JS pages, an API when there is one, CSV/JSON Lines output; it fills the Job Board from the Fake Python sandbox (httpx 0.29.0, bs4 4.15.0, selectolax 1.0.2, Playwright 1.65.2, as of 2026-11)
 - [[_SQL|SQL]]: relational modeling, constraints, joins, aggregation, CTEs, indexes, transactions and zero-downtime migrations in raw SQL (standard vs PostgreSQL marked), mirrored in Drizzle. PostgreSQL 19.0, drizzle-orm 1.0.0-rc.6 (2026-11)
 - [[_Node Backend|Node Backend]]: HTTP backends on plain Node.js 26.13.1 LTS: event loop, ESM and type stripping, --env-file config, node:http, middleware (onion and next()), errors, JSON logging, graceful shutdown, streams, fetch, node:test (as of 2026-11)
+- [[_Go|Go]]: Go 1.27 from zero to a tested concurrent JSON API (modules, structs, interfaces, errors, generics incl. generic methods, goroutines/channels, sync/context, net/http routing, encoding/json + json/v2, testing and tooling)
+- [[_System Design|System Design]]: requirements and estimates, scaling and load balancing, caching and CDNs, databases and sharding, consistency (CAP and PACELC), queues and events, idempotency and rate limiting, reliability, observability, search, and the interview playbook, all built on the Job Board example
+- [[_Project Architectures|Project Architectures]]: how to structure projects, covering layered, hexagonal, clean, DDD basics, feature folders and vertical slices, Feature-Sliced Design, monolith vs microservices vs serverless, and monorepo vs polyrepo, plus tested job-board layouts for Next.js and Hono
+- [[_JavaScript|JavaScript]]: modern JavaScript (ES2026, plus Temporal and `using`): values and coercion, closures, `this`, classes, modules (ESM vs CJS), event loop, promises and async/await, iterators, errors, collections, Temporal
+- [[_Networking|Networking]]: practical networking from TCP/IP, DNS, TCP/UDP, NAT and proxies to TLS 1.3 + Let's Encrypt, HTTP/1.1–3 (QUIC) and NGINX (routing, load balancing, TLS termination, caching, rate limiting), following one job board request hop by hop
 
 ## Projects
 
