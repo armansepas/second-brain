@@ -3,6 +3,14 @@
 This is an Obsidian vault. The human reads it. The agent writes it.
 Raw material goes in. Structured, linked, dated notes come out.
 
+## Golden rules
+
+1. **Pull first.** Run `git pull --rebase` before any new task that changes the vault.
+2. **Commit early, commit often.** Commit after **every** meaningful step, not at the end of the task:
+   one note written, one restructure, one rule changed. Small scoped commits (`feat(react): add hooks lesson`) are the undo button for bad generation.
+3. **Vague request? Grill first.** If you can't produce exactly what I need in one shot, use the `grill-me` skill and ask before generating. Never fill a vague request with guesses.
+4. **Never invent, always cite.** See "Trust rules" below.
+
 ## Layout
 
 | Path | What | Who writes |
@@ -124,7 +132,8 @@ Quick things I tell you: "gift idea: headphones for Sara", "remember the car ins
 - **Append before you create.** A fact about a person becomes a dated bullet in their person note. A thought about an existing idea goes in that idea's `## History`. Only create a new note for a new thing.
 - **Link people.** Gifts set `for: "[[Name]]"`. Create the person note if it's missing, with just their name; never invent details about them.
 - **Keep my words.** Write the core of what I said in the abstract callout, close to verbatim. No embellishment, no assumed preferences.
-- **Missing key info** (who the gift is for, a date): write `TBD` and ask me once, in one short question. Don't block on it.
+- **Too vague to act on** ("buy a gift for everyone": who? what occasion?): use `grill-me` *before* writing anything.
+  **One small detail missing** (a date, a price): write `TBD` and ask once, in one short question. Don't block on it.
 - **Dated facts:** prices, availability and links get "(as of YYYY-MM)" and `review_after` +1 month. Habits get `review_after` +1 month as a **check-in** date.
 - **No diagrams, no lessons.** Captures are short. A table is fine when comparing options (e.g. three headphones).
 - **These folders are created on first use** with the `organize` "New topic" steps. They don't exist yet.
@@ -174,3 +183,4 @@ Load a skill when the task matches its trigger. A small edit or quick answer doe
 | `maintain` | a health check: "what's stale", "lint", "clean up", periodic review |
 | `organize` | structural change: merge, split, move, rename, promote, a new topic or note outside an ingest |
 | `commit` | at the start of a new task (pull), after finishing any change (commit), or when unsure about the format |
+| `grill-me` | a request is vague or under-specified; ask the right questions first, then deliver in one shot |
