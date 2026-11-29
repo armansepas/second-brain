@@ -14,6 +14,8 @@ tags: [capstone]
 
 # {{title}}
 
+%% Ballpark, not a form. Keep the core sections. Optional ones go in only if they earn their place. Add new sections the content needs, reusing existing section names when one fits. Size the note to the concept: tiny → short. %%
+
 > [!abstract] What we're building
 > One sentence on the app, plus one sentence on which concepts it puts together.
 
@@ -83,16 +85,19 @@ npm run dev
 **You should see:** …
 
 ## Mistakes we avoided
+%% optional %%
 
 | Tempting shortcut | Where it would have bitten us | Chapter |
 |---|---|---|
 | … | … | 2 |
 
 ## What we'd do next
+%% optional %%
 
 - tests, accessibility, scaling: one line each
 
 ## Check yourself
+%% optional %%
 
 > [!question]- Why did we … instead of …?
 > …

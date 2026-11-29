@@ -12,6 +12,8 @@ tags: []
 
 # {{title}}
 
+%% Ballpark, not a form. Keep the core sections. Optional ones go in only if they earn their place. Add new sections the content needs, reusing existing section names when one fits. Size the note to the concept: tiny → short. %%
+
 > [!abstract] In one breath
 > What this is and why you'd care, in at most 2 sentences.
 
@@ -21,6 +23,7 @@ A concrete situation in 3–5 short lines: who is building what, and what hurts 
 Reuse the topic's running example (e.g. "the signup form") so notes connect.
 
 ## The picture
+%% whenever there's a flow, lifecycle, decision or structure; a truly tiny note may skip it %%
 
 ```mermaid
 flowchart LR
@@ -47,12 +50,14 @@ doThing({ option: realValue })   // why we chose this here
 …
 
 ## Use it when / skip it when
+%% optional %%
 
 | Use it when | Skip it when |
 |---|---|
 | … | … |
 
 ## Real implementation
+%% optional %%
 
 > [!example]- `src/path/file.tsx`: what this file does
 > ```tsx
@@ -60,6 +65,7 @@ doThing({ option: realValue })   // why we chose this here
 > ```
 
 ## Gotchas
+%% optional %%
 
 > [!warning] Short name of the trap
 > What happens, then the fix, in one or two lines.

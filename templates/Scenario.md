@@ -15,10 +15,12 @@ tags: [scenario]
 
 # {{title}}
 
+%% Ballpark, not a form. Keep the core sections. Optional ones go in only if they earn their place. Add new sections the content needs, reusing existing section names when one fits. Size the note to the concept: tiny → short. %%
+
 > [!abstract] In one breath
 > What you're asked to do, and which concept it trains. One or two sentences.
 
-## 1. The situation
+## The situation
 
 > [!quote] The ask
 > "Imagine … It works today because … but now … How would you …?"
@@ -28,7 +30,8 @@ tags: [scenario]
 - **What "done" means:** a result you could check (e.g. "a new form in under 30 lines")
 - **Constraints:** time, team, performance, compatibility
 
-## 2. Questions to ask first
+## Questions to ask first
+%% optional %%
 
 Good engineers clarify before designing. These are the questions, with the answers we assume.
 
@@ -36,7 +39,7 @@ Good engineers clarify before designing. These are the questions, with the answe
 |---|---|---|
 | … | … | … |
 
-## 3. The options
+## The options
 
 ```mermaid
 flowchart TD
@@ -52,9 +55,9 @@ flowchart TD
 | B · … | … | … | … | ✗ |
 | C · … | … | … | … | ✓ chosen |
 
-**Why C:** 2–3 bullets, each tied to a constraint from section 1.
+**Why C:** 2–3 bullets, each tied to a constraint from "The situation".
 
-## 4. Thinking it through
+## Thinking it through
 
 The train of thought, one decision per line: **observation → consequence → decision**.
 
@@ -62,7 +65,8 @@ The train of thought, one decision per line: **observation → consequence → d
 2. **If we did** … **it would break** … **so instead** …
 3. …
 
-## 5. The plan
+## The plan
+%% optional %%
 
 ```mermaid
 flowchart LR
@@ -82,7 +86,7 @@ src/
 |---|---|---|
 | `src/…` | … | … |
 
-## 6. Build it, step by step
+## Build it, step by step
 
 ### Step 1: <what this step adds> · `src/path/file.ts`
 
@@ -109,7 +113,8 @@ src/
 > // the complete file, collapsed
 > ```
 
-## 7. Bad practices
+## Bad practices
+%% optional %%
 
 | ✗ Don't | Why it hurts | ✓ Do instead |
 |---|---|---|
@@ -121,7 +126,8 @@ src/
 > // what not to do, and the exact line where it goes wrong
 > ```
 
-## 8. Supporting tools used
+## Supporting tools used
+%% optional %%
 
 Tools that make the example realistic, even though they aren't the topic. Each gets one line, never a lesson.
 
@@ -129,7 +135,8 @@ Tools that make the example realistic, even though they aren't the topic. Each g
 |---|---|---|
 | … | … | [[…]] or *no topic yet* |
 
-## 9. If they push further
+## If they push further
+%% optional %%
 
 > [!question]- "What if … grows 10×?"
 > The answer, in 2–4 lines.
@@ -137,14 +144,15 @@ Tools that make the example realistic, even though they aren't the topic. Each g
 > [!question]- "What would you test?"
 > …
 
-## 10. Say it in 30 seconds
+## Say it in 30 seconds
 
 > [!success] The answer, interview-ready
 > The whole reasoning in 3–5 lines: the problem → the options → the choice → how it's built.
 
 ## Suggestion
+%% optional %%
 
-> [!tip]- Integration folder? (delete this section if it doesn't apply)
+> [!tip]- Integration folder?
 > This scenario leans on [[…]] and [[…]] equally. Consider `notes/<A> with <B>/` to hold the practice that needs both.
 
 ## Related
