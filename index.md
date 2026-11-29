@@ -13,4 +13,4 @@ _(none yet)_
 
 ## Life
 
-_(none yet)_
+- [[Gifts]]: gift plans and ideas, from idea to given (1 note)

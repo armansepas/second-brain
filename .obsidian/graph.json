@@ -34,6 +34,13 @@
         "a": 1,
         "rgb": 16096779
       }
+    },
+    {
+      "query": "path:\"notes/Gifts\"",
+      "color": {
+        "a": 1,
+        "rgb": 15485081
+      }
     }
   ],
   "collapse-display": true,
