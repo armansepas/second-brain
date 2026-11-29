@@ -14,7 +14,7 @@ Follow `AGENTS.md`. Today's date matters, so get it first.
 - **Conflicts:** `[!conflict]` blocks that are still open.
 - **Unchecked AI:** `[!ai]` blocks in otherwise verified notes.
 - **Structure:** notes missing from their folder's `_<Topic>` entry note, entry notes not named `_<Folder>.md`, lesson folders with ~5+ notes but no entry note, topic folders missing from `index.md` (or wrong note counts), `[[links]]` that resolve to nothing, duplicate file names, folders nested deeper than `notes/<Topic>/`, lessons that break the writing style (walls of text, no diagram, ASCII diagrams, failing Mermaid check), captures that grew into walls, notes padded with empty or filler sections, near-duplicate notes (especially a general concept repeated across library topics), missing frontmatter.
-- **Check-ins (captures):** habits past `review_after` (ask "still doing it? how's it going?"), gifts whose `occasion` has passed but are still `idea` or `bought`, and ideas left at `seed` for over 6 months (ask: keep, grow, or drop?). Record each answer as a dated bullet, then bump `review_after`.
+- **Check-ins (captures):** habits past `review_after`, gifts whose occasion has passed, ideas left at `seed` for 6+ months. Load the matching skill (`habit`, `gift`, `idea`) for how to ask and record the answer.
 - **Raw cleanup:** raw/ files ingested more than 30 days ago (per `log.md`) whose source note has the quotes and origin.
 
 Present it as a short checklist with counts. Put the top 5 items first.

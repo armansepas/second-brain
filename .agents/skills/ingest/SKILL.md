@@ -1,6 +1,6 @@
 ---
 name: ingest
-description: Digest raw material into the vault. Turns files in raw/ (or text the user pastes or says, such as "remember X" or "gift idea for Y") into source notes, atomic notes, maps, index and log entries. Use whenever the user dumps content, says ingest or process the inbox, or asks to remember something.
+description: Digest raw material into the vault. Turns files in raw/, pastes and URLs into source notes and notes, and routes quick captures to the right capture skill. Use whenever the user dumps content, shares a doc or link to learn from, or says ingest or process the inbox.
 ---
 
 # Ingest
@@ -12,9 +12,7 @@ Follow the rules in `AGENTS.md`. They are not repeated here.
 1. **Find work.** Use the given files, or the raw/ items not yet named in `log.md`.
    **Too vague to produce something useful?** Run the `grill-me` skill first, then continue with the answers.
    If the user pasted or said the content in chat, save it verbatim as `raw/YYYY-MM-DD short-title.md` first.
-   **Captures** ("remember…", "gift idea…", "I want to start…", a rough idea) skip raw and the source note, and cite `me`.
-   Follow "Captures" in `AGENTS.md`: pick the kind, append to an existing note when one fits, otherwise use the kind's template.
-   Then jump to step 6. Skip the plan and the lesson style; a capture should take seconds.
+   **Captures** (a gift, a person detail, a habit, an idea, "remember…") are **not** ingested here. Load the matching skill (`gift`, `person`, `habit`, `idea`, `remember`) and stop.
 2. **Read fully.** Read the whole item, including any images in raw/assets. If it's a URL, fetch it into raw/ first.
 3. **Plan before writing.** Read `index.md` and grep for existing notes on the same topics. Then decide:
    - Which existing notes to **update**, rather than creating duplicates.
@@ -24,7 +22,7 @@ Follow the rules in `AGENTS.md`. They are not repeated here.
    For a big or ambiguous source, show the plan in 3–6 bullets and ask before writing.
 4. **Write the source note** `sources/src YYYY-MM-DD title.md`, with `type: source` and these sections:
    origin (URL, author, published date), a 3-line summary, key quotes (verbatim), and the notes created or updated.
-5. **Write or update notes** from `templates/Note.md`, following "Writing notes" in `AGENTS.md`: story first, a diagram per concept, no walls of text, full code collapsed. Validate the diagrams.
+5. **Write or update notes** with the `lesson` skill (load it): story first, diagrams, Pattern + real use, commented code, validated.
    Cite the source on every claim. Put your own additions in `> [!ai]` callouts.
    Contradictions get `> [!conflict]`, never a silent overwrite. Changed facts move to `## History`.
    Set `review_after` from the volatility table.
@@ -34,7 +32,7 @@ Follow the rules in `AGENTS.md`. They are not repeated here.
 7. **Commit and push:** commit as `feat(<topic>): ingest <source>` (plus more commits along the way), then push, per the `commit` skill.
 8. **Report** in under 8 lines: what was created and updated, any conflicts found, any `[!ai]` additions needing a check, and open questions.
 9. **When a lesson topic is finished**, ask once, with options:
-   - "It leaned on <tools with *no topic yet*>. Want topics for them?" (see "Supporting topics" in `AGENTS.md`)
+   - "It leaned on <tools with *no topic yet*>. Want topics for them?" (see "Supporting topics" in the `lesson` skill)
    - "Want practice? A scenario or a capstone project" (the `practice` skill)
 
 ## Don'ts

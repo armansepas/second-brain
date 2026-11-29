@@ -36,7 +36,7 @@ Do **one operation per commit** (see the `commit` skill).
 4. Add a graph color group to `.obsidian/graph.json` → `colorGroups`: `{"query": "path:\"notes/<Topic>\"", "color": {"a": 1, "rgb": <int>}}`.
    Pick a color not used yet, and append it after the existing topic groups. The `[type:map]`, `path:sources` and `[status:stale]` groups stay first.
 
-**New note:** create `notes/<Topic>/<Descriptive Title>.md` from `templates/Note.md`, following "Writing notes" in `AGENTS.md`. If the folder has an entry note, add the note to it.
+**New note:** create `notes/<Topic>/<Descriptive Title>.md` from `templates/Note.md`, following the `lesson` skill (or the matching capture skill for life notes). If the folder has an entry note, add the note to it.
 
 **Merge A into B:**
 1. Keep the better title, and add the other title to `aliases`.
