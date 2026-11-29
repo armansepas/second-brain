@@ -1,0 +1,37 @@
+---
+name: ingest
+description: Digest raw material into the vault. Turns files in raw/ (or text the user pastes or says, such as "remember X" or "gift idea for Y") into source notes, atomic notes, maps, index and log entries. Use whenever the user dumps content, says ingest or process the inbox, or asks to remember something.
+---
+
+# Ingest
+
+Follow the rules in `AGENTS.md`. They are not repeated here.
+
+## Steps
+
+1. **Find work.** Use the given files, or the raw/ items not yet named in `log.md`.
+   If the user pasted or said the content in chat, save it verbatim as `raw/YYYY-MM-DD short-title.md` first.
+   Quick personal captures ("remember…", "gift idea…") can skip raw and the source note. Cite `me`.
+2. **Read fully.** Read the whole item, including any images in raw/assets. If it's a URL, fetch it into raw/ first.
+3. **Plan before writing.** Read `index.md` and grep for existing notes on the same topics. Then decide:
+   - Which existing notes to **update**, rather than creating duplicates.
+   - Which new notes are needed. One idea per note, and only ideas worth keeping.
+   - Which topic folder each note goes in. Extend an existing topic before creating a new one.
+   - Which general concepts belong in a shared topic (e.g. `React`) rather than the library's topic.
+   For a big or ambiguous source, show the plan in 3–6 bullets and ask before writing.
+4. **Write the source note** `sources/src YYYY-MM-DD title.md`, with `type: source` and these sections:
+   origin (URL, author, published date), a 3-line summary, key quotes (verbatim), and the notes created or updated.
+5. **Write or update notes.** Cite the source on every claim. Put your own additions in `> [!ai]` callouts.
+   Contradictions get `> [!conflict]`, never a silent overwrite. Changed facts move to `## History`.
+   Set `review_after` from the volatility table.
+6. **Wire it up.** Save notes in `notes/<Topic>/` and list each one in that topic's map (`notes/<Topic>/<Topic>.md`).
+   For a new topic, add one line to `index.md` under its area, and update that line's note count. Then append to `log.md`.
+   A new topic folder follows the `organize` skill's "New topic" steps.
+7. **Commit:** `feat(<topic>): ingest <source>`, per the `commit` skill.
+8. **Report** in under 8 lines: what was created and updated, any conflicts found, any `[!ai]` additions needing a check, and open questions.
+
+## Don'ts
+
+- Don't modify or delete raw files. Deletion belongs to `maintain`, and only with the user's OK.
+- Don't pad notes. A 5-line note that is right beats a 50-line note that is half guessed.
+- Don't create a note for something the vault already covers. Extend the existing note instead.

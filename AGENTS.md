@@ -1,0 +1,115 @@
+# Second Brain: agent rules
+
+This is an Obsidian vault. The human reads it. The agent writes it.
+Raw material goes in. Structured, linked, dated notes come out.
+
+## Layout
+
+| Path | What | Who writes |
+|---|---|---|
+| `raw/` | Inbox: pastes, clips, doc dumps, brain dumps. Immutable. Deletable once ingested. Excluded from Obsidian search. | Human |
+| `raw/assets/` | Images and attachments for raw items | Human |
+| `sources/` | One note per ingested raw item: what it was, where from, key quotes. **Survives raw deletion**, so citations never break. Flat (split by year past ~500). | Agent |
+| `notes/<Topic>/` | Atomic knowledge: one concept, idea, how-to, fact or list per file. **One folder level only**, one folder per topic (`TanStack Form`, `React`, `Gifts`). | Agent |
+| `notes/<Topic>/<Topic>.md` | The topic's **map** (folder note). It links every note in the folder in reading order. | Agent |
+| `index.md` | Lists **topics only**, one line each, grouped by area (Dev / Ideas / Life). Read this first, then the map. | Agent |
+| `log.md` | Append-only history of ingests, answers filed, and maintenance | Agent |
+| `dashboard.base` | Obsidian Bases views: drafts, due for review, by type | Agent |
+
+Never put agent-written content in `raw/`. Never edit a file in `raw/`.
+
+## Note format
+
+File names are human titles in Title Case (`Rust Ownership.md`), unique across the vault.
+Source notes are `src YYYY-MM-DD short-title.md`.
+
+```yaml
+---
+type: concept | howto | idea | fact | list | person | source | map
+status: draft | verified | stale | archived
+sources: ["[[src 2026-11-29 rust book ch4]]"]   # or ["me"] for things the human told you
+created: 2026-11-29
+updated: 2026-11-29
+verified:            # date the human confirmed it; empty until then
+review_after: 2027-05-29
+aliases: []
+tags: []
+---
+```
+
+Body: a one-paragraph summary first, then sections. Link generously with `[[Note Name]]`.
+Every note is listed in its topic's map. Every topic is listed in `index.md`.
+
+### Topics and folders
+
+- **Names stay fully descriptive** even inside a folder (`TanStack Form Validation`, not `Validation`). Obsidian links by file name, so names must be unique.
+- **Shared concepts get their own topic.** Ideas that many sources touch (controlled inputs, schema validation) live once in a broad topic like `React` or `Web`. Library notes link to them instead of repeating them.
+- **A new topic** means a new folder, its map, and a line in `index.md`. Prefer extending an existing topic over creating a narrow new one.
+- **No nesting deeper than `notes/<Topic>/`.** Group areas in `index.md` sections, not folders.
+
+## Trust rules: accuracy
+
+The two failure modes are **wrong generation** and **stale truth**. These rules exist for them.
+
+1. **Cite or label.** Every non-obvious claim traces to a source note, with a footnote `[^1]` or `(from [[src …]])`.
+   Anything you add from your own knowledge goes in a callout:
+   `> [!ai] Added context, not from a source` ... and it stays unverified until the human confirms it.
+2. **Never invent.** No made-up dates, versions, prices, names, numbers or relationships. If you don't know, write `TBD` or ask.
+3. **Quote what matters.** Before raw is deleted, the source note must hold the exact quotes behind the key claims, plus the URL, author, and date when known.
+4. **Draft by default.** Everything you write starts `status: draft`. Only the human makes something `verified`, by saying so. Notes sourced from `me` are the exception: they are the human's own words, so they start `verified`.
+5. **Show conflicts, don't resolve them silently.** When a new source disagrees with a note, keep both and add:
+   `> [!conflict] [[src A]] says X; [[src B]] (newer) says Y.` Then ask the human.
+6. **Supersede, don't erase.** When a fact changes, move the old version into a `## History` section with its date: `- (until 2026-11) X was true`.
+
+## Trust rules: freshness
+
+Every fact is one of three kinds:
+- **Timeless:** math, concepts, personal history. No stamp needed.
+- **Dated:** "(as of 2026-11, v5.2)". Required for versions, APIs, prices, availability, anything that "is currently" true.
+- **Pointer:** "See the official docs: <url>". Use this for fast-changing facts instead of copying the value.
+
+Set `review_after` from how fast the topic moves:
+
+| Volatility | Examples | review_after |
+|---|---|---|
+| fast | prices, versions, availability, gift item still for sale | +1 month |
+| medium | frameworks, tools, APIs, best practices | +6 months |
+| slow | concepts, languages' core ideas, personal facts | +2 years |
+| none | history, my own ideas, decisions made | leave empty |
+
+When `review_after` has passed, the note is stale. Use it, but say that it is stale.
+
+## Answering from the vault
+
+- Look in the vault first: `index.md`, then the topic map, then grep `notes/` and `sources/`. Never answer from `raw/` unless you are ingesting it.
+- Cite the notes you used as `[[links]]`, and state their status and age when it matters:
+  "per [[X]] (draft, 2026-11)".
+- If the vault doesn't cover it, say so plainly, then answer from general knowledge marked as such.
+- Good answers that synthesize several notes can be filed back as a new note, but only if the human agrees.
+
+## Log format
+
+One line per event, newest at the bottom, so `grep "^- \[" log.md | tail` works:
+`- [2026-11-29] ingest | src 2026-11-29 rust book ch4 → +3 notes, ~1 updated`
+
+## Style
+
+Short notes beat long ones. Plain language. Bullets over prose. The human is learning from these, so write to teach:
+the "why" before the "what", with one example per concept.
+
+## Git
+
+The vault is a git repo, and `raw/` is git-ignored. **Commit early and often**, one logical change per commit, as `type(scope): summary`
+(e.g. `feat(tanstack-form): ingest react docs`). The details are in the `commit` skill. Never push unless asked.
+
+## Skills
+
+Load a skill when the task matches its trigger. A small edit or quick answer doesn't need one, since these rules cover it.
+
+| Skill | Use when |
+|---|---|
+| `ingest` | new material arrives: files in raw/, pastes, URLs, "remember X", "gift idea…" |
+| `ask` | the user asks something the vault may already cover |
+| `maintain` | a health check: "what's stale", "lint", "clean up", periodic review |
+| `organize` | structural change: merge, split, move, rename, promote, a new topic or note outside an ingest |
+| `commit` | after finishing any change to the vault, or when unsure about the commit format |
