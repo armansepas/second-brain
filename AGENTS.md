@@ -149,6 +149,14 @@ Each kind of note has its own skill, which holds its folder, template and rules.
 The vault is a git repo (remote `origin` on GitHub, private), and `raw/` is git-ignored.
 **Pull** before work, **commit** after every step as `type(scope): summary`, and **push** when the task is done. On a conflict, stop and show me. Details are in the `commit` skill.
 
+## Subagents
+
+Subagents cost tokens. Use them only when the work really splits, and keep them few.
+- **At most 3 running at a time.** One or two is the norm; do the work yourself when it's small.
+- **No automatic fan-out.** Don't spawn a scenario and a capstone agent per topic unless the human asks for practice notes.
+- **Pick the cheapest model that fits.** Plain lessons from docs can run on a Sonnet model; save the strongest model for hard verification, capstones and reviews.
+- Each subagent's notes record its own model in `generated_by`.
+
 ## Skills
 
 Skills are agent-neutral and live in `.agents/skills/<name>/SKILL.md`. `.claude/skills` is a symlink to that folder.

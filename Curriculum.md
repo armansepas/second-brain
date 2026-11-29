@@ -72,9 +72,9 @@ Folder names are exact: `notes/<Topic>/`, entry note `_<Topic>.md`. Each topic's
 1. **Pull:** `git pull --rebase`.
 2. **Start the shared database** (the DB topics and some capstones verify against it):
    `docker start sb-pg` (or create it: `docker run -d --name sb-pg -e POSTGRES_PASSWORD=postgres -p 55432:5432 pgvector/pgvector:pg19`). It's PostgreSQL 19.0 with pgvector and pg_trgm.
-3. **Run in small batches** (about 3–5 topics at a time), so a usage limit can't strand dozens of half-written files. Per topic:
+3. **Run in small batches**: at most **3 subagents at a time**, usually 1–2 (see "Subagents" in `AGENTS.md`), so a usage limit can't strand half-written files and tokens aren't burned. Plain lessons can use a Sonnet model. Per topic:
    - **Lessons** (the `lesson` skill): fetch the latest docs into `raw/2026-11-29 <slug>-docs/` (use today's date), write `sources/src <date> <slug> docs.md`, the lessons and the entry note.
-   - **Then, in parallel, a scenario and a capstone** (the `practice` skill). The capstone follows the Job Board spec.
+   - **Then a scenario and a capstone** (the `practice` skill), only when the human asks for practice notes, and not as extra parallel agents. The capstone follows the Job Board spec.
    - Subagents **never run git**. They write only their own topic folder, source note and raw folder, verify their code, and validate Mermaid. The full prompts are `lessonPrompt` and `practicePrompt` in the workflow scripts; reuse them.
 4. **After each batch:**
    - **Delete partial files** from agents that failed: any file in the batch's topic folders or sources that no finished agent reported.
