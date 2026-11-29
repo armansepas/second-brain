@@ -9,6 +9,7 @@ created: {{date}}
 updated: {{date}}
 verified:
 review_after:
+generated_by:         # "<model id> · <harness>", see AGENTS.md
 aliases: []
 tags: [scenario]
 ---
