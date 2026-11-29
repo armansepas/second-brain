@@ -8,6 +8,10 @@ The human-facing live dashboard is [[Home]].
 - [[_TanStack Form|TanStack Form]]: headless, type-inferred React form library; 9 lessons + a scenario and a capstone (v1.33.6)
 - [[_Zod|Zod]]: TypeScript-first schema validation; parse, infer, objects, refinements, error messages (6 notes, v4.6.7)
 
+## Projects
+
+- [[_Job Board|Job Board]]: the shared app every topic's capstone builds a slice of
+
 ## Ideas
 
 _(none yet)_
