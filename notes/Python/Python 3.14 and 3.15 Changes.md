@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [mid]
 aliases: [What's new in Python 3.15, What's new in Python 3.14, Python 3.15, Python 3.14, t-strings, template strings, lazy imports, free-threading status, Python JIT status]
 tags: [python, release-notes, migration]
 ---

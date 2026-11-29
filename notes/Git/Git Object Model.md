@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2028-11-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [mid, senior]
 aliases: [blob, tree object, commit object, tag object, content addressing, .git directory, git cat-file, SHA-256 in Git]
 tags: [git, version-control, internals]
 ---

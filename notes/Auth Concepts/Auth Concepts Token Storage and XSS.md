@@ -7,6 +7,7 @@ updated: 2026-11-29
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [localStorage vs cookie, where to store JWT, httpOnly cookie vs localStorage, XSS impact, BFF, backend for frontend]
 tags: [auth, security, xss, cookies, tokens]
 ---

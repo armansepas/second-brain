@@ -7,6 +7,7 @@ updated: 2026-11-29
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid, senior]
 aliases: [JSON Web Token, JWT claims, JWT signing, exp iss aud, alg none, at+jwt]
 tags: [auth, security, jwt, tokens]
 ---

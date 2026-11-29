@@ -7,6 +7,7 @@ updated: 2026-11-29
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [subquery, EXISTS, NOT IN, CTE, WITH, common table expression, WITH RECURSIVE, derived table]
 tags: [sql, queries, drizzle]
 ---

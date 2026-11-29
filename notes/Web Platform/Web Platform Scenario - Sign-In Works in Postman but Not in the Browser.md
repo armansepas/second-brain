@@ -10,6 +10,7 @@ updated: 2026-11-29
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [mid, senior]
 aliases: [Postman works but browser doesn't, cross-origin sign-in, credentialed CORS scenario, session cookie across subdomains]
 tags: [scenario, web, cors, cookies, http]
 ---

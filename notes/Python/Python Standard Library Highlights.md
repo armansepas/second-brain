@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [Python stdlib, standard library, batteries included, argparse, pathlib, collections Counter]
 tags: [python, stdlib]
 ---

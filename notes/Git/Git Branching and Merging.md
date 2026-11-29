@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2028-11-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [git merge, fast-forward, three-way merge, merge base, merge commit, --no-ff, --ff-only, git switch -c, git branch -d]
 tags: [git, version-control]
 ---

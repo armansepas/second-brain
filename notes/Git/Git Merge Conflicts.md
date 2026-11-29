@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [merge conflict, conflict markers, ours and theirs, zdiff3, diff3, git add --resolved, AUTO_MERGE, git merge --abort]
 tags: [git, version-control]
 ---

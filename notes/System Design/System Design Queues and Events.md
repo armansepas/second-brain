@@ -7,6 +7,7 @@ updated: 2026-11-29
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [mid, senior]
 aliases: [Message queues, Async processing, Background jobs, Event-driven architecture, Transactional outbox, Dead-letter queue, At-least-once delivery]
 tags: [system-design, queues, events, async, postgresql]
 ---

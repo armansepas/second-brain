@@ -7,6 +7,7 @@ updated: 2026-11-29
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [promises, async await, Promise.all, Promise.allSettled, Promise.any, Promise.race, Promise.withResolvers, Promise.try, Array.fromAsync, fetch, sequential vs parallel]
 tags: [javascript, language, async]
 ---

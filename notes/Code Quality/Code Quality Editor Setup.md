@@ -7,6 +7,7 @@ updated: 2026-11-29
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior]
 aliases: [format on save, fix on save, VS Code Biome, VS Code Oxc, .vscode settings]
 tags: [code-quality, tooling, editor, biome, oxc]
 ---

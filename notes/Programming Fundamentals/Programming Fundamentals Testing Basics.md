@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [testing, unit test, integration test, end-to-end test, test pyramid, property-based testing, test double, fake, oracle]
 tags: [programming-fundamentals, testing]
 ---

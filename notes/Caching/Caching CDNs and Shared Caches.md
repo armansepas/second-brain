@@ -7,6 +7,7 @@ updated: 2026-11-29
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [mid, senior]
 aliases: [CDN caching, s-maxage, stale-while-revalidate, stale-if-error, request collapse, Vary, reverse proxy cache, managed cache, cache purge]
 tags: [caching, http, cdn, web]
 ---

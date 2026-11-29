@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [git reset, reset soft mixed hard, git restore, git revert, git reflog, recover lost commits, ORIG_HEAD, commit --amend, undo a commit]
 tags: [git, version-control]
 ---

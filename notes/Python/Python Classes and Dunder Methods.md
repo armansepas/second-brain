@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid, senior]
 aliases: [Python classes, dunder methods, special methods, Python MRO, __eq__ and __hash__, Python property]
 tags: [python, classes, data-model]
 ---

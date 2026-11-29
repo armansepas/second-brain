@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2028-11-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [programming paradigms, procedural programming, object-oriented programming, OOP, functional programming, FP, pure function, side effects, declarative]
 tags: [programming-fundamentals, paradigms, design]
 ---

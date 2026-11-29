@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2028-11-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [working tree, index, staging area, git add, git status, git diff --staged, .gitignore, .gitattributes, git rm --cached]
 tags: [git, version-control]
 ---

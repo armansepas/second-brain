@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [hash map, hash table, dictionary, dict, hashing, load factor, collision]
 tags: [programming-fundamentals, data-structures, hashing]
 ---

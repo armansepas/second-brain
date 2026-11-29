@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [git rebase, rebase --onto, interactive rebase, autosquash, fixup commit, update-refs, rebase vs merge, git history]
 tags: [git, version-control]
 ---

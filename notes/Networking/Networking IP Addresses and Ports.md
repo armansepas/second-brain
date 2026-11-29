@@ -7,6 +7,7 @@ updated: 2026-11-29
 verified:
 review_after: 2028-11-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [IP address, CIDR, private IP ranges, port numbers, ephemeral ports, socket, 0.0.0.0 vs 127.0.0.1]
 tags: [networking, ip, ports]
 ---

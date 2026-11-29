@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid]
 aliases: [SSH keys for Git, ~/.ssh/config, ssh config Host alias, multiple GitHub accounts, IdentitiesOnly, ssh-keygen ed25519, core.sshCommand, includeIf]
 tags: [git, ssh, security]
 ---

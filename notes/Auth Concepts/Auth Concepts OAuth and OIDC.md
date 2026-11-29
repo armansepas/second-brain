@@ -7,6 +7,7 @@ updated: 2026-11-29
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid, senior]
 aliases: [OAuth 2, OAuth2, OpenID Connect, OIDC, PKCE, authorization code flow, ID token, Sign in with Google, state nonce]
 tags: [auth, security, oauth, oidc]
 ---

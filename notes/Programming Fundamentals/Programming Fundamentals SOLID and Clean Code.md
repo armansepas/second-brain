@@ -7,6 +7,7 @@ updated: 2026-11-30
 verified:
 review_after: 2028-11-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+levels: [junior, mid, senior]
 aliases: [SOLID, single responsibility principle, SRP, open-closed principle, OCP, Liskov substitution, LSP, interface segregation, ISP, DIP, clean code, simple design, DRY]
 tags: [programming-fundamentals, design, principles]
 ---
