@@ -15,3 +15,4 @@ Append-only. Newest entries at the bottom.
 - [2026-11-29] ingest | src 2026-11-29 zod docs → +Zod topic, 6 lessons + entry note
 - [2026-11-29] practice | TanStack Form → +1 scenario (standardize forms), +1 capstone (multi-step job application)
 - [2026-11-29] ingest | curriculum run 1 (partial, usage limit): 10 topics with lessons, 7 practice notes; rest resumes later
+- [2026-11-29] ingest | curriculum run 2 (partial, usage limit): Go, System Design, Project Architectures, JavaScript, Networking lessons + 1 scenario
