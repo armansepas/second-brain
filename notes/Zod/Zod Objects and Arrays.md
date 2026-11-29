@@ -127,6 +127,9 @@ const Skills = z.record(z.string(), z.int().min(0))   // { react: 4, sql: 2 }
 > [!warning] `.extend()` throws on refined objects
 > `.extend()` throws if the object has a `.refine()` on it. Use `.safeExtend()`, or refine *after* extending.[^1]
 
+> [!conflict] Re-checked 2026-11-29 on zod 4.6.7: it only throws when you **overwrite** a key
+> On a refined object, `.extend({ b: z.string() })` (a new key) works. `.extend({ a: z.number() })` (an existing key) throws "Cannot overwrite keys on object schemas containing refinements". The docs ([[src 2026-11-29 zod docs]]) say it always throws. Found while building [[Zod Capstone - Job Board Shared Validators]].
+
 ## Check yourself
 
 > [!question]- Why derive step schemas with `.pick` instead of writing new ones?

@@ -124,6 +124,10 @@ The `<string>` on `z.coerce.number<string>()` sets its input type. Without it, t
 > If `end` isn't a valid date, you get "Use YYYY-MM-DD" and the date-order refine **doesn't run** (real output).
 > That's on purpose: refinements only see data of the right shape. Advanced: the `when` option changes this.[^1]
 
+> [!conflict] Re-checked 2026-11-29 on zod 4.6.7: a **format** error does not stop the refine
+> `{ start: "2024-05-01", end: "2023-1-1" }` gives **both** "Use YYYY-MM-DD" and "End must be after start". Only a wrong **type** (`end: 5`), a missing key or a bad enum value skips it.
+> The claim above seems to come from an example where the refine passed anyway. Found while building [[Zod Capstone - Job Board Shared Validators]]. Which wording should stay?
+
 > [!warning] Never throw inside a refine or transform
 > Zod doesn't catch it, and your app crashes. Return `false` from a refine, or add an issue with `ctx`.[^1]
 
