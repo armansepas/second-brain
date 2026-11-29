@@ -1,0 +1,16 @@
+{
+  "showInlineTitle": false,
+  "readableLineLength": true,
+  "showLineNumber": true,
+  "foldIndent": true,
+  "foldHeading": true,
+  "spellcheck": false,
+  "tabSize": 2,
+  "userIgnoreFilters": [
+    "raw/"
+  ],
+  "attachmentFolderPath": "raw/assets",
+  "newFileFolderPath": "raw",
+  "newFileLocation": "folder",
+  "promptDelete": false
+}

@@ -1,0 +1,39 @@
+filters:
+  and:
+    - file.inFolder("notes")
+views:
+  - type: table
+    name: Due for review
+    filters:
+      and:
+        - review_after < today()
+        - status != "archived"
+    order:
+      - file.name
+      - type
+      - status
+      - review_after
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: review_after
+        direction: DESC
+  - type: table
+    name: Drafts
+    filters:
+      and:
+        - status == "draft"
+    order:
+      - file.name
+      - type
+      - updated
+      - sources
+  - type: table
+    name: All by type
+    order:
+      - file.name
+      - type
+      - status
+      - updated
+      - tags

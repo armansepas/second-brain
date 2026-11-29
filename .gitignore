@@ -1,0 +1,13 @@
+# Raw inbox: temporary, deleted after ingest. sources/ keeps the quotes.
+raw/
+
+# Obsidian per-device UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+.DS_Store
