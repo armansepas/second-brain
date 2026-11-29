@@ -37,7 +37,7 @@ Source notes are `src YYYY-MM-DD short-title.md`.
 
 ```yaml
 ---
-type: concept | howto | scenario | capstone | idea | fact | list | person | source | map
+type: concept | howto | scenario | capstone | person | gift | habit | idea | fact | list | source | map
 status: draft | verified | stale | archived
 sources: ["[[src 2026-11-29 rust book ch4]]"]   # or ["me"] for things the human told you
 created: 2026-11-29
@@ -49,7 +49,7 @@ tags: []
 ---
 ```
 
-Captures add `state` (their lifecycle) plus a few kind-specific properties. See "Captures" below.
+Captures add `state` (their lifecycle) plus a few kind-specific properties, defined in each capture's skill.
 `status` is about **trust** (draft, verified…) and `state` is about **progress** (idea, bought, active…). Never mix them.
 
 Body: a one-paragraph summary first, then sections. Link generously with `[[Note Name]]`.
@@ -99,141 +99,60 @@ When `review_after` has passed, the note is stale. Use it, but say that it is st
 
 ## Answering from the vault
 
-- Look in the vault first: `index.md`, then the folder's `_<Topic>` entry note if there is one, then grep `notes/` and `sources/`. Never answer from `raw/` unless you are ingesting it.
-- Cite the notes you used as `[[links]]`, and state their status and age when it matters:
-  "per [[X]] (draft, 2026-11)".
-- If the vault doesn't cover it, say so plainly, then answer from general knowledge marked as such.
-- Good answers that synthesize several notes can be filed back as a new note, but only if the human agrees.
+Look in the vault first, cite the notes you used, and flag drafts and stale notes. The `ask` skill has the details. Never answer from `raw/`.
 
 ## Log format
 
 One line per event, newest at the bottom, so `grep "^- \[" log.md | tail` works:
 `- [2026-11-29] ingest | src 2026-11-29 rust book ch4 → +3 notes, ~1 updated`
 
-## Three kinds of notes
+## What goes where
 
-| | **Lessons** | **Practice** | **Captures** |
+Each kind of note has its own skill, which holds its folder, template and rules. Load only the one the task needs.
+
+| Kind | Skill | Folder | Template |
 |---|---|---|---|
-| For | learning a concept or tool | applying it: a real problem worked through (scenario), or a whole project (capstone) | life and thoughts: gifts, people, habits, ideas, reminders |
-| Area | Dev (and any learning topic) | same topic folder as its lessons | Life, Ideas |
-| Size | as long as teaching needs | as long as the build needs | ~5–20 lines |
-| Style | "Writing notes" | "Practice" + "Writing notes" | "Captures" |
-| Template | `Note.md` | `Scenario.md`, `Capstone.md` | `Person`, `Gift`, `Habit`, `Idea`, `Capture` |
-| Source | a raw doc → `sources/` | the topic's lessons and sources | me in chat → `sources: [me]` |
+| Lesson (learning a framework, language, concept) | `lesson` | `notes/<Topic>/` | `Note.md`, `Map.md` |
+| Practice (scenario, capstone) | `practice` (+ `lesson`) | the topic's folder | `Scenario.md`, `Capstone.md` |
+| Person | `person` | `notes/People/` | `Person.md` |
+| Gift | `gift` | `notes/Gifts/` | `Gift.md` |
+| Habit or goal | `habit` | `notes/Habits/` | `Habit.md` |
+| Idea | `idea` | `notes/Ideas/` | `Idea.md` |
+| Fact or reminder | `remember` | `notes/Life/` | `Capture.md` |
 
-## Captures: life, ideas, reminders
-
-Quick things I tell you: "gift idea: headphones for Sara", "remember the car insurance renews in March", "I want to track my workouts".
-
-- **Pick the kind, then its template and folder:**
-
-| Kind | `type` | Folder | Template | `state` values |
-|---|---|---|---|---|
-| Person | `person` | `notes/People/` | `templates/Person.md` | — |
-| Gift idea | `gift` | `notes/Gifts/` | `templates/Gift.md` | idea → planned → bought → given · dropped |
-| Habit or goal | `habit` | `notes/Habits/` | `templates/Habit.md` | active · paused · dropped |
-| Idea | `idea` | `notes/Ideas/` | `templates/Idea.md` | seed → exploring → doing → done · dropped |
-| Fact or reminder | `fact` | `notes/Life/` | `templates/Capture.md` | — |
-
-- **Append before you create.** A fact about a person becomes a dated bullet in their person note. A thought about an existing idea goes in that idea's `## History`. Only create a new note for a new thing.
-- **Link people.** Gifts set `for: "[[Name]]"`. Create the person note if it's missing, with just their name; never invent details about them.
-- **Keep my words.** Write the core of what I said in the abstract callout, close to verbatim. No embellishment, no assumed preferences.
-- **Too vague to act on** ("buy a gift for everyone": who? what occasion?): use `grill-me` *before* writing anything.
-  **One small detail missing** (a date, a price): write `TBD` and ask once, in one short question. Don't block on it.
-- **Dated facts:** prices, availability and links get "(as of YYYY-MM)" and `review_after` +1 month. Habits get `review_after` +1 month as a **check-in** date.
-- **No diagrams, no lessons.** Captures are short. A table is fine when comparing options (e.g. three headphones).
-- **These folders are created on first use** with the `organize` "New topic" steps. They don't exist yet.
-
-## Practice: scenarios and capstones
-
-Lessons teach *what* a tool does. Practice teaches *how to think* with it.
-
-- **Scenario** (`type: scenario`): one realistic problem, like an interview question or a work task ("imagine… now you're asked to scale it").
-  It walks the chain of thought: situation → the options (including ones outside the topic) → reasoning → build → a 30-second answer. Depth scales with the problem; questions to ask, a plan, bad practices and follow-ups appear when they add something.
-- **Capstone** (`type: capstone`): one real project using the whole topic, told as a story.
-  Each chapter goes: we want → first idea → why it breaks → what we do instead → the exact file, with commented code.
-- **Where:** in the topic's folder, named `<Topic> Scenario - <Problem>.md` or `<Topic> Capstone - <Project>.md`, and listed under "Practice" in the entry note.
-  If it depends equally on two or more topics, suggest an integration folder (`notes/<A> with <B>/`) and ask first.
-- **Only use what the vault teaches or cites.** A scenario applies lessons; it doesn't invent new APIs. Facts still need citations, and the reasoning is the agent's (it's practice, so no `[!ai]` box around every opinion).
-- **Supporting tools** (e.g. Zod in a forms scenario) are used the way a real project would, explained in one line, and listed in `uses` and in the "Supporting tools" table. Link their topic if it exists; otherwise write *no topic yet*.
-- **Verify the code** whenever possible: type-check it, and run it if you can. Say what was verified, with versions, in a `[!ai]` "Verified" callout.
-- **Folder trees** may be `text` code blocks (they're listings, not diagrams). Every file in the tree also gets a row in the "file · job · why there" table.
-
-## Supporting topics
-
-When a topic or practice note leans on another tool or concept that has no topic yet (TanStack Form → Zod, Router → TypeScript generics):
-- Mark it *no topic yet* where it's used.
-- **When the topic is finished, ask once:** "This leaned on Zod and X. Want topics for them?" Offer the options; don't create them unasked.
-- Once one exists, replace *no topic yet* with a link (`[[_Zod|Zod]]`) everywhere it's mentioned.
-
-## Writing notes: teach, visually
-
-This section applies to **lessons and practice notes**. A lesson is a presentation to my future self, who has forgotten everything. It must be good enough to learn from cold.
-Start every new note from `templates/Note.md`, and every map from `templates/Map.md`.
-
-### Templates are a ballpark, not a form
-
-The vault should feel **coherent**: same backbone, same section names, same callouts. But each note is **shaped by its content**, not by the template.
-
-- **The backbone (always):** frontmatter → `[!abstract]` one-breath summary → the core content → `Related` and footnotes.
-- **Optional sections** (marked `%% optional %%` in templates): include them only when they earn their place. Never pad a section to fill it.
-- **New sections are welcome** when a concept needs one the template lacks (e.g. `Performance`, `Migration`, `How it works inside`, `Comparison`).
-  Reuse an existing section name if one fits, so the same idea always has the same heading across the vault.
-- **Scale with complexity:**
-
-| The concept is… | Example | Shape |
-|---|---|---|
-| **tiny** | one option, one flag, a single function | abstract + Pattern/real example + one gotcha, ~20–40 lines. A diagram only if there's a flow. |
-| **normal** | a concept such as validation or reactivity | the template's core sections, plus optional ones that help |
-| **big** | an architecture, a scaling problem, a whole subsystem | the template plus extra sections, or split into several notes linked from the entry note |
-
-The same goes for practice: a simple interview question can be situation → options → answer → a short build. A hard design problem gets the full chain.
-- **Story before API.** Open with a concrete use case: who is building what, and what hurts. Explain the *why* before the *what*.
-- **One running example per topic** (e.g. one signup form), built up note by note, so the pieces connect.
-- **A picture wherever there's a shape.** Any flow, lifecycle, decision or structure gets a Mermaid diagram (only a truly tiny note may skip it):
-  `flowchart` for flows and decisions, `sequenceDiagram` for who calls what and when, `stateDiagram-v2` for lifecycles.
-  **Never draw ASCII-art diagrams** in code blocks.
-- **Diagrams are claims.** Each diagram matches cited facts and has a one-line caption with a footnote.
-- **No walls.** Paragraphs are at most 3 lines and sections cover one idea each. Use tables to compare things, and callouts for asides:
-  `[!tip]`, `[!warning]`, `[!example]-`, `[!question]-`. Use headings and bold sparingly, as signposts.
-- **Pattern, then real use.** For each concept, show the abstract shape first (**Pattern**), then the same thing in the running example (**In the signup form**, or whatever the topic's example is). Seeing both teaches what is general and what is specific.
-- **Commented code.** Every snippet carries short `//` comments on the non-obvious lines, saying *what* the line does and *why*. Never show bare code.
-- **Code in layers.** Show the 3–15 essential lines inline. Put full working files in collapsed `> [!example]- path` callouts.
-- **Define terms on first use**, in one plain-English clause.
-- **Nothing vague.** Every code step names its file path and says why the file lives there.
-  Never write "etc.", "and so on", "simply", "just handle it", or "as needed": show the thing, or say plainly that it's out of scope.
-  Every decision names the alternative and why it lost.
-- **End with "Check yourself":** 2–3 collapsed questions, for active recall.
-- **Validate diagrams** before committing:
-  `node .agents/tools/mermaid-check/check.mjs "notes/<Topic>/"*.md`
-  Run `npm i` in that folder first if `node_modules` is missing. Quote any label that contains symbols: `A["useForm()"]`.
+**Shared rules for captures** (person, gift, habit, idea, remember):
+- They come from me, so cite `sources: [me]` and use `status: verified`. No source note.
+- **Keep my words**, close to verbatim, in the abstract. No embellishment, no invented details.
+- **Append before you create.** Add to an existing note as a dated bullet when one fits.
+- **Short.** About 5–20 lines, no lessons, no diagrams.
+- **Too vague** means `grill-me` first. **One detail missing** means `TBD` plus one short question.
 
 ## Git
 
 The vault is a git repo (remote `origin` on GitHub, private), and `raw/` is git-ignored.
-
-- **Pull first.** Before starting any new task that will change the vault, run `git pull --rebase` so you build on the latest notes, which may have been written on another device or by another agent.
-  If the working tree is dirty, commit or stash first. If the pull hits a conflict, stop and show me the conflicting files; never resolve note conflicts silently.
-- **Commit early and often**, one logical change per commit, as `type(scope): summary` (e.g. `feat(tanstack-form): ingest react docs`). The details are in the `commit` skill.
-- **Push after committing.** At the end of every task, and every few commits on long tasks, run `git push`.
-  If the push is rejected, run `git pull --rebase` and push again. If that hits a conflict, stop and show me the conflicting files.
-  Don't push half-done work that leaves the vault broken (dangling links, a half-written note). Finish the step, commit, then push.
+**Pull** before work, **commit** after every step as `type(scope): summary`, and **push** when the task is done. On a conflict, stop and show me. Details are in the `commit` skill.
 
 ## Skills
 
-Skills are agent-neutral and live in `.agents/skills/<name>/SKILL.md`. `.claude/skills` is a symlink to that folder, so Claude Code sees the same files.
-Create or edit skills only in `.agents/skills/`. Keep them tool-agnostic: plain markdown, no agent-specific syntax.
+Skills are agent-neutral and live in `.agents/skills/<name>/SKILL.md`. `.claude/skills` is a symlink to that folder.
+Create or edit skills only in `.agents/skills/`, as plain markdown with no agent-specific syntax. **A new kind of note gets its own skill**, not a new section here.
 
-**Load skills automatically.** At the start of each task, match it against the table below and load every skill it needs, without being told.
-A task often chains several, e.g. a doc dump → `commit` (pull) → `grill-me` (if vague) → `ingest` → `commit` (commit + push) → `practice` offered at the end.
-Only a trivial one-line edit or a quick answer skips skills; even then, still pull, commit and push.
+**Load skills automatically**, and only the ones the task needs. Never wait to be told.
+Tasks chain skills, e.g. a doc dump → `commit` (pull) → `grill-me` (if vague) → `ingest` → `lesson` → `commit` (commit + push).
+A trivial one-line edit or a quick answer skips skills, but still pulls, commits and pushes.
 
 | Skill | Use when |
 |---|---|
-| `ingest` | new material arrives: files in raw/, pastes, URLs, "remember X", "gift idea…" |
-| `ask` | the user asks something the vault may already cover |
-| `maintain` | a health check: "what's stale", "lint", "clean up", periodic review |
-| `organize` | structural change: merge, split, move, rename, promote, a new topic or note outside an ingest |
-| `commit` | at the start of a new task (pull), after finishing any change (commit), or when unsure about the format |
-| `practice` | the user wants a scenario, an interview question, a worked problem or a capstone project for a topic |
-| `grill-me` | a request is vague or under-specified; ask the right questions first, then deliver in one shot |
+| `commit` | the start of any task that changes the vault (pull), after each step (commit), at the end (push) |
+| `grill-me` | a request is vague or has two readings; ask first, then deliver in one shot |
+| `ingest` | docs, pastes, URLs or raw/ files to learn from (it routes captures to their skills) |
+| `lesson` | writing or rewriting learning notes for a framework, language or concept |
+| `practice` | a scenario, interview question, worked problem or capstone project for a topic |
+| `person` | details about a specific person |
+| `gift` | a gift idea, a present to buy, an occasion |
+| `habit` | starting, tracking or pausing a habit or goal |
+| `idea` | "idea:", "what if…", "I want to build…" |
+| `remember` | any other fact or reminder ("remember…", "don't forget…") |
+| `ask` | a question the vault may already answer |
+| `maintain` | a health check: stale notes, drafts, check-ins, broken links, raw cleanup |
+| `organize` | structural change: merge, split, move, rename, promote, a new topic |
