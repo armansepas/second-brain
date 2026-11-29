@@ -146,6 +146,27 @@
         "a": 1,
         "rgb": 3003583
       }
+    },
+    {
+      "query": "path:\"notes/Programming Fundamentals\"",
+      "color": {
+        "a": 1,
+        "rgb": 16436245
+      }
+    },
+    {
+      "query": "path:\"notes/Python\"",
+      "color": {
+        "a": 1,
+        "rgb": 14753096
+      }
+    },
+    {
+      "query": "path:\"notes/Git\"",
+      "color": {
+        "a": 1,
+        "rgb": 4906624
+      }
     }
   ],
   "collapse-display": true,

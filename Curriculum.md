@@ -3,7 +3,7 @@ type: list
 status: verified
 sources: [me]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 verified: 2026-11-29
 review_after:
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
@@ -41,12 +41,15 @@ tags: [plan]
 | Project Architectures | ✅ | ⬜ | ⬜ |
 | JavaScript | ✅ | ⬜ | ⬜ |
 | Networking | ✅ | ⬜ | ⬜ |
+| Programming Fundamentals | ✅ | ⬜ | ⬜ |
+| Python | ✅ | ⬜ | ⬜ |
+| Git | ✅ | ⬜ | ⬜ |
 
 ### Not started (lessons + scenario + capstone)
 
 | Wave | Topics | Depends on |
 |---|---|---|
-| 1 (foundations) | Turborepo · Python · Programming Fundamentals | none |
+| 1 (foundations) | Turborepo | none |
 | 2 | Next.js · TanStack Query · nuqs · Tailwind CSS · shadcn ui · Zustand · Sentry | React, TypeScript, Web Platform |
 | 2 | Hono · Better Auth · OpenTelemetry | Node Backend, Auth Concepts, Caching |
 | 2 | Drizzle ORM · PostgreSQL (19) | SQL |

@@ -22,6 +22,9 @@ The human-facing live dashboard is [[Home]].
 - [[_Project Architectures|Project Architectures]]: how to structure projects, covering layered, hexagonal, clean, DDD basics, feature folders and vertical slices, Feature-Sliced Design, monolith vs microservices vs serverless, and monorepo vs polyrepo, plus tested job-board layouts for Next.js and Hono
 - [[_JavaScript|JavaScript]]: modern JavaScript (ES2026, plus Temporal and `using`): values and coercion, closures, `this`, classes, modules (ESM vs CJS), event loop, promises and async/await, iterators, errors, collections, Temporal
 - [[_Networking|Networking]]: practical networking from TCP/IP, DNS, TCP/UDP, NAT and proxies to TLS 1.3 + Let's Encrypt, HTTP/1.1–3 (QUIC) and NGINX (routing, load balancing, TLS termination, caching, rate limiting), following one job board request hop by hop
+- [[_Programming Fundamentals|Programming Fundamentals]]: language-agnostic fundamentals: how code runs (compiled, interpreted, JIT), stack, heap and GC, Big-O, arrays/lists/stacks/queues, hash maps, trees/heaps/tries, graphs (BFS/DFS), searching and sorting, recursion and DP, paradigms, SOLID, error handling, concurrency, testing, built on the job board's nightly import (as of 2026-11)
+- [[_Python|Python]]: how modern Python works: objects, names and mutability, built-in types, functions/closures/decorators, classes and dunders, dataclasses and protocols, iterators and generators, exceptions and context managers, imports, type hints, asyncio, stdlib, uv projects, pytest, and what shipped in 3.14/3.15 (CPython 3.15.2, uv 0.13.10, as of 2026-11)
+- [[_Git|Git]]: the model under the commands: objects, refs and HEAD, the three areas, history ranges, merge vs rebase, conflicts, remotes and force-with-lease, reset/revert/reflog recovery, stash/worktree/bisect, workflows, SSH host aliases for multiple accounts (git 2.56.1, as of 2026-11)
 
 ## Projects
 
