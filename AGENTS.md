@@ -12,6 +12,9 @@ Raw material goes in. Structured, linked, dated notes come out.
 3. **Load skills yourself.** Never wait for me to name one. Read the skills table below, load every skill the task needs, and chain them as you go.
 4. **Vague request? Grill first.** If you can't produce exactly what I need in one shot, use the `grill-me` skill and ask before generating. Never fill a vague request with guesses.
 5. **Never invent, always cite.** See "Trust rules" below.
+6. **Latest docs, never memory.** Before writing about any library, framework, tool or spec, fetch its **current official docs** (and changelog or release notes for recent changes) into `raw/`, and write from those.
+   Your training memory is outdated. Use it only to know where to look, never as a source. Record the exact version and date fetched in the source note.
+   When updating an existing topic, re-fetch the docs and check what changed since its source note's version.
 
 ## Layout
 

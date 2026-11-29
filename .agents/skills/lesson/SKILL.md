@@ -6,7 +6,7 @@ description: Write or rewrite learning notes (lessons) for a framework, language
 # Lesson
 
 A lesson is a presentation to my future self, who has forgotten everything. It must be good enough to learn from cold.
-Follow `AGENTS.md` (trust, freshness, git). Start each note from `templates/Note.md`, and the topic's entry note from `templates/Map.md`.
+Follow `AGENTS.md` (trust, freshness, git). **Fetch the latest official docs first** (golden rule 6). Never write a lesson from memory. Start each note from `templates/Note.md`, and the topic's entry note from `templates/Map.md`.
 
 ## Shape: a ballpark, not a form
 
