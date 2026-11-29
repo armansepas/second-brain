@@ -32,6 +32,8 @@ Do **one operation per commit** (see the `commit` skill).
 1. Create `notes/<Topic>/`. The name is a broad noun in Title Case (`React`, not `React Hook Tips`).
 2. Create the map `notes/<Topic>/<Topic>.md` (template below).
 3. Add one line to `index.md` under Dev, Ideas or Life, with its note count.
+4. Add a graph color group to `.obsidian/graph.json` → `colorGroups`: `{"query": "path:\"notes/<Topic>\"", "color": {"a": 1, "rgb": <int>}}`.
+   Pick a color not used yet, and append it after the existing topic groups. The `[type:map]`, `path:sources` and `[status:stale]` groups stay first.
 
 **New note:** create `notes/<Topic>/<Descriptive Title>.md` with the frontmatter from `AGENTS.md`. Write a one-paragraph summary first. Add the note to the topic map.
 

@@ -14,7 +14,9 @@ Raw material goes in. Structured, linked, dated notes come out.
 | `notes/<Topic>/<Topic>.md` | The topic's **map** (folder note). It links every note in the folder in reading order. | Agent |
 | `index.md` | Lists **topics only**, one line each, grouped by area (Dev / Ideas / Life). Read this first, then the map. | Agent |
 | `log.md` | Append-only history of ingests, answers filed, and maintenance | Agent |
-| `dashboard.base` | Obsidian Bases views: drafts, due for review, by type | Agent |
+| `Home.md` | The human's live dashboard. It embeds views from `dashboard.base` and updates itself from frontmatter. | Agent |
+| `dashboard.base` | Obsidian Bases views: topics, needs review, due, recently changed, sources | Agent |
+| `.obsidian/graph.json` | Graph colors: maps, sources, and one color group per topic folder | Agent |
 
 Never put agent-written content in `raw/`. Never edit a file in `raw/`.
 
@@ -103,6 +105,9 @@ The vault is a git repo, and `raw/` is git-ignored. **Commit early and often**, 
 (e.g. `feat(tanstack-form): ingest react docs`). The details are in the `commit` skill. Never push unless asked.
 
 ## Skills
+
+Skills are agent-neutral and live in `.agents/skills/<name>/SKILL.md`. `.claude/skills` is a symlink to that folder, so Claude Code sees the same files.
+Create or edit skills only in `.agents/skills/`. Keep them tool-agnostic: plain markdown, no agent-specific syntax.
 
 Load a skill when the task matches its trigger. A small edit or quick answer doesn't need one, since these rules cover it.
 
