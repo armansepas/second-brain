@@ -124,6 +124,7 @@ sequenceDiagram
 
 ### 3. One schema for the whole form
 Don't write a validator per field. Give the form one schema, and **its errors land on each field automatically**.[^1]
+New to schemas? See [[Zod Basics]] (how a schema works) and [[Zod Refinements and Transforms]] (why `onSubmit` gets input values).
 
 **Pattern:**
 ```tsx
@@ -288,7 +289,7 @@ onSubmitAsync: async ({ value }) => {
 
 ## Related
 
-[[TanStack Form Listeners and Linked Fields]] (cross-field rules) · [[TanStack Form Core Concepts]] · [[TanStack Form Project Structure]] · [[_TanStack Form|TanStack Form]]
+[[TanStack Form Listeners and Linked Fields]] (cross-field rules) · [[TanStack Form Core Concepts]] · [[TanStack Form Project Structure]] · [[_TanStack Form|TanStack Form]] · [[_Zod|Zod]] · [[Zod Error Messages]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: validation, basic-concepts
 [^2]: [[src 2026-11-29 tanstack form docs]]: dynamic-validation

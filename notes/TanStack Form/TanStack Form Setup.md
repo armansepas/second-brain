@@ -77,7 +77,7 @@ useForm({ defaultValues: { name: '', age: 0 }, validators: { onChange: signupSch
 
 | Library | Minimum version |
 |---|---|
-| Zod | 3.24.0 |
+| [[_Zod\|Zod]] | 3.24.0 |
 | Valibot | 1.0.0 |
 | ArkType | 2.1.20 |
 | Yup | 1.7.0 |
@@ -136,7 +136,7 @@ npm i -D @tanstack/react-devtools @tanstack/react-form-devtools  # -D: dev depen
 
 ## Related
 
-[[_TanStack Form|TanStack Form]] · [[TanStack Form Overview]] · [[TanStack Form Core Concepts]] · [[TanStack Form Validation]]
+[[_TanStack Form|TanStack Form]] · [[TanStack Form Overview]] · [[TanStack Form Core Concepts]] · [[TanStack Form Validation]] · [[_Zod|Zod]]
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: installation
 [^2]: [[src 2026-11-29 tanstack form docs]]: basic-concepts
