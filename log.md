@@ -12,3 +12,4 @@ Append-only. Newest entries at the bottom.
 - [2026-11-29] organize | removed Gifts topic and plan note (user request); raw/gift idea.md deleted
 - [2026-11-29] organize | rename map TanStack Form → _TanStack Form (entry notes get _ prefix)
 - [2026-11-29] organize | split per-kind rules into skills (lesson, practice, person, gift, habit, idea, remember); AGENTS.md slimmed
+- [2026-11-29] ingest | src 2026-11-29 zod docs → +Zod topic, 6 lessons + entry note
