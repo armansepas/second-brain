@@ -1,11 +1,20 @@
 ---
 name: commit
-description: Commit vault changes to git in small, scoped, conventional commits. Use after finishing any change to the vault (an ingest, an organize operation, a maintain batch, a rule or skill edit), or when the user says commit. Commit early and often.
+description: Keep the vault in sync with git. Pull (rebase) at the start of any new task that will change the vault, and commit in small, scoped, conventional commits after finishing any change to the vault (an ingest, an organize operation, a maintain batch, a rule or skill edit), or when the user says commit. Commit early and often.
 ---
 
 # Commit
 
-The vault is a git repo. Commits are the undo button for bad generation, so commit **early and often**. Commit locally only: never push unless asked.
+The vault is a git repo. Commits are the undo button for bad generation, so commit **early and often**. Pull before starting, commit locally, and never push unless asked.
+
+## Before working: pull
+
+At the start of every new task that will change the vault:
+```bash
+git status --short            # dirty? commit or stash first
+git pull --rebase             # get notes written elsewhere
+```
+On a conflict, stop and show the user the conflicting files. Note content is never merged silently.
 
 ## When
 

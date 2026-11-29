@@ -153,8 +153,12 @@ Start every new note from `templates/Note.md`, and every map from `templates/Map
 
 ## Git
 
-The vault is a git repo, and `raw/` is git-ignored. **Commit early and often**, one logical change per commit, as `type(scope): summary`
-(e.g. `feat(tanstack-form): ingest react docs`). The details are in the `commit` skill. Never push unless asked.
+The vault is a git repo (remote `origin` on GitHub, private), and `raw/` is git-ignored.
+
+- **Pull first.** Before starting any new task that will change the vault, run `git pull --rebase` so you build on the latest notes, which may have been written on another device or by another agent.
+  If the working tree is dirty, commit or stash first. If the pull hits a conflict, stop and show me the conflicting files; never resolve note conflicts silently.
+- **Commit early and often**, one logical change per commit, as `type(scope): summary` (e.g. `feat(tanstack-form): ingest react docs`). The details are in the `commit` skill.
+- **Never push unless asked.**
 
 ## Skills
 
@@ -169,4 +173,4 @@ Load a skill when the task matches its trigger. A small edit or quick answer doe
 | `ask` | the user asks something the vault may already cover |
 | `maintain` | a health check: "what's stale", "lint", "clean up", periodic review |
 | `organize` | structural change: merge, split, move, rename, promote, a new topic or note outside an ingest |
-| `commit` | after finishing any change to the vault, or when unsure about the commit format |
+| `commit` | at the start of a new task (pull), after finishing any change (commit), or when unsure about the format |
