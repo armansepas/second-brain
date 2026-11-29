@@ -31,7 +31,7 @@ Follow the rules in `AGENTS.md`. They are not repeated here.
 6. **Wire it up.** Save notes in `notes/<Topic>/`. If the folder has an entry note (`_<Topic>.md`), list each new note there.
    For a new topic, add one line to `index.md` under its area, and update that line's note count. Then append to `log.md`.
    A new topic folder follows the `organize` skill's "New topic" steps.
-7. **Commit:** `feat(<topic>): ingest <source>`, per the `commit` skill.
+7. **Commit and push:** commit as `feat(<topic>): ingest <source>` (plus more commits along the way), then push, per the `commit` skill.
 8. **Report** in under 8 lines: what was created and updated, any conflicts found, any `[!ai]` additions needing a check, and open questions.
 9. **When a lesson topic is finished**, ask once, with options:
    - "It leaned on <tools with *no topic yet*>. Want topics for them?" (see "Supporting topics" in `AGENTS.md`)

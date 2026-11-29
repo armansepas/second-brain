@@ -1,11 +1,11 @@
 ---
 name: commit
-description: Keep the vault in sync with git. Pull (rebase) at the start of any new task that will change the vault, and commit in small, scoped, conventional commits after finishing any change to the vault (an ingest, an organize operation, a maintain batch, a rule or skill edit), or when the user says commit. Commit early and often.
+description: Keep the vault in sync with git and GitHub. Pull (rebase) at the start of any new task that will change the vault, commit in small, scoped, conventional commits, and push when the task is done. Use after finishing any change to the vault (an ingest, an organize operation, a maintain batch, a rule or skill edit), or when the user says commit. Commit early and often.
 ---
 
 # Commit
 
-The vault is a git repo. Commits are the undo button for bad generation, so commit **early and often**. Pull before starting, commit locally, and never push unless asked.
+The vault is a git repo. Commits are the undo button for bad generation, so commit **early and often**. Pull before starting, commit after every step, and push when the task is done.
 
 ## Before working: pull
 
@@ -47,12 +47,19 @@ Examples:
 - `chore(vault): refresh 3 stale notes, delete 4 ingested raw`
 - `docs(skills): add organize skill`
 
+## Push
+
+- Push at the end of every task, and every few commits on long tasks: `git push`.
+- Rejected? Run `git pull --rebase`, then `git push`. A conflict means stop and show the user the files.
+- Never push a broken vault (dangling links, half-written notes). Finish the step, commit, then push.
+
 ## How
 
 ```bash
 git status --short
 git add <paths for this unit>          # never `git add -A` blindly; raw/ is ignored anyway
 git commit -m "<subject>" -m "<optional body>"
+git push                               # when the task (or a chunk of it) is done
 ```
 
 End every commit message with any attribution trailer the session requires.

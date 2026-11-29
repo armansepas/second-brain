@@ -6,10 +6,12 @@ Raw material goes in. Structured, linked, dated notes come out.
 ## Golden rules
 
 1. **Pull first.** Run `git pull --rebase` before any new task that changes the vault.
-2. **Commit early, commit often.** Commit after **every** meaningful step, not at the end of the task:
+2. **Commit early, commit often, then push.** Commit after **every** meaningful step, not at the end of the task:
    one note written, one restructure, one rule changed. Small scoped commits (`feat(react): add hooks lesson`) are the undo button for bad generation.
-3. **Vague request? Grill first.** If you can't produce exactly what I need in one shot, use the `grill-me` skill and ask before generating. Never fill a vague request with guesses.
-4. **Never invent, always cite.** See "Trust rules" below.
+   **Push when the task is done** (and mid-task on long work), so GitHub always has the latest vault.
+3. **Load skills yourself.** Never wait for me to name one. Read the skills table below, load every skill the task needs, and chain them as you go.
+4. **Vague request? Grill first.** If you can't produce exactly what I need in one shot, use the `grill-me` skill and ask before generating. Never fill a vague request with guesses.
+5. **Never invent, always cite.** See "Trust rules" below.
 
 ## Layout
 
@@ -213,14 +215,18 @@ The vault is a git repo (remote `origin` on GitHub, private), and `raw/` is git-
 - **Pull first.** Before starting any new task that will change the vault, run `git pull --rebase` so you build on the latest notes, which may have been written on another device or by another agent.
   If the working tree is dirty, commit or stash first. If the pull hits a conflict, stop and show me the conflicting files; never resolve note conflicts silently.
 - **Commit early and often**, one logical change per commit, as `type(scope): summary` (e.g. `feat(tanstack-form): ingest react docs`). The details are in the `commit` skill.
-- **Never push unless asked.**
+- **Push after committing.** At the end of every task, and every few commits on long tasks, run `git push`.
+  If the push is rejected, run `git pull --rebase` and push again. If that hits a conflict, stop and show me the conflicting files.
+  Don't push half-done work that leaves the vault broken (dangling links, a half-written note). Finish the step, commit, then push.
 
 ## Skills
 
 Skills are agent-neutral and live in `.agents/skills/<name>/SKILL.md`. `.claude/skills` is a symlink to that folder, so Claude Code sees the same files.
 Create or edit skills only in `.agents/skills/`. Keep them tool-agnostic: plain markdown, no agent-specific syntax.
 
-Load a skill when the task matches its trigger. A small edit or quick answer doesn't need one, since these rules cover it.
+**Load skills automatically.** At the start of each task, match it against the table below and load every skill it needs, without being told.
+A task often chains several, e.g. a doc dump → `commit` (pull) → `grill-me` (if vague) → `ingest` → `commit` (commit + push) → `practice` offered at the end.
+Only a trivial one-line edit or a quick answer skips skills; even then, still pull, commit and push.
 
 | Skill | Use when |
 |---|---|
