@@ -20,7 +20,7 @@ Do **one operation per commit** (see the `commit` skill).
 | ≥ 3 notes would belong to a missing topic, or a clearly distinct area will grow | **New topic** |
 | A folder reaches ~5 notes, or gets a reading order, and has no `_<Topic>` entry note | **Add an entry note** |
 | Fewer than 3 notes | Put them in the closest existing topic instead |
-| An entry note lists > ~25 notes or has two clear sub-themes | **Split the topic** into two sibling topics, never subfolders |
+| An entry note lists > ~25 notes or has two clear sub-themes | **Split the topic** into two sibling topics, never subfolders (only `Interview/` is allowed, see the `interview` skill) |
 | A note is wrong | Fix it in place, citing the correction (never delete to fix) |
 | A note is obsolete | `status: archived`, with a `## History` line |
 

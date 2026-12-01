@@ -24,6 +24,7 @@ Raw material goes in. Structured, linked, dated notes come out.
 | `raw/assets/` | Images and attachments for raw items | Human |
 | `sources/` | One note per ingested raw item: what it was, where from, key quotes. **Survives raw deletion**, so citations never break. Flat (split by year past ~500). | Agent |
 | `notes/<Topic>/` | Atomic knowledge: one concept, idea, how-to, fact or list per file. **One folder level only**, one folder per topic (`TanStack Form`, `React`, `Gifts`). | Agent |
+| `notes/<Topic>/Interview/` | The topic's **interview bank**: one file per subtopic, questions easy → expert, answers linking the lessons. The only subfolder allowed. | Agent |
 | `notes/<Topic>/_<Topic>.md` | The folder's **entry note** (its map), when it has one. The `_` prefix keeps it pinned at the top of the folder. It links the notes in reading order. | Agent |
 | `index.md` | Lists **topics only**, one line each, grouped by area (Dev / Ideas / Life). Read this first, then the entry note. | Agent |
 | `log.md` | Append-only history of ingests, answers filed, and maintenance | Agent |
@@ -91,7 +92,7 @@ Every topic is listed in `index.md`. If a folder has an entry note, every note i
 - **Entry notes (`_<Folder>.md`) only where they help.** The name is the folder name with a `_` prefix (e.g. `notes/TanStack Form/_TanStack Form.md`), so it sorts first and stands out. Link it as `[[_TanStack Form|TanStack Form]]`, and give it the plain topic name as an alias.
   - **Add one** when the folder has a reading order (lessons), or about 5+ notes that need a guide.
   - **Skip it** for capture folders (`People`, `Habits`, `Ideas`, `Life`), whose views on `Home` already list them, and for small folders. The `index.md` line then names the folder: `` `notes/People/` ``.
-- **No nesting deeper than `notes/<Topic>/`.** Group areas in `index.md` sections, not folders.
+- **No nesting deeper than `notes/<Topic>/`.** Group areas in `index.md` sections, not folders. The one exception is `notes/<Topic>/Interview/` (the `interview` skill).
 
 ## Trust rules: accuracy
 
@@ -129,6 +130,8 @@ When `review_after` has passed, the note is stale. Use it, but say that it is st
 
 Look in the vault first, cite the notes you used, and flag drafts and stale notes. The `ask` skill has the details. Never answer from `raw/`.
 
+**Depth on demand.** Most topics stay at normal lesson depth. When I ask to go deeper on a topic or a part of one ("elaborate on X", "I want to know everything about X", "X glides over Y"), the knowledge goes **into the notes** with the `enrich` skill, not only into a chat answer. When I ask for interview questions or interview prep, use the `interview` skill: a question the notes don't cover yet means the notes get filled in first.
+
 ## Log format
 
 One line per event, newest at the bottom, so `grep "^- \[" log.md | tail` works:
@@ -142,6 +145,8 @@ Each kind of note has its own skill, which holds its folder, template and rules.
 |---|---|---|---|
 | Lesson (learning a framework, language, concept) | `lesson` | `notes/<Topic>/` | `Note.md`, `Map.md` |
 | Practice (scenario, capstone) | `practice` (+ `lesson`) | the topic's folder | `Scenario.md`, `Capstone.md` |
+| Deep, complete coverage of a topic or subtopic I pick | `enrich` (+ `lesson`) | the topic's folder | `Note.md` |
+| Interview questions + answers, easy → expert | `interview` (+ `lesson`) | `notes/<Topic>/Interview/` | `Interview.md`, `Interview Map.md` |
 | Nerd note (internals, only when the human asks) | `nerd` | the topic's folder | `Nerd.md` |
 | Person | `person` | `notes/People/` | `Person.md` |
 | Gift | `gift` | `notes/Gifts/` | `Gift.md` |
@@ -184,7 +189,9 @@ A trivial one-line edit or a quick answer skips skills, but still pulls, commits
 | `grill-me` | a request is vague or has two readings; ask first, then deliver in one shot |
 | `ingest` | docs, pastes, URLs or raw/ files to learn from (it routes captures to their skills) |
 | `lesson` | writing or rewriting learning notes for a framework, language or concept |
-| `practice` | a scenario, interview question, worked problem or capstone project for a topic |
+| `practice` | a scenario, a worked problem or a capstone project for a topic (one interview question worked through as a full story) |
+| `enrich` | I want a topic or a part of one complete and deep: "enrich X", "I want to know everything about X", "go deep on / elaborate on X", "this glides over X" |
+| `interview` | interview questions, an interview bank or interview prep for a topic or subtopic, easy → expert, with answers |
 | `nerd` | only when the human explicitly asks for a nerd note on a named subject; never on your own |
 | `person` | details about a specific person |
 | `gift` | a gift idea, a present to buy, an occasion |

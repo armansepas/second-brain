@@ -26,3 +26,4 @@ Append-only. Newest entries at the bottom.
 - [2026-11-30] ingest | src 2026-11-30 git docs → +Git topic (new), 13 lessons + entry note (git 2.56.1); practice notes not written (human: no fan-out)
 - [2026-11-30] docs | levels (junior · mid · senior mixed per note, inline #level/ tags) + nerd skill (on request only), Nerd template, dashboard views, level badge CSS
 - [2026-11-30] chore | backfilled levels on 231 notes (Sonnet, frontmatter only, judged mostly from headings): 26 junior, 147 junior+mid, 16 mid, 35 mid+senior, 7 all three
+- [2026-12-01] docs | +enrich skill (deep, complete coverage of a topic or subtopic the human picks) + interview skill (notes/<Topic>/Interview/ bank, easy → expert, answers link lessons, gaps filled in lessons first); Interview + Interview Map templates; AGENTS.md, lesson, organize, Map template, dashboard updated

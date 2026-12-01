@@ -38,6 +38,7 @@ flowchart LR
 |---|---|---|
 | Scenario | [[…]] | … |
 | Capstone | [[…]] | the whole topic, in one project |
+| Interview | [[_… Interview\|… interview bank]] | N questions, easy → expert (`interview` skill) |
 
 ## Nerd corner
 
@@ -52,6 +53,13 @@ Nerd notes go deep into internals. They're written **only when the human asks** 
 ## Reference
 
 - [[…]]
+
+## Coverage
+%% optional: only after an enrich %%
+
+What was enriched (the `enrich` skill), when, and against which version.
+
+- {{date}} · enriched: … (v…)
 
 ## Not covered yet
 

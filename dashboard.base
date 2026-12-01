@@ -3,7 +3,7 @@ filters:
     - file.inFolder("notes")
     - file.inFolder("sources")
 formulas:
-  topic: file.folder.replace("notes/", "")
+  topic: file.folder.replace("notes/", "").replace("/Interview", "")
   changed: file.mtime.relative()
   links_out: file.links.length
 properties:
@@ -21,6 +21,7 @@ views:
     filters:
       and:
         - type == "map"
+        - '!file.hasTag("interview")'
     order:
       - file.name
       - formula.links_out
