@@ -43,7 +43,6 @@ Follow "Levels" in `AGENTS.md`. In short:
 - **Never split or reorder for levels.** Write the best lesson first, then mark it.
 - Set `levels` in the frontmatter, and tag the pieces above the note's lowest level inline (`#level/mid`, `#level/senior`) on their heading or at the start of their paragraph.
 - **No nerd content in lessons.** If a subject deserves one, add it as plain text to the entry note's "Nerd corner" and leave it. The human decides.
-- **"How it works inside" is senior, not nerd.** Explaining the mechanism (the phases, the data flow, what triggers what) belongs in lessons, and the `enrich` skill makes sure it's there. Source-code walks, spec algorithms and benchmarks are nerd.
 
 ## Verify
 

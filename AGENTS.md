@@ -130,7 +130,7 @@ When `review_after` has passed, the note is stale. Use it, but say that it is st
 
 Look in the vault first, cite the notes you used, and flag drafts and stale notes. The `ask` skill has the details. Never answer from `raw/`.
 
-**Depth on demand.** Most topics stay at normal lesson depth. When I ask to go deeper on a topic or a part of one ("elaborate on X", "I want to know everything about X", "X glides over Y"), the knowledge goes **into the notes** with the `enrich` skill, not only into a chat answer. When I ask for interview questions or interview prep, use the `interview` skill: a question the notes don't cover yet means the notes get filled in first.
+**Coverage on demand.** Most topics stay at normal lesson coverage. When I want a topic or a part of one covered completely ("elaborate on X", "I want to know everything about X", "X glides over Y"), the knowledge goes **into the notes** with the `enrich` skill, not only into a chat answer. Enrich is about **how many concepts are covered and how fully**, not level: it keeps the normal level mix, and nerd stays on request. When I ask for interview questions or interview prep, use the `interview` skill: a question the notes don't cover yet means the notes get filled in first.
 
 ## Log format
 
@@ -145,7 +145,7 @@ Each kind of note has its own skill, which holds its folder, template and rules.
 |---|---|---|---|
 | Lesson (learning a framework, language, concept) | `lesson` | `notes/<Topic>/` | `Note.md`, `Map.md` |
 | Practice (scenario, capstone) | `practice` (+ `lesson`) | the topic's folder | `Scenario.md`, `Capstone.md` |
-| Deep, complete coverage of a topic or subtopic I pick | `enrich` (+ `lesson`) | the topic's folder | `Note.md` |
+| Complete coverage (every concept, fully explained) of a topic or subtopic I pick | `enrich` (+ `lesson`) | the topic's folder | `Note.md` |
 | Interview questions + answers, easy → expert | `interview` (+ `lesson`) | `notes/<Topic>/Interview/` | `Interview.md`, `Interview Map.md` |
 | Nerd note (internals, only when the human asks) | `nerd` | the topic's folder | `Nerd.md` |
 | Person | `person` | `notes/People/` | `Person.md` |
@@ -190,7 +190,7 @@ A trivial one-line edit or a quick answer skips skills, but still pulls, commits
 | `ingest` | docs, pastes, URLs or raw/ files to learn from (it routes captures to their skills) |
 | `lesson` | writing or rewriting learning notes for a framework, language or concept |
 | `practice` | a scenario, a worked problem or a capstone project for a topic (one interview question worked through as a full story) |
-| `enrich` | I want a topic or a part of one complete and deep: "enrich X", "I want to know everything about X", "go deep on / elaborate on X", "this glides over X" |
+| `enrich` | I want a topic or a part of one covered completely (every concept, none glossed over): "enrich X", "I want to know everything about X", "elaborate on X", "this glides over X". Coverage, not level |
 | `interview` | interview questions, an interview bank or interview prep for a topic or subtopic, easy → expert, with answers |
 | `nerd` | only when the human explicitly asks for a nerd note on a named subject; never on your own |
 | `person` | details about a specific person |
