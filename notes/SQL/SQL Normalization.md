@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 sql docs]]"]
+sources: ["[[src 2026-12-15 sql language and queries]]", "[[src 2026-11-29 sql docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [normal forms, 1NF, 2NF, 3NF, denormalization]
-tags: [sql, database, modeling]
+tags: [enriched, sql, database, modeling]
 ---
 
 # SQL Normalization
@@ -110,6 +110,25 @@ Normalization is a design step, so the Drizzle schema is simply the normalized t
 > [!ai] Added context, not from a source
 > The arrays/JSON advice is general practice. The docs fetched for this topic don't discuss it.
 
+## Test a dependency with a counterexample #level/senior
+
+A functional dependency means agreeing on one set of columns forces agreement on another. Try two jobs for one company. If their current company names may disagree, first clarify whether the field means the current name or the name at publication. A dependency is a business rule, even when sample data happens to fit.[^lab19]
+
+**Pattern** · Look for contradictions among known current names. Run `sql-normalization.sql` in a fresh scratch session.
+
+```sql
+-- Look for contradictions among known current names.
+SELECT company_id FROM (VALUES (7,'A'),(7,'B')) j(company_id,name)
+GROUP BY company_id HAVING count(DISTINCT name)>1;
+```
+
+**Read the result** · Company 7 violates the proposed rule. Store its current name once. Keep historical names only with a defined capture event and treat missing names separately.[^lab19]
+
+> [!ai] Verified on 2026-12-15
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+See [[SQL Relationships]].
+
 ## Check yourself
 
 > [!question]- `jobs` stores `company_id` and `company_name`. Which normal form does it break, and what's the fix?
@@ -127,3 +146,5 @@ Normalization is a design step, so the Drizzle schema is simply the normalized t
 
 [^1]: [[src 2026-11-29 sql docs]]: drizzle `pg/relations-schema-declaration` (Normalization, 1NF, 2NF, 3NF)
 [^2]: [[src 2026-11-29 sql docs]]: drizzle `pg/relations-schema-declaration` ("Good to know": additional normal forms)
+
+[^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
