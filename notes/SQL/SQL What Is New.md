@@ -38,6 +38,20 @@ INSERT INTO imports VALUES(1) ON CONFLICT(id) DO SELECT RETURNING id;
 
 DO NOTHING RETURNING yields no row for a skipped insert. PostgreSQL 19 adds DO SELECT to return the existing row without manufacturing an update. It can request a row lock. Keep DO UPDATE for a genuine change. Check the minimum server version before deploying either new syntax to a mixed fleet. See [[SQL Merge and Upserts#Choose the conflict contract]].[^1]
 
+## Empty JSON results
+
+An empty list of applicants can change an API response during an upgrade. PostgreSQL 19 changed the query form of JSON_ARRAY from NULL to an empty array on zero rows. The aggregate json_agg still returns SQL NULL for no input. Define the response contract explicitly and test empty as well as populated jobs. See [[SQL Aggregation#How it works]].[^1]
+
+```sql
+-- Compare the constructor and aggregate over empty input.
+SELECT JSON_ARRAY(SELECT id FROM (VALUES (1)) AS j(id) WHERE false),
+       json_agg(id)
+FROM (VALUES (1)) AS j(id) WHERE false;
+```
+
+> [!ai] Verified on PostgreSQL 19.0
+> The first column contained `[]`. The second was SQL NULL.
+
 ## History
 
 - 2026-11-29 · [[src 2026-11-29 sql docs]] used 19.0. PostgreSQL 18 introduced temporal keys. The 19 release added a dedicated documentation section.[^1]

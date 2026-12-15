@@ -139,3 +139,7 @@ Local snapshot in `raw/2026-12-15 postgresql-enrich/postgresql-19.0/doc/src/sgml
 > Add support for INSERT ... ON CONFLICT DO SELECT ... RETURNING (Andreas Karlsson, Marko Tiikkaja, Viktor Holmberg)
 
 > Add documentation section about temporal tables (Paul A. Jungwirth)
+
+## Empty JSON input
+
+[PostgreSQL 19 release notes](https://www.postgresql.org/docs/19/release-19.html) · “Change a json_array() call which returns no rows to return an empty JSON array” · “This previously returned NULL.”
