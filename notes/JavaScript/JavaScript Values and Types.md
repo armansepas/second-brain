@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2028-11-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [JavaScript types, primitives, typeof, type coercion, == vs ===, Object.is, null vs undefined, nullish coalescing, truthy falsy]
-tags: [javascript, language]
+tags: [enriched, javascript, language]
 ---
 
 # JavaScript Values and Types
@@ -130,6 +130,51 @@ You can't mix `??` with `||` or `&&` without parentheses. That's a `SyntaxError`
 > [!warning] `typeof []` is `"object"`
 > Use `Array.isArray(value)` to detect arrays.
 
+## Review exercise
+
+A minimum salary of zero is different from an omitted filter. Preserve the distinction before coercing.[^lab]
+
+Numeric conversion of an empty or whitespace-only string gives zero. Validate the original text first.
+
+Require decimal digits for this product. Convert only after checking the whole string. A different contract might explicitly permit signs, fractions or grouped digits.[^lab]
+
+### URL field to Salary #level/mid
+
+Number accepts exponent notation. A digits-only product rule is stricter than JavaScript’s number grammar.[^lab]
+
+```mermaid
+flowchart LR
+  A["URL field"] --> B["Validate grammar"] --> C["Salary"]
+```
+*URL field → Validate grammar → Salary in the example below.*[^lab]
+
+Use `src/salary.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/salary.mjs`.
+
+```js
+function salary(raw = "") {
+  if (!/^[0-9]+$/.test(raw)) return null // reject blanks first
+  const n = Number(raw)
+  return Number.isSafeInteger(n) ? n : null
+}
+assert.deepEqual(["","0","2e3","9007199254740993"].map(salary),[null,0,null,null])
+```
+
+### What can break #level/senior
+
+Parsing can stop at a non-digit and accept a prefix such as 12 in 12px. Require a full match to reject trailing junk.[^lab]
+
+Large integer strings can round to the same Number. Reject unsafe results or retain the original string for identifiers.[^lab]
+
+### Try it before reading the answer
+
+Allow surrounding spaces without allowing blank input.
+
+> [!example]- One way to check your solution
+> Trim once before the grammar check. Test a padded zero and a string of spaces.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- Why is `?remote=false` treated as remote with `if (params.get("remote"))`?
@@ -151,3 +196,5 @@ You can't mix `??` with `||` or `&&` without parentheses. That's a `SyntaxError`
 [^1]: [[src 2026-11-29 javascript docs]]: MDN, JavaScript data types and data structures (dynamic and weak typing, primitive values, null and undefined, type coercion)
 [^2]: [[src 2026-11-29 javascript docs]]: MDN, Equality comparisons and sameness
 [^3]: [[src 2026-11-29 javascript docs]]: MDN, Nullish coalescing operator
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Number, equality and operators. The job-feed constraints and exercises are teaching examples.
