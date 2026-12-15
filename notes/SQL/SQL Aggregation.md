@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 sql docs]]"]
+sources: ["[[src 2026-12-15 sql language and queries]]", "[[src 2026-11-29 sql docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [GROUP BY, HAVING, aggregate functions, COUNT, FILTER, WHERE vs HAVING]
-tags: [sql, queries, analytics, drizzle]
+tags: [enriched, sql, queries, analytics, drizzle]
 ---
 
 # SQL Aggregation
@@ -71,8 +71,8 @@ ORDER BY applications DESC, j.title;
  Engineering Lead  |        1 |           0    ← the NULL-filled row is still a row
 ```
 
-> [!ai] Added context, not from a source
-> The `count(*)`/`count(col)` rule and "aggregates skip NULLs" come from PostgreSQL's aggregate-function reference, which wasn't fetched for this topic. The outputs above are real, so the behaviour is verified.
+> [!tip] Check each aggregate
+> `count(expression)` skips nulls. `array_agg` retains them. An empty input gives zero for count and NULL for sum.[^lab19]
 
 ### 3. WHERE vs HAVING
 `WHERE` picks the input rows before aggregation, so it can't contain aggregates. `HAVING` picks groups after aggregation, so it usually does.[^3]
@@ -151,6 +151,26 @@ const trending = await db
 > [!warning] Aggregates over no rows
 > `count` of nothing is `0`, but `sum` and `avg` of nothing are `NULL` (real run). Wrap them in `coalesce(sum(x), 0)` when the UI expects a number.
 
+## Subtotal rows and real nulls #level/senior
+
+A report can contain a missing company and a grand total that both display NULL. GROUPING marks absent grouping columns with a 1 bit, with the rightmost argument in the lowest bit. GROUPING SETS requests specific grains. ROLLUP(a,b) produces (a,b), (a), (). CUBE adds (b).[^lab19]
+
+**Pattern** · The empty grouping set creates one overall total. Run `sql-aggregation.sql` in a fresh scratch session.
+
+```sql
+-- The empty grouping set creates one overall total.
+SELECT c,grouping(c) AS total,count(*)
+FROM (VALUES (7),(7),(NULL)) jobs(c)
+GROUP BY GROUPING SETS ((c),()) ORDER BY total,c;
+```
+
+**Read the result** · The unknown company has total 0 and count 1. The grand total has total 1 and count 3. Summing every output row would double count jobs.[^lab19]
+
+> [!ai] Verified on 2026-12-15
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+See [[SQL Window Functions]].
+
 ## Check yourself
 
 > [!question]- Why can't `WHERE count(*) > 1` work?
@@ -175,3 +195,5 @@ const trending = await db
 [^4]: [[src 2026-11-29 sql docs]]: postgres `queries` (GROUP BY: functional dependency)
 [^5]: [[src 2026-11-29 sql docs]]: postgres `SELECT` (Compatibility: namespace for GROUP BY, functional dependencies)
 [^6]: [[src 2026-11-29 sql docs]]: drizzle `pg/select` (Aggregations, Aggregations helpers)
+
+[^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
