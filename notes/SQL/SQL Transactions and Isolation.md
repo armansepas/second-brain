@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 sql docs]]"]
+sources: ["[[src 2026-12-15 sql language and queries]]", "[[src 2026-11-29 sql docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [mid, senior]
 aliases: [transaction, BEGIN, COMMIT, ROLLBACK, SAVEPOINT, isolation level, SERIALIZABLE, READ COMMITTED, write skew, SELECT FOR UPDATE]
-tags: [sql, transactions, concurrency, postgresql, drizzle]
+tags: [enriched, sql, transactions, concurrency, postgresql, drizzle]
 ---
 
 # SQL Transactions and Isolation
@@ -165,6 +165,27 @@ Nested `tx.transaction(...)` calls become **savepoints**.[^10] A thrown error ro
 > [!warning] Long transactions hold locks
 > A transaction keeps its locks until it ends.[^11] An open transaction that read `jobs` blocks an `ALTER TABLE jobs` (see [[SQL Migrations]]). Keep transactions short, and never wait for user input inside one.
 
+## Distinguish stale decisions from lost writes #level/senior
+
+Two sessions can read the same draft and both decide to publish. A single conditional update protects one row. Two separate rows can each pass a local check and jointly violate a shared limit. This is write skew. Protect the predicate with a constraint, a common locked parent or serializable transactions with whole-unit retries.[^lab19]
+
+**Pattern** · The version check turns a stale edit into a detectable miss. Run `sql-transactions-and-isolation.sql` in a fresh scratch session.
+
+```sql
+-- The version check turns a stale edit into a detectable miss.
+CREATE TEMP TABLE jobs(id int PRIMARY KEY,revision int);
+INSERT INTO jobs VALUES (1,3);
+UPDATE jobs SET revision=revision+1 WHERE id=1 AND revision=3 RETURNING revision;
+UPDATE jobs SET revision=revision+1 WHERE id=1 AND revision=3 RETURNING revision;
+```
+
+**Read the result** · Only the first edit returns 4. On a miss reload and reconsider the operation. Replacing the expected version blindly can overwrite another decision.[^lab19]
+
+> [!ai] Verified on 2026-12-15
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+See [[SQL Data Modification]].
+
 ## Check yourself
 
 > [!question]- What does PostgreSQL do with `READ UNCOMMITTED`?
@@ -194,3 +215,5 @@ Nested `tx.transaction(...)` calls become **savepoints**.[^10] A thrown error ro
 [^9]: [[src 2026-11-29 sql docs]]: postgres `SELECT` (Compatibility: FOR UPDATE)
 [^10]: [[src 2026-11-29 sql docs]]: drizzle `pg/transactions`
 [^11]: [[src 2026-11-29 sql docs]]: postgres `mvcc` (Table-Level Locks: held until end of transaction)
+
+[^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
