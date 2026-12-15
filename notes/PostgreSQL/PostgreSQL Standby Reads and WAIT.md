@@ -39,7 +39,28 @@ WAIT FOR LSN :'target' WITH (MODE 'primary_flush', TIMEOUT '1s', NO_THROW);
 **Read the result** · The primary reports success. For a replica, substitute the post-commit token and standby_replay, then read on that same standby only on success. A zero timeout means an unbounded wait. A pool that switches servers between the wait and the query loses the guarantee.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1).
+
+## Verify the stale read
+
+```mermaid
+sequenceDiagram
+  participant C as Client
+  participant P as Primary
+  participant S as Standby
+  C->>P: Insert job and commit
+  P-->>C: Post-commit position
+  C->>S: Wait for replay with a deadline
+  alt Target applied
+    C->>S: Read on this standby
+  else Deadline expired
+    C->>P: Read from the primary
+  end
+```
+*Replay must precede the read snapshot on the selected history.*[^lab19]
+
+> [!ai] Streaming test · PostgreSQL 19.0
+> I initialized a physical standby from a base backup, paused replay at two rows, committed row 3 on the primary and captured its insert LSN. The standby still counted 2. A 200 ms wait returned `timeout`. After replay resumed, waiting on the same token with a three-second budget returned `success` and the next count was 3. These deadlines are test inputs, not latency targets.
 
 ## Check yourself
 
