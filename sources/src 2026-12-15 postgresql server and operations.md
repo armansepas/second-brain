@@ -70,7 +70,7 @@ Local snapshot in `raw/2026-12-15 postgresql-enrich/postgresql-19.0/doc/src/sgml
 
 ## [planstats.sgml](https://www.postgresql.org/docs/19/planner-stats.html)
 
-> As explained in , functional dependencies are very cheap and efficient type of statistics, but their main limitation is their global nature (only tracking dependencies …
+> … functional dependencies are very cheap and efficient type of statistics, but their main limitation is their global nature (only tracking dependencies …
 
 > This section introduces multivariate variant of MCV (most-common values) lists, a straightforward extension of the per-column statistics described in . These statistics …
 
@@ -178,9 +178,9 @@ Local snapshot in `raw/2026-12-15 postgresql-enrich/postgresql-19.0/doc/src/sgml
 
 > Setting synchronous_commit to remote_apply will cause each commit to wait until the current synchronous standbys report that they have replayed the transaction, making it …
 
-> Beware that replication slots can cause the server to retain so many WAL segments that they fill up the space allocated for pg_wal. can be used to limit …
+> Beware that replication slots can cause the server to retain so many WAL segments that they fill up the space allocated for pg_wal.
 
-> Cascading replication is currently asynchronous. Synchronous replication (see ) settings have no effect on cascading replication at present.
+> Cascading replication is currently asynchronous.
 
 ## [logical-replication.sgml](https://www.postgresql.org/docs/19/logical-replication.html)
 
@@ -212,8 +212,36 @@ Local snapshot in `raw/2026-12-15 postgresql-enrich/postgresql-19.0/doc/src/sgml
 
 > New command that reclaims disk space and reorganizes table contents, which can improve query performance. REPACK (CONCURRENTLY) allows repacking without blocking …
 
-> Support for read-your-writes consistency on standbys via the new command.
+> Support for read-your-writes consistency on standbys …
 
 > Parallel autovacuum of table indexes and autovacuum prioritization through a new scoring system.
 
-> extension for controlling query planner decisions and extension that applies plan advice automatically based on the query.
+> … controlling query planner decisions …
+
+## Further evidence by operation
+
+[PgBouncer features](https://www.pgbouncer.org/features.html) · PgBouncer project, [1.26.2 released 2026-12-15](https://www.pgbouncer.org/changelog.html), fetched 2026-12-15. The transaction pooling contract reads “A server connection is assigned to a client only during a transaction.” This is a documentation comparison. The lab used direct connections.
+
+- [sql-prepare](https://www.postgresql.org/docs/19/sql-prepare.html) · “… prepared statement that has parameters. The current rule for this is that the first five executions are done with custom plans and the average estimated cost of those plans is calculated. Then a …”
+- [sql-set](https://www.postgresql.org/docs/19/sql-set.html) · “The effects of SET LOCAL last only till the end of the current transaction, whether committed or not. A special case is …”
+- [view-pg-locks](https://www.postgresql.org/docs/19/view-pg-locks.html) · “… tuples are a lockable type of object, information about row-level locks is stored on disk, not in memory, and therefore row-level locks normally do not appear in this view. If a process is waiting …”
+- [explicit-locking](https://www.postgresql.org/docs/19/explicit-locking.html) · “… acquires a lock of this mode on all tables on which one of the FOR UPDATE, FOR NO KEY UPDATE, FOR SHARE, or FOR KEY SHARE options is specified (in addition to ACCESS SHARE locks on any other …”
+- [transaction-iso](https://www.postgresql.org/docs/19/transaction-iso.html) · “… query in a repeatable read transaction sees a snapshot as of the start of the first non-transaction-control statement in the transaction, not as of the start of the current statement within the …”
+- [sql-createstatistics](https://www.postgresql.org/docs/19/sql-createstatistics.html) · “… are not currently used by the planner for selectivity estimations made for table joins. This limitation will likely be removed in a future version of PostgreSQL.”
+- [using-explain](https://www.postgresql.org/docs/19/using-explain.html) · “… -------------------------------------------------------------------&zwsp;------------------- Nested Loop (cost=4.65..118.50 rows=10 width=488) -> Bitmap Heap Scan on tenk1 t1 (cost=4.36..39.38 rows=10 width=244) …”
+- [indexes-index-only-scans](https://www.postgresql.org/docs/19/indexes-index-only-scans.html) · “… underlying requirement is that the index must physically store, or else be able to reconstruct, the original data value for each index entry. As a counterexample, GIN indexes cannot support index-only …”
+- [routine-vacuuming](https://www.postgresql.org/docs/19/routine-vacuuming.html) · “… vacuum threshold, the table is vacuumed. The vacuum threshold is defined as: vacuum threshold = Minimum(vacuum max threshold, vacuum base threshold + vacuum scale factor * number of tuples) where …”
+- [ddl-partitioning](https://www.postgresql.org/docs/19/ddl-partitioning.html) · “… percentage of a single partition, performance can be improved by using a sequential scan of that partition instead of using an index, which would require random-access reads scattered across the whole …”
+- [ddl-rowsecurity](https://www.postgresql.org/docs/19/ddl-rowsecurity.html) · “Referential integrity checks, such as unique or primary key constraints and foreign key references, always bypass row security to …”
+- [datatype-json](https://www.postgresql.org/docs/19/datatype-json.html) · “The default GIN operator class for jsonb supports queries with the key-exists operators ?, ?| and ?&, the containment operator …”
+- [textsearch-controls](https://www.postgresql.org/docs/19/textsearch-controls.html) · “… weight labels apply to positions, not lexemes. If the input vector has been stripped of positions then setweight does nothing.”
+- [logical-replication-restrictions](https://www.postgresql.org/docs/19/logical-replication-restrictions.html) · “Incremental sequence changes are not replicated. Although the data in serial or identity columns backed by sequences …”
+- [sql-wait](https://www.postgresql.org/docs/19/sql-wait.html) · “WAIT compares only the numeric LSN; it has no notion of which timeline a WAL record belongs to. This matters when a standby continues recovery across an upstream …”
+- [sql-wait](https://www.postgresql.org/docs/19/sql-wait.html) · “… Then an application could run WAIT with the lsn obtained from the primary after the commit. After that, the changes made on the primary should be guaranteed to be visible on the replica. postgres=# …”
+- [sql-repack](https://www.postgresql.org/docs/19/sql-repack.html) · “The table lacks a primary key and index-based replica identity.”
+- [sql-altertable](https://www.postgresql.org/docs/19/sql-altertable.html) · “The index cannot have expression columns nor be a partial index. Also, it must be a b-tree index with default sort ordering. These restrictions ensure that the index …”
+- [continuous-archiving](https://www.postgresql.org/docs/19/continuous-archiving.html) · “… recovery configuration settings in postgresql.conf (see ) and create a file recovery.signal in the cluster data directory. You might also want to temporarily modify pg_hba.conf to prevent ordinary …”
+- [runtime-config-wal](https://www.postgresql.org/docs/19/runtime-config-wal.html) · “… indication to the client. Valid values are remote_apply, on (the default), remote_write, local, and off.”
+- [runtime-config-resource](https://www.postgresql.org/docs/19/runtime-config-resource.html) · “… taken as kilobytes. The default value is four megabytes (4MB). Note that a complex query might perform several sort and hash operations at the same time, with each operation generally being allowed …”
+- [warm-standby](https://www.postgresql.org/docs/19/warm-standby.html) · “The method ANY specifies a quorum-based synchronous replication and makes transaction commits wait until their WAL records are replicated to at …”
+- [monitoring-stats](https://www.postgresql.org/docs/19/monitoring-stats.html) · “idle in transaction: The backend is in a transaction, but is not currently executing a query.”
