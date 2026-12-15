@@ -78,7 +78,7 @@ questions: 12
 >
 > **Learn it** · [[PostgreSQL Explain Analyze and Buffers#Find the first expensive mistake]]
 
-### Q8 · hard · Why underestimate city 7 inside company 7? #level/senior
+### Q8 · hard · Each company posts in a single city. Why might the planner underestimate city 7 inside company 7? #level/senior
 
 > [!success]- Answer
 > Multiplying independent probabilities discounts the city a second time even though company already determines it.

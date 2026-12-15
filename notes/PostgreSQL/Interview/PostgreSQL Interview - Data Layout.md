@@ -25,7 +25,7 @@ questions: 12
 
 ## Easy
 
-### Q1 · easy · Which partition receives the exact February boundary?
+### Q1 · easy · January and February range partitions meet on February 1. Which owns that date?
 
 > [!success]- Answer
 > February. RANGE includes the lower bound and excludes the upper bound.
@@ -64,7 +64,7 @@ questions: 12
 >
 > **Learn it** · [[PostgreSQL Partitioning and Retention#Design around the deletion boundary]]
 
-### Q6 · hard · What does btree_gist contribute here? #level/senior
+### Q6 · hard · What does btree_gist contribute to a temporal key on integer recruiter id and a date range? #level/senior
 
 > [!success]- Answer
 > It supplies GiST equality for the integer resource so equality and range overlap can be enforced together.
