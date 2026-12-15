@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2028-11-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [closures, lexical scope, let vs var vs const, temporal dead zone, TDZ, hoisting, block scope, factory function]
-tags: [javascript, language]
+tags: [enriched, javascript, language]
 ---
 
 # JavaScript Scope and Closures
@@ -126,6 +126,57 @@ fmt(5)   // "5 USD": the closure reads the variable when it runs
 > [!warning] Closures keep memory alive
 > Whatever a closure references can't be garbage-collected while the closure exists. Don't create functions inside other functions without a reason, and put shared methods on a prototype or class instead.[^1]
 
+## Review exercise
+
+A tab that is opened repeatedly starts rendering each update more than once. Give the subscriber a way to release its listener.[^lab]
+
+A closure keeps access to surrounding bindings after the outer call returns. Later reads see their current values.
+
+The cleanup function closes over the original callback. Return it to the code that owns the tab so the registration and its lifetime stay together.[^lab]
+
+### Subscribe to Unsubscribe #level/mid
+
+The caller can release one subscription without exposing the callback or keeping a global registry.[^lab]
+
+```mermaid
+flowchart LR
+  A["Subscribe"] --> B["Capture callback"] --> C["Unsubscribe"]
+```
+*Subscribe → Capture callback → Unsubscribe in the example below.*[^lab]
+
+Use `src/listeners.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/listeners.mjs`.
+
+```js
+const bus = new EventTarget()
+let renders = 0
+function mount() {
+  const paint = () => { renders++ }
+  bus.addEventListener("jobs",paint)
+  return () => bus.removeEventListener("jobs",paint)
+}
+const close = mount()
+bus.dispatchEvent(new Event("jobs"))
+close() // detach this exact callback
+bus.dispatchEvent(new Event("jobs"))
+assert.equal(renders,1)
+```
+
+### What can break #level/senior
+
+Each evaluation creates a distinct function. Removal matches event type, callback identity and capture setting.[^lab]
+
+A live event target can retain a listener that captures the tab. Remove the listener and inspect other references before blaming garbage collection.[^lab]
+
+### Try it before reading the answer
+
+Mount twice, close one, fire once.
+
+> [!example]- One way to check your solution
+> Exactly one callback should run. Then close the second and fire again. The count must stay unchanged.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- Why does `bySeniority("senior")` still know `"senior"` after it returned?
@@ -146,3 +197,5 @@ fmt(5)   // "5 USD": the closure reads the variable when it runs
 
 [^1]: [[src 2026-11-29 javascript docs]]: MDN, Closures (lexical scoping, closures in loops, performance considerations)
 [^2]: [[src 2026-11-29 javascript docs]]: MDN, let (block scope, temporal dead zone)
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN closures and EventTarget. The job-feed constraints and exercises are teaching examples.
