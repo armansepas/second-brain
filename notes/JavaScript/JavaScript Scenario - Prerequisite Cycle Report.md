@@ -59,7 +59,7 @@ Keeping this single-use traversal state between requests would retain the abando
 
 ## Say it in 30 seconds
 
-Record each entry position before descent. Keeping this single-use traversal state between requests would retain the abandoned active path. One closed path is enough. A shared prerequisite alone is valid.
+One closed path is enough. A shared prerequisite alone is valid. Record each entry position before descent. A back edge slices out the cycle. Remove active entries on normal return.
 
 ## Check yourself
 
