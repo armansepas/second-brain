@@ -39,11 +39,11 @@ ALTER TABLE jobs ADD COLUMN doc tsvector GENERATED ALWAYS AS
   setweight(to_tsvector('english',coalesce(body,'')),'D')) STORED;
 CREATE INDEX search ON jobs USING gin(doc);
 WITH q AS (SELECT websearch_to_tsquery('english','SQL -intern') AS term)
-SELECT id,ts_rank(doc,term) AS score FROM jobs,q
+SELECT id,ts_rank(doc,plainto_tsquery('english','SQL')) AS score FROM jobs,q
 WHERE doc @@ term ORDER BY score DESC,id;
 ```
 
-**Read the result** · Jobs 1 and 2 match in that order. Job 3 is excluded. A very common term may leave a large candidate set to score and sort even with an index. Examine candidate count before optimizing the rank expression.[^lab19]
+**Read the result** · Jobs 1 and 2 match in that order. Job 3 is excluded. Rank only the positive term. In this fixture passing the full negated query to ts_rank produced a tie at 1e-20. A very common term may leave a large candidate set to score and sort even with an index. Examine candidate count before optimizing the rank expression.[^lab19]
 
 > [!ai] Verified on 2026-12-15
 > Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
