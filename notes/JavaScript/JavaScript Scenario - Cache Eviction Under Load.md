@@ -57,7 +57,7 @@ Overwriting without deleting keeps the original insertion position. Capacity alo
 
 ## Say it in 30 seconds
 
-Every hit moves to the end. Overwriting without deleting keeps the original insertion position. Yes. A hit refreshes recency even if the cached value is zero.
+A hit refreshes recency even if the cached value is zero. Every hit moves to the end. On insertion beyond capacity evict the first key. Demonstrate a hit changing the victim.
 
 ## Check yourself
 
