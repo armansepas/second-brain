@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 sql docs]]"]
+sources: ["[[src 2026-12-15 sql language and queries]]", "[[src 2026-11-29 sql docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior]
+levels: [junior, senior]
 aliases: [SQL, relational database, standard SQL vs dialect]
-tags: [sql, database, postgresql]
+tags: [enriched, sql, database, postgresql]
 ---
 
 # SQL Overview
@@ -97,6 +97,25 @@ await db.select({ title: jobs.title, status: jobs.status }).from(jobs).orderBy(d
 > [!warning] Identical rows are allowed
 > SQL doesn't give rows identities, so a table can hold two identical rows.[^9] You prevent that with a **primary key** (next note).
 
+## Grain before syntax #level/senior
+
+A recruiter wants one row per company. Write that promise down before choosing columns. A company with two jobs produces two joined rows, even when both project to the same company name. Projection chooses columns. DISTINCT removes equal output tuples and can silently combine different companies that share a name.[^lab19]
+
+**Pattern** · Compare application rows with distinct employers. Run `sql-overview.sql` in a fresh scratch session.
+
+```sql
+-- Compare application rows with distinct employers.
+SELECT count(*), count(DISTINCT company_id)
+FROM (VALUES (7,1),(7,2),(8,3)) jobs(company_id,id);
+```
+
+**Read the result** · 3 jobs, 2 employers. Group by the stable company key when calculating a measure for each employer.[^lab19]
+
+> [!ai] Verified on 2026-12-15
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+See [[SQL Tables and Keys]].
+
 ## Check yourself
 
 > [!question]- Why does `SELECT * FROM jobs` sometimes return rows in a different order?
@@ -121,3 +140,5 @@ await db.select({ title: jobs.title, status: jobs.status }).from(jobs).orderBy(d
 [^7]: [[src 2026-11-29 sql docs]]: postgres `datatype` (Serial Types, Character Types)
 [^8]: [[src 2026-11-29 sql docs]]: postgres `CREATE INDEX` (Compatibility)
 [^9]: [[src 2026-11-29 sql docs]]: postgres `ddl` (Table Basics)
+
+[^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
