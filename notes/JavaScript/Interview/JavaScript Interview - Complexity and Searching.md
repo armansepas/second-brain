@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > When every score is negative, zero beats every real candidate. Use a sentinel index or initialize from a validated first element.
 >
-> **Learn it** · [[JavaScript Complexity and Correctness Proofs#Prefix to Maximum]]
+> **Learn it** · [[JavaScript Complexity and Correctness Proofs#Why is zero an unsafe initial maximum for a list of scores?]]
 
 ### Q5 · medium · For two-sum with target 8 and one 4, why check before inserting? #level/mid
 
 > [!success]- Answer
 > A half-target value would otherwise find itself. A second copy is a valid distinct partner.
 >
-> **Learn it** · [[JavaScript Hashing and Two Sum#Score to Pair]]
+> **Learn it** · [[JavaScript Hashing and Two Sum#For two-sum with target 8 and one 4, why check before inserting?]]
 
 ### Q6 · medium · Where should lower-bound search insert a value larger than every element? #level/mid
 
 > [!success]- Answer
 > It is the insertion position after the final value and represents an empty eligible suffix.
 >
-> **Learn it** · [[JavaScript Binary Search and Boundaries#Sorted salaries to First eligible index]]
+> **Learn it** · [[JavaScript Binary Search and Boundaries#Where should lower-bound search insert a value larger than every element?]]
 
 ## Hard
 

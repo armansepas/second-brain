@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-A worker can run CPU-heavy JavaScript independently. Routine asynchronous I/O already yields while waiting.
+**When is a worker useful?** A worker can run CPU-heavy JavaScript independently. Routine asynchronous I/O already yields while waiting.
 
 In a browser, construct a Worker with a module URL and type module, send with postMessage and receive message events. Node uses worker_threads and parentPort. For repeated tasks use a bounded pool and measure startup and message cost.
 
 Structured cloning copies supported data. Transferring an ArrayBuffer detaches the sender’s storage. SharedArrayBuffer gives both sides access to the same bytes. Browser sharing generally requires cross-origin isolation. Atomics.load, store, add and compareExchange coordinate integer views. A load followed by a store is still two operations.[^lab]
 
-### Main thread to Result #level/mid
+### What happens to the sender’s ArrayBuffer after a worker transfer? #level/mid
 
 The receiving side owns the transferred storage. The original ArrayBuffer is detached and its old views cannot keep using the bytes.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Main thread → Worker → Result in the example below.*[^lab]
 
-Use `src/workers.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/workers.mjs`.
+Use `src/workers.mjs` for this isolated job-feed exercise. Run `node src/workers.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 import {Worker} from "node:worker_threads"
 import {once} from "node:events"
 const shared = new SharedArrayBuffer(4)
@@ -54,9 +55,9 @@ await worker.terminate()
 
 ### What can break #level/senior
 
-Both workers can read the same old value and write the same successor. Atomics.add performs an indivisible read-modify-write.[^lab]
+**Why can two increments lose a count?** Both workers can read the same old value and write the same successor. Atomics.add performs an indivisible read-modify-write.[^lab]
 
-A queue must also coordinate slot ownership and publication order. Avoid blocking the browser main thread and prefer messages unless measurements justify a shared protocol.[^lab]
+**Does one atomic counter make a queue correct?** A queue must also coordinate slot ownership and publication order. Avoid blocking the browser main thread and prefer messages unless measurements justify a shared protocol.[^lab]
 
 ### Try it before reading the answer
 

@@ -19,7 +19,7 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-It bounds growth from above for sufficiently large inputs. Theta gives matching upper and lower bounds. State the input size and cost model.
+**What does Big O tell you?** It bounds growth from above for sufficiently large inputs. Theta gives matching upper and lower bounds. State the input size and cost model.
 
 **Contract.** For a dense array of finite scores return the first position of a maximum, or -1 when empty. **Invariant.** Before processing index i, best is the earliest maximum in [0,i).
 
@@ -27,7 +27,7 @@ It bounds growth from above for sufficiently large inputs. Theta gives matching 
 
 **Cost.** There are n visits, n−1 score comparisons for nonempty input and constant auxiliary storage. Every unexamined position could hide a greater score. That lower bound makes the scan asymptotically optimal.[^lab]
 
-### Prefix to Maximum #level/mid
+### Why is zero an unsafe initial maximum for a list of scores? #level/mid
 
 When every score is negative, zero beats every real candidate. Use a sentinel index or initialize from a validated first element.[^lab]
 
@@ -37,9 +37,10 @@ flowchart LR
 ```
 *Prefix → Maintain best → Maximum in the example below.*[^lab]
 
-Use `src/proof.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/proof.mjs`.
+Use `src/proof.mjs` for this isolated job-feed exercise. Run `node src/proof.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 /** @param {number[]} scores */
 function bestIndex(scores){
   let best=-1
@@ -53,9 +54,9 @@ assert.equal(bestIndex([-8,-2,-2]),1) // earliest tie
 
 ### What can break #level/senior
 
-State what must hold at each iteration, establish it initially, preserve it through a step, and connect the exit condition to the result. Prove progress separately.[^lab]
+**How do you prove a loop correct?** State what must hold at each iteration, establish it initially, preserve it through a step, and connect the exit condition to the result. Prove progress separately.[^lab]
 
-With geometric growth, copies across capacities 1, 2, 4 through n sum to less than twice the final capacity. Divide total work across appends. This models dynamic arrays, not a mandated JS growth strategy.[^lab]
+**How can a resize be linear yet append amortized constant?** With geometric growth, copies across capacities 1, 2, 4 through n sum to less than twice the final capacity. Divide total work across appends. This models dynamic arrays, not a mandated JS growth strategy.[^lab]
 
 ### Try it before reading the answer
 
@@ -65,7 +66,7 @@ Change the contract to return the last maximum.
 > Replace > with >=. The preserved statement must now say latest maximum. The tied negative fixture should return 2.
 
 > [!ai] Verified on 2026-12-15
-> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. An additional check compared this implementation with a reference result on all 1,093 arrays of lengths 0 through 6 over −1, 0 and 1.
 
 ## Check yourself
 

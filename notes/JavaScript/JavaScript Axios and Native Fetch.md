@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Axios typically exposes decoded JSON under data. Fetch requires choosing and awaiting a body reader.
+**Where do you get decoded JSON with Axios versus Fetch?** Axios typically exposes decoded JSON under data. Fetch requires choosing and awaiting a body reader.
 
 Fetch exposes the Response and explicit body readers. Axios exposes data, status and headers, plus instances with shared defaults, interceptors and a configurable validateStatus. Both accept signals. An instance is useful when several calls share a policy. A small fetch wrapper can suffice for one endpoint.
 
 Install with npm install axios@1.22.0. The local fixture exercises the real Node adapters without public traffic. For browser CORS and credentials revisit [[Web Platform Fetch API]]. No separate Axios topic yet.[^lab]
 
-### HTTP status to Application error #level/mid
+### After migrating from Axios to Fetch, why did a 404 bypass catch? #level/mid
 
 Axios rejects outside 2xx by default. Fetch fulfills on HTTP error statuses, so normalize that difference at the adapter.[^lab]
 
@@ -35,10 +35,11 @@ flowchart LR
 ```
 *HTTP status → Client policy → Application error in the example below.*[^lab]
 
-Use `src/http-tools.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/http-tools.mjs`.
+Use `src/http-tools.mjs` for this isolated job-feed exercise. Run `node src/http-tools.mjs`.
 
 > [!example]- Full implementation and assertions
 > ```js
+> import assert from "node:assert/strict"
 > import axios from "axios"
 > import {createServer} from "node:http"
 > import {once} from "node:events"
@@ -64,9 +65,9 @@ Use `src/http-tools.mjs` for this isolated job-feed exercise. Start with `import
 
 ### What can break #level/senior
 
-A global interceptor can affect unrelated requests. Scope it to a client instance and remove temporary registrations during cleanup.[^lab]
+**What makes an interceptor risky?** A global interceptor can affect unrelated requests. Scope it to a client instance and remove temporary registrations during cleanup.[^lab]
 
-Sending a failed request back through the same policy without a bounded attempt marker can repeat indefinitely. Limit retries, check replay safety and propagate cancellation.[^lab]
+**How can a retry interceptor create a loop?** Sending a failed request back through the same policy without a bounded attempt marker can repeat indefinitely. Limit retries, check replay safety and propagate cancellation.[^lab]
 
 ### Try it before reading the answer
 
@@ -80,7 +81,7 @@ Treat a missing job as a normal result but keep 500 exceptional.
 
 ## Check yourself
 
-> [!question]- Where is the parsed payload?
+> [!question]- Where do you get decoded JSON with Axios versus Fetch?
 > Axios typically exposes decoded JSON under data. Fetch requires choosing and awaiting a body reader.
 
 > [!question]- What makes an interceptor risky?

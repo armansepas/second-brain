@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Strings expose UTF-16 code units. A supplementary code point occupies two units.
+**What does string length count?** Strings expose UTF-16 code units. A supplementary code point occupies two units.
 
 Use trim, startsWith, endsWith and includes for literal checks. indexOf and lastIndexOf give code-unit offsets. slice accepts negative offsets, substring clamps negatives and swaps reversed endpoints. split and join tokenize literal delimiters. replace changes one string occurrence, replaceAll changes every one.
 
 Normalize comparable text to NFC when canonical equivalence matters. Keep the original for display. Use toLocaleLowerCase for a chosen locale. padStart, padEnd and repeat measure strings differently from screen width.[^lab]
 
-### Title to Preview #level/mid
+### Does spreading a string solve truncation? #level/mid
 
 Iteration yields code points. A grapheme can contain several code points, so use Intl.Segmenter for user-facing boundaries.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Title → Segment graphemes → Preview in the example below.*[^lab]
 
-Use `src/unicode.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/unicode.mjs`.
+Use `src/unicode.mjs` for this isolated job-feed exercise. Run `node src/unicode.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const title = "👩‍💻 JS"
 const segmenter = new Intl.Segmenter("en",{granularity:"grapheme"})
 const pieces = [...segmenter.segment(title)].map(p=>p.segment)
@@ -49,9 +50,9 @@ assert.equal(new TextEncoder().encode("é").length,2)
 
 ### What can break #level/senior
 
-Composed and decomposed spellings can have different code units. Normalize both sides using the same form before comparison.[^lab]
+**Why can matching visually identical tags fail?** Composed and decomposed spellings can have different code units. Normalize both sides using the same form before comparison.[^lab]
 
-Normalization can change length. An index in the normalized string may point elsewhere in the original. Track a mapping or highlight within the normalized representation.[^lab]
+**Can you reuse offsets after normalizing text?** Normalization can change length. An index in the normalized string may point elsewhere in the original. Track a mapping or highlight within the normalized representation.[^lab]
 
 ### Try it before reading the answer
 

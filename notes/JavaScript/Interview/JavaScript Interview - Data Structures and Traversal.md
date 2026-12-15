@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > Appending at the tail without a pointer requires walking the list. A tail makes linking a new end constant work.
 >
-> **Learn it** · [[JavaScript Linked Lists Stacks and Queues#Enqueue at tail to FIFO job]]
+> **Learn it** · [[JavaScript Linked Lists Stacks and Queues#Why keep a tail pointer?]]
 
 ### Q5 · medium · Why can an ordinary search tree take linear time? #level/mid
 
 > [!success]- Answer
 > Sorted inserts into an unbalanced tree can create a single chain. Search time depends on height.
 >
-> **Learn it** · [[JavaScript Search Trees and Tries#Prefix to Completions]]
+> **Learn it** · [[JavaScript Search Trees and Tries#Why can an ordinary search tree take linear time?]]
 
 ### Q6 · medium · When should a node be marked seen? #level/mid
 
 > [!success]- Answer
 > Mark on enqueue. Otherwise different parents may schedule the same vertex before its first removal.
 >
-> **Learn it** · [[JavaScript Graph Traversal and Shortest Paths#Start skill to Shortest path]]
+> **Learn it** · [[JavaScript Graph Traversal and Shortest Paths#When should a node be marked seen?]]
 
 ## Hard
 

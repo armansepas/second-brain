@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 Can the UI render normalized text? Here it must preserve the original spelling and highlight an entire grapheme.
 
-Try it in `src/highlight.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/highlight.mjs`. Write a failing assertion first.
+Try it in `src/highlight.mjs` before opening the solution. Run `node src/highlight.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Segment the original title. Compare a single-grapheme query in NFC. Return the o
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > const title="e\u0301 JS"
 > const parts=new Intl.Segmenter("en",{granularity:"grapheme"})
 > const hit=[...parts.segment(title)].find(p=>p.segment.normalize()==="é")

@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > Record each result at the claimed input index. Completing out of order no longer changes output position.
 >
-> **Learn it** · [[JavaScript Concurrency and Backpressure#Pending ids to Ordered results]]
+> **Learn it** · [[JavaScript Concurrency and Backpressure#How can a worker pool preserve input order when calls finish out of order?]]
 
 ### Q5 · medium · What does p-limit clearQueue do to an active request? #level/mid
 
 > [!success]- Answer
 > It discards work waiting for admission. Active operations keep running and need their own cancellation mechanism.
 >
-> **Learn it** · [[JavaScript P Limit and Task Queues#Task factories to Settled tasks]]
+> **Learn it** · [[JavaScript P Limit and Task Queues#What does p-limit clearQueue do to an active request?]]
 
 ### Q6 · medium · Why create one debounced wrapper for a whole stream of input events? #level/mid
 
 > [!success]- Answer
 > The timer belongs to the wrapper. Recreating it per event leaves independent timers alive.
 >
-> **Learn it** · [[JavaScript Lodash and Native Utilities#Keystrokes to Search]]
+> **Learn it** · [[JavaScript Lodash and Native Utilities#Why create one debounced wrapper for a whole stream of input events?]]
 
 ## Hard
 

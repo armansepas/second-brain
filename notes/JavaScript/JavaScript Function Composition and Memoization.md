@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-It takes a predicate as an argument. A predicate factory can capture configuration once and return the callback.
+**What makes filter higher-order?** It takes a predicate as an argument. A predicate factory can capture configuration once and return the callback.
 
 A higher-order function accepts or returns a function. Currying turns multiple parameters into successive calls. Partial application binds some inputs. Composition feeds one result into the next function.
 
 Memoization trades storage for avoided recomputation. Cache only when the result is determined by the key and the repeated work pays for lookup and eviction.[^lab]
 
-### Configuration to Reusable search #level/mid
+### What is the difference between composition and currying? #level/mid
 
 Composition connects outputs to inputs. Currying lets you supply one parameter now and another later.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Configuration → Curried predicate → Reusable search in the example below.*[^lab]
 
-Use `src/compose.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/compose.mjs`.
+Use `src/compose.mjs` for this isolated job-feed exercise. Run `node src/compose.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const normalize = (s="")=>s.trim().normalize().toLowerCase()
 const matches = (query="")=>{
   const key = normalize(query) // once per query
@@ -55,9 +56,9 @@ assert.equal(matches("Go")("Golang"),true)
 
 ### What can break #level/senior
 
-The list revision, locale or permissions may influence results. Include relevant scope in the key and bound retention.[^lab]
+**How can a cache serve stale jobs?** The list revision, locale or permissions may influence results. Include relevant scope in the key and bound retention.[^lab]
 
-A shallow copy protects the container. Nested objects remain shared. Cache immutable data or copy the mutable paths at the boundary.[^lab]
+**Can a copied result still corrupt a cache?** A shallow copy protects the container. Nested objects remain shared. Cache immutable data or copy the mutable paths at the boundary.[^lab]
 
 ### Try it before reading the answer
 

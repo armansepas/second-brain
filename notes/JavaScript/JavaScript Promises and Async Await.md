@@ -136,11 +136,11 @@ const pages = await Array.fromAsync(jobPages(baseUrl))   // [[j1, j2], [j3, j4]]
 
 Read the first usable result from several mirrors. A fast failure should leave slower successes in contention.[^lab]
 
-allSettled fulfills with ordered status records, carrying value for success and reason for failure.
+**Which combinator waits for every outcome?** allSettled fulfills with ordered status records, carrying value for success and reason for failure.
 
 Decide whether you need the first settlement, first fulfillment, every fulfillment or a report on every outcome. Use race, any, all or allSettled respectively.[^lab]
 
-### Replicas to Result #level/mid
+### What happens if the fastest replica fails? #level/mid
 
 race adopts that failure. any waits for a fulfillment and rejects with AggregateError only when all inputs reject.[^lab]
 
@@ -150,9 +150,10 @@ flowchart LR
 ```
 *Replicas → First success → Result in the example below.*[^lab]
 
-Use `src/settle.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/settle.mjs`.
+Use `src/settle.mjs` for this isolated job-feed exercise. Run `node src/settle.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const failed = Promise.reject(new Error("offline"))
 const ok = Promise.resolve("jobs")
 assert.equal(await Promise.any([failed,ok]),"jobs")
@@ -162,9 +163,9 @@ assert.deepEqual(await Promise.all([]),[]) // no work required
 
 ### What can break #level/senior
 
-Settlement does not cancel the other operations. Give each loser an abort signal if its work can be abandoned.[^lab]
+**Does a winner stop the remaining HTTP work?** Settlement does not cancel the other operations. Give each loser an abort signal if its work can be abandoned.[^lab]
 
-all and allSettled fulfill with empty arrays. any rejects and race stays pending indefinitely. Handle the empty set before waiting for a winner.[^lab]
+**Compare all, allSettled, any and race on empty input.** all and allSettled fulfill with empty arrays. any rejects and race stays pending indefinitely. Handle the empty set before waiting for a winner.[^lab]
 
 ### Try it before reading the answer
 

@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-One predecessor per discovered vertex lets you reconstruct a path backward without copying entire paths into the queue.
+**How can BFS return a path without copying paths into every queue entry?** One predecessor per discovered vertex lets you reconstruct a path backward without copying entire paths into the queue.
 
 Enqueue the start, then process its outgoing neighbors. Record each predecessor at discovery time. The queue contains vertices in nondecreasing distance because all neighbors of a distance-d vertex enter at d+1 behind the existing frontier.
 
 **Proof.** If a shorter path to a newly discovered vertex existed, its predecessor would have been processed earlier. That contradicts first discovery. Marking on enqueue limits each vertex to one queue entry. Scan each reachable edge once. O(V+E) expected work for adjacency lists, O(V) auxiliary storage.[^lab]
 
-### Start skill to Shortest path #level/mid
+### When should a node be marked seen? #level/mid
 
 Mark on enqueue. Otherwise different parents may schedule the same vertex before its first removal.[^lab]
 
@@ -35,10 +35,11 @@ flowchart LR
 ```
 *Start skill → FIFO frontier → Shortest path in the example below.*[^lab]
 
-Use `src/bfs.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/bfs.mjs`.
+Use `src/bfs.mjs` for this isolated job-feed exercise. Run `node src/bfs.mjs`.
 
 > [!example]- Full implementation and assertions
 > ```js
+> import assert from "node:assert/strict"
 > /** @param {Map<string,string[]>} g @param {string} start @param {string} goal */
 > function path(g,start,goal) {
 >   const q=[start]
@@ -64,9 +65,9 @@ Use `src/bfs.mjs` for this isolated job-feed exercise. Start with `import assert
 
 ### What can break #level/senior
 
-DFS can follow a long branch before seeing a direct edge. BFS layers guarantee the fewest edges in the equal-cost case.[^lab]
+**Does depth-first search find a shortest path?** DFS can follow a long branch before seeing a direct edge. BFS layers guarantee the fewest edges in the equal-cost case.[^lab]
 
-First discovery chooses one based on adjacency order. For all shortest paths retain equal-distance predecessors and account for potentially large output.[^lab]
+**What if two shortest paths exist?** First discovery chooses one based on adjacency order. For all shortest paths retain equal-distance predecessors and account for potentially large output.[^lab]
 
 ### Try it before reading the answer
 
@@ -80,7 +81,7 @@ Add a direct edge from js to api with cost 9 and two edges costing 1 each.
 
 ## Check yourself
 
-> [!question]- Why store predecessors?
+> [!question]- How can BFS return a path without copying paths into every queue entry?
 > One predecessor per discovered vertex lets you reconstruct a path backward without copying entire paths into the queue.
 
 > [!question]- Does depth-first search find a shortest path?

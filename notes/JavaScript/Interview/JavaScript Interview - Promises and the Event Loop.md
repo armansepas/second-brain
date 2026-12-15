@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > At ESM top level the microtask queue is already draining. Execution context matters when predicting the order.
 >
-> **Learn it** · [[JavaScript Event Loop#ESM evaluation to Timer]]
+> **Learn it** · [[JavaScript Event Loop#Why did a microtask beat nextTick?]]
 
 ### Q5 · medium · What happens if the fastest replica fails? #level/mid
 
 > [!success]- Answer
 > race adopts that failure. any waits for a fulfillment and rejects with AggregateError only when all inputs reject.
 >
-> **Learn it** · [[JavaScript Promises and Async Await#Replicas to Result]]
+> **Learn it** · [[JavaScript Promises and Async Await#What happens if the fastest replica fails?]]
 
 ### Q6 · medium · Can a catch assume an Error instance? #level/mid
 
 > [!success]- Answer
 > JavaScript permits throwing arbitrary values. Narrow before reading message or cause and preserve unexpected values.
 >
-> **Learn it** · [[JavaScript Error Handling#Read to Inspect cause]]
+> **Learn it** · [[JavaScript Error Handling#Can a catch assume an Error instance?]]
 
 ## Hard
 

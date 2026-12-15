@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > Pass a fixed timestamp into the calculation. Let the caller obtain the real time once per ranking operation.
 >
-> **Learn it** · [[JavaScript Designing Testable Modules#External data to Effect]]
+> **Learn it** · [[JavaScript Designing Testable Modules#Where should a clock enter a scoring rule?]]
 
 ### Q5 · medium · When is safeParse helpful? #level/mid
 
 > [!success]- Answer
 > It returns a discriminated result. Inspect success before accessing data or the structured error.
 >
-> **Learn it** · [[JavaScript Zod and Runtime Validation#Unknown payload to Trusted row]]
+> **Learn it** · [[JavaScript Zod and Runtime Validation#When is safeParse helpful?]]
 
 ### Q6 · medium · Why test a 100 ms debounce at 99 ms as well as 100 ms? #level/mid
 
 > [!success]- Answer
 > A test that checks only eventual output can pass even if the implementation fires too soon.
 >
-> **Learn it** · [[JavaScript Vitest and Native Testing#Arrange to Assert observable behavior]]
+> **Learn it** · [[JavaScript Vitest and Native Testing#Why test a 100 ms debounce at 99 ms as well as 100 ms?]]
 
 ## Hard
 

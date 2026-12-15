@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > Stage 4 records standardization progress. A runtime may still lack an implementation.
 >
-> **Learn it** · [[JavaScript Overview#Target runtime to Fallback]]
+> **Learn it** · [[JavaScript Overview#Can a finished proposal be unavailable?]]
 
 ### Q5 · medium · Why check the Node patch version too? #level/mid
 
 > [!success]- Answer
 > Release notes can change the deployment decision independently of syntax support. Record the exact runtime used in CI.
 >
-> **Learn it** · [[JavaScript What Is New#Feature to Ship decision]]
+> **Learn it** · [[JavaScript What Is New#Why check the Node patch version too?]]
 
 ### Q6 · medium · Do two imports run initialization twice? #level/mid
 
 > [!success]- Answer
 > Repeated imports of the same resolved ESM URL in one loader normally reuse the module and its state.
 >
-> **Learn it** · [[JavaScript Modules#Resolve to Reuse]]
+> **Learn it** · [[JavaScript Modules#Do two imports run initialization twice?]]
 
 ## Hard
 

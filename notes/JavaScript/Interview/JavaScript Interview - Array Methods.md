@@ -46,26 +46,26 @@ tags: [javascript, enriched, interview]
 
 ## Medium
 
-### Q4 · medium · What does [].every(Boolean) return, and why? #level/mid
+### Q4 · medium · What does every return on an empty array, and why? #level/mid
 
 > [!success]- Answer
 > No element violates the condition. Require positive length separately when at least one match must exist.
 >
-> **Learn it** · [[JavaScript Array Method Selection#Jobs to Visible ids]]
+> **Learn it** · [[JavaScript Array Method Selection#What does every return on an empty array, and why?]]
 
 ### Q5 · medium · What separates find from a full filter pass? #level/mid
 
 > [!success]- Answer
 > find stops at the first match and returns that value. filter finishes the traversal and builds a collection of all matches.
 >
-> **Learn it** · [[JavaScript Implementing Map Filter and Find#Input indices to Output positions]]
+> **Learn it** · [[JavaScript Implementing Map Filter and Find#What separates find from a full filter pass?]]
 
 ### Q6 · medium · Does mapping a sparse array fill its holes? #level/mid
 
 > [!success]- Answer
 > map skips absent positions and preserves holes. filter packs matches. find visits missing positions as undefined on an ordinary array.
 >
-> **Learn it** · [[JavaScript Implementing Array Methods#Snapshot length to Accumulator]]
+> **Learn it** · [[JavaScript Implementing Array Methods#Does mapping a sparse array fill its holes?]]
 
 ## Hard
 

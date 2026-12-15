@@ -140,11 +140,11 @@ new OldJob("Dev").describe()   // "Job: Dev"
 
 A restored job has the expected shape but its methods throw. A prototype and a private field are separate requirements.[^lab]
 
-Instance methods are shared through the prototype. Public instance fields are created on each instance.
+**Where do ordinary class methods live?** Instance methods are shared through the prototype. Public instance fields are created on each instance.
 
 Use a constructor or a factory to re-establish invariants. Deserialization needs an explicit decision about which fields to accept.[^lab]
 
-### Plain record to Branded job #level/mid
+### Why does a fake instance pass instanceof? #level/mid
 
 The default check looks for the constructor’s prototype in the chain. Object.create can establish that chain without initialization.[^lab]
 
@@ -154,9 +154,10 @@ flowchart LR
 ```
 *Plain record → Construct → Branded job in the example below.*[^lab]
 
-Use `src/brand.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/brand.mjs`.
+Use `src/brand.mjs` for this isolated job-feed exercise. Run `node src/brand.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 class Listing {
   #score = 1
   static owns(x = {}) { return #score in x }
@@ -170,9 +171,9 @@ assert.throws(()=>shell.read(),TypeError)
 
 ### What can break #level/senior
 
-Reading a private field requires that class’s brand. A matching public property or prototype alone fails with TypeError.[^lab]
+**Can calling a private method on a lookalike work?** Reading a private field requires that class’s brand. A matching public property or prototype alone fails with TypeError.[^lab]
 
-Private names are scoped to the declaring class. A base method reads the base field even when a subclass declares its own identically spelled field.[^lab]
+**Can an inherited method read a subclass field with the same private spelling?** Private names are scoped to the declaring class. A base method reads the base field even when a subclass declares its own identically spelled field.[^lab]
 
 ### Try it before reading the answer
 

@@ -155,11 +155,11 @@ const all = await Array.fromAsync(jobPages(baseUrl))        // [[j1, j2], [j3, j
 
 A user leaves after the first result. The page producer must stop fetching and close its resources.[^lab]
 
-An iterable supplies an iterator through its protocol method. An iterator exposes next and returns value/done records.
+**What distinguishes an iterable from an iterator?** An iterable supplies an iterator through its protocol method. An iterator exposes next and returns value/done records.
 
 A generator pauses at yield. A consumer pulling again resumes it. Put release logic in finally so an early return can reach it.[^lab]
 
-### Pull to Cleanup #level/mid
+### Why can a second traversal be empty? #level/mid
 
 A generator object is a one-shot cursor. Call the generator function again to start an independent traversal.[^lab]
 
@@ -169,9 +169,10 @@ flowchart LR
 ```
 *Pull → Break → Cleanup in the example below.*[^lab]
 
-Use `src/cleanup.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/cleanup.mjs`.
+Use `src/cleanup.mjs` for this isolated job-feed exercise. Run `node src/cleanup.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 let closed = false
 async function* pages(){
   try { yield "one"; yield "two" }
@@ -186,9 +187,9 @@ assert.ok(closed)
 
 ### What can break #level/senior
 
-Synchronous Iterator helpers consume synchronous iterators. Count results and break in a for-await loop for an async generator.[^lab]
+**Does a synchronous take helper apply to async pages?** Synchronous Iterator helpers consume synchronous iterators. Count results and break in a for-await loop for an async generator.[^lab]
 
-An async generator’s return request can wait behind an outstanding next. Pass a cancellation signal into the underlying request to interrupt that work.[^lab]
+**Can stopping the consumer interrupt a fetch already being awaited?** An async generator’s return request can wait behind an outstanding next. Pass a cancellation signal into the underlying request to interrupt that work.[^lab]
 
 ### Try it before reading the answer
 

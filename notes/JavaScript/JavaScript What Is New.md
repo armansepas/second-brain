@@ -17,9 +17,17 @@ tags: [javascript, enriched, concept]
 > [!abstract] Job feed
 > December 15, 2026 · Check this page when a code review introduces an unfamiliar API. The job feed targets browsers and Node 26.15.0.
 
+## What changed for Fetch?
+
+The browser Fetch API predates ES2026. Node initially added it in 16.15 and 17.5, removed the flag in 18 and marked it stable in 21. The useful upgrade for a search box is combining a caller’s cancellation signal with a deadline.[^lab]
+
+1. Start with [[Web Platform Fetch API]] to build a GET and JSON POST.
+2. Run [[JavaScript Fetch and Cancellation]] and deliberately consume a body twice.
+3. Reproduce [[JavaScript Scenario - Stale Search Results]] and explain why cancellation alone cannot protect the UI.
+
 ## Design and behavior
 
-An edition tells you which features are standardized together. The engines that execute the application decide availability.
+**Does the year identify browser support?** An edition tells you which features are standardized together. The engines that execute the application decide availability.
 
 **Language timeline.** ES2023 added copying array methods. ES2024 added grouping and Promise.withResolvers. ES2025 added Set operations, iterator helpers, Promise.try and RegExp.escape. ES2026 includes Map insertion helpers, Iterator.concat, Array.fromAsync, JSON source access, Uint8Array base64 and hex conversions, and Math.sumPrecise.
 
@@ -38,7 +46,7 @@ An edition tells you which features are standardized together. The engines that 
 
 **Next review.** Compare [finished proposals](https://github.com/tc39/proposals/blob/main/finished-proposals.md), [Node changes](https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md) and the MDN compatibility table for the method. Record the date, exact target, previous status and a passing example.[^lab]
 
-### Feature to Ship decision #level/mid
+### Why check the Node patch version too? #level/mid
 
 Release notes can change the deployment decision independently of syntax support. Record the exact runtime used in CI.[^lab]
 
@@ -48,9 +56,10 @@ flowchart LR
 ```
 *Feature → Runtime probe → Ship decision in the example below.*[^lab]
 
-Use `src/updates.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/updates.mjs`.
+Use `src/updates.mjs` for this isolated job-feed exercise. Run `node src/updates.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const groups = new Map()
 groups.getOrInsertComputed("js",()=>new Set()).add("j1")
 assert.equal(groups.get("js").size,1)
@@ -62,9 +71,9 @@ assert.equal(typeof Reflect.get(Math,"sumPrecise"),"undefined") // Node 26.15
 
 ### What can break #level/senior
 
-Implementations ship features on separate schedules. Math.sumPrecise is absent in the tested Node build even though other ES2026 features work.[^lab]
+**Why can an ES2026 feature fail in a newer runtime?** Implementations ship features on separate schedules. Math.sumPrecise is absent in the tested Node build even though other ES2026 features work.[^lab]
 
-Ordinary left-to-right addition can lose low-order values through rounding. A fallback needs a numerical accuracy contract and cancellation tests such as a large positive value, one, then its negative.[^lab]
+**Can you substitute reduce for precise summation?** Ordinary left-to-right addition can lose low-order values through rounding. A fallback needs a numerical accuracy contract and cancellation tests such as a large positive value, one, then its negative.[^lab]
 
 ### Try it before reading the answer
 

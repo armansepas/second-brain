@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Above the safe integer range consecutive mathematical integers can map to one Number.
+**Why can distinct integer IDs compare equal?** Above the safe integer range consecutive mathematical integers can map to one Number.
 
 Number is binary floating point. Use Number.isFinite and Number.isNaN without implicit coercion. Math.floor rounds down, trunc moves toward zero, ceil rounds up and round breaks ties toward positive infinity. For fixed smallest currency units check safe bounds after arithmetic.
 
 BigInt represents integers, divides toward zero and requires explicit conversion for mixed numeric arithmetic. JSON.stringify accepts a replacer and indentation. Object undefined fields disappear and undefined array entries become null. A reviver runs bottom-up and returning undefined deletes that property.[^lab]
 
-### JSON token to Exact id #level/mid
+### Can BigInt repair a rounded Number? #level/mid
 
 Converting after rounding cannot restore the missing digit. Parse the original decimal string or use reviver source for primitive tokens.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *JSON token → Read source → Exact id in the example below.*[^lab]
 
-Use `src/precision.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/precision.mjs`.
+Use `src/precision.mjs` for this isolated job-feed exercise. Run `node src/precision.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const exact = JSON.parse('{"id":9007199254740993}',(key,value,context={source:""}) =>
   key==="id" ? BigInt(context.source) : value) // inspect original digits
 assert.equal(exact.id,9007199254740993n)
@@ -48,9 +49,9 @@ assert.equal(-5n/2n,-2n)
 
 ### What can break #level/senior
 
-JSON.stringify rejects BigInt by default. Convert deliberately at the API boundary and document the resulting string type.[^lab]
+**What happens when JSON.stringify encounters a BigInt by default?** JSON.stringify rejects BigInt by default. Convert deliberately at the API boundary and document the resulting string type.[^lab]
 
-It inserts validated primitive JSON text verbatim. It gives no guarantee that downstream parsers preserve a large numeric token exactly.[^lab]
+**When is JSON.rawJSON insufficient?** It inserts validated primitive JSON text verbatim. It gives no guarantee that downstream parsers preserve a large numeric token exactly.[^lab]
 
 ### Try it before reading the answer
 
@@ -67,7 +68,7 @@ Send the same id to an older consumer.
 > [!question]- Why can distinct integer IDs compare equal?
 > Above the safe integer range consecutive mathematical integers can map to one Number.
 
-> [!question]- What breaks during serialization?
+> [!question]- What happens when JSON.stringify encounters a BigInt by default?
 > JSON.stringify rejects BigInt by default. Convert deliberately at the API boundary and document the resulting string type.
 
 ## Related

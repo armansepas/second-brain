@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-First in, first out. A stack is last in, first out and is useful for nested work or undo.
+**What order does a queue guarantee?** First in, first out. A stack is last in, first out and is useful for nested work or undo.
 
 A singly linked node holds a value and next link. Keep a tail for append. A doubly linked node also stores its predecessor, enabling constant unlink with a known node. Finding a node by value still takes a scan.
 
 **Invariant.** Empty means both ends are null. Otherwise following next from head visits all queued values in order and ends at tail. Append links the former tail once. Removing the first node preserves the suffix. Reset the tail on the last removal. Both operations take O(1) pointer changes and n nodes take O(n) space.[^lab]
 
-### Enqueue at tail to FIFO job #level/mid
+### Why keep a tail pointer? #level/mid
 
 Appending at the tail without a pointer requires walking the list. A tail makes linking a new end constant work.[^lab]
 
@@ -35,10 +35,11 @@ flowchart LR
 ```
 *Enqueue at tail → Remove head → FIFO job in the example below.*[^lab]
 
-Use `src/queue-list.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/queue-list.mjs`.
+Use `src/queue-list.mjs` for this isolated job-feed exercise. Run `node src/queue-list.mjs`.
 
 > [!example]- Full implementation and assertions
 > ```js
+> import assert from "node:assert/strict"
 > /** @typedef {{value:string,next:Cell|null}} Cell */
 > class Queue {
 >   /** @type {Cell|null} */ head=null
@@ -66,9 +67,9 @@ Use `src/queue-list.mjs` for this isolated job-feed exercise. Start with `import
 
 ### What can break #level/senior
 
-A stale tail after removing the last node can attach new values to a disconnected chain. Verify both empty state and the next insertion.[^lab]
+**Why test a linked queue by draining it and then refilling it?** A stale tail after removing the last node can attach new values to a disconnected chain. Verify both empty state and the next insertion.[^lab]
 
-It offers simple indexed reads and fewer nodes. Clear consumed references and compact periodically to avoid retaining processed jobs. Measure before choosing.[^lab]
+**Would an array with a head cursor be better?** It offers simple indexed reads and fewer nodes. Clear consumed references and compact periodically to avoid retaining processed jobs. Measure before choosing.[^lab]
 
 ### Try it before reading the answer
 
@@ -85,7 +86,7 @@ Reverse the policy for an undo stack.
 > [!question]- What order does a queue guarantee?
 > First in, first out. A stack is last in, first out and is useful for nested work or undo.
 
-> [!question]- Why test drain and refill?
+> [!question]- Why test a linked queue by draining it and then refilling it?
 > A stale tail after removing the last node can attach new values to a disconnected chain. Verify both empty state and the next insertion.
 
 ## Related

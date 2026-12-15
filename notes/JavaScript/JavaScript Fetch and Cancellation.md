@@ -17,9 +17,21 @@ tags: [javascript, enriched, concept]
 > [!abstract] Job feed
 > The feed reports success on a 404 and sometimes displays yesterday’s search. Treat transport, status, parsing, validation and ownership as separate decisions.
 
+## Trace a request
+
+Read the two operations separately. For a URL, use `const response = await fetch(url, { signal })`. For the body, use `const data = await response.json()` only after checking status.[^lab]
+
+| Observation | What happened | Next decision |
+|---|---|---|
+| No Response and a rejection | Network error, browser policy failure or abort | Inspect the signal first. A TypeError alone may not distinguish network and policy failures. |
+| Status 404 | The server answered | Map to a missing job or a domain error. |
+| Status 204 | Success without a body | Skip the reader. Use the endpoint’s empty result. |
+| Status 200 with broken JSON | Body decoding fails | Report the payload problem separately. |
+| Status 200 with an unexpected shape | Syntax was valid | Validate before ranking. |
+
 ## Design and behavior
 
-The first obtains a Response when status and headers arrive. The second waits for the body to be consumed and decoded.
+**Why do Fetch examples await both fetch and response.json?** The first await gets a Response once headers arrive. The second consumes the body and parses the JSON.
 
 **Construct.** Pass a URL or Request and optional init. Use URL.searchParams for GET. For a JSON POST set method, Content-Type and a stringified body. Let the runtime set multipart boundaries for FormData. Browser relative URLs resolve against the document base. Pass an absolute URL in Node.
 
@@ -29,7 +41,7 @@ The first obtains a Response when status and headers arrive. The second waits fo
 
 **Browser policy.** Credentials default to same-origin. Cross-origin credentials need server cooperation. A no-cors opaque response hides status and body. Node scripts do not inherit the page’s cookies or its origin. See [[Web Platform Fetch API]] for credentials, CORS, redirects and request examples.[^lab]
 
-### Request to Read body #level/mid
+### Does a 404 reach catch automatically? #level/mid
 
 HTTP errors can fulfill fetch. Throw explicitly for unacceptable statuses. Network failure, cancellation and JSON decoding can reject at different stages.[^lab]
 
@@ -39,12 +51,16 @@ flowchart LR
 ```
 *Request → Check status → Read body in the example below.*[^lab]
 
-Use `src/fetch-feed.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/fetch-feed.mjs`.
+Use `src/fetch-feed.mjs` for this isolated job-feed exercise. Run `node src/fetch-feed.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 async function jobs(url="data:application/json,%5B1%5D", signal=new AbortController().signal) {
   const response = await fetch(url,{signal:AbortSignal.any([signal,AbortSignal.timeout(3000)])})
-  if (!response.ok) throw new Error("HTTP "+response.status)
+  if (!response.ok) {
+    await response.body?.cancel() // release an unread error body
+    throw new Error("HTTP "+response.status)
+  }
   if (response.status===204) return []
   const data = await response.json()
   if (!Array.isArray(data)) throw new TypeError("Expected a list")
@@ -61,9 +77,9 @@ await assert.rejects(missing.text(),TypeError)
 
 ### What can break #level/senior
 
-A body is a one-use stream. Reading text disturbs it. Parse the text already read or clone before either read, bearing in mind that a slow clone may buffer data.[^lab]
+**Why does logging the body break parsing?** A body is a one-use stream. Reading text disturbs it. Parse the text already read or clone before either read, bearing in mind that a slow clone may buffer data.[^lab]
 
-A completed response or a later transform may escape cancellation. Compare the request generation before publishing success, failure or a loading-state change.[^lab]
+**Is abort enough for latest-search-wins?** A completed response or a later transform may escape cancellation. Compare the request generation before publishing success, failure or a loading-state change.[^lab]
 
 ### Try it before reading the answer
 
@@ -77,7 +93,7 @@ Simulate an empty successful JSON body and a 204.
 
 ## Check yourself
 
-> [!question]- Why are two awaits common?
+> [!question]- Why do Fetch examples await both fetch and response.json?
 > The first obtains a Response when status and headers arrive. The second waits for the body to be consumed and decoded.
 
 > [!question]- Why does logging the body break parsing?
@@ -85,6 +101,6 @@ Simulate an empty successful JSON body and a 204.
 
 ## Related
 
-[[_JavaScript|JavaScript]] · [[JavaScript What Is New]]
+[[_JavaScript|JavaScript]] · [[JavaScript What Is New]] · [[JavaScript Axios and Native Fetch]] · [[JavaScript Scenario - Stale Search Results]] · [[JavaScript Retry and Cancellation Policy]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — WHATWG Fetch, MDN Using Fetch, AbortSignal and Node globals. The job-feed constraints and exercises are teaching examples.

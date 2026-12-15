@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > Setting an existing key replaces the value in its original position. Delete then reinsert to move it to the end.
 >
-> **Learn it** · [[JavaScript Collections and Immutability#Repeated id to Ordered result]]
+> **Learn it** · [[JavaScript Collections and Immutability#How does overwriting affect Map order?]]
 
 ### Q5 · medium · Why can a second traversal be empty? #level/mid
 
 > [!success]- Answer
 > A generator object is a one-shot cursor. Call the generator function again to start an independent traversal.
 >
-> **Learn it** · [[JavaScript Iterators and Generators#Pull to Cleanup]]
+> **Learn it** · [[JavaScript Iterators and Generators#Why can a second traversal be empty?]]
 
 ### Q6 · medium · Why can’t you count WeakMap entries? #level/mid
 
 > [!success]- Answer
 > Enumeration would expose garbage collection timing. Use a normal Map with explicit eviction when counts matter.
 >
-> **Learn it** · [[JavaScript Memory and Resource Lifetimes#Open tab to Release]]
+> **Learn it** · [[JavaScript Memory and Resource Lifetimes#Why can’t you count WeakMap entries?]]
 
 ## Hard
 

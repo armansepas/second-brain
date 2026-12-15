@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Different edit sequences revisit the same prefix pair. Save each subproblem result and combine smaller optimal solutions.
+**What makes edit distance a dynamic programming problem?** Different edit sequences revisit the same prefix pair. Save each subproblem result and combine smaller optimal solutions.
 
 Let D(i,j) be the edit cost for the first i and j code points. Empty prefixes cost the length of the other prefix. A last deletion uses D(i−1,j)+1, insertion D(i,j−1)+1 and alignment D(i−1,j−1) plus zero for equality or one for substitution.
 
 **Proof.** Every optimal edit sequence admits a final alignment step of one of those types. Replacing a nonoptimal prefix would improve the total, a contradiction. Taking the minimum over valid last steps therefore gives the optimum. Fill shorter prefixes first. O(mn) time for nonempty lengths and O(n) DP storage plus input arrays.[^lab]
 
-### Two titles to Edit count #level/mid
+### How does memoization differ from tabulation? #level/mid
 
 Memoization caches recursive calls on demand. Tabulation explicitly fills states in dependency order and avoids recursive stack growth.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Two titles → Prefix states → Edit count in the example below.*[^lab]
 
-Use `src/edit.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/edit.mjs`.
+Use `src/edit.mjs` for this isolated job-feed exercise. Run `node src/edit.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 function distance(a="",b="") {
   const xs=[...a],ys=[...b]
   let prev=Array.from({length:ys.length+1},(_,j)=>j)
@@ -57,9 +58,9 @@ assert.equal(distance("ab","ba"),2)
 
 ### What can break #level/senior
 
-Two rows suffice for the final cost. Recovering a particular edit script requires saved decisions, a larger table or recomputation.[^lab]
+**What information do rolling rows discard?** Two rows suffice for the final cost. Recovering a particular edit script requires saved decisions, a larger table or recomputation.[^lab]
 
-This implementation operates on code points. A user-visible grapheme may span several points. Segment and normalize according to the search contract first.[^lab]
+**Why might an emoji replacement cost more than one?** This implementation operates on code points. A user-visible grapheme may span several points. Segment and normalize according to the search contract first.[^lab]
 
 ### Try it before reading the answer
 
@@ -73,7 +74,7 @@ Explain why ab to ba costs two.
 
 ## Check yourself
 
-> [!question]- What makes this dynamic programming?
+> [!question]- What makes edit distance a dynamic programming problem?
 > Different edit sequences revisit the same prefix pair. Save each subproblem result and combine smaller optimal solutions.
 
 > [!question]- What information do rolling rows discard?

@@ -159,11 +159,11 @@ Support: Chrome 134, Firefox 141, Safari 27.3, Node 24 (as of 2026-11), though t
 
 An importer reports invalid data. Distinguish a user-correctable parse failure from an unexpected programming error.[^lab]
 
-A higher-level error gives operation context. Its cause preserves the lower-level failure for diagnostics.
+**Why retain cause?** A higher-level error gives operation context. Its cause preserves the lower-level failure for diagnostics.
 
 Catch narrowly. Wrap the syntax failure with the page number, preserve its cause and let unrelated failures escape. Keep response bodies out of user-facing errors.[^lab]
 
-### Read to Inspect cause #level/mid
+### Can a catch assume an Error instance? #level/mid
 
 JavaScript permits throwing arbitrary values. Narrow before reading message or cause and preserve unexpected values.[^lab]
 
@@ -173,9 +173,10 @@ flowchart LR
 ```
 *Read → Translate failure → Inspect cause in the example below.*[^lab]
 
-Use `src/causes.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/causes.mjs`.
+Use `src/causes.mjs` for this isolated job-feed exercise. Run `node src/causes.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 function read(text="") {
   try { return JSON.parse(text) }
   catch (cause) {
@@ -188,9 +189,9 @@ assert.throws(()=>read("{"),{message:"Page 3 has invalid JSON"})
 
 ### What can break #level/senior
 
-An abrupt completion in finally overrides a pending return or throw. A cleanup return can silently convert failure into success.[^lab]
+**Why avoid returning from finally?** An abrupt completion in finally overrides a pending return or throw. A cleanup return can silently convert failure into success.[^lab]
 
-Explicit resource disposal can chain SuppressedError objects as cleanup failures replace pending errors. AggregateError groups peer failures such as rejected replicas.[^lab]
+**How do multiple cleanup failures differ from independent failures?** Explicit resource disposal can chain SuppressedError objects as cleanup failures replace pending errors. AggregateError groups peer failures such as rejected replicas.[^lab]
 
 ### Try it before reading the answer
 

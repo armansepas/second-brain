@@ -130,11 +130,11 @@ fmt(5)   // "5 USD": the closure reads the variable when it runs
 
 A tab that is opened repeatedly starts rendering each update more than once. Give the subscriber a way to release its listener.[^lab]
 
-A closure keeps access to surrounding bindings after the outer call returns. Later reads see their current values.
+**What does a closure preserve?** A closure keeps access to surrounding bindings after the outer call returns. Later reads see their current values.
 
 The cleanup function closes over the original callback. Return it to the code that owns the tab so the registration and its lifetime stay together.[^lab]
 
-### Subscribe to Unsubscribe #level/mid
+### Why return a function from mount? #level/mid
 
 The caller can release one subscription without exposing the callback or keeping a global registry.[^lab]
 
@@ -144,9 +144,10 @@ flowchart LR
 ```
 *Subscribe → Capture callback → Unsubscribe in the example below.*[^lab]
 
-Use `src/listeners.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/listeners.mjs`.
+Use `src/listeners.mjs` for this isolated job-feed exercise. Run `node src/listeners.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const bus = new EventTarget()
 let renders = 0
 function mount() {
@@ -163,9 +164,9 @@ assert.equal(renders,1)
 
 ### What can break #level/senior
 
-Each evaluation creates a distinct function. Removal matches event type, callback identity and capture setting.[^lab]
+**Why does an identical inline arrow fail to unsubscribe?** Each evaluation creates a distinct function. Removal matches event type, callback identity and capture setting.[^lab]
 
-A live event target can retain a listener that captures the tab. Remove the listener and inspect other references before blaming garbage collection.[^lab]
+**How could a closed tab stay reachable?** A live event target can retain a listener that captures the tab. Remove the listener and inspect other references before blaming garbage collection.[^lab]
 
 ### Try it before reading the answer
 

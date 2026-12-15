@@ -138,11 +138,11 @@ Inside an ES module, `createRequire(import.meta.url)` gives you a `require` when
 
 Two parts of the dashboard expect one shared store. Their module URLs decide whether they get it.[^lab]
 
-It resolves to the module namespace. A default export is available through its default property.
+**What does dynamic import resolve to?** It resolves to the module namespace. A default export is available through its default property.
 
 Static imports expose live bindings during linking. Dynamic import returns a promise for a namespace. Resolve a small allowlist of optional views and handle a rejected import at the view boundary.[^lab]
 
-### Resolve to Reuse #level/mid
+### Do two imports run initialization twice? #level/mid
 
 Repeated imports of the same resolved ESM URL in one loader normally reuse the module and its state.[^lab]
 
@@ -152,9 +152,10 @@ flowchart LR
 ```
 *Resolve → Evaluate → Reuse in the example below.*[^lab]
 
-Use `src/modules.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/modules.mjs`.
+Use `src/modules.mjs` for this isolated job-feed exercise. Run `node src/modules.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const url = "data:text/javascript,export const store = new Map()"
 const a = await import(url)
 const b = await import(url)
@@ -165,9 +166,9 @@ assert.notEqual(a.store,c.store)
 
 ### What can break #level/senior
 
-Node treats different query strings or fragments as distinct URLs. Unique identities can duplicate state and keep module records alive.[^lab]
+**Why avoid adding timestamps to every import?** Node treats different query strings or fragments as distinct URLs. Unique identities can duplicate state and keep module records alive.[^lab]
 
-A cycle can link successfully. Reading a live lexical binding before its module initializes it throws ReferenceError. Defer the read or extract the shared dependency.[^lab]
+**When does a circular import fail?** A cycle can link successfully. Reading a live lexical binding before its module initializes it throws ReferenceError. Defer the read or extract the shared dependency.[^lab]
 
 ### Try it before reading the answer
 

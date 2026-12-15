@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-It is a linear arrangement satisfying all prerequisite constraints. Several orders may be valid.
+**What is a topological order?** It is a linear arrangement satisfying all prerequisite constraints. Several orders may be valid.
 
 Store edges from each task to its prerequisites. Unseen, active and done are the three DFS states. Reaching an active node closes a directed cycle on the current path. A done node is safe to reuse.
 
 **Proof.** A node is appended only after every prerequisite has finished, so each required ordering holds. Every finite acyclic graph terminates because each unseen node is entered once. O(V+E) expected work and O(V) metadata plus at most V stack frames. A missing key here represents a leaf.[^lab]
 
-### Dependencies to Build plan #level/mid
+### Why distinguish active from done? #level/mid
 
 A return to the current path proves a cycle. Reusing a completed dependency is normal in a directed acyclic graph.[^lab]
 
@@ -35,10 +35,11 @@ flowchart LR
 ```
 *Dependencies → DFS finish order → Build plan in the example below.*[^lab]
 
-Use `src/dag.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/dag.mjs`.
+Use `src/dag.mjs` for this isolated job-feed exercise. Run `node src/dag.mjs`.
 
 > [!example]- Full implementation and assertions
 > ```js
+> import assert from "node:assert/strict"
 > /** @param {Map<string,string[]>} deps */
 > function order(deps) {
 >   const active=new Set(),done=new Set()
@@ -59,9 +60,9 @@ Use `src/dag.mjs` for this isolated job-feed exercise. Start with `import assert
 
 ### What can break #level/senior
 
-This representation points toward prerequisites. With edges from prerequisite to consumer, reverse DFS finish order instead.[^lab]
+**When must you reverse DFS finish order to schedule prerequisites?** This representation points toward prerequisites. With edges from prerequisite to consumer, reverse DFS finish order instead.[^lab]
 
-Use explicit enter and exit stack records or process zero-indegree vertices with a queue. A recursive implementation can overflow even on an acyclic graph.[^lab]
+**How do you handle an extremely deep chain?** Use explicit enter and exit stack records or process zero-indegree vertices with a queue. A recursive implementation can overflow even on an acyclic graph.[^lab]
 
 ### Try it before reading the answer
 
@@ -78,7 +79,7 @@ Make two tasks depend on tags. Does that form a cycle?
 > [!question]- What is a topological order?
 > It is a linear arrangement satisfying all prerequisite constraints. Several orders may be valid.
 
-> [!question]- When would you reverse the result?
+> [!question]- When must you reverse DFS finish order to schedule prerequisites?
 > This representation points toward prerequisites. With edges from prerequisite to consumer, reverse DFS finish order instead.
 
 ## Related

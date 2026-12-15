@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-A parsed JSON value can have any JSON shape. A schema checks application-level constraints.
+**Why validate after response.json?** A parsed JSON value can have any JSON shape. A schema checks application-level constraints.
 
 For a tiny stable format a handwritten guard can be clear. Check null, arrays and required field types explicitly. Zod centralizes nested constraints and returns structured issues with paths. Use parse for exception flow and safeParse for an expected branch.
 
 Choose an unknown-key policy. A plain object schema strips extra keys by default. strictObject rejects them and looseObject preserves them. Treat coercion as a product choice. Install with npm install zod@4.6.7. Continue in [[_Zod|Zod]].[^lab]
 
-### Unknown payload to Trusted row #level/mid
+### When is safeParse helpful? #level/mid
 
 It returns a discriminated result. Inspect success before accessing data or the structured error.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Unknown payload → Schema → Trusted row in the example below.*[^lab]
 
-Use `src/schema.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/schema.mjs`.
+Use `src/schema.mjs` for this isolated job-feed exercise. Run `node src/schema.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 import {z} from "zod"
 const Job=z.object({id:z.string().min(1),score:z.number().int().nonnegative()})
 const bad=Job.array().safeParse([{id:4,score:0}])
@@ -49,9 +50,9 @@ assert.deepEqual(row,{id:"j1",score:0}) // schema owns output shape
 
 ### What can break #level/senior
 
-Whole-array validation makes the page atomic. Per-row validation allows partial display but requires reporting omissions and considering pagination consistency.[^lab]
+**Should one invalid row discard a page?** Whole-array validation makes the page atomic. Per-row validation allows partial display but requires reporting omissions and considering pagination consistency.[^lab]
 
-Transforms, defaults and unknown-key handling may change values. Passing the original onward bypasses the schema’s output contract.[^lab]
+**Why use the parsed output instead of the original object?** Transforms, defaults and unknown-key handling may change values. Passing the original onward bypasses the schema’s output contract.[^lab]
 
 ### Try it before reading the answer
 

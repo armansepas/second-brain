@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-The next sibling branch must start with exactly the parent’s prefix. A matching pop restores that invariant.
+**Why pop a candidate when backtracking over shortlists?** The next sibling branch must start with exactly the parent’s prefix. A matching pop restores that invariant.
 
 Maintain selected positions in increasing order. Each recursive call fixes the next eligible position. Choose it, recurse and undo the choice. Stop when the selection is full or too few positions remain.
 
 **Proof.** Every valid combination has one first position. Its suffix is generated exactly once by induction from later positions. The starting cursor increases, so recursion terminates. For 1≤k≤n the copied outputs alone need Θ(k times C(n,k)) slots. Working state excluding results uses O(k) space.[^lab]
 
-### Candidate to Valid shortlist #level/mid
+### Why recurse from i plus one when enumerating combinations? #level/mid
 
 Later positions prevent both reusing the current item and generating the same positions in another order.[^lab]
 
@@ -35,10 +35,11 @@ flowchart LR
 ```
 *Candidate → Choose or skip → Valid shortlist in the example below.*[^lab]
 
-Use `src/subsets.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/subsets.mjs`.
+Use `src/subsets.mjs` for this isolated job-feed exercise. Run `node src/subsets.mjs`.
 
 > [!example]- Full implementation and assertions
 > ```js
+> import assert from "node:assert/strict"
 > /** @param {string[]} xs @param {number} k */
 > function choose(xs,k) {
 >   if (!Number.isSafeInteger(k)||k<0) throw new RangeError()
@@ -60,9 +61,9 @@ Use `src/subsets.mjs` for this isolated job-feed exercise. Start with `import as
 
 ### What can break #level/senior
 
-A branch may be removed only when no completion can satisfy the contract. Fewer remaining positions than needed is a sufficient proof.[^lab]
+**When is pruning correct?** A branch may be removed only when no completion can satisfy the contract. Fewer remaining positions than needed is a sufficient proof.[^lab]
 
-Positions are distinct here. To produce unique value groups, sort and skip equal sibling choices at the same depth while allowing duplicates deeper down.[^lab]
+**Can repeated values yield duplicate results?** Positions are distinct here. To produce unique value groups, sort and skip equal sibling choices at the same depth while allowing duplicates deeper down.[^lab]
 
 ### Try it before reading the answer
 
@@ -76,7 +77,7 @@ Replace path.slice() with path.
 
 ## Check yourself
 
-> [!question]- Why undo the last choice?
+> [!question]- Why pop a candidate when backtracking over shortlists?
 > The next sibling branch must start with exactly the parent’s prefix. A matching pop restores that invariant.
 
 > [!question]- When is pruning correct?

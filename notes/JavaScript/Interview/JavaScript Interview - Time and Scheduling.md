@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > An Instant represents a point on the timeline. Convert it to the viewer’s zone for display.
 >
-> **Learn it** · [[JavaScript Temporal#Local noon to Elapsed hours]]
+> **Learn it** · [[JavaScript Temporal#How do you represent a globally comparable posting time?]]
 
 ### Q5 · medium · What is a common Date constructor trap? #level/mid
 
 > [!success]- Answer
 > The month number is zero-based in the multi-argument Date constructor. Its components use the local zone.
 >
-> **Learn it** · [[JavaScript Date Fns and Native Dates#Instants to Day label]]
+> **Learn it** · [[JavaScript Date Fns and Native Dates#What is a common Date constructor trap?]]
 
 ### Q6 · medium · Why accept equality at the boundary? #level/mid
 
 > [!success]- Answer
 > The slots are half-open. An interview ending at noon releases the room for another starting at noon.
 >
-> **Learn it** · [[JavaScript Greedy Interval Scheduling#Interview slots to Maximum count]]
+> **Learn it** · [[JavaScript Greedy Interval Scheduling#Why accept equality at the boundary?]]
 
 ## Hard
 

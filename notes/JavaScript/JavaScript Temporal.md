@@ -132,11 +132,11 @@ For browsers without Temporal, MDN says to "install a polyfill if your environme
 
 A listing expires tomorrow at noon in New York. A fixed 24-hour delay can miss that promise.[^lab]
 
-PlainDate represents a calendar date without inventing a time or a time zone.
+**What belongs in a date-only field?** PlainDate represents a calendar date without inventing a time or a time zone.
 
 Use calendar arithmetic for a local deadline and elapsed time for an SLA. Preserve the zone identifier when future wall time matters.[^lab]
 
-### Local noon to Elapsed hours #level/mid
+### How do you represent a globally comparable posting time? #level/mid
 
 An Instant represents a point on the timeline. Convert it to the viewer’s zone for display.[^lab]
 
@@ -146,9 +146,10 @@ flowchart LR
 ```
 *Local noon → Add day → Elapsed hours in the example below.*[^lab]
 
-Use `src/calendar.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/calendar.mjs`.
+Use `src/calendar.mjs` for this isolated job-feed exercise. Run `node src/calendar.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const start = Temporal.ZonedDateTime.from("2025-03-08T12:00[America/New_York]")
 const tomorrow = start.add({days:1})
 assert.equal(tomorrow.hour,12)
@@ -158,9 +159,9 @@ assert.equal(start.add({hours:24}).hour,13) // clocks advanced
 
 ### What can break #level/senior
 
-Adding a calendar day preserves local time across this spring transition. Adding 24 hours lands an hour later on the clock.[^lab]
+**Can tomorrow at noon be 23 hours away?** Adding a calendar day preserves local time across this spring transition. Adding 24 hours lands an hour later on the clock.[^lab]
 
-The disambiguation option can choose earlier, later, compatible or reject. Reject is useful when the user must explicitly choose an occurrence.[^lab]
+**How should a form treat an ambiguous local time?** The disambiguation option can choose earlier, later, compatible or reject. Reject is useful when the user must explicitly choose an occurrence.[^lab]
 
 ### Try it before reading the answer
 

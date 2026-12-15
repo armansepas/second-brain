@@ -134,11 +134,11 @@ You can't mix `??` with `||` or `&&` without parentheses. That's a `SyntaxError`
 
 A minimum salary of zero is different from an omitted filter. Preserve the distinction before coercing.[^lab]
 
-Numeric conversion of an empty or whitespace-only string gives zero. Validate the original text first.
+**Why can a blank filter become zero?** Numeric conversion of an empty or whitespace-only string gives zero. Validate the original text first.
 
 Require decimal digits for this product. Convert only after checking the whole string. A different contract might explicitly permit signs, fractions or grouped digits.[^lab]
 
-### URL field to Salary #level/mid
+### Why reject 2e3 for a salary field that accepts decimal digits only? #level/mid
 
 Number accepts exponent notation. A digits-only product rule is stricter than JavaScript’s number grammar.[^lab]
 
@@ -148,9 +148,10 @@ flowchart LR
 ```
 *URL field → Validate grammar → Salary in the example below.*[^lab]
 
-Use `src/salary.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/salary.mjs`.
+Use `src/salary.mjs` for this isolated job-feed exercise. Run `node src/salary.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 function salary(raw = "") {
   if (!/^[0-9]+$/.test(raw)) return null // reject blanks first
   const n = Number(raw)
@@ -161,9 +162,9 @@ assert.deepEqual(["","0","2e3","9007199254740993"].map(salary),[null,0,null,null
 
 ### What can break #level/senior
 
-Parsing can stop at a non-digit and accept a prefix such as 12 in 12px. Require a full match to reject trailing junk.[^lab]
+**Can parseInt validate a whole field?** Parsing can stop at a non-digit and accept a prefix such as 12 in 12px. Require a full match to reject trailing junk.[^lab]
 
-Large integer strings can round to the same Number. Reject unsafe results or retain the original string for identifiers.[^lab]
+**Why check safety after validating digits?** Large integer strings can round to the same Number. Reject unsafe results or retain the original string for identifiers.[^lab]
 
 ### Try it before reading the answer
 

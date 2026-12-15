@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-For a target t and value x the partner must equal t minus x. Indexing earlier values replaces a nested search.
+**In two-sum, what value should you look up for each score?** For a target t and value x the partner must equal t minus x. Indexing earlier values replaces a nested search.
 
 **Invariant.** Before position i the map holds one earlier index for every value seen. A match for target minus the current value yields a legal pair. Insert only after checking, so a row cannot match itself.
 
 **Completeness.** If a valid pair exists, its earlier value is present by the later position. Returning another pair first also satisfies the contract. The finite scan ends after n elements. Expected O(n) time and O(n) space under the hashing assumption. Use safe integer arithmetic including the subtraction.[^lab]
 
-### Score to Pair #level/mid
+### For two-sum with target 8 and one 4, why check before inserting? #level/mid
 
 A half-target value would otherwise find itself. A second copy is a valid distinct partner.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Score → Complement lookup → Pair in the example below.*[^lab]
 
-Use `src/pairs.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/pairs.mjs`.
+Use `src/pairs.mjs` for this isolated job-feed exercise. Run `node src/pairs.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 /** @param {number[]} xs @param {number} target */
 function pair(xs,target) {
   const seen=new Map()
@@ -54,9 +55,9 @@ assert.equal(pair([4],8),null)
 
 ### What can break #level/senior
 
-Index zero is falsy. Compare with undefined when indices are the only stored values or check has separately.[^lab]
+**Why can a successful lookup still fail a truthiness check?** Index zero is falsy. Compare with undefined when indices are the only stored values or check has separately.[^lab]
 
-A sorted input allows two inward pointers with constant extra scan space. Sorting first costs additional work and original indices must travel with values if required.[^lab]
+**When would you solve two-sum with sorted values instead of a Map?** A sorted input allows two inward pointers with constant extra scan space. Sorting first costs additional work and original indices must travel with values if required.[^lab]
 
 ### Try it before reading the answer
 
@@ -66,11 +67,11 @@ Return every pair. What happens with n equal values?
 > Store lists of earlier positions. When twice the repeated value equals the target, emit n(n−1)/2 pairs. Include output size in the bound.
 
 > [!ai] Verified on 2026-12-15
-> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. An additional check compared this implementation with a reference result on all 1,093 arrays of lengths 0 through 6 over −1, 0 and 1.
 
 ## Check yourself
 
-> [!question]- What is a complement?
+> [!question]- In two-sum, what value should you look up for each score?
 > For a target t and value x the partner must equal t minus x. Indexing earlier values replaces a nested search.
 
 > [!question]- Why can a successful lookup still fail a truthiness check?

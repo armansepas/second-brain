@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-A calendar-day comparison counts crossed date boundaries. A duration measures elapsed time.
+**Why can two minutes count as one day?** A calendar-day comparison counts crossed date boundaries. A duration measures elapsed time.
 
 Use Intl.DateTimeFormat for localized text. Use Temporal for explicit zoned calendar operations on supported targets. date-fns fits existing Date-based code and offers individual pure helpers. Install with npm install date-fns@4.4.0. No separate date-fns topic yet.
 
 Compare the same zone on both sides. Here local Date constructors deliberately use the process zone. A plain calendar comparison has no elapsed-hour meaning. Specify the business zone before deriving dates from remote instants.[^lab]
 
-### Instants to Day label #level/mid
+### What is a common Date constructor trap? #level/mid
 
 The month number is zero-based in the multi-argument Date constructor. Its components use the local zone.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Instants → Calendar policy → Day label in the example below.*[^lab]
 
-Use `src/date-tools.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/date-tools.mjs`.
+Use `src/date-tools.mjs` for this isolated job-feed exercise. Run `node src/date-tools.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 import {differenceInCalendarDays} from "date-fns"
 const a=new Date(2025,0,1,23,59)
 const b=new Date(2025,0,2,0,1)
@@ -49,9 +50,9 @@ assert.equal((+b-+a)/60000,2) // fixture in UTC
 
 ### What can break #level/senior
 
-Offset transitions change the elapsed length of a local day. Compare calendar dates in the specified zone instead.[^lab]
+**Why avoid dividing local midnight differences by 86400000?** Offset transitions change the elapsed length of a local day. Compare calendar dates in the specified zone instead.[^lab]
 
-A helper cannot infer whether the contract uses viewer time, employer time or UTC. Establish that policy before selecting an operation.[^lab]
+**When is a date helper insufficient?** A helper cannot infer whether the contract uses viewer time, employer time or UTC. Establish that policy before selecting an operation.[^lab]
 
 ### Try it before reading the answer
 

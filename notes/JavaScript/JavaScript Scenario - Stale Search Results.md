@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 Should older successes ever be visible? Here only the latest submission owns results, errors and the spinner.
 
-Try it in `src/stale.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/stale.mjs`. Write a failing assertion first.
+Try it in `src/stale.mjs` before opening the solution. Run `node src/stale.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Increment the generation before starting work. Keep the local ticket across awai
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > let current=0, visible=""
 > /** @param {Promise<string>} result */
 > async function show(result) {

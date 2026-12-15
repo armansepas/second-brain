@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 Return one witness or all cycles? One closed path is enough. A shared prerequisite alone is valid.
 
-Try it in `src/cycle.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/cycle.mjs`. Write a failing assertion first.
+Try it in `src/cycle.mjs` before opening the solution. Run `node src/cycle.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Record each entry position before descent. A back edge slices out the cycle. Rem
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > const edges=new Map([["feed",["a"]],["a",["b"]],["b",["a"]]])
 > const active=new Map(),done=new Set()
 > /** @type {string[]} */ const route=[]

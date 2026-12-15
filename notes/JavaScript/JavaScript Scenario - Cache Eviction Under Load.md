@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 Do reads count as use? Yes. A hit refreshes recency even if the cached value is zero.
 
-Try it in `src/evict.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/evict.mjs`. Write a failing assertion first.
+Try it in `src/evict.mjs` before opening the solution. Run `node src/evict.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Every hit moves to the end. On insertion beyond capacity evict the first key. De
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > const cache=new Map()
 > function remember(key="",value=0) {
 >   cache.delete(key); cache.set(key,value)

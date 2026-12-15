@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-A missing or undefined value triggers the default. Null, false and zero survive binding.
+**When is a destructuring default evaluated?** A missing or undefined value triggers the default. Null, false and zero survive binding.
 
 Defaults in patterns run for undefined. Object rest copies remaining own enumerable properties. Array patterns pull from an iterable, allowing skipped positions. Optional chaining stops on nullish receivers. Grouping can end the chain.
 
 Use for-of for iterable values, for-in for enumerable string keys including inherited ones, and Object.entries for own enumerable string keys and values. Use break to stop, continue to skip and return to exit the function. Modules are strict by default, so assigning undeclared bindings fails.[^lab]
 
-### Input to Filter #level/mid
+### Why can optional access still throw? #level/mid
 
 An uninterrupted optional chain short-circuits. Parenthesizing an intermediate result and then reading a property can dereference undefined.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Input → Default missing fields → Filter in the example below.*[^lab]
 
-Use `src/defaults.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/defaults.mjs`.
+Use `src/defaults.mjs` for this isolated job-feed exercise. Run `node src/defaults.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 function limit({size=20, ...filters} = {size:20,remote:true}) {
   return [size ?? 10,filters] // explicit null has its own policy
 }
@@ -49,9 +50,9 @@ assert.deepEqual(first,["open",false])
 
 ### What can break #level/senior
 
-Logical AND returns its first falsy operand or the last operand. Convert a count to an explicit boolean when rendering conditionally.[^lab]
+**What makes a short-circuit expression return zero?** Logical AND returns its first falsy operand or the last operand. Convert a count to an explicit boolean when rendering conditionally.[^lab]
 
-Logical assignments evaluate the left reference once and skip the write if the condition fails. Expanding them into ordinary assignment can invoke a setter unnecessarily.[^lab]
+**What is special about a logical assignment target?** Logical assignments evaluate the left reference once and skip the write if the condition fails. Expanding them into ordinary assignment can invoke a setter unnecessarily.[^lab]
 
 ### Try it before reading the answer
 

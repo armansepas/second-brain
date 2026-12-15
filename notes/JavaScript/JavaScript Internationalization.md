@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Locale controls formatting. The application must supply the currency code for currency style.
+**Who decides the currency?** Locale controls formatting. The application must supply the currency code for currency style.
 
 NumberFormat handles currency, units, precision and notation. DateTimeFormat needs an explicit timeZone for reproducible output. RelativeTimeFormat needs a signed value and unit. ListFormat joins labels, PluralRules selects grammatical categories and Segmenter finds text boundaries.
 
 Pass ordered locale preferences and inspect resolvedOptions when fallback matters. Reuse a Collator for large sorts. Use formatToParts for markup without splitting on punctuation.[^lab]
 
-### Raw value to Label #level/mid
+### Why does Job 10 precede Job 2 by default? #level/mid
 
 A lexical comparison compares digits as text. Numeric collation treats digit runs as numbers.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Raw value → Locale and options → Label in the example below.*[^lab]
 
-Use `src/intl.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/intl.mjs`.
+Use `src/intl.mjs` for this isolated job-feed exercise. Run `node src/intl.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const pay = new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"})
 assert.ok(pay.formatToParts(500).some(x=>x.type==="currency"))
 const compare = new Intl.Collator("en",{numeric:true}).compare
@@ -48,9 +49,9 @@ assert.equal(rel.format(-1,"day"),"yesterday") // display only
 
 ### What can break #level/senior
 
-Locale data and runtime versions can change spacing and punctuation. Assert meaningful parts and pin the environment when exact text matters.[^lab]
+**What makes localized snapshots brittle?** Locale data and runtime versions can change spacing and punctuation. Assert meaningful parts and pin the environment when exact text matters.[^lab]
 
-Only the sign and zero carry ordering meaning. Collator implementations can use different magnitudes.[^lab]
+**Can a comparator return values other than one and minus one?** Only the sign and zero carry ordering meaning. Collator implementations can use different magnitudes.[^lab]
 
 ### Try it before reading the answer
 

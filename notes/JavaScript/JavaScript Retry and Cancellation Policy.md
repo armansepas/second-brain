@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-An attempt budget counts the initial call too. Three attempts permit two retries.
+**What does a retry budget count?** An attempt budget counts the initial call too. Three attempts permit two retries.
 
 Retry only operations whose semantics allow replay. An HTTP status is a product decision. Honor server retry guidance, cap attempts and delay, and add jitter so clients do not synchronize. Parse and validation failures usually require different input.
 
 The exercise injects the wait function so tests need no real clock. In production make the wait abortable too. Pass a combined deadline and caller signal to every attempt.[^lab]
 
-### Attempt to Retry or stop #level/mid
+### Why return await inside the try? #level/mid
 
 Await converts a later rejection into a throw inside the catch boundary. Returning the promise directly lets that rejection escape this handler.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Attempt → Classify failure → Retry or stop in the example below.*[^lab]
 
-Use `src/retry.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/retry.mjs`.
+Use `src/retry.mjs` for this isolated job-feed exercise. Run `node src/retry.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 /** @param {()=>Promise<number>} read @param {(ms:number)=>Promise<void>} wait */
 async function retry(read,wait) {
   for (let attempt=0;;attempt++) {
@@ -57,9 +58,9 @@ assert.deepEqual([...delays],[100,200])
 
 ### What can break #level/senior
 
-A timeout does not establish whether the server applied a write. Require replay-safe semantics or server-side deduplication before repeating it.[^lab]
+**Why avoid retrying every timeout?** A timeout does not establish whether the server applied a write. Require replay-safe semantics or server-side deduplication before repeating it.[^lab]
 
-Attempts and waits accumulate. Carry one overall deadline through calls and backoff, and stop starting work when its budget is exhausted.[^lab]
+**How can independent per-attempt timeouts violate an SLA?** Attempts and waits accumulate. Carry one overall deadline through calls and backoff, and stop starting work when its budget is exhausted.[^lab]
 
 ### Try it before reading the answer
 

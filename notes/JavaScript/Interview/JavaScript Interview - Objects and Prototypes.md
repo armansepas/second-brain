@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > The default check looks for the constructor’s prototype in the chain. Object.create can establish that chain without initialization.
 >
-> **Learn it** · [[JavaScript Prototypes and Classes#Plain record to Branded job]]
+> **Learn it** · [[JavaScript Prototypes and Classes#Why does a fake instance pass instanceof?]]
 
 ### Q5 · medium · Why can object spread preserve a symbol key that JSON drops? #level/mid
 
 > [!success]- Answer
 > Object spread copies own enumerable symbols and strings. Ordinary JSON serialization ignores symbol keys.
 >
-> **Learn it** · [[JavaScript Property Descriptors and Symbols#Job to Export]]
+> **Learn it** · [[JavaScript Property Descriptors and Symbols#Why can object spread preserve a symbol key that JSON drops?]]
 
 ### Q6 · medium · Why pass the receiver to Reflect.get? #level/mid
 
 > [!success]- Answer
 > The receiver becomes this for an accessor. Passing it through preserves nested interception.
 >
-> **Learn it** · [[JavaScript Proxy and Reflect#Property read to Forward]]
+> **Learn it** · [[JavaScript Proxy and Reflect#Why pass the receiver to Reflect.get?]]
 
 ## Hard
 

@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > Iteration yields code points. A grapheme can contain several code points, so use Intl.Segmenter for user-facing boundaries.
 >
-> **Learn it** · [[JavaScript Strings and Unicode#Title to Preview]]
+> **Learn it** · [[JavaScript Strings and Unicode#Does spreading a string solve truncation?]]
 
 ### Q5 · medium · Why can repeated test calls with the same global regex and input disagree? #level/mid
 
 > [!success]- Answer
 > Global and sticky patterns carry lastIndex between calls. Avoid those flags for independent predicates or reset state.
 >
-> **Learn it** · [[JavaScript Regular Expressions#Query to Match tags]]
+> **Learn it** · [[JavaScript Regular Expressions#Why can repeated test calls with the same global regex and input disagree?]]
 
 ### Q6 · medium · Why does Job 10 precede Job 2 by default? #level/mid
 
 > [!success]- Answer
 > A lexical comparison compares digits as text. Numeric collation treats digit runs as numbers.
 >
-> **Learn it** · [[JavaScript Internationalization#Raw value to Label]]
+> **Learn it** · [[JavaScript Internationalization#Why does Job 10 precede Job 2 by default?]]
 
 ## Hard
 

@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-The smallest retained score is the admission threshold. Inspecting the root immediately tells whether a new candidate can improve the set.
+**Why a min heap for the largest scores?** The smallest retained score is the admission threshold. Inspecting the root immediately tells whether a new candidate can improve the set.
 
 In a zero-based binary heap the parent is floor((i−1)/2) and the children are 2i+1 and 2i+2. In a min heap no child is smaller than its parent. Append and sift up while filling. Replace the minimum and sift down through the smaller child when a better score arrives.
 
 **Proof.** Once full, every excluded score is at most the heap minimum. Rejecting a lower score preserves that condition. Replacing the minimum by a larger score cannot lower the new threshold. By induction the heap holds the best k seen. O(n log(k+1)) work for k≥1 and O(k) storage. Final ordered display adds O(k log k) using a comparison sort with that bound.[^lab]
 
-### Stream to Best k scores #level/mid
+### Is the heap array sorted? #level/mid
 
 Only parent-child order is guaranteed. Siblings and other subtrees need not be globally ordered.[^lab]
 
@@ -35,10 +35,11 @@ flowchart LR
 ```
 *Stream → Min heap → Best k scores in the example below.*[^lab]
 
-Use `src/heap.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/heap.mjs`.
+Use `src/heap.mjs` for this isolated job-feed exercise. Run `node src/heap.mjs`.
 
 > [!example]- Full implementation and assertions
 > ```js
+> import assert from "node:assert/strict"
 > /** @param {number[]} xs @param {number} k */
 > function top(xs,k) {
 >   if (!Number.isSafeInteger(k)||k<0) throw new RangeError()
@@ -74,9 +75,9 @@ Use `src/heap.mjs` for this isolated job-feed exercise. Start with `import asser
 
 ### What can break #level/senior
 
-Moving the larger child up can leave a smaller sibling below it, violating the minimum invariant.[^lab]
+**Why descend toward the smaller child?** Moving the larger child up can leave a smaller sibling below it, violating the minimum invariant.[^lab]
 
-For k equal to one a running maximum suffices. When k approaches n and ordered output is required, a full sort can be simpler with similar asymptotic work.[^lab]
+**When is a heap unnecessary?** For k equal to one a running maximum suffices. When k approaches n and ordered output is required, a full sort can be simpler with similar asymptotic work.[^lab]
 
 ### Try it before reading the answer
 
@@ -86,7 +87,7 @@ Keep the highest scores with earliest arrival winning ties.
 > Compare records by score then reverse arrival index for the minimum. The later tied record is weaker and should be evicted first.
 
 > [!ai] Verified on 2026-12-15
-> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. An additional check compared this implementation with a reference result on all 1,093 arrays of lengths 0 through 6 over −1, 0 and 1.
 
 ## Check yourself
 

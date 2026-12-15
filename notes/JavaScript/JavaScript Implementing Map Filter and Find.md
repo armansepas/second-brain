@@ -19,7 +19,7 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Write at the same source index. Appending each result would compact the input when holes exist.
+**Where should a mapped value be written?** Write at the same source index. Appending each result would compact the input when holes exist.
 
 First define a deliberately narrow contract. Use ordinary numeric arrays and pure callbacks. Skip absent positions for map and filter. For find, read every position until the predicate succeeds, including absent ones. The implementations snapshot the upper bound, so appended values do not extend the pass.
 
@@ -27,7 +27,7 @@ Map preserves input indices. Filter writes a dense prefix of survivors. Find exi
 
 Native methods also support an optional thisArg and pass the source as a third callback argument. Generic array-like inputs, species constructors, callback validation and observable property operations require more work than this exercise. Compare with [[JavaScript Implementing Array Methods]] for reduce.[^lab]
 
-### Input indices to Output positions #level/mid
+### What separates find from a full filter pass? #level/mid
 
 find stops at the first match and returns that value. filter finishes the traversal and builds a collection of all matches.[^lab]
 
@@ -37,10 +37,11 @@ flowchart LR
 ```
 *Input indices → Callback → Output positions in the example below.*[^lab]
 
-Use `src/traverse.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/traverse.mjs`.
+Use `src/traverse.mjs` for this isolated job-feed exercise. Run `node src/traverse.mjs`.
 
 > [!example]- Full implementation and assertions
 > ```js
+> import assert from "node:assert/strict"
 > /** @param {number[]} xs @param {(x:number,i:number)=>number} fn */
 > function project(xs,fn) {
 >   const result=Array(xs.length)
@@ -74,9 +75,9 @@ Use `src/traverse.mjs` for this isolated job-feed exercise. Start with `import a
 
 ### What can break #level/senior
 
-find reads every position until a match. An absent property can produce undefined and satisfy the predicate. Check findIndex if the matching index matters.[^lab]
+**Why can a missing position matter to a predicate?** find reads every position until a match. An absent property can produce undefined and satisfy the predicate. Check findIndex if the matching index matters.[^lab]
 
-Fusion interleaves callbacks that originally ran in separate passes. Side effects, index expectations and inspection of the intermediate array can change the result. Establish purity and the callback contract first.[^lab]
+**Can you fuse map followed by filter without changing observable behavior?** Fusion interleaves callbacks that originally ran in separate passes. Side effects, index expectations and inspection of the intermediate array can change the result. Establish purity and the callback contract first.[^lab]
 
 ### Try it before reading the answer
 

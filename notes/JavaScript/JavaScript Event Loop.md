@@ -112,11 +112,11 @@ Why `setTimeout` and not `await Promise.resolve()`? A resolved promise only sche
 
 A scheduling assertion changes after converting the feed to ESM. Reproduce the phase where callbacks were scheduled.[^lab]
 
-A synchronous task runs to completion. A timer delay is a threshold for eligibility, not a deadline.
+**Can a timer interrupt a filter loop?** A synchronous task runs to completion. A timer delay is a threshold for eligibility, not a deadline.
 
 In Node, nextTick uses a separate queue. At CommonJS top level it normally drains before promise jobs. Top-level ESM evaluation already runs as a microtask, so newly scheduled microtasks there can run first.[^lab]
 
-### ESM evaluation to Timer #level/mid
+### Why did a microtask beat nextTick? #level/mid
 
 At ESM top level the microtask queue is already draining. Execution context matters when predicting the order.[^lab]
 
@@ -126,9 +126,10 @@ flowchart LR
 ```
 *ESM evaluation → Microtasks → Timer in the example below.*[^lab]
 
-Use `src/queue.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/queue.mjs`.
+Use `src/queue.mjs` for this isolated job-feed exercise. Run `node src/queue.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const log = ["module"]
 process.nextTick(()=>log.push("tick"))
 queueMicrotask(()=>log.push("micro"))
@@ -138,9 +139,9 @@ assert.deepEqual(log,["module","micro","tick"])
 
 ### What can break #level/senior
 
-The continuation joins the microtask queue. Repeated microtasks can delay the next task and rendering opportunity.[^lab]
+**Why does await on a resolved promise fail to unblock painting?** The continuation joins the microtask queue. Repeated microtasks can delay the next task and rendering opportunity.[^lab]
 
-At Node top level their relative order is unreliable. When both are scheduled inside an I/O callback, the immediate runs in the following check phase before the timer.[^lab]
+**Is setImmediate always earlier than a zero timer?** At Node top level their relative order is unreliable. When both are scheduled inside an I/O callback, the immediate runs in the following check phase before the timer.[^lab]
 
 ### Try it before reading the answer
 

@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 May the system silently choose one occurrence? No. Ask the employer to choose an offset when the local time is ambiguous.
 
-Try it in `src/deadline.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/deadline.mjs`. Write a failing assertion first.
+Try it in `src/deadline.mjs` before opening the solution. Run `node src/deadline.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Reject ambiguous input first. Compute both candidate instants for this known ove
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > const wall="2025-11-02T01:30[America/New_York]"
 > const Z=Temporal.ZonedDateTime
 > assert.throws(()=>Z.from(wall,{disambiguation:"reject"}),RangeError)

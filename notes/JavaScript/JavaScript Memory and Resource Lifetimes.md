@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Reachability matters. A cycle with no path from a live root can be reclaimed.
+**Can a cycle be collected?** Reachability matters. A cycle with no path from a live root can be reclaimed.
 
 Garbage collection can reclaim unreachable cycles. A reachable Map, timer or subscription can keep a whole graph alive. Compare heap snapshots after repeating the same mount and close sequence. Inspect retaining paths from persistent roots.
 
 WeakMap ties metadata to the key’s lifetime. WeakSet tracks membership. WeakRef.deref may return undefined. FinalizationRegistry callbacks are optional cleanup notifications with unpredictable timing. Use explicit disposal for correctness.[^lab]
 
-### Open tab to Release #level/mid
+### Why can’t you count WeakMap entries? #level/mid
 
 Enumeration would expose garbage collection timing. Use a normal Map with explicit eviction when counts matter.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Open tab → Retained reference → Release in the example below.*[^lab]
 
-Use `src/memory.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/memory.mjs`.
+Use `src/memory.mjs` for this isolated job-feed exercise. Run `node src/memory.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const labels = new WeakMap()
 const active = new Set()
 function attach(row={id:"j1"}) {
@@ -53,9 +54,9 @@ assert.equal(active.size,0)
 
 ### What can break #level/senior
 
-A separate strong path through the listener can keep the key alive. Remove the registration and release the cleanup handle.[^lab]
+**Will weak metadata fix a leaking listener?** A separate strong path through the listener can keep the key alive. Remove the registration and release the cleanup handle.[^lab]
 
-Finalization may be delayed or never occur. Release deterministic resources in finally, using or an explicit close operation.[^lab]
+**Why avoid relying on finalizers for shutdown?** Finalization may be delayed or never occur. Release deterministic resources in finally, using or an explicit close operation.[^lab]
 
 ### Try it before reading the answer
 

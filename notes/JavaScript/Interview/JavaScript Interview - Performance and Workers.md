@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > Use it for a specified byte order, mixed numeric fields or an offset that is misaligned for a typed array.
 >
-> **Learn it** · [[JavaScript Binary Data and Typed Arrays#Packet to Job count]]
+> **Learn it** · [[JavaScript Binary Data and Typed Arrays#When should a parser choose DataView?]]
 
 ### Q5 · medium · What happens to the sender’s ArrayBuffer after a worker transfer? #level/mid
 
 > [!success]- Answer
 > The receiving side owns the transferred storage. The original ArrayBuffer is detached and its old views cannot keep using the bytes.
 >
-> **Learn it** · [[JavaScript Workers and Shared Memory#Main thread to Result]]
+> **Learn it** · [[JavaScript Workers and Shared Memory#What happens to the sender’s ArrayBuffer after a worker transfer?]]
 
 ### Q6 · medium · What belongs in an index benchmark? #level/mid
 
 > [!success]- Answer
 > Account for construction, lookup distribution, updates and storage. Confirm that duplicate-key and missing-key behavior agrees first.
 >
-> **Learn it** · [[JavaScript Measuring Performance#Workload to Compare outputs]]
+> **Learn it** · [[JavaScript Measuring Performance#What belongs in an index benchmark?]]
 
 ## Hard
 

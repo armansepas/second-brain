@@ -156,11 +156,11 @@ frozen.tags.push("ts")    // works: the array inside isn't frozen
 
 A later page corrects a title. Keep the original position while replacing the record.[^lab]
 
-Objects compare by identity. Different allocations remain distinct even when all fields match.
+**Why do two equal-looking objects survive a Set?** Objects compare by identity. Different allocations remain distinct even when all fields match.
 
 Choose a key with product meaning. A Set of object references deduplicates only identical references. Indexing by id lets you decide which version survives.[^lab]
 
-### Repeated id to Ordered result #level/mid
+### How does overwriting affect Map order? #level/mid
 
 Setting an existing key replaces the value in its original position. Delete then reinsert to move it to the end.[^lab]
 
@@ -170,9 +170,10 @@ flowchart LR
 ```
 *Repeated id → Map update → Ordered result in the example below.*[^lab]
 
-Use `src/identity.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/identity.mjs`.
+Use `src/identity.mjs` for this isolated job-feed exercise. Run `node src/identity.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const byId = new Map()
 for (const row of [{id:1,v:1},{id:2,v:2},{id:1,v:3}])
   byId.set(row.id,row) // overwrite without moving
@@ -181,9 +182,9 @@ assert.deepEqual([...byId.values()].map(x=>x.v),[3,2])
 
 ### What can break #level/senior
 
-A missing key and an explicitly stored undefined both read as undefined. Use has when presence matters.[^lab]
+**What two cases can Map.get(key) returning undefined represent?** A missing key and an explicitly stored undefined both read as undefined. Use has when presence matters.[^lab]
 
-The specification requires sublinear access on average. Expected constant-time hashing is a useful analysis assumption, not a portable worst-case guarantee.[^lab]
+**Does JavaScript guarantee constant-time Map lookup?** The specification requires sublinear access on average. Expected constant-time hashing is a useful analysis assumption, not a portable worst-case guarantee.[^lab]
 
 ### Try it before reading the answer
 

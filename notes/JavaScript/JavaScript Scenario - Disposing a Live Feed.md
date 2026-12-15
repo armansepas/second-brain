@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 Who owns cleanup? Each panel owns its own subscriptions, including callbacks registered during setup.
 
-Try it in `src/dispose.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/dispose.mjs`. Write a failing assertion first.
+Try it in `src/dispose.mjs` before opening the solution. Run `node src/dispose.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Create a controller on mount and expose an idempotent disposer. Exercise two mou
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > const bus=new EventTarget()
 > let updates=0
 > function mount() {

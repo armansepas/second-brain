@@ -105,11 +105,11 @@ JavaScript checks types only at runtime, when the code is already running. TypeS
 
 The same feed runs on phones and Node. A passing build says little about which methods a customer can call.[^lab]
 
-ECMAScript defines promises. The browser or Node supplies the network operation that returns one.
+**Who supplies fetch?** ECMAScript defines promises. The browser or Node supplies the network operation that returns one.
 
 Treat edition, proposal stage and runtime availability as three independent questions. Probe optional APIs at the boundary and test both implementations. Syntax needs a compatible parser before any probe can run.[^lab]
 
-### Target runtime to Fallback #level/mid
+### Can a finished proposal be unavailable? #level/mid
 
 Stage 4 records standardization progress. A runtime may still lack an implementation.[^lab]
 
@@ -119,9 +119,10 @@ flowchart LR
 ```
 *Target runtime → Capability probe → Fallback in the example below.*[^lab]
 
-Use `src/support.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/support.mjs`.
+Use `src/support.mjs` for this isolated job-feed exercise. Run `node src/support.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const first = (xs = [2, 1], modern = true) =>
   modern && typeof xs.toSorted === "function"
     ? xs.toSorted((a,b) => a-b)[0]
@@ -131,9 +132,9 @@ assert.equal(first(), first(undefined,false))
 
 ### What can break #level/senior
 
-An older parser rejects unfamiliar syntax while loading the file. Deliver compatible syntax or isolate that module.[^lab]
+**Why can a feature check fail before it executes?** An older parser rejects unfamiliar syntax while loading the file. Deliver compatible syntax or isolate that module.[^lab]
 
-Sorting a copy protects the array order, but it still shares objects. A comparator that edits a job can affect both views.[^lab]
+**Does copying an array before sorting protect nested records from an impure comparator?** Sorting a copy protects the array order, but it still shares objects. A comparator that edits a job can affect both views.[^lab]
 
 ### Try it before reading the answer
 

@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-A search should often wait for a quiet period. Debounce coalesces a burst and forwards the latest arguments.
+**Which interaction suits debounce?** A search should often wait for a quiet period. Debounce coalesces a burst and forwards the latest arguments.
 
 A native trailing debounce stores one timer, clears it on every call and schedules the newest arguments. Lodash adds leading, trailing, maxWait, cancel and flush. Throttle instead limits invocation frequency during sustained input.
 
 For a nested optional read, optional chaining and ?? often suffice. Object.groupBy and Map.groupBy cover many grouping tasks. Check key coercion, null handling and output shape before replacing a utility. Install with npm install lodash@4.18.1. No separate Lodash topic yet.[^lab]
 
-### Keystrokes to Search #level/mid
+### Why create one debounced wrapper for a whole stream of input events? #level/mid
 
 The timer belongs to the wrapper. Recreating it per event leaves independent timers alive.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Keystrokes → Quiet period → Search in the example below.*[^lab]
 
-Use `src/lodash.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/lodash.mjs`.
+Use `src/lodash.mjs` for this isolated job-feed exercise. Run `node src/lodash.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 import _ from "lodash"
 const calls=new Set()
 const lookup=_.debounce((q="")=>calls.add(q),200)
@@ -50,9 +51,9 @@ assert.deepEqual([...calls],["js"])
 
 ### What can break #level/senior
 
-Cancel prevents a pending delayed invocation. Already-started work needs its own AbortSignal and a stale-result guard.[^lab]
+**Does Lodash debounce cancellation stop a request already in flight?** Cancel prevents a pending delayed invocation. Already-started work needs its own AbortSignal and a stale-result guard.[^lab]
 
-With both enabled, Lodash invokes on the trailing edge only when more than one call occurred in the wait interval. Test a single event as well as a burst.[^lab]
+**With both edges enabled, does one Lodash debounce call invoke twice?** With both enabled, Lodash invokes on the trailing edge only when more than one call occurred in the wait interval. Test a single event as well as a burst.[^lab]
 
 ### Try it before reading the answer
 
@@ -69,7 +70,7 @@ What changes if the user types forever?
 > [!question]- Which interaction suits debounce?
 > A search should often wait for a quiet period. Debounce coalesces a burst and forwards the latest arguments.
 
-> [!question]- Does cancel stop an in-flight request?
+> [!question]- Does Lodash debounce cancellation stop a request already in flight?
 > Cancel prevents a pending delayed invocation. Already-started work needs its own AbortSignal and a stale-result guard.
 
 ## Related

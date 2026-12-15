@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 Does missing mean zero or unknown? Exclude unknown rows and include an actual zero.
 
-Try it in `src/holes.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/holes.mjs`. Write a failing assertion first.
+Try it in `src/holes.mjs` before opening the solution. Run `node src/holes.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Visit only finite numeric values. Update both fields together. Return null on no
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > /** @param {(number|undefined)[]} xs */
 > function average(xs) {
 >   let n=0,total=0

@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Each edge consumes the next symbol of a key. All descendants share the path prefix.
+**What does a trie edge represent?** Each edge consumes the next symbol of a key. All descendants share the path prefix.
 
 A binary search tree stores ordered keys with smaller keys on the left and greater ones on the right under a distinct-key policy. Search follows a single path of height h. Balancing controls h. Sorted insertion can turn a plain tree into a chain.
 
 A trie consumes a key one symbol at a time. Each traversed edge extends the represented prefix by one code point. Induction on prefix length proves that the reached subtree contains exactly the completions. A missing edge proves there is no match. Expected O(p) lookup for p symbols plus subtree traversal and output costs, assuming typical Map access.[^lab]
 
-### Prefix to Completions #level/mid
+### Why can an ordinary search tree take linear time? #level/mid
 
 Sorted inserts into an unbalanced tree can create a single chain. Search time depends on height.[^lab]
 
@@ -35,10 +35,11 @@ flowchart LR
 ```
 *Prefix → Follow edges → Completions in the example below.*[^lab]
 
-Use `src/trie.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/trie.mjs`.
+Use `src/trie.mjs` for this isolated job-feed exercise. Run `node src/trie.mjs`.
 
 > [!example]- Full implementation and assertions
 > ```js
+> import assert from "node:assert/strict"
 > class Trie {
 >   /** @type {Map<string,Trie>} */ children=new Map()
 >   end=false
@@ -70,9 +71,9 @@ Use `src/trie.mjs` for this isolated job-feed exercise. Start with `import asser
 
 ### What can break #level/senior
 
-The matching subtree can contain the entire dictionary. Limit traversal or cache ranked suggestions for frequently used prefixes.[^lab]
+**Does finding the prefix finish autocomplete?** The matching subtree can contain the entire dictionary. Limit traversal or cache ranked suggestions for frequently used prefixes.[^lab]
 
-Recursive traversal consumes stack depth, copies intermediate arrays and spreads children into function arguments. Stream results with an explicit stack and stop at the display limit.[^lab]
+**Why avoid recursive trie autocomplete that spreads child results into an array?** Recursive traversal consumes stack depth, copies intermediate arrays and spreads children into function arguments. Stream results with an explicit stack and stop at the display limit.[^lab]
 
 ### Try it before reading the answer
 

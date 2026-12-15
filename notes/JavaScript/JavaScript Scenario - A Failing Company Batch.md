@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 Can the feed be partially useful? Yes. Keep a failure record in the original position.
 
-Try it in `src/batch.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/batch.mjs`. Write a failing assertion first.
+Try it in `src/batch.mjs` before opening the solution. Run `node src/batch.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Use a synthetic rejection to exercise the failure path. Associate each settlemen
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > const ids=["a","b","c"]
 > const results=await Promise.allSettled(ids.map(async id=>{
 >   if (id==="b") throw new Error("offline")

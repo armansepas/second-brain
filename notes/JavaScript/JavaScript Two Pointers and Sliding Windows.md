@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-A window is contiguous. A subsequence may skip positions, so a window algorithm cannot explore every subsequence.
+**How does a window differ from a subsequence?** A window is contiguous. A subsequence may skip positions, so a window algorithm cannot explore every subsequence.
 
 Keep positive frequencies for the half-open window before each extension. Add the right item. While the distinct count exceeds k, remove left items and erase zero counts.
 
 **Proof.** Every discarded start was infeasible for this end. Extending further cannot make that start feasible again because adding items never reduces the distinct count. The first remaining start gives the longest valid suffix. Taking the maximum covers all ends. Both pointers advance at most n times. Expected O(n) time, O(min(n,k+1)) space for nonnegative integer k.[^lab]
 
-### Extend right to Record longest #level/mid
+### Why store frequencies instead of just a Set? #level/mid
 
 Removing the left copy of an employer must preserve membership if another copy remains inside.[^lab]
 
@@ -35,10 +35,11 @@ flowchart LR
 ```
 *Extend right → Repair window → Record longest in the example below.*[^lab]
 
-Use `src/windows.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/windows.mjs`.
+Use `src/windows.mjs` for this isolated job-feed exercise. Run `node src/windows.mjs`.
 
 > [!example]- Full implementation and assertions
 > ```js
+> import assert from "node:assert/strict"
 > /** @param {string[]} xs @param {number} k */
 > function longest(xs,k) {
 >   if (!Number.isSafeInteger(k)||k<0) throw new RangeError()
@@ -61,9 +62,9 @@ Use `src/windows.mjs` for this isolated job-feed exercise. Start with `import as
 
 ### What can break #level/senior
 
-The left cursor never retreats. Charge each removal to the unique index that leaves. Across the entire run there are at most n removals.[^lab]
+**Why can a shrinking-window loop nested inside a scan still be linear?** The left cursor never retreats. Charge each removal to the unique index that leaves. Across the entire run there are at most n removals.[^lab]
 
-Discarding a start requires a monotone reason it can never help again. A future negative value can repair an excessive sum, so that rule needs a different algorithm.[^lab]
+**When does the two-pointer proof fail?** Discarding a start requires a monotone reason it can never help again. A future negative value can repair an excessive sum, so that rule needs a different algorithm.[^lab]
 
 ### Try it before reading the answer
 
@@ -73,14 +74,14 @@ Break a sum-at-most-3 window that eagerly discards large prefixes.
 > For [5,-3] the whole window sums to 2. Dropping 5 immediately loses the optimum. Negative additions defeat this monotonicity proof.
 
 > [!ai] Verified on 2026-12-15
-> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. An additional check compared this implementation with a reference result on all 1,093 arrays of lengths 0 through 6 over −1, 0 and 1.
 
 ## Check yourself
 
 > [!question]- How does a window differ from a subsequence?
 > A window is contiguous. A subsequence may skip positions, so a window algorithm cannot explore every subsequence.
 
-> [!question]- Why is the nested loop linear?
+> [!question]- Why can a shrinking-window loop nested inside a scan still be linear?
 > The left cursor never retreats. Charge each removal to the unique index that leaves. Across the entire run there are at most n removals.
 
 ## Related

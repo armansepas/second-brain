@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-A view interprets bytes owned by a buffer. Different views can expose the same storage.
+**How does a typed array view relate to its ArrayBuffer?** A view interprets bytes owned by a buffer. Different views can expose the same storage.
 
 ArrayBuffer owns bytes. Typed views interpret fixed-width elements with platform byte order. Uint8Array is useful for bytes, signed views for negative offsets and float views for measurements. DataView supports explicit endianness and unaligned fields.
 
 Use TextEncoder and TextDecoder for UTF-8. Hex and base64 represent bytes as text. Distinguish byteLength from element length. Resizable buffers have a maximum and views can track length or use fixed bounds.[^lab]
 
-### Packet to Job count #level/mid
+### When should a parser choose DataView? #level/mid
 
 Use it for a specified byte order, mixed numeric fields or an offset that is misaligned for a typed array.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Packet → View → Job count in the example below.*[^lab]
 
-Use `src/binary.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/binary.mjs`.
+Use `src/binary.mjs` for this isolated job-feed exercise. Run `node src/binary.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const bytes = Uint8Array.fromHex("0102ff")
 const view = new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength)
 assert.equal(view.getUint16(0,false),258) // big endian
@@ -50,9 +51,9 @@ assert.throws(()=>view.getUint16(2),RangeError)
 
 ### What can break #level/senior
 
-A subarray can start beyond byte zero. Constructing DataView from its buffer alone discards that offset and length.[^lab]
+**Why might a packet parser read the previous record?** A subarray can start beyond byte zero. Constructing DataView from its buffer alone discards that offset and length.[^lab]
 
-A subarray keeps its backing buffer reachable. Copy the needed range with slice when independent lifetime matters.[^lab]
+**How can a ten-byte subarray retain an entire import buffer?** A subarray keeps its backing buffer reachable. Copy the needed range with slice when independent lifetime matters.[^lab]
 
 ### Try it before reading the answer
 
@@ -66,7 +67,7 @@ Parse the same packet embedded after one prefix byte.
 
 ## Check yourself
 
-> [!question]- What is a view?
+> [!question]- How does a typed array view relate to its ArrayBuffer?
 > A view interprets bytes owned by a buffer. Different views can expose the same storage.
 
 > [!question]- Why might a packet parser read the previous record?

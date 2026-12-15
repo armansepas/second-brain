@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > HTTP errors can fulfill fetch. Throw explicitly for unacceptable statuses. Network failure, cancellation and JSON decoding can reject at different stages.
 >
-> **Learn it** · [[JavaScript Fetch and Cancellation#Request to Read body]]
+> **Learn it** · [[JavaScript Fetch and Cancellation#Does a 404 reach catch automatically?]]
 
 ### Q5 · medium · After migrating from Axios to Fetch, why did a 404 bypass catch? #level/mid
 
 > [!success]- Answer
 > Axios rejects outside 2xx by default. Fetch fulfills on HTTP error statuses, so normalize that difference at the adapter.
 >
-> **Learn it** · [[JavaScript Axios and Native Fetch#HTTP status to Application error]]
+> **Learn it** · [[JavaScript Axios and Native Fetch#After migrating from Axios to Fetch, why did a 404 bypass catch?]]
 
 ### Q6 · medium · Why return await inside the try? #level/mid
 
 > [!success]- Answer
 > Await converts a later rejection into a throw inside the catch boundary. Returning the promise directly lets that rejection escape this handler.
 >
-> **Learn it** · [[JavaScript Retry and Cancellation Policy#Attempt to Retry or stop]]
+> **Learn it** · [[JavaScript Retry and Cancellation Policy#Why return await inside the try?]]
 
 ## Hard
 

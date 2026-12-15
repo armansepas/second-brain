@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Nothing is published before the quiet period. Exactly the final query is published at the deadline.
+**What should a trailing debounce test assert for two quick keystrokes?** Nothing is published before the quiet period. Exactly the final query is published at the deadline.
 
 Use node:test with node:assert/strict for a lightweight Node suite. Vitest offers a runner, expectations, mocks, spies and fake timers. Install with npm install -D vitest@5.1.2. No separate Vitest topic yet.
 
 A unit test isolates the decision, an integration test checks the real adapter, and a regression test preserves a previously failing input. Prefer a fake dependency for deterministic scheduling. Keep a real HTTP test for response semantics.[^lab]
 
-### Arrange to Assert observable behavior #level/mid
+### Why test a 100 ms debounce at 99 ms as well as 100 ms? #level/mid
 
 A test that checks only eventual output can pass even if the implementation fires too soon.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Arrange → Advance clock → Assert observable behavior in the example below.*[^lab]
 
-Use `src/timers.test.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `npx vitest run src/timers.test.mjs`.
+Use `src/timers.test.mjs` for this isolated job-feed exercise. Run `npx vitest run src/timers.test.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 import {it,vi,afterEach} from "vitest"
 afterEach(()=>{vi.useRealTimers();vi.restoreAllMocks()})
 it("publishes only the final query",async()=>{
@@ -57,9 +58,9 @@ it("publishes only the final query",async()=>{
 
 ### What can break #level/senior
 
-Advancing a simulated clock does not exercise real network scheduling, browser rendering or CPU contention. Keep focused integration tests.[^lab]
+**What do fake timers fail to simulate?** Advancing a simulated clock does not exercise real network scheduling, browser rendering or CPU contention. Keep focused integration tests.[^lab]
 
-Fake clocks and spies affect other tests in the same environment. An afterEach hook restores shared state even when an assertion fails.[^lab]
+**Why restore timers after failures too?** Fake clocks and spies affect other tests in the same environment. An afterEach hook restores shared state even when an assertion fails.[^lab]
 
 ### Try it before reading the answer
 
@@ -73,7 +74,7 @@ Delete the clearTimeout line.
 
 ## Check yourself
 
-> [!question]- What is the observable behavior here?
+> [!question]- What should a trailing debounce test assert for two quick keystrokes?
 > Nothing is published before the quiet period. Exactly the final query is published at the deadline.
 
 > [!question]- What do fake timers fail to simulate?

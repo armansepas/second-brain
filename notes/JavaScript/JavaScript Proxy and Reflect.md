@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Most operations forward to the target. The proxy still has a distinct identity.
+**Is a proxy with an empty handler identical to its target?** Most operations forward to the target. The proxy still has a distinct identity.
 
 A proxy routes operations to handler methods called traps. get reads, set writes, has handles in, ownKeys lists keys and deleteProperty handles deletion. apply and construct intercept calls and construction on suitable targets. Reflect offers matching operations with explicit arguments.
 
 Use a proxy when the interface genuinely needs transparent interception. An explicit function is easier to test when there is only one operation. Proxy.revocable lets an owner invalidate a temporary view.[^lab]
 
-### Property read to Forward #level/mid
+### Why pass the receiver to Reflect.get? #level/mid
 
 The receiver becomes this for an accessor. Passing it through preserves nested interception.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Property read → Trap → Forward in the example below.*[^lab]
 
-Use `src/proxy.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/proxy.mjs`.
+Use `src/proxy.mjs` for this isolated job-feed exercise. Run `node src/proxy.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const seen = new Set()
 const job = {title:"JS",get label(){return this.title}}
 const view = new Proxy(job,{
@@ -52,9 +53,9 @@ assert.deepEqual([...seen],["label","title"])
 
 ### What can break #level/senior
 
-Proxy invariants protect the target. Returning a different value for a fixed non-writable, non-configurable own data property throws TypeError.[^lab]
+**Can a trap lie about every field?** Proxy invariants protect the target. Returning a different value for a fixed non-writable, non-configurable own data property throws TypeError.[^lab]
 
-Private fields belong to the branded target. A getter running with the proxy as receiver can fail the private check. Explicit adapters can preserve the intended receiver.[^lab]
+**Why can a proxy break a private getter?** Private fields belong to the branded target. A getter running with the proxy as receiver can fail the private check. Explicit adapters can preserve the intended receiver.[^lab]
 
 ### Try it before reading the answer
 
@@ -68,7 +69,7 @@ Forward with target[key] instead. Which access disappears?
 
 ## Check yourself
 
-> [!question]- What happens with an empty handler?
+> [!question]- Is a proxy with an empty handler identical to its target?
 > Most operations forward to the target. The proxy still has a distinct identity.
 
 > [!question]- Can a trap lie about every field?

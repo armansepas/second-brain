@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > The caller can release one subscription without exposing the callback or keeping a global registry.
 >
-> **Learn it** · [[JavaScript Scope and Closures#Subscribe to Unsubscribe]]
+> **Learn it** · [[JavaScript Scope and Closures#Why return a function from mount?]]
 
 ### Q5 · medium · Can call redirect a bound callback? #level/mid
 
 > [!success]- Answer
 > Calling a bound method with call uses the original bound receiver. Bound arguments precede new arguments.
 >
-> **Learn it** · [[JavaScript this Keyword#Method to Callback]]
+> **Learn it** · [[JavaScript this Keyword#Can call redirect a bound callback?]]
 
 ### Q6 · medium · What is the difference between composition and currying? #level/mid
 
 > [!success]- Answer
 > Composition connects outputs to inputs. Currying lets you supply one parameter now and another later.
 >
-> **Learn it** · [[JavaScript Function Composition and Memoization#Configuration to Reusable search]]
+> **Learn it** · [[JavaScript Function Composition and Memoization#What is the difference between composition and currying?]]
 
 ## Hard
 

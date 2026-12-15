@@ -19,7 +19,7 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-some stops at the first truthy predicate. Use find to retrieve the actual row.
+**Which method answers whether any job is open?** some stops at the first truthy predicate. Use find to retrieve the actual row.
 
 | Need | Methods and behavior |
 |---|---|
@@ -35,7 +35,7 @@ some stops at the first truthy predicate. Use find to retrieve the actual row.
 
 Predicates usually receive value, index and array. Supply thisArg for ordinary callbacks where supported. An arrow ignores it. Use for-of when control flow needs await or break.[^lab]
 
-### Jobs to Visible ids #level/mid
+### What does every return on an empty array, and why? #level/mid
 
 No element violates the condition. Require positive length separately when at least one match must exist.[^lab]
 
@@ -45,9 +45,10 @@ flowchart LR
 ```
 *Jobs → Choose result shape → Visible ids in the example below.*[^lab]
 
-Use `src/arrays.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/arrays.mjs`.
+Use `src/arrays.mjs` for this isolated job-feed exercise. Run `node src/arrays.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const jobs = [{id:1,open:false},{id:2,open:true}]
 const ids = jobs.flatMap(j=>j.open?[j.id]:[]) // zero or one result
 assert.deepEqual(ids,[2])
@@ -60,9 +61,9 @@ assert.equal([NaN].indexOf(NaN),-1)
 
 ### What can break #level/senior
 
-A promise is truthy. filter checks the immediate result. Await the flags first and filter by index, bounding concurrency for large inputs.[^lab]
+**Why does an async filter keep closed jobs?** A promise is truthy. filter checks the immediate result. Await the flags first and filter by index, bounding concurrency for large inputs.[^lab]
 
-map passes the index as the second argument. parseInt interprets it as the radix. Wrap it in a one-argument callback with an explicit base.[^lab]
+**Predict ["10","10","10"].map(parseInt). Why does it produce 10, NaN and 2?** map passes the index as the second argument. parseInt interprets it as the radix. Wrap it in a one-argument callback with an explicit base.[^lab]
 
 ### Try it before reading the answer
 

@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > A cursor advances without asking the array to move its remaining indexed properties. Repeated front deletions can undermine linear merging.
 >
-> **Learn it** · [[JavaScript Stable Merge Sort#Sorted pages to Stable feed]]
+> **Learn it** · [[JavaScript Stable Merge Sort#Why use cursors instead of repeated shift?]]
 
 ### Q5 · medium · Is the heap array sorted? #level/mid
 
 > [!success]- Answer
 > Only parent-child order is guaranteed. Siblings and other subtrees need not be globally ordered.
 >
-> **Learn it** · [[JavaScript Heaps and Top K#Stream to Best k scores]]
+> **Learn it** · [[JavaScript Heaps and Top K#Is the heap array sorted?]]
 
 ### Q6 · medium · Why store frequencies instead of just a Set? #level/mid
 
 > [!success]- Answer
 > Removing the left copy of an employer must preserve membership if another copy remains inside.
 >
-> **Learn it** · [[JavaScript Two Pointers and Sliding Windows#Extend right to Record longest]]
+> **Learn it** · [[JavaScript Two Pointers and Sliding Windows#Why store frequencies instead of just a Set?]]
 
 ## Hard
 

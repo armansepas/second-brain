@@ -117,11 +117,11 @@ The trade-off: every instance gets its own copy of `toggle`, while `add` exists 
 
 A job counter works as a method but fails when passed to a scheduler. Decide who owns the receiver.[^lab]
 
-The call expression supplies the receiver. Extracting the function loses that relationship.
+**What determines this in a normal method call?** The call expression supplies the receiver. Extracting the function loses that relationship.
 
 Use call for positional arguments, apply for a list and bind when the function must travel. An arrow inside a method can read the enclosing receiver.[^lab]
 
-### Method to Callback #level/mid
+### Can call redirect a bound callback? #level/mid
 
 Calling a bound method with call uses the original bound receiver. Bound arguments precede new arguments.[^lab]
 
@@ -131,9 +131,10 @@ flowchart LR
 ```
 *Method → Bind once → Callback in the example below.*[^lab]
 
-Use `src/receiver.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/receiver.mjs`.
+Use `src/receiver.mjs` for this isolated job-feed exercise. Run `node src/receiver.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const stats = { count:0, add(n=1){ this.count+=n } }
 const increment = stats.add.bind(stats,2)
 increment.call({count:50}) // the original binding wins
@@ -144,9 +145,9 @@ assert.equal(stats.count,5)
 
 ### What can break #level/senior
 
-Each bind creates a new wrapper. Passing another wrapper to removeEventListener leaves the original registration active.[^lab]
+**Why can binding during cleanup leak listeners?** Each bind creates a new wrapper. Passing another wrapper to removeEventListener leaves the original registration active.[^lab]
 
-When the target is constructible, construction supplies the new instance as receiver. Bound arguments still apply and binding cannot make an arrow constructible.[^lab]
+**Does new respect a bound receiver?** When the target is constructible, construction supplies the new instance as receiver. Bound arguments still apply and binding cannot make an arrow constructible.[^lab]
 
 ### Try it before reading the answer
 

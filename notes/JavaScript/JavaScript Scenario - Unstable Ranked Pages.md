@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 Do we need a fixed order across different inputs? Yes, for distinct stable ids at a fixed dataset revision.
 
-Try it in `src/ranking.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/ranking.mjs`. Write a failing assertion first.
+Try it in `src/ranking.mjs` before opening the solution. Run `node src/ranking.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Compare descending finite scores then ascending id. Exercise reversed arrival an
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > const jobs=[{id:"z",s:5},{id:"a",s:5},{id:"b",s:9}]
 > function order(rows=jobs) {
 >   return rows.toSorted((a,b)=>b.s-a.s||(a.id<b.id?-1:a.id>b.id?1:0))

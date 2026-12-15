@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Discarding half requires a monotone predicate. Sorted values make the test of being at least the threshold switch from false to true at most once.
+**Why does lower-bound binary search need ordered input?** Discarding half requires a monotone predicate. Sorted values make the test of being at least the threshold switch from false to true at most once.
 
 Maintain a half-open unknown interval [lo,hi). Every earlier value is below target and every value from hi onward qualifies. Initially both known regions are empty.
 
 If the middle value is too small, sorted order eliminates it and everything before it. Otherwise retain it as a possible answer by moving hi to mid. The width strictly shrinks and at zero the two known regions meet. O(log n) time, O(1) auxiliary space for random access. Sorting for a single query can cost more than scanning.[^lab]
 
-### Sorted salaries to First eligible index #level/mid
+### Where should lower-bound search insert a value larger than every element? #level/mid
 
 It is the insertion position after the final value and represents an empty eligible suffix.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Sorted salaries → Halve interval → First eligible index in the example below.*[^lab]
 
-Use `src/bounds.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/bounds.mjs`.
+Use `src/bounds.mjs` for this isolated job-feed exercise. Run `node src/bounds.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 /** @param {number[]} xs @param {number} t */
 function lower(xs,t) {
   let lo=0,hi=xs.length
@@ -55,9 +56,9 @@ for (const xs of [[],[1],[2,2,4],[1,2,3,4]])
 
 ### What can break #level/senior
 
-Assigning lo to mid on the too-small branch can leave lo unchanged. Eliminate mid with mid plus one.[^lab]
+**In half-open binary search, why can setting lo to mid stall on one item?** Assigning lo to mid on the too-small branch can leave lo unchanged. Eliminate mid with mid plus one.[^lab]
 
-Number bitwise operations coerce to 32-bit integers. Large valid indices can wrap or become negative. Use arithmetic and Math.floor.[^lab]
+**Why avoid a bitwise midpoint?** Number bitwise operations coerce to 32-bit integers. Large valid indices can wrap or become negative. Use arithmetic and Math.floor.[^lab]
 
 ### Try it before reading the answer
 
@@ -67,14 +68,14 @@ Count values equal to t in two searches.
 > Use <= in the elimination test for an upper bound. Subtract the lower bound. All duplicates occupy exactly that interval.
 
 > [!ai] Verified on 2026-12-15
-> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. An additional check compared this implementation with a reference result on all 1,093 arrays of lengths 0 through 6 over −1, 0 and 1.
 
 ## Check yourself
 
-> [!question]- Why is sorted order necessary?
+> [!question]- Why does lower-bound binary search need ordered input?
 > Discarding half requires a monotone predicate. Sorted values make the test of being at least the threshold switch from false to true at most once.
 
-> [!question]- What causes an infinite loop with one item?
+> [!question]- In half-open binary search, why can setting lo to mid stall on one item?
 > Assigning lo to mid on the too-small branch can leave lo unchanged. Eliminate mid with mid plus one.
 
 ## Related

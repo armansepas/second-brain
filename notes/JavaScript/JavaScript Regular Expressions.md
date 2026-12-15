@@ -19,7 +19,7 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-includes and startsWith already express literal intent. Regex is useful when structure or captures matter.
+**When is a literal string method preferable?** includes and startsWith already express literal intent. Regex is useful when structure or captures matter.
 
 Use a literal for fixed patterns and new RegExp for dynamic ones. Anchors constrain positions, brackets select one character, parentheses group, a vertical bar offers alternatives. Star, plus, question mark and {m,n} control repetition. A trailing question mark makes a quantifier lazy.
 
@@ -27,7 +27,7 @@ Flags g and y track position, i ignores case, m changes line anchors, s lets dot
 
 test answers yes/no, exec returns a match with captures, matchAll iterates matches with a global pattern. Prefer literal includes for literal substring search. Bound input and avoid nested ambiguous repetition on long data.[^lab]
 
-### Query to Match tags #level/mid
+### Why can repeated test calls with the same global regex and input disagree? #level/mid
 
 Global and sticky patterns carry lastIndex between calls. Avoid those flags for independent predicates or reset state.[^lab]
 
@@ -37,9 +37,10 @@ flowchart LR
 ```
 *Query → Escape literal → Match tags in the example below.*[^lab]
 
-Use `src/patterns.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/patterns.mjs`.
+Use `src/patterns.mjs` for this isolated job-feed exercise. Run `node src/patterns.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 const tag = "C++"
 const pattern = new RegExp("^(?:" + RegExp.escape(tag) + ")$","iu")
 assert.ok(pattern.test("c++"))
@@ -52,9 +53,9 @@ assert.equal(stateful.test("js"),false) // lastIndex moved
 
 ### What can break #level/senior
 
-Laziness changes the order of attempts. Ambiguous paths can still require extensive backtracking. Simplify the grammar and limit input.[^lab]
+**Does a lazy quantifier guarantee linear time?** Laziness changes the order of attempts. Ambiguous paths can still require extensive backtracking. Simplify the grammar and limit input.[^lab]
 
-RegExp.escape makes a fragment literal even near other syntax. It cannot fix ambiguous repetition in the surrounding expression.[^lab]
+**Why escape interpolated text before constructing a pattern?** RegExp.escape makes a fragment literal even near other syntax. It cannot fix ambiguous repetition in the surrounding expression.[^lab]
 
 ### Try it before reading the answer
 

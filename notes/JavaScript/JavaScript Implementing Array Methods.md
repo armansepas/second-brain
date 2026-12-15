@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-It carries the previous result into the next callback. With no seed the first present element initializes it.
+**What does the accumulator hold in reduce?** It carries the previous result into the next callback. With no seed the first present element initializes it.
 
 **Pattern.** Snapshot length, test presence at visit time, call the user function, then update the result. For map allocate the full length and write to the original index. For filter append matches. For reduce replace the accumulator.
 
 The exercise models ordinary numeric arrays. The standard also handles array-like receivers, callback validation, inherited indices and, for some copying methods, subclass constructors. Use built-ins for production.[^lab]
 
-### Snapshot length to Accumulator #level/mid
+### Does mapping a sparse array fill its holes? #level/mid
 
 map skips absent positions and preserves holes. filter packs matches. find visits missing positions as undefined on an ordinary array.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Snapshot length → Skip absent positions → Accumulator in the example below.*[^lab]
 
-Use `src/fold.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/fold.mjs`.
+Use `src/fold.mjs` for this isolated job-feed exercise. Run `node src/fold.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 /** @param {number[]} xs @param {(a:number,b:number)=>number} combine @param {number[]} seed */
 function fold(xs,combine,...seed) {
   let ready = seed.length>0, acc = seed[0]
@@ -57,9 +58,9 @@ assert.throws(()=>fold([],Math.max),TypeError)
 
 ### What can break #level/senior
 
-An explicitly supplied undefined is still a seed in native reduce. Omitting the argument follows a different initialization rule.[^lab]
+**Why distinguish reduce(fn) from reduce(fn, undefined)?** An explicitly supplied undefined is still a seed in native reduce. Omitting the argument follows a different initialization rule.[^lab]
 
-Copying a growing prefix on every step copies a triangular number of elements. A locally owned output with amortized appends avoids quadratic copying.[^lab]
+**How does spreading the accumulator affect complexity?** Copying a growing prefix on every step copies a triangular number of elements. A locally owned output with amortized appends avoids quadratic copying.[^lab]
 
 ### Try it before reading the answer
 
@@ -73,10 +74,10 @@ Append a new value during the first callback. Should it count?
 
 ## Check yourself
 
-> [!question]- What is the accumulator?
+> [!question]- What does the accumulator hold in reduce?
 > It carries the previous result into the next callback. With no seed the first present element initializes it.
 
-> [!question]- Why inspect the seed argument count?
+> [!question]- Why distinguish reduce(fn) from reduce(fn, undefined)?
 > An explicitly supplied undefined is still a seed in native reduce. Omitting the argument follows a different initialization rule.
 
 ## Related

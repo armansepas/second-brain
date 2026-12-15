@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-It observes its inputs. Work usually starts when the async functions are called during mapping.
+**Why does Promise.all not limit concurrency?** It observes its inputs. Work usually starts when the async functions are called during mapping.
 
 Hand workers lazy tasks. Calling all loaders before passing their promises to a limiter already starts the work. A cursor claimed synchronously before await assigns each index once within this agent.
 
 A concurrency limit caps active calls. A rate limit caps starts over time. Backpressure slows the producer when consumers fall behind. An eager array of queued tasks can still exhaust memory. Pull from an async iterator for an unbounded source.[^lab]
 
-### Pending ids to Ordered results #level/mid
+### How can a worker pool preserve input order when calls finish out of order? #level/mid
 
 Record each result at the claimed input index. Completing out of order no longer changes output position.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *Pending ids → Bounded workers → Ordered results in the example below.*[^lab]
 
-Use `src/pool.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/pool.mjs`.
+Use `src/pool.mjs` for this isolated job-feed exercise. Run `node src/pool.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 /** @param {number[]} ids @param {number} limit @param {(n:number)=>Promise<number>} load */
 async function pool(ids,limit,load) {
   if (!Number.isSafeInteger(limit)||limit<1) throw new RangeError()
@@ -57,9 +58,9 @@ assert.deepEqual(await pool([3,1,2],2,async x=>2*x),[6,2,4])
 
 ### What can break #level/senior
 
-A single agent runs the check and increment without an await between them. Moving a yield into that gap can give multiple workers the same index.[^lab]
+**Why can async workers in one agent safely claim a shared index with next++ before awaiting?** A single agent runs the check and increment without an await between them. Moving a yield into that gap can give multiple workers the same index.[^lab]
 
-Fast completions can still exceed a per-second quota. An unbounded waiting queue can still exhaust memory. Control rate and admission separately.[^lab]
+**Can a concurrency limit prevent overload by itself?** Fast completions can still exceed a per-second quota. An unbounded waiting queue can still exhaust memory. Control rate and admission separately.[^lab]
 
 ### Try it before reading the answer
 
@@ -76,7 +77,7 @@ Make worker one reject while another is pending.
 > [!question]- Why does Promise.all not limit concurrency?
 > It observes its inputs. Work usually starts when the async functions are called during mapping.
 
-> [!question]- Why is the cursor safe here?
+> [!question]- Why can async workers in one agent safely claim a shared index with next++ before awaiting?
 > A single agent runs the check and increment without an await between them. Moving a yield into that gap can give multiple workers the same index.
 
 ## Related

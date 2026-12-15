@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > Number accepts exponent notation. A digits-only product rule is stricter than JavaScript’s number grammar.
 >
-> **Learn it** · [[JavaScript Values and Types#URL field to Salary]]
+> **Learn it** · [[JavaScript Values and Types#Why reject 2e3 for a salary field that accepts decimal digits only?]]
 
 ### Q5 · medium · Why can optional access still throw? #level/mid
 
 > [!success]- Answer
 > An uninterrupted optional chain short-circuits. Parenthesizing an intermediate result and then reading a property can dereference undefined.
 >
-> **Learn it** · [[JavaScript Operators and Destructuring#Input to Filter]]
+> **Learn it** · [[JavaScript Operators and Destructuring#Why can optional access still throw?]]
 
 ### Q6 · medium · Can BigInt repair a rounded Number? #level/mid
 
 > [!success]- Answer
 > Converting after rounding cannot restore the missing digit. Parse the original decimal string or use reviver source for primitive tokens.
 >
-> **Learn it** · [[JavaScript Numbers BigInt and JSON#JSON token to Exact id]]
+> **Learn it** · [[JavaScript Numbers BigInt and JSON#Can BigInt repair a rounded Number?]]
 
 ## Hard
 

@@ -19,13 +19,13 @@ tags: [javascript, enriched, concept]
 
 ## Design and behavior
 
-Its result depends only on its inputs and it has no externally observable side effects.
+**What makes a ranking function pure?** Its result depends only on its inputs and it has no externally observable side effects.
 
 Start with a pure function for decisions. Put fetching, storage, clocks and rendering at boundaries. Inject only the dependencies that vary. Composition combines independent behaviors without forcing a subclass for every filter.
 
 Make input ownership, order, tie-breaking and failure policy part of the API. A plain function is adequate when there is no persistent lifecycle. Use a factory for private state and a class when instances have durable invariants.[^lab]
 
-### External data to Effect #level/mid
+### Where should a clock enter a scoring rule? #level/mid
 
 Pass a fixed timestamp into the calculation. Let the caller obtain the real time once per ranking operation.[^lab]
 
@@ -35,9 +35,10 @@ flowchart LR
 ```
 *External data → Pure decision → Effect in the example below.*[^lab]
 
-Use `src/design.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/design.mjs`.
+Use `src/design.mjs` for this isolated job-feed exercise. Run `node src/design.mjs`.
 
 ```js
+import assert from "node:assert/strict"
 /** @param {{id:string,score:number}[]} rows */
 function rank(rows) {
   return rows.toSorted((a,b)=>b.score-a.score || (a.id<b.id?-1:a.id>b.id?1:0))
@@ -49,9 +50,9 @@ assert.equal(input[0].id,"b") // preserve the caller's array
 
 ### What can break #level/senior
 
-Stability preserves incoming order among equals. Different page arrival orders can still move tied jobs. A unique secondary key makes ordering reproducible.[^lab]
+**Why require a tie-breaker when sort is stable?** Stability preserves incoming order among equals. Different page arrival orders can still move tied jobs. A unique secondary key makes ordering reproducible.[^lab]
 
-A boundary earns its cost when a real dependency varies or an invariant needs one owner. A wrapper that forwards everything can hide useful behavior without isolating change.[^lab]
+**When is a new abstraction justified?** A boundary earns its cost when a real dependency varies or an invariant needs one owner. A wrapper that forwards everything can hide useful behavior without isolating change.[^lab]
 
 ### Try it before reading the answer
 

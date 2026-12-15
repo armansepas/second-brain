@@ -23,7 +23,7 @@ tags: [javascript, enriched, scenario]
 
 Is arrival order authoritative? Here revision wins and equal revisions keep the first copy.
 
-Try it in `src/duplicates.mjs` before opening the solution. Use `import assert from "node:assert/strict"` and run `node src/duplicates.mjs`. Write a failing assertion first.
+Try it in `src/duplicates.mjs` before opening the solution. Run `node src/duplicates.mjs`. Write a failing assertion first.
 
 ## Options #level/mid
 
@@ -35,6 +35,7 @@ Keep the highest revision per id. Overwriting an existing Map entry preserves it
 
 > [!example]- Compare your implementation
 > ```js
+> import assert from "node:assert/strict"
 > const rows=[{id:"a",v:1},{id:"b",v:1},{id:"a",v:3},{id:"a",v:2}]
 > const index=new Map()
 > for (const x of rows) {

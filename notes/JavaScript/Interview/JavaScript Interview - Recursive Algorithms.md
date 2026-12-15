@@ -51,21 +51,21 @@ tags: [javascript, enriched, interview]
 > [!success]- Answer
 > A return to the current path proves a cycle. Reusing a completed dependency is normal in a directed acyclic graph.
 >
-> **Learn it** · [[JavaScript Dependency Ordering and Cycles#Dependencies to Build plan]]
+> **Learn it** · [[JavaScript Dependency Ordering and Cycles#Why distinguish active from done?]]
 
 ### Q5 · medium · Why recurse from i plus one when enumerating combinations? #level/mid
 
 > [!success]- Answer
 > Later positions prevent both reusing the current item and generating the same positions in another order.
 >
-> **Learn it** · [[JavaScript Backtracking and Subsets#Candidate to Valid shortlist]]
+> **Learn it** · [[JavaScript Backtracking and Subsets#Why recurse from i plus one when enumerating combinations?]]
 
 ### Q6 · medium · How does memoization differ from tabulation? #level/mid
 
 > [!success]- Answer
 > Memoization caches recursive calls on demand. Tabulation explicitly fills states in dependency order and avoids recursive stack growth.
 >
-> **Learn it** · [[JavaScript Dynamic Programming and Edit Distance#Two titles to Edit count]]
+> **Learn it** · [[JavaScript Dynamic Programming and Edit Distance#How does memoization differ from tabulation?]]
 
 ## Hard
 
