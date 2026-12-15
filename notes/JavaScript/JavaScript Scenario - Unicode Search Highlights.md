@@ -50,7 +50,7 @@ Normalized offsets cannot safely index the source. A multi-grapheme query needs 
 
 ## Say it in 30 seconds
 
-Segment the original title. Normalized offsets cannot safely index the source. Here it must preserve the original spelling and highlight an entire grapheme.
+Here it must preserve the original spelling and highlight an entire grapheme. Segment the original title. Compare a single-grapheme query in NFC. Return the original UTF-16 offsets, which slice understands.
 
 ## Check yourself
 
