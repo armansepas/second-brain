@@ -56,7 +56,7 @@ Remove the guard. The older result overwrites the new one even though each promi
 
 ## Say it in 30 seconds
 
-Increment the generation before starting work. Remove the guard. Here only the latest submission owns results, errors and the spinner.
+Here only the latest submission owns results, errors and the spinner. Increment the generation before starting work. Keep the local ticket across await. Publish only if it still matches. Run the same check in catch and finally.
 
 ## Check yourself
 
