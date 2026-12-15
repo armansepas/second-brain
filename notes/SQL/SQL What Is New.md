@@ -17,9 +17,9 @@ tags: [sql, enriched, concept]
 > [!abstract] SQL on PostgreSQL 19.0 · checked 2026-12-15
 > The November 29 source already targeted 19.0. These are features of the November 19 release newly taught here. This checkpoint tracks PostgreSQL support separately from SQL standard editions.[^1]
 
-## Missing observations #level/mid
+## Missing observations
 
-A job has scores 9, missing, 7. Ordinary LAG respects the missing observation. PostgreSQL 19 adds IGNORE NULLS and explicit RESPECT NULLS for LAG, LEAD, FIRST_VALUE, LAST_VALUE and NTH_VALUE. Use the default when the previous event matters and skip gaps when the previous measurement matters. See [[SQL Window Functions#Partition order and frame]].[^1]
+#level/mid A job has scores 9, missing, 7. Ordinary LAG respects the missing observation. PostgreSQL 19 adds IGNORE NULLS and explicit RESPECT NULLS for LAG, LEAD, FIRST_VALUE, LAST_VALUE and NTH_VALUE. Use the default when the previous event matters and skip gaps when the previous measurement matters. See [[SQL Window Functions#Partition order and frame]].[^1]
 
 ```sql
 -- The second job lacks a measurement.
@@ -34,9 +34,9 @@ INSERT INTO imports VALUES(1) ON CONFLICT(id) DO SELECT RETURNING id;
 > [!ai] Verified on PostgreSQL 19.0
 > Job 3 returned NULL and 9. Both inserts returned 1 in a fresh session.
 
-## Return a conflicting row #level/senior
+## Return a conflicting row
 
-DO NOTHING RETURNING yields no row for a skipped insert. PostgreSQL 19 adds DO SELECT to return the existing row without manufacturing an update. It can request a row lock. Keep DO UPDATE for a genuine change. Check the minimum server version before deploying either new syntax to a mixed fleet. See [[SQL Merge and Upserts#Choose the conflict contract]].[^1]
+#level/senior DO NOTHING RETURNING yields no row for a skipped insert. PostgreSQL 19 adds DO SELECT to return the existing row without manufacturing an update. It can request a row lock. Keep DO UPDATE for a genuine change. Check the minimum server version before deploying either new syntax to a mixed fleet. See [[SQL Merge and Upserts#Choose the conflict contract]].[^1]
 
 ## Empty JSON results
 
