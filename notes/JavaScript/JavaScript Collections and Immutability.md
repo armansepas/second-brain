@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [Map, Set, WeakMap, Set methods, Object.groupBy, Map.groupBy, getOrInsert, toSorted, Array with, structuredClone, Object.freeze, immutability, shallow copy, deep copy]
-tags: [javascript, language]
+tags: [enriched, javascript, language]
 ---
 
 # JavaScript Collections and Immutability
@@ -132,14 +132,14 @@ const closedFirst = jobs.with(0, { ...jobs[0], status: "closed" })              
 ```js
 const draft = { ...jobs[0] }
 draft.tags.push("css")                       // ❌ also changes jobs[0].tags: same array
-const safe = { ...jobs[0], tags: [...jobs[0].tags, "css"] }   // ✅ copy each level you change
+const safe = { ...jobs[0], tags: [enriched, ...jobs[0].tags, "css"] }   // ✅ copy each level you change
 const snapshot = structuredClone(jobs[0])    // ✅ a fully independent copy
 ```
 
 ### 8. Freezing
 `Object.freeze` makes existing properties read-only and blocks new ones. Assigning to a frozen property throws in strict code (modules, classes). But "freeze is shallow": nested arrays stay mutable.[^10]
 ```js
-const frozen = Object.freeze({ title: "Dev", tags: ["js"] })
+const frozen = Object.freeze({ title: "Dev", tags: [enriched, "js"] })
 frozen.title = "x"        // TypeError in a module
 frozen.tags.push("ts")    // works: the array inside isn't frozen
 ```
@@ -151,6 +151,49 @@ frozen.tags.push("ts")    // works: the array inside isn't frozen
 
 > [!warning] `structuredClone` drops classes
 > A cloned `Job` instance comes back as a plain object without methods. Clone the data, then `Job.fromJSON(clone)` (see [[JavaScript Prototypes and Classes]]).
+
+## Review exercise
+
+A later page corrects a title. Keep the original position while replacing the record.[^lab]
+
+Objects compare by identity. Different allocations remain distinct even when all fields match.
+
+Choose a key with product meaning. A Set of object references deduplicates only identical references. Indexing by id lets you decide which version survives.[^lab]
+
+### Repeated id to Ordered result #level/mid
+
+Setting an existing key replaces the value in its original position. Delete then reinsert to move it to the end.[^lab]
+
+```mermaid
+flowchart LR
+  A["Repeated id"] --> B["Map update"] --> C["Ordered result"]
+```
+*Repeated id → Map update → Ordered result in the example below.*[^lab]
+
+Use `src/identity.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/identity.mjs`.
+
+```js
+const byId = new Map()
+for (const row of [{id:1,v:1},{id:2,v:2},{id:1,v:3}])
+  byId.set(row.id,row) // overwrite without moving
+assert.deepEqual([...byId.values()].map(x=>x.v),[3,2])
+```
+
+### What can break #level/senior
+
+A missing key and an explicitly stored undefined both read as undefined. Use has when presence matters.[^lab]
+
+The specification requires sublinear access on average. Expected constant-time hashing is a useful analysis assumption, not a portable worst-case guarantee.[^lab]
+
+### Try it before reading the answer
+
+Move a correction to the end.
+
+> [!example]- One way to check your solution
+> Delete the key before setting it again. The expected versions become 2 then 3.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
 
 ## Check yourself
 
@@ -180,3 +223,5 @@ frozen.tags.push("ts")    // works: the array inside isn't frozen
 [^8]: [[src 2026-11-29 javascript docs]]: MDN, Spread syntax (copying)
 [^9]: [[src 2026-11-29 javascript docs]]: MDN, structuredClone(); Structured clone algorithm
 [^10]: [[src 2026-11-29 javascript docs]]: MDN, Object.freeze()
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Map, Set and keyed collections. The job-feed constraints and exercises are teaching examples.
