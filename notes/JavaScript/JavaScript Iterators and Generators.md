@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [iterators, generators, iterable protocol, Symbol.iterator, yield, iterator helpers, Iterator.from, Iterator.concat, async generators, for await]
-tags: [javascript, language]
+tags: [enriched, javascript, language]
 ---
 
 # JavaScript Iterators and Generators
@@ -151,6 +151,55 @@ const all = await Array.fromAsync(jobPages(baseUrl))        // [[j1, j2], [j3, j
 > [!warning] Newer helpers aren't everywhere yet
 > `includes`, `join`, `chunks`, `windows` and `Iterator.zip` are stage 4 for ES2027; Node 26 has none of them (as of 2026-11).[^4]
 
+## Review exercise
+
+A user leaves after the first result. The page producer must stop fetching and close its resources.[^lab]
+
+An iterable supplies an iterator through its protocol method. An iterator exposes next and returns value/done records.
+
+A generator pauses at yield. A consumer pulling again resumes it. Put release logic in finally so an early return can reach it.[^lab]
+
+### Pull to Cleanup #level/mid
+
+A generator object is a one-shot cursor. Call the generator function again to start an independent traversal.[^lab]
+
+```mermaid
+flowchart LR
+  A["Pull"] --> B["Break"] --> C["Cleanup"]
+```
+*Pull → Break → Cleanup in the example below.*[^lab]
+
+Use `src/cleanup.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/cleanup.mjs`.
+
+```js
+let closed = false
+async function* pages(){
+  try { yield "one"; yield "two" }
+  finally { closed = true }
+}
+for await (const page of pages()) {
+  assert.equal(page,"one")
+  break // async iterator close awaits return()
+}
+assert.ok(closed)
+```
+
+### What can break #level/senior
+
+Synchronous Iterator helpers consume synchronous iterators. Count results and break in a for-await loop for an async generator.[^lab]
+
+An async generator’s return request can wait behind an outstanding next. Pass a cancellation signal into the underlying request to interrupt that work.[^lab]
+
+### Try it before reading the answer
+
+Replace break with a manual next call and abandon the iterator.
+
+> [!example]- One way to check your solution
+> After one next the generator is suspended. Explicitly await its return to trigger cleanup.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- What makes an object usable in `for…of`?
@@ -160,7 +209,7 @@ const all = await Array.fromAsync(jobPages(baseUrl))        // [[j1, j2], [j3, j
 > The helpers are lazy and `take(2)` stops pulling once it has two values.
 
 > [!question]- How does the caller of `jobPages` avoid fetching every page?
-> It just stops iterating (`break`, or `take(n)` on the results). The generator only fetches when asked for the next page.
+> It just stops iterating (`break` in `for await…of`, since synchronous iterator helpers do not apply directly). The generator only fetches when asked for the next page.
 
 > [!ai] Verified (2026-11-29, Node 24.22.3 and 26.13.1)
 > All results shown were asserted, including the filter call count (3), the one-shot iterator, `finally` running on `break`, and `jobPages` + `Array.fromAsync` against a local test server. `Iterator.concat` was run on Node 26 only, since Node 24 lacks it.
@@ -173,3 +222,5 @@ const all = await Array.fromAsync(jobPages(baseUrl))        // [[j1, j2], [j3, j
 [^2]: [[src 2026-11-29 javascript docs]]: MDN, Iterators and generators guide
 [^3]: [[src 2026-11-29 javascript docs]]: MDN, Iterator.concat(); ECMA-262 draft Introduction (ES2026)
 [^4]: [[src 2026-11-29 javascript docs]]: browser-compat-data 8.1.11; tc39 finished-proposals.md
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN iteration protocols and async generators. The job-feed constraints and exercises are teaching examples.
