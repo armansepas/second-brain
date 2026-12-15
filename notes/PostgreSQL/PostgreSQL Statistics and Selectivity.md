@@ -44,7 +44,14 @@ EXPLAIN ANALYZE SELECT * FROM jobs WHERE company=7 AND city=7;
 **Read the result** · Each plan returns 100 rows. Compare the estimates before and after. The scan method can remain unchanged even when selectivity improves. Test an impossible pair and a grouped query separately to identify which statistic paid for itself.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1).
+
+## Compare the same predicate
+
+> [!ai] Observed on PostgreSQL 19.0
+> Before collection the scan estimated 10 rows and produced 100. After collection it estimated 100 and still produced 100. Both plans used a sequential scan and rejected 9,900 rows. That isolates an estimate improvement. This run cannot establish a throughput gain.
+
+The arithmetic explains the first estimate. One company covers 1% of the fixture and one city covers 10%. Multiplying those fractions by 10,000 predicts 10. Every row of company 7 already has city 7, so all 100 pass.[^lab19]
 
 ## Check yourself
 
