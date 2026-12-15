@@ -41,7 +41,20 @@ GROUP BY j.id ORDER BY j.id LIMIT 10;
 **Read the result** · The root emits ten rows. Inspect how many joined rows fed the aggregate before LIMIT. Compare two plans using the same parameters and cache conditions. EXPLAIN ANALYZE executes writes. Use a disposable fixture because sequence advances can survive rollback.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1).
+
+## Walk this plan upward
+
+```mermaid
+flowchart LR
+  A["100 job ids"] --> C["Hash right join · 1000 rows"]
+  B["1000 applications"] --> C
+  C --> D["Aggregate · 100 groups"] --> E["Top N sort"] --> F["Limit · 10"]
+```
+*Observed plan on PostgreSQL 19.0 for the fixture above. The join estimate was 500 and its actual output was 1,000.*[^lab19]
+
+> [!ai] Reading the evidence
+> The sort used a top-N heapsort. It emitted ten rows after the aggregate had already formed 100 groups. Optimizing the final sort alone would leave the join work intact.
 
 ## Check yourself
 
