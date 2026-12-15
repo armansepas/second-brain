@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [Temporal, Temporal API, Temporal.Instant, Temporal.ZonedDateTime, Temporal.PlainDate, Temporal.Duration, dates and times, Date replacement, time zones]
-tags: [javascript, language, dates]
+tags: [enriched, javascript, language, dates]
 ---
 
 # JavaScript Temporal
@@ -128,6 +128,50 @@ For browsers without Temporal, MDN says to "install a polyfill if your environme
 > [!warning] Don't store `ZonedDateTime` when you mean a moment
 > Store `Instant` strings in the database (`postedAt`). Convert to a zone only to display, using the viewer's time zone.
 
+## Review exercise
+
+A listing expires tomorrow at noon in New York. A fixed 24-hour delay can miss that promise.[^lab]
+
+PlainDate represents a calendar date without inventing a time or a time zone.
+
+Use calendar arithmetic for a local deadline and elapsed time for an SLA. Preserve the zone identifier when future wall time matters.[^lab]
+
+### Local noon to Elapsed hours #level/mid
+
+An Instant represents a point on the timeline. Convert it to the viewer’s zone for display.[^lab]
+
+```mermaid
+flowchart LR
+  A["Local noon"] --> B["Add day"] --> C["Elapsed hours"]
+```
+*Local noon → Add day → Elapsed hours in the example below.*[^lab]
+
+Use `src/calendar.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/calendar.mjs`.
+
+```js
+const start = Temporal.ZonedDateTime.from("2025-03-08T12:00[America/New_York]")
+const tomorrow = start.add({days:1})
+assert.equal(tomorrow.hour,12)
+assert.equal(start.until(tomorrow,{largestUnit:"hours"}).hours,23)
+assert.equal(start.add({hours:24}).hour,13) // clocks advanced
+```
+
+### What can break #level/senior
+
+Adding a calendar day preserves local time across this spring transition. Adding 24 hours lands an hour later on the clock.[^lab]
+
+The disambiguation option can choose earlier, later, compatible or reject. Reject is useful when the user must explicitly choose an occurrence.[^lab]
+
+### Try it before reading the answer
+
+Repeat across the autumn change starting November 1, 2025.
+
+> [!example]- One way to check your solution
+> One calendar day to the next noon spans 25 elapsed hours in New York.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- Which type for a job's `postedAt`? For "closes on"?
@@ -154,3 +198,5 @@ For browsers without Temporal, MDN says to "install a polyfill if your environme
 [^5]: [[src 2026-11-29 javascript docs]]: MDN, Temporal.Instant.prototype.valueOf()
 [^6]: [[src 2026-11-29 javascript docs]]: MDN, Temporal.Instant (converting from Date)
 [^7]: [[src 2026-11-29 javascript docs]]: browser-compat-data 8.1.11 (Temporal)
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Temporal.ZonedDateTime and Duration. The job-feed constraints and exercises are teaching examples.
