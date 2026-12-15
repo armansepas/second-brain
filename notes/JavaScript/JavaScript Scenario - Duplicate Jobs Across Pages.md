@@ -50,7 +50,7 @@ Last arrival wins only when transport order matches business order. An old respo
 
 ## Say it in 30 seconds
 
-Keep the highest revision per id. Last arrival wins only when transport order matches business order. Here revision wins and equal revisions keep the first copy.
+Here revision wins and equal revisions keep the first copy. Keep the highest revision per id. Overwriting an existing Map entry preserves its position. Test a stale row arriving last.
 
 ## Check yourself
 
