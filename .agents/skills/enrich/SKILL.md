@@ -1,6 +1,6 @@
 ---
 name: enrich
-description: Make a topic or a subtopic the human names complete. Covers every concept in its scope, each fully explained instead of glossed over. Audits what the vault has against the full official scope, then fills every missing concept and expands every thin one. Use when the human says enrich, "I want to know everything about X", "elaborate on X", "this glides over X", "X is incomplete", or names a whole topic (TypeScript) or one part of it (types and interfaces in TypeScript, Hono middleware, backend middleware in general) to cover fully.
+description: Enrich lessons and build or extend their linked interview bank by default. Covers every concept in its scope, each fully explained instead of glossed over. Audits what the vault has against the full official scope, then fills every missing concept and expands every thin one. Use when the human says enrich, "I want to know everything about X", "elaborate on X", "this glides over X", "X is incomplete", or names a whole topic (TypeScript) or one part of it (types and interfaces in TypeScript, Hono middleware, backend middleware in general) to cover fully.
 ---
 
 # Enrich
@@ -20,7 +20,7 @@ Two separate axes, never mixed:
 - An enrich **never adds nerd content on its own.** If the human asks for nerd level too, those parts go through the `nerd` skill, as separate nerd notes. Subjects worth a nerd note go in the entry note's "Nerd corner" as plain text.
 - After an enrich, nothing in scope is missing and nothing is glossed over: at its levels, the notes are as complete as the official docs.
 
-Follow `AGENTS.md` (trust, freshness, git, subagents) and the `lesson` skill's writing rules (load it too). **Latest docs, never memory** matters most here.
+Follow `AGENTS.md` (trust, freshness, git, subagents) and load both `lesson` and `interview`. Include interview practice automatically unless the human explicitly opts out. **Latest docs, never memory** matters most here.
 
 ## 0. Scope: topic or subtopic
 
@@ -63,6 +63,8 @@ Write the map as a table, one row per concept: **covered now** (✓ / thin / ✗
 
 Send the map with your harness's "show the user" tool if it has one, so it's read in full.
 
+Include planned interview sets and counts in the map. For a subtopic, cover only the requested material and preserve unrelated sets.
+
 ## 4. Write
 
 - **Extend before you create.** A thin note gets the missing concepts and parts as new sections. A note that glosses over most of its content gets rewritten (the `lesson` skill), and a rewrite replaces `generated_by`.
@@ -73,6 +75,14 @@ Send the map with your harness's "show the user" tool if it has one, so it's rea
 - **Mark the note:** add `enriched` to its `tags`.
 - Commit after each note or small group of notes (`feat(<topic>): enrich <subtopic>`).
 
+### Interview questions after lessons
+
+Use [[_JavaScript Interview]] as the working example. Follow the `interview` skill for file names, numbering, answer format and verification.
+
+- Create the bank if absent. Group related lessons into sets and aim for 12 distinct questions per new set, three per tier from easy through expert. Weight hard and expert more heavily for senior prep. Respect explicit difficulty requests.
+- For existing banks, audit coverage first. Add only missing questions, preserving existing numbers and wording unless an answer needs correction. A repeat run with no gaps adds nothing.
+- Mix predictions, debugging and design decisions using the running example. Hide the explanation in a collapsed Answer callout. End with a **Learn it** link to the precise lesson heading. Fill and commit any teaching gap before asking about it.
+
 ## 5. Verify
 
 The `lesson` skill's checks: code type-checked and run in a scratch project with the real packages (note the versions in an `[!ai]` "Verified" callout), the Mermaid check, every `[[link]]` resolving.
@@ -82,7 +92,7 @@ Then do the **completeness check**: every docs page in scope maps to a note sect
 
 1. **Entry note:** update the reading order and journey diagram. Add or update its `## Coverage` section: what was enriched, when, and against which version, e.g. `- 2026-12-01 · enriched: types and interfaces (TypeScript 7.0.2)`. A whole-topic enrich also adds `enriched` to the entry note's `tags`.
 2. **`index.md`:** refresh the topic's line if its scope grew.
-3. **Interview bank:** if the topic has an `Interview/` folder, add questions for the new concepts (the `interview` skill). If it has none, ask once: "Want an interview bank for this?"
+3. **Interview bank:** recount actual headings by tier and set, refresh the bank index and link it from Practice and the topic’s index line. Verify every answer and section link. Log the question delta and lessons changed per the `interview` skill. Skip this step only on explicit opt-out.
 4. Append to `log.md`: `- [date] enrich | <scope> → +N notes, ~M updated (<version>)`. Commit and push.
 
 ## Cost
