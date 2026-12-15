@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 sql docs]]"]
+sources: ["[[src 2026-12-15 sql language and queries]]", "[[src 2026-11-29 sql docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [CHECK, NOT NULL, UNIQUE, ON DELETE CASCADE, referential actions, NULLS NOT DISTINCT]
-tags: [sql, database, constraints, postgresql]
+tags: [enriched, sql, database, constraints, postgresql]
 ---
 
 # SQL Constraints
@@ -140,6 +140,30 @@ Drizzle supports `NULLS NOT DISTINCT` with `unique().on(t.id).nullsNotDistinct()
 > [!warning] UNIQUE on `email` is case-sensitive
 > `SARA@example.com` was accepted next to `sara@example.com` (verified). Fix it with a unique **expression index** on `lower(email)` (see [[SQL Indexes]]).
 
+## Deferred checks and repair windows #level/senior
+
+A batch may receive a job before its company. Declare the foreign key DEFERRABLE INITIALLY DEFERRED so the temporary gap is legal until commit. INITIALLY IMMEDIATE starts with statement checks but permits a deliberate switch. NOT DEFERRABLE cannot switch. PostgreSQL also permits deferral of unique, primary and exclusion constraints. CHECK and NOT NULL cannot be deferred.[^lab19]
+
+**Pattern** · Force the check before publishing a successful import. Run `sql-constraints.sql` in a fresh scratch session.
+
+```sql
+-- Force the check before publishing a successful import.
+BEGIN;
+CREATE TEMP TABLE employers(id int PRIMARY KEY);
+CREATE TEMP TABLE posts(c int CONSTRAINT employer_fk REFERENCES employers DEFERRABLE INITIALLY DEFERRED);
+INSERT INTO posts VALUES (9);
+INSERT INTO employers VALUES (9);
+SET CONSTRAINTS employer_fk IMMEDIATE;
+COMMIT;
+```
+
+**Read the result** · The switch checks outstanding changes retroactively. Move it above the parent insert and the switch fails. NO ACTION can wait when deferred. RESTRICT rejects the referenced change immediately.[^lab19]
+
+> [!ai] Verified on 2026-12-15
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+See [[SQL Transactions and Isolation]].
+
 ## Check yourself
 
 > [!question]- Why isn't Zod validation enough?
@@ -166,3 +190,5 @@ Drizzle supports `NULLS NOT DISTINCT` with `unique().on(t.id).nullsNotDistinct()
 [^6]: [[src 2026-11-29 sql docs]]: postgres `ddl` (Foreign Keys: ON DELETE actions)
 [^7]: [[src 2026-11-29 sql docs]]: postgres `CREATE TABLE` (Compatibility)
 [^8]: [[src 2026-11-29 sql docs]]: drizzle `pg/indexes-constraints` (Unique, Check)
+
+[^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
