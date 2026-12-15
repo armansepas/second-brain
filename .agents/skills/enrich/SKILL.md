@@ -22,6 +22,18 @@ Two separate axes, never mixed:
 
 Follow `AGENTS.md` (trust, freshness, git, subagents) and load both `lesson` and `interview`. Include interview practice automatically unless the human explicitly opts out. **Latest docs, never memory** matters most here.
 
+## Build a junior → mid → senior learning path
+
+By default, a learner can start at the foundations and grow into senior decisions. “Senior-heavy” adds depth to the destination while retaining the way in. Honor explicit limits such as “senior only” or “skip the basics”.
+
+- **Junior** — introduce the problem and vocabulary, walk through a small runnable example and ask the learner to predict the result.
+- **Mid** — extend the example into a realistic task. Have the learner implement a change, diagnose a common failure and verify the fix independently.
+- **Senior** — change a constraint such as load, contention or reliability. Compare designs, explain the failure modes and use evidence to defend a choice.
+
+Trace prerequisites for each major skill in the coverage map. Extend thin foundations and link exact sections when another topic already teaches them. Keep natural lesson flow. A specialist lesson may stay advanced when its prerequisites are accessible. Never add level tags without teaching the corresponding material.
+
+In the entry note, give a starting point, linked steps and a concrete readiness check at each stage. Pair each stage with matching interview questions when enabled. During verification, follow the route from cold and check that the learner has been taught everything each checkpoint requires. Interview difficulty alone cannot establish lesson coverage.
+
 ## 0. Scope: topic or subtopic
 
 The human names the scope. It can be:
