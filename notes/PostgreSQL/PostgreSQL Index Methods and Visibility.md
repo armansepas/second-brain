@@ -43,7 +43,12 @@ WHERE company=7 ORDER BY id DESC LIMIT 5;
 **Read the result** · Inspect Heap Fetches if the plan is index-only. Update titles and rerun before vacuum. Extra payload widens each leaf entry and changing it increases maintenance. A BRIN range that overlaps a predicate still requires heap rechecks.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1).
+
+## Check visibility independently
+
+> [!ai] Observed on PostgreSQL 19.0
+> The scan returned five rows with one index search and zero heap fetches after VACUUM. The index condition used company 7. Title appeared only as payload. This is evidence for a freshly vacuumed fixture, not a prediction for a busy production feed.
 
 ## Check yourself
 
