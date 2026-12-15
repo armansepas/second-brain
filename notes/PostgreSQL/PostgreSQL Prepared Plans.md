@@ -49,7 +49,12 @@ ROLLBACK;
 **Read the result** · Look for a literal or a parameter placeholder in the plan. The custom plan can scan live. The generic plan must cover closed rows too. A dedicated open-only query can keep that predicate literal while still binding the company id.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1).
+
+## Evidence from the same parameter
+
+> [!ai] Observed on PostgreSQL 19.0
+> The forced custom plan used an Index Only Scan on `live` and estimated 100 matching jobs. The forced generic plan estimated 5,000 and used a sequential scan followed by a sort. The placeholder `$1` was still present. This experiment forces the comparison and makes no claim that auto mode will switch.
 
 ## Check yourself
 
