@@ -23,12 +23,10 @@ A pool caps connections per process, while max_connections applies to the server
 
 Session pooling keeps one backend for a client. Transaction pooling can assign another backend after commit. Session SET values, prepared statements, temporary objects and session advisory locks belong to a backend. Do not assume the next transaction sees them unless the pool explicitly provides that behavior.
 
-
-
 ### Memory multiplies too
 work_mem applies to individual operations such as sorts. A query can have several such operations, parallel workers can multiply usage, and hash operations can use a separate multiplier. A connection ceiling alone cannot guarantee a memory ceiling. Increase targeted settings locally after measuring spills and concurrency.[^lab19]
 
-**Pattern** · Compare a transaction-local setting with the surrounding session. Run `postgresql-connection-pools-and-session-state.sql` in a fresh scratch session.
+**Pattern** · Compare a transaction-local setting with the surrounding session. Save the example as `postgresql-connection-pools-and-session-state.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Compare a transaction-local setting with the surrounding session.
@@ -43,7 +41,7 @@ SELECT current_setting('work_mem'),pg_backend_pid();
 **Read the result** · The middle value is 16MB and the original value returns after commit. On a direct connection the PID stays fixed. With 80 ordinary slots left and eight simultaneous app processes, ten per process consumes the whole budget. Leave capacity for reconnects and background jobs.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

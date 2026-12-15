@@ -23,12 +23,10 @@ A replica can faithfully repeat that mistake. Write-ahead logging (WAL) records 
 
 An LSN is a position in the log. Insert, write and flush are distinct milestones. With synchronous_commit off, success can precede local durable flush. Recent acknowledged transactions may disappear on crash. This changes durability without deliberately breaking WAL ordering.
 
-
-
 ### Restore drill
 Choose a backup completed before the target. Verify uninterrupted WAL from the start of the backup through the target and select the correct timeline. Restore to an isolated cluster, configure restore_command, a recovery target and target action, create recovery.signal and prevent application writes. Check the paused result against known jobs before any cutover.[^lab19]
 
-**Pattern** · Observe positions on a primary. This is not a restore. Run `postgresql-wal-and-point-in-time-recovery.sql` in a fresh scratch session.
+**Pattern** · Observe positions on a primary. This is not a restore. Save the example as `postgresql-wal-and-point-in-time-recovery.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Observe positions on a primary. This is not a restore.
@@ -41,7 +39,7 @@ FROM pg_stat_archiver;
 **Read the result** · Positions can change while sampled. A recent archive success cannot prove earlier continuity. Keep configuration and credentials backed up separately. Record the latest recoverable business event for the recovery point objective and time the full restore against the recovery time objective.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

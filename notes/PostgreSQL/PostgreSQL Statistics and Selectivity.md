@@ -23,12 +23,10 @@ If every company posts in one city, treating the filters as independent multipli
 
 ANALYZE samples rows. Inspect pg_stats for null fractions, distinct counts, common values and histograms. Increase a column statistics target when a skewed tail matters, accepting extra sampling and planning cost. PostgreSQL collects extended statistics only after a statistics object exists and ANALYZE runs.
 
-
-
 ### Choose the statistic by the error
 Dependencies help correlated equality and constant IN filters. They assume compatible conditions and do poorly at proving impossible pairs. Multivariate most-common-values lists describe frequent combinations. Distinct counts across columns help estimate grouped output. These objects do not generally correct join selectivity across tables.[^lab19]
 
-**Pattern** · Each company maps to exactly one city. Run `postgresql-statistics-and-selectivity.sql` in a fresh scratch session.
+**Pattern** · Each company maps to exactly one city. Save the example as `postgresql-statistics-and-selectivity.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Each company maps to exactly one city.

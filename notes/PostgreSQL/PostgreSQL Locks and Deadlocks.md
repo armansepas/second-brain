@@ -23,12 +23,10 @@ That cycle is a deadlock. PostgreSQL aborts a participant with 40P01. Acquire sh
 
 FOR UPDATE conflicts with all row lockers. FOR NO KEY UPDATE allows KEY SHARE, which protects key identity. FOR SHARE allows peer shared locks but conflicts with updates. Ordinary SELECT can read a prior version. NOWAIT reports contention immediately and SKIP LOCKED omits locked rows. Neither option removes the table lock requirement.
 
-
-
 ### When no row exists
 A row lock on an empty result protects nothing. Lock the parent or coordinate all writers with a common advisory key. Transaction advisory locks end with the transaction. Session advisory locks can survive rollback and leak into the next pooled request.[^lab19]
 
-**Pattern** · Pin the parent, then inspect this backend’s relation locks. Run `postgresql-locks-and-deadlocks.sql` in a fresh scratch session.
+**Pattern** · Pin the parent, then inspect this backend’s relation locks. Save the example as `postgresql-locks-and-deadlocks.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Pin the parent, then inspect this backend’s relation locks.

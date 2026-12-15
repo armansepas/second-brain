@@ -23,12 +23,10 @@ Range partitions let an operator detach a month and archive it separately. List 
 
 Use half-open monthly boundaries and query the partition key directly. Missing bounds cause an insert error unless a default partition catches it. That default becomes work at attachment time because the server must prove it contains no rows for the incoming interval.
 
-
-
 ### Uniqueness and attachment
 A partitioned unique or primary key must include every partition key column, without partition-key expressions. Per-partition indexes cannot enforce global id uniqueness across months. A composite reference changes the caller’s contract. A separate unpartitioned registry can instead arbitrate global ids.[^lab19]
 
-**Pattern** · Show which monthly child is visited. Run `postgresql-partitioning-and-retention.sql` in a fresh scratch session.
+**Pattern** · Show which monthly child is visited. Save the example as `postgresql-partitioning-and-retention.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Show which monthly child is visited.
@@ -42,7 +40,7 @@ EXPLAIN (COSTS OFF) SELECT * FROM applications WHERE d=DATE '2026-02-01';
 **Read the result** · February owns the boundary. Look for feb alone. Pruning can also happen during execution when parameters become known. For an existing standalone month, validate a matching CHECK before ATTACH to avoid a validation scan. Exclude that range from the default partition too.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

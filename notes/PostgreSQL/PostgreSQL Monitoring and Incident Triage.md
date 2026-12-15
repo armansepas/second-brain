@@ -21,14 +21,12 @@ tags: [postgresql, enriched, concept]
 
 Separate time waiting for a pool slot from time inside PostgreSQL. A queued client without a backend is invisible in pg_stat_activity. On the server, state describes the backend while wait_event_type and wait_event describe its current wait.
 
-An active statement may be waiting for a lock, storage or another process. Idle in transaction means no query is running but an open transaction remains. Compare xact_start with query_start and state_change. The query text of an idle backend is its last query. Access to other users’ details depends on privilege.
-
-
+An active statement may be waiting for a lock, storage or another process. Idle in transaction means no query is running but an open transaction remains. Compare xact_start with query_start and state_change. For an idle backend the query text shows its last query. Access to other users’ details depends on privilege.
 
 ### From symptom to owner
 Follow pg_blocking_pids from each waiter to the root and check whether several waiters share it. A queued exclusive lock can itself delay compatible readers behind it. Correlate the root with application_name and the transaction owner. Cancelling a statement differs from ending a session and an idle transaction has no running statement to cancel.[^lab19]
 
-**Pattern** · Sample outside a long monitoring transaction. Run `postgresql-monitoring-and-incident-triage.sql` in a fresh scratch session.
+**Pattern** · Sample outside a long monitoring transaction. Save the example as `postgresql-monitoring-and-incident-triage.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Sample outside a long monitoring transaction.
@@ -43,7 +41,7 @@ ORDER BY xact_start NULLS LAST;
 **Read the result** · No rows means no other visible session in this database at that instant. Repeat across the incident. If lock waits dominate, locate the transaction boundary. For I/O waits correlate plan reads and temporary files. For no server demand inspect the application pool queue.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

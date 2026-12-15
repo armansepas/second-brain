@@ -23,12 +23,10 @@ Read the plan from the leaves upward. Each node reports estimated output rows an
 
 A nested loop probes its inner child for each outer row. A hash join builds a lookup table and probes it, potentially batching to disk. A merge join consumes ordered streams, possibly paying for sorts. The cheapest choice changes with cardinality, row width and available memory.
 
-
-
 ### Read the counters correctly
 Actual rows and times are averages per loop. Multiply by loops to estimate total work at that node. Parent time and buffer counters include child work, so summing the tree double counts. Shared hits found blocks in PostgreSQL buffers. Reads may still come from the OS cache. Temp blocks and an external sort point to spill.[^lab19]
 
-**Pattern** · Keep row counts while avoiding per-node clock overhead. Run `postgresql-explain-analyze-and-buffers.sql` in a fresh scratch session.
+**Pattern** · Keep row counts while avoiding per-node clock overhead. Save the example as `postgresql-explain-analyze-and-buffers.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Keep row counts while avoiding per-node clock overhead.

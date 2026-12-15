@@ -23,12 +23,10 @@ A short lock_timeout bounds each acquisition attempt, while statement_timeout bo
 
 Expand first, deploy compatible code, backfill in committed batches and stop old writers. A CHECK NOT VALID enforces new writes while skipping the initial historical scan. VALIDATE CONSTRAINT checks existing rows with SHARE UPDATE EXCLUSIVE. A validated non-null proof can let SET NOT NULL skip its scan while still taking a strong lock.
 
-
-
 ### Build a unique key without a long write outage
 CREATE UNIQUE INDEX CONCURRENTLY runs outside a transaction block, scans more than once and can wait for old snapshots. A failed build can leave an invalid index with write overhead and possible uniqueness enforcement. Inspect indisvalid and indisready, correct duplicates, then remove or rebuild the failed artifact before retrying.[^lab19]
 
-**Pattern** · Separate the phases so locks are actually released. Run `postgresql-online-schema-changes.sql` in a fresh scratch session.
+**Pattern** · Separate the phases so locks are actually released. Save the example as `postgresql-online-schema-changes.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Separate the phases so locks are actually released.
@@ -46,7 +44,7 @@ RESET lock_timeout;
 **Read the result** · The check is validated. The fixture demonstrates scan staging only. For a live unique key attach a qualifying plain unique B-tree with ADD CONSTRAINT USING INDEX. A partial index cannot become a normal unique constraint. Partitioned parents require separate planning for child builds.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

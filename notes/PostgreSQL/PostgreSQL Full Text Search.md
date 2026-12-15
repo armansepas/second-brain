@@ -23,12 +23,10 @@ A text search configuration converts text into normalized terms called lexemes i
 
 plainto_tsquery joins surviving words with AND. phraseto_tsquery retains phrase distance. websearch_to_tsquery accepts quoted phrases, OR and minus exclusions. to_tsquery accepts explicit operators and prefix syntax for controlled input. Normalize nullable fields with coalesce before concatenating weighted vectors.
 
-
-
 ### Retrieval is only the first step
 Set title weight A and description weight D. GIN locates candidates using lexemes but does not store weight labels. Weighted tests require rechecks. ts_rank measures relevance from matches and weights. ts_rank_cd also uses proximity and needs positions. Sort by rank then id to stabilize ties.[^lab19]
 
-**Pattern** · Weighted titles beat body-only matches in this fixture. Run `postgresql-full-text-search.sql` in a fresh scratch session.
+**Pattern** · Weighted titles beat body-only matches in this fixture. Save the example as `postgresql-full-text-search.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Weighted titles beat body-only matches in this fixture.
@@ -46,7 +44,7 @@ WHERE doc @@ term ORDER BY score DESC,id;
 **Read the result** · Jobs 1 and 2 match in that order. Job 3 is excluded. Rank only the positive term. In this fixture passing the full negated query to ts_rank produced a tie at 1e-20. A very common term may leave a large candidate set to score and sort even with an index. Examine candidate count before optimizing the rank expression.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

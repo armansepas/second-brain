@@ -23,12 +23,10 @@ Even a stable snapshot lets each transaction miss the other’s write. This writ
 
 Use a partial unique index for a simple per-job maximum of one. For a cross-row budget that cannot be expressed this way, have every participating transaction use Serializable. PostgreSQL tracks read/write dependencies with nonblocking predicate locks and may cancel a transaction when it cannot prove a serial order.
 
-
-
 ### Retry boundary
 At SQLSTATE 40001 discard the result, roll back and rerun every read, decision and write in a fresh transaction. Commit can be the failing step. Bound retries and defer irreversible actions until the result is durable. A 23505 unique violation can be a genuine duplicate, so classify it against the business key.[^lab19]
 
-**Pattern** · The index is the final authority even for other writers. Run `postgresql-serializable-transactions-and-retries.sql` in a fresh scratch session.
+**Pattern** · The index is the final authority even for other writers. Save the example as `postgresql-serializable-transactions-and-retries.sql` and run it in a fresh scratch session.
 
 ```sql
 -- The index is the final authority even for other writers.

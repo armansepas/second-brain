@@ -23,12 +23,10 @@ Physical streaming sends WAL for the cluster. Asynchronous replication allows a 
 
 With synchronous standbys configured, remote_write waits for an operating-system write, on waits for durable remote flush, and remote_apply waits for replay. local waits for local flush only. FIRST chooses priority standbys and ANY accepts a quorum. A missing required quorum can stall commits.
 
-
-
 ### Promotion is a change of authority
 Fence the old writer before directing writes to the promoted standby. Compare durable and replay positions, account for possible missing commits, promote one authority and update routing. Old timelines can diverge. Rejoin the former primary through a suitable rewind or a new base backup. A slot holds needed WAL for a consumer and can fill storage during a long outage.[^lab19]
 
-**Pattern** · Compare stages per connected sender on the primary. Run `postgresql-physical-replication-and-failover.sql` in a fresh scratch session.
+**Pattern** · Compare stages per connected sender on the primary. Save the example as `postgresql-physical-replication-and-failover.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Compare stages per connected sender on the primary.
@@ -42,7 +40,7 @@ FROM pg_stat_replication;
 **Read the result** · An unreplicated lab returns no senders. These differences measure bytes, not seconds. Confirm direct versus cascading topology. A large flush-to-replay gap can mean a durable standby is still serving stale results. Check primary WAL growth and slot restart positions independently.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

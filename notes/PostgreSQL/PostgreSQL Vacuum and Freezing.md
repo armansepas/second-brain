@@ -23,12 +23,10 @@ Plain VACUUM makes eligible space reusable and updates the visibility map. It us
 
 Autovacuum uses thresholds and scale factors. On a large high-churn table a small percentage still means many dead rows. Compare change rate, last successful vacuum and worker progress. Inspect old transactions and replication horizons before decreasing the threshold. An old snapshot can defeat faster scheduling.
 
-
-
 ### Freezing is a separate obligation
 Transaction IDs wrap. Freezing old tuples lets them remain visible across that cycle. Track age of relfrozenxid even on quiet tables. PostgreSQL 19 adds priority scoring and parallel index vacuum work. Neither can make a still-visible tuple removable.[^lab19]
 
-**Pattern** · Inspect estimates and transaction age together. Run `postgresql-vacuum-and-freezing.sql` in a fresh scratch session.
+**Pattern** · Inspect estimates and transaction age together. Save the example as `postgresql-vacuum-and-freezing.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Inspect estimates and transaction age together.
@@ -41,7 +39,7 @@ ORDER BY xid_age DESC LIMIT 10;
 **Read the result** · An empty result means no visible user tables here. These are estimates. Compare repeated observations with pg_stat_progress_vacuum and backend_xmin in pg_stat_activity. A hot table with few all-visible pages may still require heap reads on a covering plan.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

@@ -23,12 +23,10 @@ A prepared statement separates parsing and analysis from execution. A custom pla
 
 Under PostgreSQL 19 auto mode, a parameterized query normally gets five initial custom executions. PostgreSQL compares their average estimated cost with a generic alternative. This heuristic uses estimates. A slow sixth call is a clue, not proof. Inspect pg_prepared_statements counters on the owning backend.
 
-
-
 ### Partial-index proof
 The planner must prove the query implies the partial predicate. A generic state parameter cannot establish that the state is always open. A custom plan for open may use that index. Compare forced modes locally before changing query text or fleet-wide settings.[^lab19]
 
-**Pattern** · Hold the data fixed and vary only planning mode. Run `postgresql-prepared-plans.sql` in a fresh scratch session.
+**Pattern** · Hold the data fixed and vary only planning mode. Save the example as `postgresql-prepared-plans.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Hold the data fixed and vary only planning mode.

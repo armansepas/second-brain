@@ -23,12 +23,10 @@ PostgreSQL 19 WAIT can delay a read until a specific log position is reached. Ca
 
 Use standby_replay on the chosen standby before acquiring the read snapshot. standby_write and standby_flush represent weaker milestones for visibility. primary_flush operates on a primary. Supply a finite nonzero TIMEOUT. NO_THROW reports a status for timeout so a caller can fall back to the authoritative primary.
 
-
-
 ### Keep the token tied to its history
 WAIT compares numeric positions without validating timeline ancestry. After promotion revalidate routing and token lineage. A pending standby wait can be rejected when the session already holds locks or a snapshot. Run it first on the connection that will serve the read.[^lab19]
 
-**Pattern** · Exercise the primary-only mode with an already flushed position in psql. Run `postgresql-standby-reads-and-wait.sql` in a fresh scratch session.
+**Pattern** · Exercise the primary-only mode with an already flushed position in psql. Save the example as `postgresql-standby-reads-and-wait.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Exercise the primary-only mode with an already flushed position in psql.

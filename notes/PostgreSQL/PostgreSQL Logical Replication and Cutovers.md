@@ -23,12 +23,10 @@ A publication describes the source tables and actions. A subscription normally c
 
 UPDATE and DELETE need a replica identity to find the old row. The default normally uses a primary key. A suitable unique index can serve instead. FULL uses old row values and may increase lookup work. Ensure required identity fields survive the published projection. Schema DDL must be coordinated separately, often adding compatible subscriber columns first.
 
-
-
 ### Sequence cutover in 19
 PostgreSQL 19 can publish all sequences and synchronize their values at initial copy. REFRESH PUBLICATION picks up new sequences. REFRESH SEQUENCES resynchronizes known ones. Incremental advances do not continuously stream. Quiesce writers, finish catch-up, synchronize sequences, verify next-key safety and transfer write authority once.[^lab19]
 
-**Pattern** · Inspect identity and publication membership without creating a subscriber. Run `postgresql-logical-replication-and-cutovers.sql` in a fresh scratch session.
+**Pattern** · Inspect identity and publication membership without creating a subscriber. Save the example as `postgresql-logical-replication-and-cutovers.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Inspect identity and publication membership without creating a subscriber.
@@ -42,7 +40,7 @@ FROM pg_replication_slots WHERE slot_type='logical';
 **Read the result** · Default identity alone does not prove a primary key exists. Inspect actual keys before enabling updates. Monitor inactive slots and retained WAL throughout migration. Test a schema change and an unplanned subscriber restart before the final write freeze.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

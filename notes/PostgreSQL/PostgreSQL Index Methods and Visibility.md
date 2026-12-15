@@ -23,12 +23,10 @@ An operator class tells an index method which operations it can accelerate. Star
 
 B-tree supports equality, ranges and ordered retrieval. Hash focuses on equality. GIN maps components to matching rows, useful for arrays, documents and text. GiST supports strategies such as overlap and nearest neighbors for suitable types. SP-GiST partitions a search space, for example for points. BRIN summarizes consecutive physical block ranges and benefits from correlation with storage order.
 
-
-
 ### When a covering index still fetches rows
 INCLUDE adds return values without changing key order or uniqueness. An index-only scan requires a capable method, all required values and visibility checks. It can skip a heap visit only where the visibility map proves the page all-visible. GIN generally stores fragments and cannot reconstruct the original document for an index-only scan.[^lab19]
 
-**Pattern** · A selective ordered lookup can stop after five matches. Run `postgresql-index-methods-and-visibility.sql` in a fresh scratch session.
+**Pattern** · A selective ordered lookup can stop after five matches. Save the example as `postgresql-index-methods-and-visibility.sql` and run it in a fresh scratch session.
 
 ```sql
 -- A selective ordered lookup can stop after five matches.

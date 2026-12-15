@@ -23,12 +23,10 @@ Multiversion concurrency control (MVCC) keeps row versions so ordinary reads can
 
 A reads six, B inserts and commits, then A reads again. At Read Committed A sees seven. At Repeatable Read A sees six if its first query preceded B. BEGIN alone does not fix that snapshot. PostgreSQL treats Read Uncommitted like Read Committed.
 
-
-
 ### The writer exception
 An UPDATE can find an old qualifying version and wait for its writer. At Read Committed it rechecks the predicate against the committed replacement. A guarded close can therefore affect zero rows. At Repeatable Read a concurrent change to the target since the snapshot can instead abort the transaction with 40001.[^lab19]
 
-**Pattern** · Compare snapshot identifiers inside a stable report. Run `postgresql-mvcc-and-snapshots.sql` in a fresh scratch session.
+**Pattern** · Compare snapshot identifiers inside a stable report. Save the example as `postgresql-mvcc-and-snapshots.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Compare snapshot identifiers inside a stable report.

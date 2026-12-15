@@ -23,12 +23,10 @@ Keep stable identity and joins in typed columns. Use jsonb for irregular metadat
 
 The arrow operator -> returns JSON and ->> extracts text. A missing path yields SQL NULL. A present JSON null is a JSON value until text extraction loses that distinction. The question mark tests a top-level key or array string. Containment @> matches nested structure, with array order and duplicate multiplicity ignored.
 
-
-
 ### Index the actual expression
 Default jsonb_ops GIN supports key existence, containment and indexable jsonpath conditions. jsonb_path_ops narrows that set to @>, @? and @@ and can be smaller and more selective. It creates no entries for structures without values. A query on an extracted tags expression can use a matching expression index.[^lab19]
 
-**Pattern** · Keep absence separate from an explicit JSON null. Run `postgresql-jsonb-and-gin.sql` in a fresh scratch session.
+**Pattern** · Keep absence separate from an explicit JSON null. Save the example as `postgresql-jsonb-and-gin.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Keep absence separate from an explicit JSON null.
@@ -42,7 +40,7 @@ SELECT count(*) FROM jobs WHERE (meta->'tags') ? 'sql';
 **Read the result** · The pay tests give true/false/true for the first row and false/true/true for the second. One job matches sql. For a whole-document GIN try containment with the tags key. An index changes retrieval cost, while a large document update still locks its row.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

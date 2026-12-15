@@ -23,12 +23,10 @@ Roles supply identity and privileges. Grant schema access and only required tabl
 
 USING tests existing rows for visibility or modification. WITH CHECK tests proposed values. An invisible target usually results in zero changed rows, while a visible row changed to a prohibited value raises an error. SELECT policies also matter when UPDATE reads columns or returns data.
 
-
-
 ### Test the bypass paths
 Permissive policies combine with OR and restrictive policies with AND. At least one permissive policy must allow access. Owners normally bypass policies unless FORCE ROW LEVEL SECURITY applies. Superusers and BYPASSRLS roles bypass them even then. Referential integrity checks can disclose existence through errors.[^lab19]
 
-**Pattern** · Use a non-owner for the visibility assertion. Run `postgresql-roles-and-row-security.sql` in a fresh scratch session.
+**Pattern** · Use a non-owner for the visibility assertion. Save the example as `postgresql-roles-and-row-security.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Use a non-owner for the visibility assertion.
@@ -48,7 +46,7 @@ ROLLBACK;
 **Read the result** · Only job 1 appears. Run in a disposable database with role-creation privileges and public schema usage. Test as the actual restricted role, including cross-tenant updates. A shared application role cannot distinguish tenants by current_user alone.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 

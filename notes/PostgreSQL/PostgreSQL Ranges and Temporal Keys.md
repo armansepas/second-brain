@@ -23,12 +23,10 @@ A range represents an interval with inclusive or exclusive endpoints. Use tstzra
 
 The overlap operator && asks whether two ranges share a value. Containment uses @>. A GiST exclusion constraint can combine equality on a resource with overlap on time. The btree_gist extension supplies GiST equality for common scalar types such as integer.
 
-
-
 ### A temporal foreign key
 PostgreSQL 18 added WITHOUT OVERLAPS to the last range or multirange column of a unique or primary key. Empty ranges are disallowed there. A PERIOD reference requires matching parent rows whose combined ranges cover the entire requested period. A single overlapping parent is insufficient. PostgreSQL 19 expanded the documentation.[^lab19]
 
-**Pattern** · Two adjacent contracts cover one appointment across the boundary. Run `postgresql-ranges-and-temporal-keys.sql` in a fresh scratch session.
+**Pattern** · Two adjacent contracts cover one appointment across the boundary. Save the example as `postgresql-ranges-and-temporal-keys.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Two adjacent contracts cover one appointment across the boundary.
@@ -46,7 +44,7 @@ ROLLBACK;
 **Read the result** · One booking succeeds. Removing February 1 from both parent spans would leave a gap. Test touching endpoints, true overlap, unbounded ends and an empty interval separately. Installing the extension requires suitable privileges in the scratch database.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). Only the displayed SQL was run for this example.
 
 ## Check yourself
 
