@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 sql docs]]"]
+sources: ["[[src 2026-12-15 sql language and queries]]", "[[src 2026-11-29 sql docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [one-to-one, one-to-many, many-to-many, join table, junction table, 1:1, 1:n, n:m]
-tags: [sql, database, modeling, drizzle]
+tags: [enriched, sql, database, modeling, drizzle]
 ---
 
 # SQL Relationships
@@ -139,6 +139,27 @@ const job = await db.query.jobs.findMany({
 > [!warning] Drizzle relations don't protect data
 > Without `.references()`, nothing in the database stops orphans, even if `defineRelations` makes queries work.[^5]
 
+## Optional composite references #level/senior
+
+A job may have no assigned recruiter. When recruiter identity spans company and user, the default MATCH SIMPLE skips a composite foreign-key check if any referencing field is null. MATCH FULL permits all-null or a complete valid pair. For a mandatory company and optional recruiter use separate mandatory company validation and a nullable composite reference with MATCH SIMPLE.[^lab19]
+
+**Pattern** · Both components are optional together. Run `sql-relationships.sql` in a fresh scratch session.
+
+```sql
+-- Both components are optional together.
+CREATE TEMP TABLE staff(c int,u int,PRIMARY KEY(c,u));
+CREATE TEMP TABLE assignment(c int,u int,
+ FOREIGN KEY(c,u) REFERENCES staff MATCH FULL);
+INSERT INTO assignment VALUES (NULL,NULL);
+```
+
+**Read the result** · An unassigned pair succeeds. (7,NULL) would fail under MATCH FULL even if company 7 exists.[^lab19]
+
+> [!ai] Verified on 2026-12-15
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+See [[SQL Joins]].
+
 ## Check yourself
 
 > [!question]- Where does the FK go for "a company has many jobs"?
@@ -163,3 +184,5 @@ const job = await db.query.jobs.findMany({
 [^4]: [[src 2026-11-29 sql docs]]: postgres `ddl` (Foreign Keys: self-referential, many-to-many)
 [^5]: [[src 2026-11-29 sql docs]]: drizzle `pg/relations` (Foreign keys vs relations)
 [^6]: [[src 2026-11-29 sql docs]]: drizzle `pg/v0-v1-changes` (Relational Queries v1 removed)
+
+[^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
