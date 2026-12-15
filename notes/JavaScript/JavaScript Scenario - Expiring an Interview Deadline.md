@@ -50,7 +50,7 @@ A spring gap can also cause rejection. Do not present two valid occurrences unti
 
 ## Say it in 30 seconds
 
-Reject ambiguous input first. A spring gap can also cause rejection. No. Ask the employer to choose an offset when the local time is ambiguous.
+Ask the employer to choose an offset when the local time is ambiguous. Reject ambiguous input first. Compute both candidate instants for this known overlap and compare their separation.
 
 ## Check yourself
 
