@@ -80,7 +80,8 @@ flowchart LR
 - [[_Networking|Networking]] · [[_Web Platform|Web Platform]]: DNS, TCP, HTTP underneath
 - [[_Auth Concepts|Auth Concepts]]: sessions without server state
 - [[_Project Architectures|Project Architectures]]: how code is organized inside each box
-- Tools without a topic yet: nginx, Redis outside caching, SQS/Kafka/RabbitMQ, Elasticsearch/OpenSearch, Prometheus/Grafana (*no topic yet*)
+- Tools without a topic yet: nginx, Redis outside caching, SQS/Kafka/RabbitMQ, Prometheus/Grafana (*no topic yet*)
+- [[_Elasticsearch|Elasticsearch]] now has its own topic, built on [[System Design Search]]
 
 ## Not covered yet
 

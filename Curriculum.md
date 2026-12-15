@@ -3,7 +3,7 @@ type: list
 status: verified
 sources: [me]
 created: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-01
 verified: 2026-11-29
 review_after:
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
@@ -44,6 +44,7 @@ tags: [plan]
 | Programming Fundamentals | ✅ | ⬜ | ⬜ |
 | Python | ✅ | ⬜ | ⬜ |
 | Git | ✅ | ⬜ | ⬜ |
+| Elasticsearch | ✅ | ⬜ | ⬜ |
 
 ### Not started (lessons + scenario + capstone)
 
@@ -66,7 +67,7 @@ Folder names are exact: `notes/<Topic>/`, entry note `_<Topic>.md`. Each topic's
   - Tooling: Vite, Vitest + Testing Library, Playwright (testing), Prettier/ESLint (context), GitHub Actions, Docker, pino
   - Web: Content Security Policy and web security, Service Workers and offline, IndexedDB wrappers (idb, Dexie)
   - Data: NumPy, Polars, DuckDB, PyArrow, matplotlib, Jupyter
-  - Backend: Redis/Valkey, message brokers (Kafka, SQS, RabbitMQ), Elasticsearch/OpenSearch, Prometheus/Grafana, node-postgres (pg)
+  - Backend: Redis/Valkey, message brokers (Kafka, SQS, RabbitMQ), OpenSearch (Elasticsearch done 2026-12-01), Prometheus/Grafana, node-postgres (pg)
   - JavaScript extras: regular expressions, typed arrays, Proxy/Reflect, Intl, Web Workers
   - Go extras: golangci-lint, errgroup, chi/gin
 

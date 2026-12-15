@@ -167,6 +167,20 @@
         "a": 1,
         "rgb": 4906624
       }
+    },
+    {
+      "query": "path:\"notes/Elasticsearch\"",
+      "color": {
+        "a": 1,
+        "rgb": 3718648
+      }
+    },
+    {
+      "query": "path:\"notes/Front-end Interview\"",
+      "color": {
+        "a": 1,
+        "rgb": 1010575
+      }
     }
   ],
   "collapse-display": true,

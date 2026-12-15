@@ -109,7 +109,7 @@ This is Fowler's **event-carried state transfer** if the event carries the full 
 
 ## Related
 
-[[_PostgreSQL|PostgreSQL]] · [[_SQL|SQL]] · [[System Design Databases and Sharding]] · [[System Design Queues and Events]] · Elasticsearch / OpenSearch (*no topic yet*) · [[_AI SDK|AI SDK]] (embeddings)
+[[_PostgreSQL|PostgreSQL]] · [[_SQL|SQL]] · [[System Design Databases and Sharding]] · [[System Design Queues and Events]] · [[_Elasticsearch|Elasticsearch]] · OpenSearch (*no topic yet*) · [[_AI SDK|AI SDK]] (embeddings)
 
 [^1]: [[src 2026-11-29 system-design docs]]: PostgreSQL docs 12.1 (Full Text Search: Introduction)
 [^2]: [[src 2026-11-29 system-design docs]]: PostgreSQL docs 12.9 (Preferred Index Types for Text Search)
