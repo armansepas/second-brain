@@ -39,7 +39,7 @@ questions: 12
 >
 > **Learn it** · [[SQL Data Modification#Change only the intended state]]
 
-### Q3 · easy · What does excluded.title denote?
+### Q3 · easy · In ON CONFLICT DO UPDATE, what does excluded.title denote?
 
 > [!success]- Answer
 > The proposed incoming value for the insert. The target table holds the existing value.
@@ -48,7 +48,7 @@ questions: 12
 
 ## Medium
 
-### Q4 · medium · Which jobs follow (9,4) in this example? #level/mid
+### Q4 · medium · Scores and ids both sort descending. Which of (9,5), (9,3) and (8,6) follow (9,4)? #level/mid
 
 > [!success]- Answer
 > Job 3 has the same score and a smaller id. Job 6 has a lower score.
@@ -71,7 +71,7 @@ questions: 12
 
 ## Hard
 
-### Q7 · hard · What changes when id sorts ascending? #level/senior
+### Q7 · hard · How does a descending score cursor change when its id tie-breaker sorts ascending? #level/senior
 
 > [!success]- Answer
 > Continue with lower score or equal score and larger id. A single all-descending tuple comparison is wrong.

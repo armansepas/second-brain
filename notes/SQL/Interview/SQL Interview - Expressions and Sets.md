@@ -32,7 +32,7 @@ questions: 12
 >
 > **Learn it** · [[SQL Nulls and Predicates#Who passes the filter]]
 
-### Q2 · easy · What does integer 1 divided by 3 yield here?
+### Q2 · easy · What does PostgreSQL return for integer 1 divided by 3?
 
 > [!success]- Answer
 > Zero. PostgreSQL truncates integral division toward zero.
@@ -48,14 +48,14 @@ questions: 12
 
 ## Medium
 
-### Q4 · medium · How can the low bucket also include missing salaries? #level/mid
+### Q4 · medium · High means salary above 50. How can the other bucket also include missing salaries? #level/mid
 
 > [!success]- Answer
 > Use (salary > 50) IS NOT TRUE. It accepts false and unknown.
 >
 > **Learn it** · [[SQL Nulls and Predicates#Who passes the filter]]
 
-### Q5 · medium · Where should the numeric cast go? #level/mid
+### Q5 · medium · Where should a numeric cast go to avoid losing the fractional part of an integer ratio? #level/mid
 
 > [!success]- Answer
 > On an operand before division. Casting the already truncated quotient cannot restore a fraction.

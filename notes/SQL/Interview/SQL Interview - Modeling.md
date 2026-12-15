@@ -108,7 +108,7 @@ questions: 12
 >
 > **Learn it** · [[SQL Tables and Keys#Generated values and business identity]]
 
-### Q12 · expert · How can the diagnostic miss a disagreement between NULL and A? #level/senior
+### Q12 · expert · Why can COUNT(DISTINCT name) miss a disagreement between NULL and A? #level/senior
 
 > [!success]- Answer
 > COUNT DISTINCT ignores NULL inputs. Test missing values separately when completeness is part of the rule.

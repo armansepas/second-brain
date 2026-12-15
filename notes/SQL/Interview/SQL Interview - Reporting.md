@@ -55,7 +55,7 @@ questions: 12
 >
 > **Learn it** · [[SQL Aggregation#Subtotal rows and real nulls]]
 
-### Q5 · medium · Why did UNION fail to stop a two-person loop? #level/mid
+### Q5 · medium · A recursive result includes id and increasing depth. Why did UNION fail to stop a two-person loop? #level/mid
 
 > [!success]- Answer
 > Changing depth makes each entire output tuple distinct.
@@ -85,7 +85,7 @@ questions: 12
 >
 > **Learn it** · [[SQL Subqueries and CTEs#Terminate a cyclic traversal]]
 
-### Q9 · hard · Why does the first salary already show twenty? #level/senior
+### Q9 · hard · For salaries 10, 10, 20, why does SUM(pay) OVER (ORDER BY pay) start at 20? #level/senior
 
 > [!success]- Answer
 > The default ordered frame extends through the current row’s last peer. Both tens contribute.
@@ -94,7 +94,7 @@ questions: 12
 
 ## Expert
 
-### Q10 · expert · Why do counts sum to six for three jobs? #level/senior
+### Q10 · expert · Why do company counts plus a grand total sum to six for three jobs? #level/senior
 
 > [!success]- Answer
 > Detail counts and the total both represent all jobs. Select one grain before aggregating again.

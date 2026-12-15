@@ -108,7 +108,7 @@ questions: 12
 >
 > **Learn it** · [[SQL Transactions and Isolation#Distinguish stale decisions from lost writes]]
 
-### Q12 · expert · When is rolling back to a boolean unsafe? #level/senior
+### Q12 · expert · When is rolling back a work-mode enum to a remote boolean unsafe? #level/senior
 
 > [!success]- Answer
 > A third mode such as hybrid cannot round-trip. Preserve a compatible representation or gate the new value.

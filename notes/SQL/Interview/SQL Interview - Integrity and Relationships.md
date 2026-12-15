@@ -25,7 +25,7 @@ questions: 12
 
 ## Easy
 
-### Q1 · easy · What does deferred mean for this import?
+### Q1 · easy · A posting arrives before its employer. What does a deferred foreign key permit?
 
 > [!success]- Answer
 > The reference may be incomplete within the transaction, but must hold when checked or committed.
@@ -39,7 +39,7 @@ questions: 12
 >
 > **Learn it** · [[SQL Relationships#Optional composite references]]
 
-### Q3 · easy · Why is employer 8 visible?
+### Q3 · easy · A LEFT JOIN shows employer 8 even though it has no jobs. Why?
 
 > [!success]- Answer
 > A left join produces a null-extended row when the right side is empty.
@@ -62,7 +62,7 @@ questions: 12
 >
 > **Learn it** · [[SQL Relationships#Optional composite references]]
 
-### Q6 · medium · Why is a global LIMIT 1 wrong here? #level/mid
+### Q6 · medium · Why is a global LIMIT 1 wrong for the newest job per employer? #level/mid
 
 > [!success]- Answer
 > It caps the complete result. The lateral subquery limits each employer independently.
@@ -85,7 +85,7 @@ questions: 12
 >
 > **Learn it** · [[SQL Relationships#Optional composite references]]
 
-### Q9 · hard · Which index supports newest-by-time probes? #level/senior
+### Q9 · hard · Which index supports newest-by-time probes for a single employer with ties broken by id? #level/senior
 
 > [!success]- Answer
 > Use company equality followed by descending publication time and id. This supports stopping at the first matching entry.
