@@ -42,7 +42,34 @@ ON CONFLICT (job_id) WHERE state='offer' DO NOTHING RETURNING id;
 **Read the result** · The second insert returns no id. The invariant holds even if a caller skips the preflight read. A competing uncommitted insert can still make the caller wait. For a budget of several offers use a shared locked job row or a serializable read of the budget.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1).
+
+## Reproduce write skew
+
+Use two psql sessions in the same empty scratch database. In A, create the fixture once in autocommit mode. The absence of a unique offer index is intentional.
+
+```sql
+-- Setup in A before either transaction starts.
+CREATE TABLE race(id int PRIMARY KEY,state text);
+INSERT INTO race VALUES (1,'ready'),(2,'ready');
+```
+
+Run the first two lines on both connections before either update. Then finish A before continuing B.
+
+```sql
+BEGIN ISOLATION LEVEL SERIALIZABLE;
+SELECT count(*) FROM race WHERE state='offer';
+-- A only, then commit A.
+UPDATE race SET state='offer' WHERE id=1;
+COMMIT;
+-- B only, still in its original transaction.
+SELECT count(*) FROM race WHERE state='offer';
+UPDATE race SET state='offer' WHERE id=2;
+COMMIT;
+```
+
+> [!ai] Two-session result · PostgreSQL 19.0
+> On fresh rows at Repeatable Read both commits succeeded and two offers survived. At Serializable B’s UPDATE failed with `40001` and only one offer survived. The observed victim and failure point are specific to this schedule. A retry must read the new count and decline the second offer.
 
 ## Check yourself
 
