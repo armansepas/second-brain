@@ -51,7 +51,7 @@ A comparator returning only true or false never expresses both directions. Sorti
 
 ## Say it in 30 seconds
 
-Compare descending finite scores then ascending id. A comparator returning only true or false never expresses both directions. Yes, for distinct stable ids at a fixed dataset revision.
+Yes, for distinct stable ids at a fixed dataset revision. Compare descending finite scores then ascending id. Exercise reversed arrival and verify that neither original array is sorted in place.
 
 ## Check yourself
 
