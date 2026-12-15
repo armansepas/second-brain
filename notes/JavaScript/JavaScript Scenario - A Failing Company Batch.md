@@ -50,7 +50,7 @@ Filtering successes before pairing them with ids shifts every later record. A su
 
 ## Say it in 30 seconds
 
-Use a synthetic rejection to exercise the failure path. Filtering successes before pairing them with ids shifts every later record. Yes. Keep a failure record in the original position.
+Keep a failure record in the original position. Use a synthetic rejection to exercise the failure path. Associate each settlement with its input id before filtering.
 
 ## Check yourself
 
