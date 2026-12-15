@@ -52,6 +52,13 @@ These changes do not guarantee continuous sequence updates or a shared history a
 - Autovacuum can prioritize work and parallelize index cleanup. Compare vacuum progress and the oldest snapshot before attributing a backlog to worker count. See [[PostgreSQL Vacuum and Freezing#Freezing is a separate obligation]].[^1]
 - [[SQL What Is New]] demonstrates IGNORE NULLS and ON CONFLICT DO SELECT. Both examples require PostgreSQL 19 support.[^2]
 
+## Search compatibility
+
+Stemming reduces inflected words to searchable forms. PostgreSQL 19 changed stemmers including English and Dutch. A stored document vector built before the upgrade can therefore disagree with a freshly parsed search term. Compare a fixed list of real queries and expected job ids across the upgrade. See [[PostgreSQL Full Text Search#Separate matching from ranking]].[^1]
+
+> [!ai] Upgrade rehearsal
+> Compare the old stored vectors with freshly computed vectors from the same source text. Rebuilding an index on a stored column reads the stored values again. Recompute affected vectors before judging whether the new search behavior is correct.
+
 ## Upgrade checks
 
 Test restores of older dumps that used `standard_conforming_strings = off`. PostgreSQL 19 requires the setting on. Recreate affected dumps with a compatible current tool. Test clients that depend on RADIUS because server support was removed. Check [migration incompatibilities](https://www.postgresql.org/docs/19/release-19.html#RELEASE-19-MIGRATION) before choosing dump/restore, pg_upgrade or a logical migration.[^1]

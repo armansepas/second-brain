@@ -251,3 +251,4 @@ Local snapshot in `raw/2026-12-15 postgresql-enrich/postgresql-19.0/doc/src/sgml
 - [Plan advice](https://www.postgresql.org/docs/19/pgplanadvice.html) · “The pg_plan_advice module allows key planner decisions to be described, reproduced, and altered”
 - [Advisory locks](https://www.postgresql.org/docs/19/explicit-locking.html) · “Once acquired at session level, an advisory lock is held until explicitly released or the session ends.”
 - [Release 19](https://www.postgresql.org/docs/19/release-19.html) · “Logical replication can now be enabled without a server restart when wal_level is set to replica.”
+- [Release 19](https://www.postgresql.org/docs/19/release-19.html) · “The English, French, German, Lithuanian, Norwegian, Spanish, Swedish, and Turkish stemmers have also been updated and produce different stems for some words.”
