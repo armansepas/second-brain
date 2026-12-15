@@ -66,14 +66,14 @@ Keep one snapshot per viewer and dataset revision. Recreate the feed on a change
 > ```js
 > import {z} from "zod"
 > import pLimit from "p-limit"
-> 
+>
 > const Page=z.array(z.object({
 >   id:z.string().min(1), title:z.string(), score:z.number().finite(),
 >   revision:z.number().int().nonnegative()
 > }))
 > /** @typedef {import("zod").infer<typeof Page>} Rows */
 > /** @typedef {(page:number,signal:AbortSignal)=>Promise<unknown>} Reader */
-> 
+>
 > // A real HTTP boundary. The fixture below supplies a deterministic alternative.
 > export function httpReader(base="https://example.invalid/jobs") {
 >   /** @type {Reader} */
@@ -89,7 +89,7 @@ Keep one snapshot per viewer and dataset revision. Recreate the feed on a change
 >   }
 >   return read
 > }
-> 
+>
 > // Resolve revisions before filtering. A correction can remove a match.
 > const key=(s="")=>s.trim().normalize().toLowerCase()
 > /** @param {Rows[]} pages @param {string} query */
@@ -103,7 +103,7 @@ Keep one snapshot per viewer and dataset revision. Recreate the feed on a change
 >   return [...jobs.values()].filter(j=>key(j.title).includes(q))
 >     .toSorted((a,b)=>b.score-a.score||(a.id<b.id?-1:a.id>b.id?1:0))
 > }
-> 
+>
 > // One owner per viewer and dataset revision. Recreate it when either changes.
 > /** @param {Reader} read @param {number} pageCount @param {(rows:Rows)=>void} paint */
 > export function makeFeed(read,pageCount,paint){
@@ -169,7 +169,7 @@ Keep one snapshot per viewer and dataset revision. Recreate the feed on a change
 > assert.equal(calls,before) // same snapshot, no new requests
 > assert.deepEqual(views.at(-1),["a"])
 > feed.cancel()
-> 
+>
 > const bad=makeFeed(async()=>[{}],1,()=>assert.fail("invalid page published"))
 > await assert.rejects(bad.search())
 > const gate=Promise.withResolvers()

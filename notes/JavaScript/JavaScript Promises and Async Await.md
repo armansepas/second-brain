@@ -193,7 +193,7 @@ Make both mirrors fail in reverse order.
 
 ## Related
 
-[[JavaScript Event Loop]] · [[JavaScript Error Handling]] · [[JavaScript Iterators and Generators]] · [[_TanStack Query|TanStack Query]] (caching and retrying these calls in React) · [[_Hono|Hono]] (the real API slice)
+[[JavaScript Event Loop]] · [[JavaScript Error Handling]] · [[JavaScript Iterators and Generators]] · TanStack Query *no topic yet* (caching and retrying these calls in React) · Hono *no topic yet* (the real API slice)
 
 [^1]: [[src 2026-11-29 javascript docs]]: MDN, Promise (states, concurrency methods)
 [^2]: [[src 2026-11-29 javascript docs]]: MDN, Using promises (chaining, composition, rejection events)

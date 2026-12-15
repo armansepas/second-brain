@@ -211,7 +211,7 @@ Move a correction to the end.
 
 ## Related
 
-[[JavaScript Values and Types]] (reference vs value) · [[JavaScript Iterators and Generators]] (Map/Set iterators) · [[_React|React]] · [[_Zustand|Zustand]] (immutable store updates) · [[_pandas|pandas]] (grouping at scale)
+[[JavaScript Values and Types]] (reference vs value) · [[JavaScript Iterators and Generators]] (Map/Set iterators) · [[_React|React]] · Zustand *no topic yet* (immutable store updates) · [[_pandas|pandas]] (grouping at scale)
 
 [^1]: [[src 2026-11-29 javascript docs]]: MDN, Map (description, Objects vs. Maps)
 [^2]: [[src 2026-11-29 javascript docs]]: MDN, Set (set composition, set-like objects)

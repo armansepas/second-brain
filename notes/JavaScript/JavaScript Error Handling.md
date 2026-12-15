@@ -218,7 +218,7 @@ Pass valid JSON with the wrong shape.
 
 ## Related
 
-[[JavaScript Promises and Async Await]] · [[JavaScript Prototypes and Classes]] (`extends`) · [[_Sentry|Sentry]] (reporting these errors) · [[_Zod|Zod]] (`ZodError` for invalid input)
+[[JavaScript Promises and Async Await]] · [[JavaScript Prototypes and Classes]] (`extends`) · Sentry *no topic yet* (reporting these errors) · [[_Zod|Zod]] (`ZodError` for invalid input)
 
 [^1]: [[src 2026-11-29 javascript docs]]: MDN, Error (custom error types, cause)
 [^2]: [[src 2026-11-29 javascript docs]]: MDN, try...catch
