@@ -139,11 +139,11 @@ const job = await db.query.jobs.findMany({
 > [!warning] Drizzle relations don't protect data
 > Without `.references()`, nothing in the database stops orphans, even if `defineRelations` makes queries work.[^5]
 
-## Optional composite references #level/senior
+## Optional composite references
 
-A job may have no assigned recruiter. When recruiter identity spans company and user, the default MATCH SIMPLE skips a composite foreign-key check if any referencing field is null. MATCH FULL permits all-null or a complete valid pair. For a mandatory company and optional recruiter use separate mandatory company validation and a nullable composite reference with MATCH SIMPLE.[^lab19]
+#level/senior A job may have no assigned recruiter. When recruiter identity spans company and user, the default MATCH SIMPLE skips a composite foreign-key check if any referencing field is null. MATCH FULL permits all-null or a complete valid pair. For a mandatory company and optional recruiter use separate mandatory company validation and a nullable composite reference with MATCH SIMPLE.[^lab19]
 
-**Pattern** · Both components are optional together. Save the example as `sql-relationships.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Both components are optional together. Save the example as `sql-relationships.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Both components are optional together.

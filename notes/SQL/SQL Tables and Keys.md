@@ -151,11 +151,11 @@ export const jobs = pgTable("jobs", {
 > [!warning] Identity values have gaps
 > Sequence changes are never rolled back. One rolled-back insert of 300,000 test rows moved the next `jobs.id` to 300010 (real run). Never treat ids as a count.[^7]
 
-## Generated values and business identity #level/senior
+## Generated values and business identity
 
-A generated identity supplies a number when the client omits it. ALWAYS restricts explicit inputs, while BY DEFAULT permits them. Neither mode checks uniqueness. Keep a primary key and a second unique constraint for the external job reference scoped to its company. Sequence allocation can outlive a rollback.[^lab19]
+#level/senior A generated identity supplies a number when the client omits it. ALWAYS restricts explicit inputs, while BY DEFAULT permits them. Neither mode checks uniqueness. Keep a primary key and a second unique constraint for the external job reference scoped to its company. Sequence allocation can outlive a rollback.[^lab19]
 
-**Pattern** · Importers can supply an id. The business key still applies. Save the example as `sql-tables-and-keys.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Importers can supply an id. The business key still applies. Save the example as `sql-tables-and-keys.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Importers can supply an id. The business key still applies.

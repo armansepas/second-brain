@@ -23,7 +23,7 @@ MERGE joins source to target, classifies each candidate and executes the first a
 
 ### Worked query #level/mid
 
-**Pattern** · Reconcile a complete two-job feed, then upsert one key. Save the example as `sql-merge-and-upserts.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Reconcile a complete two-job feed, then upsert one key. Save the example as `sql-merge-and-upserts.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Reconcile a complete two-job feed, then upsert one key.
@@ -42,6 +42,17 @@ DO UPDATE SET title=excluded.title RETURNING *;
 
 > [!ai] Verified on 2026-12-15
 > Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+## What does the caller need back?
+
+| Intent | PostgreSQL action | Effect on conflict |
+|---|---|---|
+| Ignore a duplicate event | DO NOTHING | No affected row to return |
+| Find or create a stable id | DO SELECT RETURNING | Returns the existing row on 19 |
+| Apply the new title | DO UPDATE SET | Writes the update when its condition passes |
+| Reconcile a complete feed | MERGE | First applicable action per candidate |
+
+#level/senior Choose a non-deferrable unique arbiter for DO UPDATE or DO SELECT. An exclusion constraint cannot arbitrate those actions. A DO UPDATE condition that rejects the existing row can still leave it locked and absent from RETURNING. See [[SQL What Is New#Return a conflicting row]].[^lab19]
 
 ## Check yourself
 

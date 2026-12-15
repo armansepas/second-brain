@@ -187,11 +187,11 @@ Drizzle has `db.$with(...).as(...)` for CTEs and `.as('alias')` for subqueries i
 
 > Without the alias, Drizzle throws: "You tried to reference "n" field from a subquery, which is a raw SQL field, but it doesn't have an alias declared." (real run, drizzle-orm 1.0.0-rc.6)
 
-## Terminate a cyclic traversal #level/senior
+## Terminate a cyclic traversal
 
-A referral chain can point back to its starting person. UNION removes duplicate output rows, so adding a changing depth defeats that safeguard. CYCLE tracks identity along each path, flags the repeated row and stops expanding that path. SEARCH DEPTH FIRST or BREADTH FIRST builds a sort key. Order by it explicitly for presentation.[^lab19]
+#level/senior A referral chain can point back to its starting person. UNION removes duplicate output rows, so adding a changing depth defeats that safeguard. CYCLE tracks identity along each path, flags the repeated row and stops expanding that path. SEARCH DEPTH FIRST or BREADTH FIRST builds a sort key. Order by it explicitly for presentation.[^lab19]
 
-**Pattern** · Follow a two-person referral loop. Save the example as `sql-subqueries-and-ctes.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Follow a two-person referral loop. Save the example as `sql-subqueries-and-ctes.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Follow a two-person referral loop.

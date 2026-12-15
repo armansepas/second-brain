@@ -23,7 +23,7 @@ Cast before division. NULLIF turns a zero denominator into NULL. COALESCE picks 
 
 ### Worked query #level/mid
 
-**Pattern** · Keep an undefined rate separate from a real zero. Save the example as `sql-types-and-expressions.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Keep an undefined rate separate from a real zero. Save the example as `sql-types-and-expressions.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Keep an undefined rate separate from a real zero.

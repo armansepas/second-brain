@@ -140,11 +140,11 @@ Drizzle supports `NULLS NOT DISTINCT` with `unique().on(t.id).nullsNotDistinct()
 > [!warning] UNIQUE on `email` is case-sensitive
 > `SARA@example.com` was accepted next to `sara@example.com` (verified). Fix it with a unique **expression index** on `lower(email)` (see [[SQL Indexes]]).
 
-## Deferred checks and repair windows #level/senior
+## Deferred checks and repair windows
 
-A batch may receive a job before its company. Declare the foreign key DEFERRABLE INITIALLY DEFERRED so the temporary gap is legal until commit. INITIALLY IMMEDIATE starts with statement checks but permits a deliberate switch. NOT DEFERRABLE cannot switch. PostgreSQL also permits deferral of unique, primary and exclusion constraints. CHECK and NOT NULL cannot be deferred.[^lab19]
+#level/senior A batch may receive a job before its company. Declare the foreign key DEFERRABLE INITIALLY DEFERRED so the temporary gap is legal until commit. INITIALLY IMMEDIATE starts with statement checks but permits a deliberate switch. NOT DEFERRABLE cannot switch. PostgreSQL also permits deferral of unique, primary and exclusion constraints. CHECK and NOT NULL cannot be deferred.[^lab19]
 
-**Pattern** · Force the check before publishing a successful import. Save the example as `sql-constraints.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Force the check before publishing a successful import. Save the example as `sql-constraints.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Force the check before publishing a successful import.

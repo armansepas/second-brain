@@ -23,7 +23,7 @@ PARTITION BY resets a calculation, window ORDER BY defines sequence and peers, a
 
 ### Worked query #level/mid
 
-**Pattern** · A tied salary illustrates the default frame. Save the example as `sql-window-functions.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · A tied salary illustrates the default frame. Save the example as `sql-window-functions.sql` and run it in a fresh scratch session.
 
 ```sql
 -- A tied salary illustrates the default frame.
@@ -39,6 +39,17 @@ FROM (VALUES (1,10),(2,10),(3,20)) j(id,pay) ORDER BY pay,id;
 
 > [!ai] Verified on 2026-12-15
 > Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+## Choose the frame explicitly
+
+| Need | Frame or function | Test |
+|---|---|---|
+| Previous application in time | LAG with time and id as order | Two submissions at the same time |
+| Sum of three individual rows | ROWS BETWEEN 2 PRECEDING AND CURRENT ROW | First two rows have shorter frames |
+| Current and previous pay band | GROUPS BETWEEN 1 PRECEDING AND CURRENT ROW | A large peer group spans more than two rows |
+| Last value across the partition | ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING | Current row is earlier than the final row |
+
+#level/senior EXCLUDE CURRENT ROW removes one row. EXCLUDE GROUP removes the entire peer group. EXCLUDE TIES retains the current row and omits its other peers. EXCLUDE NO OTHERS leaves the frame intact. A frame affects value functions such as LAST_VALUE, while LAG addresses an offset in the partition. For the new missing-value behavior, see [[SQL What Is New#Missing observations]].[^lab19]
 
 ## Check yourself
 

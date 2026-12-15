@@ -151,11 +151,11 @@ Drizzle supports inner, left, right, full and cross joins (plus `LATERAL` varian
 > [!warning] Joining two 1:n tables multiplies rows
 > Joining `users` to both `applications` (3 for Sara) and `saved_jobs` (2 for Sara) gives Sara 3 × 2 = 6 rows, so `count()` says 6 and 6 (real output). Fixes are in [[SQL Aggregation]] and [[SQL Subqueries and CTEs]].
 
-## Top one per parent with LATERAL #level/senior
+## Top one per parent with LATERAL
 
-A dashboard needs the newest posting beside every employer. LATERAL allows a relation on the right to read the current left row. Put the limit inside that relation so it applies per employer. LEFT JOIN preserves an employer with no result. A cross join would drop it.[^lab19]
+#level/senior A dashboard needs the newest posting beside every employer. LATERAL allows a relation on the right to read the current left row. Put the limit inside that relation so it applies per employer. LEFT JOIN preserves an employer with no result. A cross join would drop it.[^lab19]
 
-**Pattern** · Here larger ids define the preferred job for this exercise. Save the example as `sql-joins.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Here larger ids define the preferred job for this exercise. Save the example as `sql-joins.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Here larger ids define the preferred job for this exercise.

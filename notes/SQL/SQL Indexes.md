@@ -129,11 +129,11 @@ drizzle-kit generated `CREATE INDEX "jobs_open_posted_at_idx" ON "jobs" ("posted
 > [!warning] Building an index locks out writes
 > A plain `CREATE INDEX` blocks inserts, updates and deletes on the table until it finishes. On a live table use `CREATE INDEX CONCURRENTLY` (see [[SQL Migrations]]).[^9]
 
-## Prove an access path pays for itself #level/senior
+## Prove an access path pays for itself
 
-An index earns its maintenance cost only when a workload benefits. Equality on company followed by descending id supports the first page. A covering column can supply a title without becoming a search key. PostgreSQL still checks visibility and may visit heap pages. Compare plans and write volume before keeping a wider index.[^lab19]
+#level/senior An index earns its maintenance cost only when a workload benefits. Equality on company followed by descending id supports the first page. A covering column can supply a title without becoming a search key. PostgreSQL still checks visibility and may visit heap pages. Compare plans and write volume before keeping a wider index.[^lab19]
 
-**Pattern** · A tiny relation may favor a sequential scan. Save the example as `sql-indexes.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · A tiny relation may favor a sequential scan. Save the example as `sql-indexes.sql` and run it in a fresh scratch session.
 
 ```sql
 -- A tiny relation may favor a sequential scan.

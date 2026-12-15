@@ -71,7 +71,7 @@ The standard is **ISO/IEC 9075**, last revised in 2023 (SQL:2023). PostgreSQL ai
 | `varchar(n)` | `text` (not in the standard)[^7] |
 | *(no indexes at all)* | `CREATE INDEX` is entirely an extension[^8] |
 
-**In these notes** each code block says whether it's **standard** or **PostgreSQL**. When you switch databases, check the PostgreSQL-only bits first.
+The worked examples use PostgreSQL 19.0. The original lessons also flag standard forms explicitly. When you switch databases, check the PostgreSQL-only bits first.
 
 ### 4. The same thing in TypeScript
 The job board's `packages/db` uses Drizzle ORM ([[src 2026-11-29 sql docs|source]]). The original lessons generally end with a short **Drizzle mirror**, so you can see that the ORM is a typed way to write the same SQL.
@@ -97,11 +97,11 @@ await db.select({ title: jobs.title, status: jobs.status }).from(jobs).orderBy(d
 > [!warning] Identical rows are allowed
 > SQL doesn't give rows identities, so a table can hold two identical rows.[^9] You prevent that with a **primary key** (next note).
 
-## Grain before syntax #level/senior
+## Grain before syntax
 
-A recruiter wants one row per company. Write that promise down before choosing columns. A company with two jobs produces two joined rows, even when both project to the same company name. Projection chooses columns. DISTINCT removes equal output tuples and can silently combine different companies that share a name.[^lab19]
+#level/senior A recruiter wants one row per company. Write that promise down before choosing columns. A company with two jobs produces two joined rows, even when both project to the same company name. Projection chooses columns. DISTINCT removes equal output tuples and can silently combine different companies that share a name.[^lab19]
 
-**Pattern** · Compare application rows with distinct employers. Save the example as `sql-overview.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Compare application rows with distinct employers. Save the example as `sql-overview.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Compare application rows with distinct employers.

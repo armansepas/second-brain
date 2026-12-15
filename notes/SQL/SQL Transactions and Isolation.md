@@ -165,11 +165,11 @@ Nested `tx.transaction(...)` calls become **savepoints**.[^10] A thrown error ro
 > [!warning] Long transactions hold locks
 > A transaction keeps its locks until it ends.[^11] An open transaction that read `jobs` blocks an `ALTER TABLE jobs` (see [[SQL Migrations]]). Keep transactions short, and never wait for user input inside one.
 
-## Distinguish stale decisions from lost writes #level/senior
+## Distinguish stale decisions from lost writes
 
-Two sessions can read the same draft and both decide to publish. A single conditional update protects one row. Two separate rows can each pass a local check and jointly violate a shared limit. This is write skew. Protect the predicate with a constraint, a common locked parent or serializable transactions with whole-unit retries.[^lab19]
+#level/senior Two sessions can read the same draft and both decide to publish. A single conditional update protects one row. Two separate rows can each pass a local check and jointly violate a shared limit. This is write skew. Protect the predicate with a constraint, a common locked parent or serializable transactions with whole-unit retries.[^lab19]
 
-**Pattern** · The version check turns a stale edit into a detectable miss. Save the example as `sql-transactions-and-isolation.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · The version check turns a stale edit into a detectable miss. Save the example as `sql-transactions-and-isolation.sql` and run it in a fresh scratch session.
 
 ```sql
 -- The version check turns a stale edit into a detectable miss.

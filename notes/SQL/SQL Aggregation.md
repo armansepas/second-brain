@@ -151,11 +151,11 @@ const trending = await db
 > [!warning] Aggregates over no rows
 > `count` of nothing is `0`, but `sum` and `avg` of nothing are `NULL` (real run). Wrap them in `coalesce(sum(x), 0)` when the UI expects a number.
 
-## Subtotal rows and real nulls #level/senior
+## Subtotal rows and real nulls
 
-A report can contain a missing company and a grand total that both display NULL. GROUPING marks absent grouping columns with a 1 bit, with the rightmost argument in the lowest bit. GROUPING SETS requests specific grains. ROLLUP(a,b) produces (a,b), (a), (). CUBE adds (b).[^lab19]
+#level/senior A report can contain a missing company and a grand total that both display NULL. GROUPING marks absent grouping columns with a 1 bit, with the rightmost argument in the lowest bit. GROUPING SETS requests specific grains. ROLLUP(a,b) produces (a,b), (a), (). CUBE adds (b).[^lab19]
 
-**Pattern** · The empty grouping set creates one overall total. Save the example as `sql-aggregation.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · The empty grouping set creates one overall total. Save the example as `sql-aggregation.sql` and run it in a fresh scratch session.
 
 ```sql
 -- The empty grouping set creates one overall total.

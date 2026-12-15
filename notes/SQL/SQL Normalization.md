@@ -110,11 +110,11 @@ Normalization is a design step, so the Drizzle schema is simply the normalized t
 > [!ai] Added context, not from a source
 > The arrays/JSON advice is general practice. The docs fetched for this topic don't discuss it.
 
-## Test a dependency with a counterexample #level/senior
+## Test a dependency with a counterexample
 
-A functional dependency means agreeing on one set of columns forces agreement on another. Try two jobs for one company. If their current company names may disagree, first clarify whether the field means the current name or the name at publication. A dependency is a business rule, even when sample data happens to fit.[^lab19]
+#level/senior A functional dependency means agreeing on one set of columns forces agreement on another. Try two jobs for one company. If their current company names may disagree, first clarify whether the field means the current name or the name at publication. A dependency is a business rule, even when sample data happens to fit.[^lab19]
 
-**Pattern** · Look for contradictions among known current names. Save the example as `sql-normalization.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Look for contradictions among known current names. Save the example as `sql-normalization.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Look for contradictions among known current names.

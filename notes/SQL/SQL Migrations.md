@@ -160,11 +160,11 @@ The kit commands are `generate`, `migrate`, `push`, `pull`, `check`, `up`, `stud
 > [!warning] A migration is code that runs once
 > Never edit a migration that has already run somewhere. Add a new one. Drizzle v1 applies "every local migration whose full folder name is missing from the database", so renaming a folder re-runs it.[^13]
 
-## Prove the cutover before contraction #level/senior
+## Prove the cutover before contraction
 
-A completed backfill can immediately fall behind an old writer. Deploy compatible writers first or keep both representations synchronized. Backfill bounded key ranges with a predicate that makes a second run safe. Reconcile differences after old writers drain, switch reads, then retain the old column through the rollback window.[^lab19]
+#level/senior A completed backfill can immediately fall behind an old writer. Deploy compatible writers first or keep both representations synchronized. Backfill bounded key ranges with a predicate that makes a second run safe. Reconcile differences after old writers drain, switch reads, then retain the old column through the rollback window.[^lab19]
 
-**Pattern** · Treat a missing new value as a mismatch too. Save the example as `sql-migrations.sql` and run it in a fresh scratch session.
+**PostgreSQL 19.0 example** · Treat a missing new value as a mismatch too. Save the example as `sql-migrations.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Treat a missing new value as a mismatch too.
