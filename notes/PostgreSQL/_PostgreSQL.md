@@ -72,7 +72,7 @@ flowchart TD
 
 | Kind | Note | Trains |
 |---|---|---|
-| Interview | [[_PostgreSQL Interview\|PostgreSQL interview bank]] | 120 questions in 10 sets, including 90 hard or expert |
+| Interview | [[_PostgreSQL Interview\|PostgreSQL interview bank]] | 132 questions in 11 sets, including 99 hard or expert |
 | Prerequisites | [[_SQL Interview\|SQL interview bank]] | 72 questions on the language and modeling |
 
 ## Coverage

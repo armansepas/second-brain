@@ -15,7 +15,7 @@ topics: ["[[_PostgreSQL]]"]
 
 # PostgreSQL Interview
 
-> [!abstract] 120 questions in 10 sets
+> [!abstract] 132 questions in 11 sets
 > Start with a set from [[_PostgreSQL|PostgreSQL]]. For a senior mock interview, start at Q4 and work through Q12. Ask what evidence would disprove each diagnosis.
 
 ## Files
@@ -32,4 +32,5 @@ topics: ["[[_PostgreSQL]]"]
 | [[PostgreSQL Interview - Production Changes]] | 1 | 2 | 5 | 4 | 12 |
 | [[PostgreSQL Interview - Durability and Failover]] | 1 | 2 | 5 | 4 | 12 |
 | [[PostgreSQL Interview - Replication Contracts]] | 1 | 2 | 5 | 4 | 12 |
-| **Total** | 10 | 20 | 50 | 40 | 120 |
+| [[PostgreSQL Interview - Release and Upgrade Decisions]] | 1 | 2 | 5 | 4 | 12 |
+| **Total** | 11 | 22 | 55 | 44 | 132 |
