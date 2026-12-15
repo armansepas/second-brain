@@ -23,7 +23,7 @@ OFFSET skips positions in a new result and can repeat a row. Use a total order w
 
 ### Worked query #level/mid
 
-**Pattern** · Page one ended at score 9 and job 4. Run `sql-ordering-and-pagination.sql` in a fresh scratch session.
+**Pattern** · Page one ended at score 9 and job 4. Save the example as `sql-ordering-and-pagination.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Page one ended at score 9 and job 4.

@@ -23,7 +23,7 @@ PARTITION BY resets a calculation, window ORDER BY defines sequence and peers, a
 
 ### Worked query #level/mid
 
-**Pattern** · A tied salary illustrates the default frame. Run `sql-window-functions.sql` in a fresh scratch session.
+**Pattern** · A tied salary illustrates the default frame. Save the example as `sql-window-functions.sql` and run it in a fresh scratch session.
 
 ```sql
 -- A tied salary illustrates the default frame.

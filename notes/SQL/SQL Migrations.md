@@ -164,7 +164,7 @@ The kit commands are `generate`, `migrate`, `push`, `pull`, `check`, `up`, `stud
 
 A completed backfill can immediately fall behind an old writer. Deploy compatible writers first or keep both representations synchronized. Backfill bounded key ranges with a predicate that makes a second run safe. Reconcile differences after old writers drain, switch reads, then retain the old column through the rollback window.[^lab19]
 
-**Pattern** · Treat a missing new value as a mismatch too. Run `sql-migrations.sql` in a fresh scratch session.
+**Pattern** · Treat a missing new value as a mismatch too. Save the example as `sql-migrations.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Treat a missing new value as a mismatch too.
@@ -196,7 +196,7 @@ See [[SQL Constraints]].
 
 ## Related
 
-[[SQL Constraints]] · [[SQL Indexes]] · [[SQL Transactions and Isolation]] · [[_Drizzle ORM|Drizzle ORM]] · [[_PostgreSQL|PostgreSQL]] · [[_Job Board|Job Board]] (`packages/db/`)
+[[SQL Constraints]] · [[SQL Indexes]] · [[SQL Transactions and Isolation]] · [[src 2026-11-29 sql docs|Drizzle ORM sources]] · [[_PostgreSQL|PostgreSQL]] · [[_Job Board|Job Board]] (`packages/db/`)
 
 [^1]: [[src 2026-11-29 sql docs]]: drizzle `pg/drizzle-kit-migrate` (how it works, applied migrations log)
 [^2]: [[src 2026-11-29 sql docs]]: postgres `mvcc` (Table-Level Locks: ACCESS EXCLUSIVE)

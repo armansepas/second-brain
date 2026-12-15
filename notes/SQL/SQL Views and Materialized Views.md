@@ -23,7 +23,7 @@ Analysts tolerate delayed totals. A view stores a query evaluated when read. Sim
 
 ### Worked query #level/mid
 
-**Pattern** · Compare a live filter with a stored dashboard result. Run `sql-views-and-materialized-views.sql` in a fresh scratch session.
+**Pattern** · Compare a live filter with a stored dashboard result. Save the example as `sql-views-and-materialized-views.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Compare a live filter with a stored dashboard result.

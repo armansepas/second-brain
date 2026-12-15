@@ -23,7 +23,7 @@ Comparisons with SQL NULL generally yield unknown. WHERE and HAVING retain only 
 
 ### Worked query #level/mid
 
-**Pattern** · Read the three outcomes side by side. Run `sql-nulls-and-predicates.sql` in a fresh scratch session.
+**Pattern** · Read the three outcomes side by side. Save the example as `sql-nulls-and-predicates.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Read the three outcomes side by side.

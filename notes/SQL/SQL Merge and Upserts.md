@@ -23,7 +23,7 @@ MERGE joins source to target, classifies each candidate and executes the first a
 
 ### Worked query #level/mid
 
-**Pattern** · Reconcile a complete two-job feed, then upsert one key. Run `sql-merge-and-upserts.sql` in a fresh scratch session.
+**Pattern** · Reconcile a complete two-job feed, then upsert one key. Save the example as `sql-merge-and-upserts.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Reconcile a complete two-job feed, then upsert one key.

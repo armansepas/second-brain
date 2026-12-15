@@ -191,7 +191,7 @@ Drizzle has `db.$with(...).as(...)` for CTEs and `.as('alias')` for subqueries i
 
 A referral chain can point back to its starting person. UNION removes duplicate output rows, so adding a changing depth defeats that safeguard. CYCLE tracks identity along each path, flags the repeated row and stops expanding that path. SEARCH DEPTH FIRST or BREADTH FIRST builds a sort key. Order by it explicitly for presentation.[^lab19]
 
-**Pattern** · Follow a two-person referral loop. Run `sql-subqueries-and-ctes.sql` in a fresh scratch session.
+**Pattern** · Follow a two-person referral loop. Save the example as `sql-subqueries-and-ctes.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Follow a two-person referral loop.
@@ -225,7 +225,7 @@ See [[SQL Set Operations]].
 
 ## Related
 
-[[SQL Aggregation]] · [[SQL Joins]] · [[SQL Indexes]] · [[_Drizzle ORM|Drizzle ORM]]
+[[SQL Aggregation]] · [[SQL Joins]] · [[SQL Indexes]] · [[src 2026-11-29 sql docs|Drizzle ORM sources]]
 
 [^1]: [[src 2026-11-29 sql docs]]: postgres `queries` (Subqueries, WITH Queries)
 [^2]: [[src 2026-11-29 sql docs]]: postgres `func/func-subquery` (EXISTS, IN, NOT IN)

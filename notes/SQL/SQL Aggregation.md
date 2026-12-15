@@ -155,7 +155,7 @@ const trending = await db
 
 A report can contain a missing company and a grand total that both display NULL. GROUPING marks absent grouping columns with a 1 bit, with the rightmost argument in the lowest bit. GROUPING SETS requests specific grains. ROLLUP(a,b) produces (a,b), (a), (). CUBE adds (b).[^lab19]
 
-**Pattern** · The empty grouping set creates one overall total. Run `sql-aggregation.sql` in a fresh scratch session.
+**Pattern** · The empty grouping set creates one overall total. Save the example as `sql-aggregation.sql` and run it in a fresh scratch session.
 
 ```sql
 -- The empty grouping set creates one overall total.
@@ -187,7 +187,7 @@ See [[SQL Window Functions]].
 
 ## Related
 
-[[SQL Joins]] · [[SQL Subqueries and CTEs]] · [[SQL Indexes]] · [[_pandas|pandas]] (the same idea: `groupby`) · [[_Drizzle ORM|Drizzle ORM]]
+[[SQL Joins]] · [[SQL Subqueries and CTEs]] · [[SQL Indexes]] · [[_pandas|pandas]] (the same idea: `groupby`) · [[src 2026-11-29 sql docs|Drizzle ORM sources]]
 
 [^1]: [[src 2026-11-29 sql docs]]: postgres `SELECT` (Description: general processing)
 [^2]: [[src 2026-11-29 sql docs]]: postgres `queries` (The GROUP BY and HAVING Clauses)

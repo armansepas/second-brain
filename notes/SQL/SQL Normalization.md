@@ -114,7 +114,7 @@ Normalization is a design step, so the Drizzle schema is simply the normalized t
 
 A functional dependency means agreeing on one set of columns forces agreement on another. Try two jobs for one company. If their current company names may disagree, first clarify whether the field means the current name or the name at publication. A dependency is a business rule, even when sample data happens to fit.[^lab19]
 
-**Pattern** · Look for contradictions among known current names. Run `sql-normalization.sql` in a fresh scratch session.
+**Pattern** · Look for contradictions among known current names. Save the example as `sql-normalization.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Look for contradictions among known current names.

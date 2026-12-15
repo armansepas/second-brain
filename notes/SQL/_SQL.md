@@ -97,7 +97,7 @@ Start with [[SQL What Is New]] to review the release-specific examples.
 
 ## Used by and related
 
-- [[_Drizzle ORM|Drizzle ORM]]: the TypeScript mirror in every note
+- [[src 2026-11-29 sql docs|Drizzle ORM sources]]: the original TypeScript mirrors, with their tested versions
 - [[_PostgreSQL|PostgreSQL]]: server behavior, index choices, concurrency and recovery
 - [[_Zod|Zod]]: app-side validation, which constraints back up
 - [[_Job Board|Job Board]]: the domain model and the `packages/db` folder

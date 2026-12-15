@@ -169,7 +169,7 @@ Nested `tx.transaction(...)` calls become **savepoints**.[^10] A thrown error ro
 
 Two sessions can read the same draft and both decide to publish. A single conditional update protects one row. Two separate rows can each pass a local check and jointly violate a shared limit. This is write skew. Protect the predicate with a constraint, a common locked parent or serializable transactions with whole-unit retries.[^lab19]
 
-**Pattern** · The version check turns a stale edit into a detectable miss. Run `sql-transactions-and-isolation.sql` in a fresh scratch session.
+**Pattern** · The version check turns a stale edit into a detectable miss. Save the example as `sql-transactions-and-isolation.sql` and run it in a fresh scratch session.
 
 ```sql
 -- The version check turns a stale edit into a detectable miss.
@@ -202,7 +202,7 @@ See [[SQL Data Modification]].
 
 ## Related
 
-[[SQL Constraints]] · [[SQL Indexes]] (partial unique index) · [[SQL Migrations]] · [[_PostgreSQL|PostgreSQL]] (MVCC, locks) · [[_Node Backend|Node Backend]] · [[_Drizzle ORM|Drizzle ORM]]
+[[SQL Constraints]] · [[SQL Indexes]] (partial unique index) · [[SQL Migrations]] · [[_PostgreSQL|PostgreSQL]] (MVCC, locks) · [[_Node Backend|Node Backend]] · [[src 2026-11-29 sql docs|Drizzle ORM sources]]
 
 [^1]: [[src 2026-11-29 sql docs]]: postgres `mvcc` (Transaction Isolation: phenomena, levels table, sequence note)
 [^2]: [[src 2026-11-29 sql docs]]: postgres `advanced` (tutorial: Transactions, savepoints, aborted state)

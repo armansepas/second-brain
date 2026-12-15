@@ -155,7 +155,7 @@ export const jobs = pgTable("jobs", {
 
 A generated identity supplies a number when the client omits it. ALWAYS restricts explicit inputs, while BY DEFAULT permits them. Neither mode checks uniqueness. Keep a primary key and a second unique constraint for the external job reference scoped to its company. Sequence allocation can outlive a rollback.[^lab19]
 
-**Pattern** · Importers can supply an id. The business key still applies. Run `sql-tables-and-keys.sql` in a fresh scratch session.
+**Pattern** · Importers can supply an id. The business key still applies. Save the example as `sql-tables-and-keys.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Importers can supply an id. The business key still applies.
@@ -187,7 +187,7 @@ See [[SQL Constraints]].
 
 ## Related
 
-[[SQL Overview]] · [[SQL Constraints]] · [[SQL Relationships]] · [[SQL Normalization]] · [[_Drizzle ORM|Drizzle ORM]]
+[[SQL Overview]] · [[SQL Constraints]] · [[SQL Relationships]] · [[SQL Normalization]] · [[src 2026-11-29 sql docs|Drizzle ORM sources]]
 
 [^1]: [[src 2026-11-29 sql docs]]: postgres `ddl` (Constraints → Foreign Keys)
 [^2]: [[src 2026-11-29 sql docs]]: postgres `ddl` (Table Basics)

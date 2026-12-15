@@ -23,7 +23,7 @@ UNION ALL appends all occurrences. UNION removes duplicates over the entire proj
 
 ### Worked query #level/mid
 
-**Pattern** · Two copies arrive on the left and one on the right. Run `sql-set-operations.sql` in a fresh scratch session.
+**Pattern** · Two copies arrive on the left and one on the right. Save the example as `sql-set-operations.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Two copies arrive on the left and one on the right.

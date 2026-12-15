@@ -23,7 +23,7 @@ Put the expected starting state in the UPDATE predicate and read RETURNING. INSE
 
 ### Worked query #level/mid
 
-**Pattern** · One statement both checks the state and reports the transition. Run `sql-data-modification.sql` in a fresh scratch session.
+**Pattern** · One statement both checks the state and reports the transition. Save the example as `sql-data-modification.sql` and run it in a fresh scratch session.
 
 ```sql
 -- One statement both checks the state and reports the transition.

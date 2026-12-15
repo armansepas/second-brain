@@ -144,7 +144,7 @@ Drizzle supports `NULLS NOT DISTINCT` with `unique().on(t.id).nullsNotDistinct()
 
 A batch may receive a job before its company. Declare the foreign key DEFERRABLE INITIALLY DEFERRED so the temporary gap is legal until commit. INITIALLY IMMEDIATE starts with statement checks but permits a deliberate switch. NOT DEFERRABLE cannot switch. PostgreSQL also permits deferral of unique, primary and exclusion constraints. CHECK and NOT NULL cannot be deferred.[^lab19]
 
-**Pattern** · Force the check before publishing a successful import. Run `sql-constraints.sql` in a fresh scratch session.
+**Pattern** · Force the check before publishing a successful import. Save the example as `sql-constraints.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Force the check before publishing a successful import.
@@ -180,7 +180,7 @@ See [[SQL Transactions and Isolation]].
 
 ## Related
 
-[[SQL Tables and Keys]] · [[SQL Relationships]] · [[SQL Indexes]] · [[_Zod|Zod]] (app-side validation) · [[_Drizzle ORM|Drizzle ORM]]
+[[SQL Tables and Keys]] · [[SQL Relationships]] · [[SQL Indexes]] · [[_Zod|Zod]] (app-side validation) · [[src 2026-11-29 sql docs|Drizzle ORM sources]]
 
 [^1]: [[src 2026-11-29 sql docs]]: postgres `ddl` (Constraints, intro)
 [^2]: [[src 2026-11-29 sql docs]]: postgres `ddl` (Not-Null Constraints)

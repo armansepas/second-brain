@@ -74,7 +74,7 @@ The standard is **ISO/IEC 9075**, last revised in 2023 (SQL:2023). PostgreSQL ai
 **In these notes** each code block says whether it's **standard** or **PostgreSQL**. When you switch databases, check the PostgreSQL-only bits first.
 
 ### 4. The same thing in TypeScript
-The job board's `packages/db` uses [[_Drizzle ORM|Drizzle ORM]]. Each note ends with a short **Drizzle mirror**, so you can see that the ORM is a typed way to write the same SQL.
+The job board's `packages/db` uses Drizzle ORM ([[src 2026-11-29 sql docs|source]]). The original lessons generally end with a short **Drizzle mirror**, so you can see that the ORM is a typed way to write the same SQL.
 
 ```ts
 // packages/db/src/queries.ts: the SELECT above, in Drizzle
@@ -101,7 +101,7 @@ await db.select({ title: jobs.title, status: jobs.status }).from(jobs).orderBy(d
 
 A recruiter wants one row per company. Write that promise down before choosing columns. A company with two jobs produces two joined rows, even when both project to the same company name. Projection chooses columns. DISTINCT removes equal output tuples and can silently combine different companies that share a name.[^lab19]
 
-**Pattern** · Compare application rows with distinct employers. Run `sql-overview.sql` in a fresh scratch session.
+**Pattern** · Compare application rows with distinct employers. Save the example as `sql-overview.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Compare application rows with distinct employers.
@@ -129,7 +129,7 @@ See [[SQL Tables and Keys]].
 
 ## Related
 
-[[SQL Tables and Keys]] · [[_Job Board|Job Board]] (the domain model) · [[_PostgreSQL|PostgreSQL]] (the dialect in depth) · [[_Drizzle ORM|Drizzle ORM]]
+[[SQL Tables and Keys]] · [[_Job Board|Job Board]] (the domain model) · [[_PostgreSQL|PostgreSQL]] (the dialect in depth) · [[src 2026-11-29 sql docs|Drizzle ORM sources]]
 
 [^1]: [[src 2026-11-29 sql docs]]: postgres `ddl` (Foreign Keys: many-to-many); the table names follow [[_Job Board|Job Board]]
 [^2]: [[src 2026-11-29 sql docs]]: postgres `query` (Concepts), `ddl` (Table Basics)

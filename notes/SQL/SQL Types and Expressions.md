@@ -23,7 +23,7 @@ Cast before division. NULLIF turns a zero denominator into NULL. COALESCE picks 
 
 ### Worked query #level/mid
 
-**Pattern** · Keep an undefined rate separate from a real zero. Run `sql-types-and-expressions.sql` in a fresh scratch session.
+**Pattern** · Keep an undefined rate separate from a real zero. Save the example as `sql-types-and-expressions.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Keep an undefined rate separate from a real zero.

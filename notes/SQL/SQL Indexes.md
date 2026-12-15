@@ -133,7 +133,7 @@ drizzle-kit generated `CREATE INDEX "jobs_open_posted_at_idx" ON "jobs" ("posted
 
 An index earns its maintenance cost only when a workload benefits. Equality on company followed by descending id supports the first page. A covering column can supply a title without becoming a search key. PostgreSQL still checks visibility and may visit heap pages. Compare plans and write volume before keeping a wider index.[^lab19]
 
-**Pattern** · A tiny relation may favor a sequential scan. Run `sql-indexes.sql` in a fresh scratch session.
+**Pattern** · A tiny relation may favor a sequential scan. Save the example as `sql-indexes.sql` and run it in a fresh scratch session.
 
 ```sql
 -- A tiny relation may favor a sequential scan.
@@ -165,7 +165,7 @@ See [[SQL Ordering and Pagination]].
 
 ## Related
 
-[[SQL Constraints]] · [[SQL Joins]] · [[SQL Migrations]] · [[_PostgreSQL|PostgreSQL]] (GIN, GiST, BRIN, pgvector indexes) · [[_Drizzle ORM|Drizzle ORM]]
+[[SQL Constraints]] · [[SQL Joins]] · [[SQL Migrations]] · [[_PostgreSQL|PostgreSQL]] (GIN, GiST and BRIN indexes) · [[src 2026-11-29 sql docs|Drizzle ORM sources]]
 
 [^1]: [[src 2026-11-29 sql docs]]: postgres `indices` (Introduction)
 [^2]: [[src 2026-11-29 sql docs]]: postgres `CREATE INDEX` (Compatibility)

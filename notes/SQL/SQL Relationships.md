@@ -143,7 +143,7 @@ const job = await db.query.jobs.findMany({
 
 A job may have no assigned recruiter. When recruiter identity spans company and user, the default MATCH SIMPLE skips a composite foreign-key check if any referencing field is null. MATCH FULL permits all-null or a complete valid pair. For a mandatory company and optional recruiter use separate mandatory company validation and a nullable composite reference with MATCH SIMPLE.[^lab19]
 
-**Pattern** · Both components are optional together. Run `sql-relationships.sql` in a fresh scratch session.
+**Pattern** · Both components are optional together. Save the example as `sql-relationships.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Both components are optional together.
@@ -176,7 +176,7 @@ See [[SQL Joins]].
 
 ## Related
 
-[[SQL Tables and Keys]] · [[SQL Constraints]] · [[SQL Joins]] · [[SQL Normalization]] · [[_Drizzle ORM|Drizzle ORM]]
+[[SQL Tables and Keys]] · [[SQL Constraints]] · [[SQL Joins]] · [[SQL Normalization]] · [[src 2026-11-29 sql docs|Drizzle ORM sources]]
 
 [^1]: [[src 2026-11-29 sql docs]]: drizzle `pg/relations-schema-declaration` (One-to-One, One-to-Many, Many-to-Many, Polymorphic Relations)
 [^2]: [[src 2026-11-29 sql docs]]: drizzle `pg/relations` (indexes on foreign keys)

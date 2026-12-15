@@ -155,7 +155,7 @@ Drizzle supports inner, left, right, full and cross joins (plus `LATERAL` varian
 
 A dashboard needs the newest posting beside every employer. LATERAL allows a relation on the right to read the current left row. Put the limit inside that relation so it applies per employer. LEFT JOIN preserves an employer with no result. A cross join would drop it.[^lab19]
 
-**Pattern** · Here larger ids define the preferred job for this exercise. Run `sql-joins.sql` in a fresh scratch session.
+**Pattern** · Here larger ids define the preferred job for this exercise. Save the example as `sql-joins.sql` and run it in a fresh scratch session.
 
 ```sql
 -- Here larger ids define the preferred job for this exercise.
@@ -189,7 +189,7 @@ See [[SQL Ordering and Pagination]].
 
 ## Related
 
-[[SQL Relationships]] · [[SQL Aggregation]] · [[SQL Subqueries and CTEs]] · [[SQL Indexes]] (indexes on join columns) · [[_Drizzle ORM|Drizzle ORM]]
+[[SQL Relationships]] · [[SQL Aggregation]] · [[SQL Subqueries and CTEs]] · [[SQL Indexes]] (indexes on join columns) · [[src 2026-11-29 sql docs|Drizzle ORM sources]]
 
 [^1]: [[src 2026-11-29 sql docs]]: postgres `queries` (Joined Tables: join types)
 [^2]: [[src 2026-11-29 sql docs]]: postgres `queries` (Joined Tables: conditions in ON)
