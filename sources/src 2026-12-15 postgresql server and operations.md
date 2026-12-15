@@ -72,7 +72,7 @@ Local snapshot in `raw/2026-12-15 postgresql-enrich/postgresql-19.0/doc/src/sgml
 
 > … functional dependencies are very cheap and efficient type of statistics, but their main limitation is their global nature (only tracking dependencies …
 
-> This section introduces multivariate variant of MCV (most-common values) lists, a straightforward extension of the per-column statistics described in . These statistics …
+> This section introduces multivariate variant of MCV (most-common values) lists, a straightforward extension of the per-column statistics …
 
 > … examples shown below use tables in the PostgreSQL regression test database. Note also that since ANALYZE uses random sampling while producing statistics, the results will change slightly after any new ANALYZE.
 
@@ -228,7 +228,6 @@ Local snapshot in `raw/2026-12-15 postgresql-enrich/postgresql-19.0/doc/src/sgml
 - [explicit-locking](https://www.postgresql.org/docs/19/explicit-locking.html) · “… acquires a lock of this mode on all tables on which one of the FOR UPDATE, FOR NO KEY UPDATE, FOR SHARE, or FOR KEY SHARE options is specified (in addition to ACCESS SHARE locks on any other …”
 - [transaction-iso](https://www.postgresql.org/docs/19/transaction-iso.html) · “… query in a repeatable read transaction sees a snapshot as of the start of the first non-transaction-control statement in the transaction, not as of the start of the current statement within the …”
 - [sql-createstatistics](https://www.postgresql.org/docs/19/sql-createstatistics.html) · “… are not currently used by the planner for selectivity estimations made for table joins. This limitation will likely be removed in a future version of PostgreSQL.”
-- [using-explain](https://www.postgresql.org/docs/19/using-explain.html) · “… -------------------------------------------------------------------&zwsp;------------------- Nested Loop (cost=4.65..118.50 rows=10 width=488) -> Bitmap Heap Scan on tenk1 t1 (cost=4.36..39.38 rows=10 width=244) …”
 - [indexes-index-only-scans](https://www.postgresql.org/docs/19/indexes-index-only-scans.html) · “… underlying requirement is that the index must physically store, or else be able to reconstruct, the original data value for each index entry. As a counterexample, GIN indexes cannot support index-only …”
 - [routine-vacuuming](https://www.postgresql.org/docs/19/routine-vacuuming.html) · “… vacuum threshold, the table is vacuumed. The vacuum threshold is defined as: vacuum threshold = Minimum(vacuum max threshold, vacuum base threshold + vacuum scale factor * number of tuples) where …”
 - [ddl-partitioning](https://www.postgresql.org/docs/19/ddl-partitioning.html) · “… percentage of a single partition, performance can be improved by using a sequential scan of that partition instead of using an index, which would require random-access reads scattered across the whole …”
@@ -240,8 +239,15 @@ Local snapshot in `raw/2026-12-15 postgresql-enrich/postgresql-19.0/doc/src/sgml
 - [sql-wait](https://www.postgresql.org/docs/19/sql-wait.html) · “… Then an application could run WAIT with the lsn obtained from the primary after the commit. After that, the changes made on the primary should be guaranteed to be visible on the replica. postgres=# …”
 - [sql-repack](https://www.postgresql.org/docs/19/sql-repack.html) · “The table lacks a primary key and index-based replica identity.”
 - [sql-altertable](https://www.postgresql.org/docs/19/sql-altertable.html) · “The index cannot have expression columns nor be a partial index. Also, it must be a b-tree index with default sort ordering. These restrictions ensure that the index …”
-- [continuous-archiving](https://www.postgresql.org/docs/19/continuous-archiving.html) · “… recovery configuration settings in postgresql.conf (see ) and create a file recovery.signal in the cluster data directory. You might also want to temporarily modify pg_hba.conf to prevent ordinary …”
+- [continuous-archiving](https://www.postgresql.org/docs/19/continuous-archiving.html) · “… recovery configuration settings in postgresql.conf … and create a file recovery.signal in the cluster data directory. You might also want to temporarily modify pg_hba.conf to prevent ordinary …”
 - [runtime-config-wal](https://www.postgresql.org/docs/19/runtime-config-wal.html) · “… indication to the client. Valid values are remote_apply, on (the default), remote_write, local, and off.”
 - [runtime-config-resource](https://www.postgresql.org/docs/19/runtime-config-resource.html) · “… taken as kilobytes. The default value is four megabytes (4MB). Note that a complex query might perform several sort and hash operations at the same time, with each operation generally being allowed …”
 - [warm-standby](https://www.postgresql.org/docs/19/warm-standby.html) · “The method ANY specifies a quorum-based synchronous replication and makes transaction commits wait until their WAL records are replicated to at …”
 - [monitoring-stats](https://www.postgresql.org/docs/19/monitoring-stats.html) · “idle in transaction: The backend is in a transaction, but is not currently executing a query.”
+
+## Release and session details
+
+- [Release 19](https://www.postgresql.org/docs/19/release-19.html) · “The old commands have been retained for compatibility.” · “Remove RADIUS support” · “Force standard_conforming_strings to always be on in the database server”
+- [Plan advice](https://www.postgresql.org/docs/19/pgplanadvice.html) · “The pg_plan_advice module allows key planner decisions to be described, reproduced, and altered”
+- [Advisory locks](https://www.postgresql.org/docs/19/explicit-locking.html) · “Once acquired at session level, an advisory lock is held until explicitly released or the session ends.”
+- [Release 19](https://www.postgresql.org/docs/19/release-19.html) · “Logical replication can now be enabled without a server restart when wal_level is set to replica.”
