@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2028-11-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [event loop, microtasks, macrotasks, tasks, job queue, call stack, run-to-completion, queueMicrotask, setTimeout 0]
-tags: [javascript, language, async]
+tags: [enriched, javascript, language, async]
 ---
 
 # JavaScript Event Loop
@@ -108,6 +108,50 @@ Why `setTimeout` and not `await Promise.resolve()`? A resolved promise only sche
 > [!warning] `alert()` and sync XHR break "never blocking"
 > They pause the whole page. Avoid them.[^1]
 
+## Review exercise
+
+A scheduling assertion changes after converting the feed to ESM. Reproduce the phase where callbacks were scheduled.[^lab]
+
+A synchronous task runs to completion. A timer delay is a threshold for eligibility, not a deadline.
+
+In Node, nextTick uses a separate queue. At CommonJS top level it normally drains before promise jobs. Top-level ESM evaluation already runs as a microtask, so newly scheduled microtasks there can run first.[^lab]
+
+### ESM evaluation to Timer #level/mid
+
+At ESM top level the microtask queue is already draining. Execution context matters when predicting the order.[^lab]
+
+```mermaid
+flowchart LR
+  A["ESM evaluation"] --> B["Microtasks"] --> C["Timer"]
+```
+*ESM evaluation → Microtasks → Timer in the example below.*[^lab]
+
+Use `src/queue.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/queue.mjs`.
+
+```js
+const log = ["module"]
+process.nextTick(()=>log.push("tick"))
+queueMicrotask(()=>log.push("micro"))
+await new Promise(resolve=>setTimeout(resolve,0)) // leave this turn
+assert.deepEqual(log,["module","micro","tick"])
+```
+
+### What can break #level/senior
+
+The continuation joins the microtask queue. Repeated microtasks can delay the next task and rendering opportunity.[^lab]
+
+At Node top level their relative order is unreliable. When both are scheduled inside an I/O callback, the immediate runs in the following check phase before the timer.[^lab]
+
+### Try it before reading the answer
+
+Schedule both callbacks inside one timer instead.
+
+> [!example]- One way to check your solution
+> On Node, the callback returns to the host and nextTick runs before the queued microtask. Test within a second timer.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- A `.then` callback and a `setTimeout(…, 0)` are both queued. Which runs first?
@@ -130,3 +174,5 @@ Why `setTimeout` and not `await Promise.resolve()`? A resolved promise only sche
 [^1]: [[src 2026-11-29 javascript docs]]: MDN, JavaScript execution model (agent, stack, job queue and event loop, run-to-completion, never blocking)
 [^2]: [[src 2026-11-29 javascript docs]]: MDN, Using microtasks in JavaScript with queueMicrotask()
 [^3]: [[src 2026-11-29 javascript docs]]: MDN, async function
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — Node process, timers and MDN execution model. The job-feed constraints and exercises are teaching examples.

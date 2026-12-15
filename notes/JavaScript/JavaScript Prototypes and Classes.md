@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2028-11-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [prototype chain, prototypes, classes, class fields, private fields, "#private", extends super, static blocks, inheritance]
-tags: [javascript, language]
+tags: [enriched, javascript, language]
 ---
 
 # JavaScript Prototypes and Classes
@@ -136,6 +136,54 @@ new OldJob("Dev").describe()   // "Job: Dev"
 > [!warning] `structuredClone` and JSON drop the class
 > A cloned or parsed job is a plain object with no `matches()` and no private fields. Re-wrap it with `Job.fromJSON(raw)` (see [[JavaScript Collections and Immutability]]).
 
+## Review exercise
+
+A restored job has the expected shape but its methods throw. A prototype and a private field are separate requirements.[^lab]
+
+Instance methods are shared through the prototype. Public instance fields are created on each instance.
+
+Use a constructor or a factory to re-establish invariants. Deserialization needs an explicit decision about which fields to accept.[^lab]
+
+### Plain record to Branded job #level/mid
+
+The default check looks for the constructor’s prototype in the chain. Object.create can establish that chain without initialization.[^lab]
+
+```mermaid
+flowchart LR
+  A["Plain record"] --> B["Construct"] --> C["Branded job"]
+```
+*Plain record → Construct → Branded job in the example below.*[^lab]
+
+Use `src/brand.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/brand.mjs`.
+
+```js
+class Listing {
+  #score = 1
+  static owns(x = {}) { return #score in x }
+  read(){ return this.#score }
+}
+const shell = Object.create(Listing.prototype)
+assert.ok(shell instanceof Listing)
+assert.equal(Listing.owns(shell),false) // no field initialization
+assert.throws(()=>shell.read(),TypeError)
+```
+
+### What can break #level/senior
+
+Reading a private field requires that class’s brand. A matching public property or prototype alone fails with TypeError.[^lab]
+
+Private names are scoped to the declaring class. A base method reads the base field even when a subclass declares its own identically spelled field.[^lab]
+
+### Try it before reading the answer
+
+Compare a new Listing with a structured clone.
+
+> [!example]- One way to check your solution
+> The instance passes the private check. The clone has neither the original class prototype nor its private slot.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- Where does `job.matches` live, and why does that matter?
@@ -157,3 +205,5 @@ new OldJob("Dev").describe()   // "Job: Dev"
 [^1]: [[src 2026-11-29 javascript docs]]: MDN, Inheritance and the prototype chain
 [^2]: [[src 2026-11-29 javascript docs]]: MDN, Classes (class body strict mode, TDZ)
 [^3]: [[src 2026-11-29 javascript docs]]: MDN, Private elements
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN private elements, inheritance and class fields. The job-feed constraints and exercises are teaching examples.

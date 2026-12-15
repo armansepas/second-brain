@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior]
+levels: [junior, mid, senior]
 aliases: [what is JavaScript, ECMAScript, ES2026, TC39, TC39 stages, JS editions]
-tags: [javascript, language]
+tags: [enriched, javascript, language]
 ---
 
 # JavaScript Overview
@@ -72,7 +72,11 @@ These reached stage 4 and list 2027 as their publication year (as of 2026-11):[^
 > The spec says what the language *is*. Whether your users have it depends on their browser version. Check MDN's compatibility table, or the Baseline badge, before shipping a new built-in.[^4]
 
 ### 5. Still in progress
-Stage 3 now includes **Await Dictionary** (`Promise.allKeyed`, experimental in Firefox 155 only), **Import Text**, **Deferring Module Evaluation** and **Source Phase Imports**. Decorators sit at stage 2.7 (as of 2026-11).[^5]
+As of 2026-12-15, Import Text is on the finished list. Await Dictionary and Deferring Module Evaluation remain in the pipeline.[^lab]
+
+## History
+
+- In the November 2026 snapshot, Import Text appeared at stage 3.[^5]
 Don't use these in the job board yet. Check the [TC39 proposals list](https://github.com/tc39/proposals) for their current stage.
 
 ## The job feed sandbox
@@ -97,6 +101,50 @@ Run it with **Node 26** (current LTS, as of 2026-11), because it is the first No
 
 JavaScript checks types only at runtime, when the code is already running. TypeScript adds a type checker on top and then erases the types, so everything in these notes is still what runs. See [[_TypeScript|TypeScript]] and [[TypeScript Overview]].
 
+## Review exercise
+
+The same feed runs on phones and Node. A passing build says little about which methods a customer can call.[^lab]
+
+ECMAScript defines promises. The browser or Node supplies the network operation that returns one.
+
+Treat edition, proposal stage and runtime availability as three independent questions. Probe optional APIs at the boundary and test both implementations. Syntax needs a compatible parser before any probe can run.[^lab]
+
+### Target runtime to Fallback #level/mid
+
+Stage 4 records standardization progress. A runtime may still lack an implementation.[^lab]
+
+```mermaid
+flowchart LR
+  A["Target runtime"] --> B["Capability probe"] --> C["Fallback"]
+```
+*Target runtime → Capability probe → Fallback in the example below.*[^lab]
+
+Use `src/support.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/support.mjs`.
+
+```js
+const first = (xs = [2, 1], modern = true) =>
+  modern && typeof xs.toSorted === "function"
+    ? xs.toSorted((a,b) => a-b)[0]
+    : [...xs].sort((a,b) => a-b)[0] // preserve input
+assert.equal(first(), first(undefined,false))
+```
+
+### What can break #level/senior
+
+An older parser rejects unfamiliar syntax while loading the file. Deliver compatible syntax or isolate that module.[^lab]
+
+Sorting a copy protects the array order, but it still shares objects. A comparator that edits a job can affect both views.[^lab]
+
+### Try it before reading the answer
+
+Make the fallback mutate the input. Which test catches it?
+
+> [!example]- One way to check your solution
+> Pass a named [2,1] array, call the fallback and assert that the original first value is still 2.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- What makes a proposal "JavaScript" for real?
@@ -110,7 +158,7 @@ JavaScript checks types only at runtime, when the code is already running. TypeS
 
 > [!ai] Verified (2026-11-29)
 > Editions and their contents come from the ECMA-262 draft's Introduction (dated 2026-11-24); stages and years from `tc39/proposals`; support versions from `@mdn/browser-compat-data` 8.1.11.
-> Every example in this topic was run on Node 24.22.3 and Node 26.13.1, with `node:assert` checking each printed result.
+> The original November examples were run on Node 24.22.3 and Node 26.13.1, with `node:assert` checking each printed result.
 
 ## Related
 
@@ -122,3 +170,5 @@ JavaScript checks types only at runtime, when the code is already running. TypeS
 [^4]: [[src 2026-11-29 javascript docs]]: tc39 finished-proposals.md; browser-compat-data 8.1.11
 [^5]: [[src 2026-11-29 javascript docs]]: tc39 proposals README (Stage 3, Stage 2.7); browser-compat-data (Promise.allKeyed)
 [^6]: [[src 2026-11-29 javascript docs]]: nodejs.org dist index (26.13.1 LTS "Lithium", 2026-11-10)
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — TC39 finished proposals, Node globals and MDN compatibility data. The job-feed constraints and exercises are teaching examples.

@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [ES modules, ESM, CommonJS, CJS, ESM vs CommonJS, import export, require(esm), import attributes, JSON modules, dynamic import, top-level await, "type: module"]
-tags: [javascript, language, node]
+tags: [enriched, javascript, language, node]
 ---
 
 # JavaScript Modules
@@ -134,6 +134,51 @@ Inside an ES module, `createRequire(import.meta.url)` gives you a `require` when
 > [!warning] Browser module scripts are deferred and need a server
 > `<script type="module">` doesn't run from `file://`, and runs after the HTML is parsed (module scripts are deferred automatically). Module requests use CORS, so serve the page with a local HTTP server.[^5]
 
+## Review exercise
+
+Two parts of the dashboard expect one shared store. Their module URLs decide whether they get it.[^lab]
+
+It resolves to the module namespace. A default export is available through its default property.
+
+Static imports expose live bindings during linking. Dynamic import returns a promise for a namespace. Resolve a small allowlist of optional views and handle a rejected import at the view boundary.[^lab]
+
+### Resolve to Reuse #level/mid
+
+Repeated imports of the same resolved ESM URL in one loader normally reuse the module and its state.[^lab]
+
+```mermaid
+flowchart LR
+  A["Resolve"] --> B["Evaluate"] --> C["Reuse"]
+```
+*Resolve → Evaluate → Reuse in the example below.*[^lab]
+
+Use `src/modules.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/modules.mjs`.
+
+```js
+const url = "data:text/javascript,export const store = new Map()"
+const a = await import(url)
+const b = await import(url)
+const c = await import(url+"#other") // different URL
+assert.equal(a.store,b.store)
+assert.notEqual(a.store,c.store)
+```
+
+### What can break #level/senior
+
+Node treats different query strings or fragments as distinct URLs. Unique identities can duplicate state and keep module records alive.[^lab]
+
+A cycle can link successfully. Reading a live lexical binding before its module initializes it throws ReferenceError. Defer the read or extract the shared dependency.[^lab]
+
+### Try it before reading the answer
+
+Mutate a.store and check both other imports.
+
+> [!example]- One way to check your solution
+> The identical URL sees the entry through b. The distinct fragment has a separate store.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- `src/utils.js` has `export` but no `package.json` sits above it. What happens?
@@ -158,3 +203,5 @@ Inside an ES module, `createRequire(import.meta.url)` gives you a `require` when
 [^3]: [[src 2026-11-29 javascript docs]]: Node docs, esm (mandatory file extensions, caching, CommonJS interop, no `__dirname`)
 [^4]: [[src 2026-11-29 javascript docs]]: Node docs, modules → Loading ECMAScript modules using `require()`
 [^5]: [[src 2026-11-29 javascript docs]]: MDN, Using modules on the web
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN modules and Node ESM resolution. The job-feed constraints and exercises are teaching examples.

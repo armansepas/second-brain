@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2028-11-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [this, this binding, bind call apply, arrow functions and this, lost this]
-tags: [javascript, language]
+tags: [enriched, javascript, language]
 ---
 
 # JavaScript this Keyword
@@ -113,6 +113,51 @@ The trade-off: every instance gets its own copy of `toggle`, while `add` exists 
 > [!warning] Array callbacks lose `this` too
 > `jobs.filter(this.matches)` calls `matches` bare. Use `jobs.filter((j) => this.matches(j))`, or pass the optional `thisArg`: `jobs.filter(fn, this)`.[^1]
 
+## Review exercise
+
+A job counter works as a method but fails when passed to a scheduler. Decide who owns the receiver.[^lab]
+
+The call expression supplies the receiver. Extracting the function loses that relationship.
+
+Use call for positional arguments, apply for a list and bind when the function must travel. An arrow inside a method can read the enclosing receiver.[^lab]
+
+### Method to Callback #level/mid
+
+Calling a bound method with call uses the original bound receiver. Bound arguments precede new arguments.[^lab]
+
+```mermaid
+flowchart LR
+  A["Method"] --> B["Bind once"] --> C["Callback"]
+```
+*Method → Bind once → Callback in the example below.*[^lab]
+
+Use `src/receiver.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/receiver.mjs`.
+
+```js
+const stats = { count:0, add(n=1){ this.count+=n } }
+const increment = stats.add.bind(stats,2)
+increment.call({count:50}) // the original binding wins
+assert.equal(stats.count,2)
+stats.add.apply(stats,[3])
+assert.equal(stats.count,5)
+```
+
+### What can break #level/senior
+
+Each bind creates a new wrapper. Passing another wrapper to removeEventListener leaves the original registration active.[^lab]
+
+When the target is constructible, construction supplies the new instance as receiver. Bound arguments still apply and binding cannot make an arrow constructible.[^lab]
+
+### Try it before reading the answer
+
+Bind the increment twice and compare identities.
+
+> [!example]- One way to check your solution
+> The two wrappers differ. Keep one wrapper if you will unregister it.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- `const f = obj.method; f()`. What is `this` inside, in a module?
@@ -132,3 +177,5 @@ The trade-off: every instance gets its own copy of `toggle`, while `add` exists 
 [[JavaScript Scope and Closures]] · [[JavaScript Prototypes and Classes]] · [[JavaScript Promises and Async Await]] · [[_Web Platform|Web Platform]] (DOM events)
 
 [^1]: [[src 2026-11-29 javascript docs]]: MDN, this (function context, callbacks, arrow functions, class context, global context, bind, DOM event handlers)
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Function bind, call, apply and arrow functions. The job-feed constraints and exercises are teaching examples.
