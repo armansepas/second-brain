@@ -34,3 +34,9 @@ Append-only. Newest entries at the bottom.
 - [2026-12-15] enrich | JavaScript → +39 lessons, ~12 extended, +3 sources, updated map and index (ES2026, Node 26.15.0, MDN 544ba1de34, BCD 8.1.13). Includes [[JavaScript What Is New]] and [[JavaScript Fetch and Cancellation]].
 - [2026-12-15] practice | JavaScript → +10 scenarios and [[JavaScript Capstone - Searchable Job Feed]] with local HTTP checks. All 64 new exercise and project files ran and passed strict JavaScript checking (TypeScript 7.0.2).
 - [2026-12-15] interview | [[_JavaScript Interview]] → +204 questions (51/51/51/51) in 17 sets. Lessons updated before writing the bank are listed in [[_JavaScript#Reading order]].
+- [2026-12-15] skills | enrich → maintain linked interview questions and a dated What Is New checkpoint by default, following the JavaScript examples.
+- [2026-12-15] enrich | [[_SQL]] → +8 lessons, ~11 extended, +1 source, updated map and [[SQL What Is New]] (PostgreSQL 19.0). The 19 new SQL examples ran in fresh sessions.
+- [2026-12-15] interview | [[_SQL Interview]] → +72 questions (18/18/18/18) across six sets. Lessons listed in [[_SQL#Reading order]] and [[_SQL#Query and write extensions]].
+- [2026-12-15] organize | [[_PostgreSQL]] → new senior topic, graph color, index and links to SQL foundations.
+- [2026-12-15] enrich | [[_PostgreSQL]] → +20 lessons, +1 source and [[PostgreSQL What Is New]] (19.0). Ran all 20 fixtures, two-session isolation and queue tests, and a physical standby replay test.
+- [2026-12-15] interview | [[_PostgreSQL Interview]] → +132 questions (11/22/55/44) across eleven sets. Lessons in [[_PostgreSQL#Reading order]] plus both release checkpoints. Validated all 204 interview links and all 16 SQL and PostgreSQL diagrams.
