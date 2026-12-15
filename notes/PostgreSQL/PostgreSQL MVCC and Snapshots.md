@@ -41,7 +41,23 @@ ROLLBACK;
 **Read the result** · The two snapshots agree. For a two-session test, insert a job in B between A’s counts and commit B. Compare counts under both levels. Keep long exports bounded because their snapshots can delay cleanup.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1).
+
+## Two connections, one decision
+
+```mermaid
+sequenceDiagram
+  participant A as Recruiter A
+  participant B as Recruiter B
+  A->>A: Count offers, zero
+  B->>B: Count offers, zero
+  A->>A: Offer row 1 and commit
+  B->>B: Count again, then act on original decision
+```
+*The second count observes a newer commit only at Read Committed in this test.*[^lab19]
+
+> [!ai] Two-session result · PostgreSQL 19.0
+> Both sessions read zero offers in an unconstrained two-row table. After A committed, B’s second count was 1 at Read Committed and 0 at Repeatable Read and Serializable. B deliberately acted on the original decision in all three runs. See [[PostgreSQL Serializable Transactions and Retries#Reproduce write skew]].
 
 ## Check yourself
 
