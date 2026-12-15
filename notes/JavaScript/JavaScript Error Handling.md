@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [try catch finally, custom errors, error cause, AggregateError, Error.isError, using declaration, await using, DisposableStack, Symbol.dispose, explicit resource management]
-tags: [javascript, language]
+tags: [enriched, javascript, language]
 ---
 
 # JavaScript Error Handling
@@ -155,6 +155,53 @@ Support: Chrome 134, Firefox 141, Safari 27.3, Node 24 (as of 2026-11), though t
 > [!warning] Forgetting `super(message, options)`
 > If a subclass doesn't pass `options` to `super`, `cause` is silently lost.[^3]
 
+## Review exercise
+
+An importer reports invalid data. Distinguish a user-correctable parse failure from an unexpected programming error.[^lab]
+
+A higher-level error gives operation context. Its cause preserves the lower-level failure for diagnostics.
+
+Catch narrowly. Wrap the syntax failure with the page number, preserve its cause and let unrelated failures escape. Keep response bodies out of user-facing errors.[^lab]
+
+### Read to Inspect cause #level/mid
+
+JavaScript permits throwing arbitrary values. Narrow before reading message or cause and preserve unexpected values.[^lab]
+
+```mermaid
+flowchart LR
+  A["Read"] --> B["Translate failure"] --> C["Inspect cause"]
+```
+*Read → Translate failure → Inspect cause in the example below.*[^lab]
+
+Use `src/causes.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/causes.mjs`.
+
+```js
+function read(text="") {
+  try { return JSON.parse(text) }
+  catch (cause) {
+    if (!(cause instanceof SyntaxError)) throw cause
+    throw new Error("Page 3 has invalid JSON",{cause})
+  }
+}
+assert.throws(()=>read("{"),{message:"Page 3 has invalid JSON"})
+```
+
+### What can break #level/senior
+
+An abrupt completion in finally overrides a pending return or throw. A cleanup return can silently convert failure into success.[^lab]
+
+Explicit resource disposal can chain SuppressedError objects as cleanup failures replace pending errors. AggregateError groups peer failures such as rejected replicas.[^lab]
+
+### Try it before reading the answer
+
+Pass valid JSON with the wrong shape.
+
+> [!example]- One way to check your solution
+> Parsing succeeds. Add a separate schema step and assert a different error category.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- Why wrap the 404 `HttpError` in a `JobNotFoundError` instead of letting it through?
@@ -181,3 +228,5 @@ Support: Chrome 134, Firefox 141, Safari 27.3, Node 24 (as of 2026-11), though t
 [^6]: [[src 2026-11-29 javascript docs]]: MDN, AggregateError (and SuppressedError comparison)
 [^7]: [[src 2026-11-29 javascript docs]]: MDN, using
 [^8]: [[src 2026-11-29 javascript docs]]: browser-compat-data 8.1.11; tc39 finished-proposals.md (Explicit Resource Management, 2027)
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Error.cause, AggregateError and finally. The job-feed constraints and exercises are teaching examples.
