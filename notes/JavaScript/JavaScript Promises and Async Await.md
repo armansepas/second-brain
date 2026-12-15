@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 javascript docs]]"]
+sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [promises, async await, Promise.all, Promise.allSettled, Promise.any, Promise.race, Promise.withResolvers, Promise.try, Array.fromAsync, fetch, sequential vs parallel]
-tags: [javascript, language, async]
+tags: [enriched, javascript, language, async]
 ---
 
 # JavaScript Promises and Async Await
@@ -132,6 +132,50 @@ const pages = await Array.fromAsync(jobPages(baseUrl))   // [[j1, j2], [j3, j4]]
 > [!warning] Unhandled rejections crash Node
 > A rejected promise with no handler is raised as an uncaught exception by default (`--unhandled-rejections=throw`), and the process exits with code 1. Browsers log it and fire `unhandledrejection`.[^8][^2]
 
+## Review exercise
+
+Read the first usable result from several mirrors. A fast failure should leave slower successes in contention.[^lab]
+
+allSettled fulfills with ordered status records, carrying value for success and reason for failure.
+
+Decide whether you need the first settlement, first fulfillment, every fulfillment or a report on every outcome. Use race, any, all or allSettled respectively.[^lab]
+
+### Replicas to Result #level/mid
+
+race adopts that failure. any waits for a fulfillment and rejects with AggregateError only when all inputs reject.[^lab]
+
+```mermaid
+flowchart LR
+  A["Replicas"] --> B["First success"] --> C["Result"]
+```
+*Replicas → First success → Result in the example below.*[^lab]
+
+Use `src/settle.mjs` for this isolated job-feed exercise. Start with `import assert from "node:assert/strict"`, then run `node src/settle.mjs`.
+
+```js
+const failed = Promise.reject(new Error("offline"))
+const ok = Promise.resolve("jobs")
+assert.equal(await Promise.any([failed,ok]),"jobs")
+await assert.rejects(Promise.any([]),AggregateError)
+assert.deepEqual(await Promise.all([]),[]) // no work required
+```
+
+### What can break #level/senior
+
+Settlement does not cancel the other operations. Give each loser an abort signal if its work can be abandoned.[^lab]
+
+all and allSettled fulfill with empty arrays. any rejects and race stays pending indefinitely. Handle the empty set before waiting for a winner.[^lab]
+
+### Try it before reading the answer
+
+Make both mirrors fail in reverse order.
+
+> [!example]- One way to check your solution
+> Inspect AggregateError.errors. Its entries follow input order, even if the second fails first.
+
+> [!ai] Verified on 2026-12-15
+> The new runnable example passed on Node 26.15.0 with strict JavaScript checking in TypeScript 7.0.2. Browser support comes from documentation.
+
 ## Check yourself
 
 > [!question]- A 404 from `fetch`: fulfilled or rejected?
@@ -159,3 +203,5 @@ const pages = await Array.fromAsync(jobPages(baseUrl))   // [[j1, j2], [j3, j4]]
 [^6]: [[src 2026-11-29 javascript docs]]: ECMA-262 draft, Introduction; MDN, Promise.withResolvers / Promise.try / Array.fromAsync
 [^7]: [[src 2026-11-29 javascript docs]]: MDN, await (improving stack trace)
 [^8]: [[src 2026-11-29 javascript docs]]: Node docs, cli → `--unhandled-rejections`
+
+[^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN promises, Promise.any and AggregateError. The job-feed constraints and exercises are teaching examples.
