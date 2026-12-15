@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 sql docs]]"]
+sources: ["[[src 2026-12-15 sql language and queries]]", "[[src 2026-11-29 sql docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [subquery, EXISTS, NOT IN, CTE, WITH, common table expression, WITH RECURSIVE, derived table]
-tags: [sql, queries, drizzle]
+tags: [enriched, sql, queries, drizzle]
 ---
 
 # SQL Subqueries and CTEs
@@ -187,6 +187,28 @@ Drizzle has `db.$with(...).as(...)` for CTEs and `.as('alias')` for subqueries i
 
 > Without the alias, Drizzle throws: "You tried to reference "n" field from a subquery, which is a raw SQL field, but it doesn't have an alias declared." (real run, drizzle-orm 1.0.0-rc.6)
 
+## Terminate a cyclic traversal #level/senior
+
+A referral chain can point back to its starting person. UNION removes duplicate output rows, so adding a changing depth defeats that safeguard. CYCLE tracks identity along each path, flags the repeated row and stops expanding that path. SEARCH DEPTH FIRST or BREADTH FIRST builds a sort key. Order by it explicitly for presentation.[^lab19]
+
+**Pattern** · Follow a two-person referral loop. Run `sql-subqueries-and-ctes.sql` in a fresh scratch session.
+
+```sql
+-- Follow a two-person referral loop.
+WITH RECURSIVE walk(id,depth) AS (
+ VALUES (1,0) UNION ALL
+ SELECT 3-id,depth+1 FROM walk
+) CYCLE id SET looped USING path
+SELECT id,depth,looped FROM walk ORDER BY depth;
+```
+
+**Read the result** · The path is 1, 2, 1. Only the last row is flagged. Filter flagged rows in the outer query if the report should omit them. Separate paths may still reach the same person.[^lab19]
+
+> [!ai] Verified on 2026-12-15
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+See [[SQL Set Operations]].
+
 ## Check yourself
 
 > [!question]- Why did `NOT IN (SELECT company_id FROM users)` return nothing?
@@ -212,3 +234,5 @@ Drizzle has `db.$with(...).as(...)` for CTEs and `.as('alias')` for subqueries i
 [^5]: [[src 2026-11-29 sql docs]]: postgres `queries` (Recursive Queries)
 [^6]: [[src 2026-11-29 sql docs]]: postgres `queries` (Common Table Expression Materialization)
 [^7]: [[src 2026-11-29 sql docs]]: drizzle `pg/select` (WITH clause, Select from subquery)
+
+[^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
