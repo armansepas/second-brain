@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 sql docs]]"]
+sources: ["[[src 2026-12-15 sql language and queries]]", "[[src 2026-11-29 sql docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [CREATE INDEX, B-tree, composite index, partial index, expression index, EXPLAIN]
-tags: [sql, performance, postgresql, drizzle]
+tags: [enriched, sql, performance, postgresql, drizzle]
 ---
 
 # SQL Indexes
@@ -129,6 +129,26 @@ drizzle-kit generated `CREATE INDEX "jobs_open_posted_at_idx" ON "jobs" ("posted
 > [!warning] Building an index locks out writes
 > A plain `CREATE INDEX` blocks inserts, updates and deletes on the table until it finishes. On a live table use `CREATE INDEX CONCURRENTLY` (see [[SQL Migrations]]).[^9]
 
+## Prove an access path pays for itself #level/senior
+
+An index earns its maintenance cost only when a workload benefits. Equality on company followed by descending id supports the first page. A covering column can supply a title without becoming a search key. PostgreSQL still checks visibility and may visit heap pages. Compare plans and write volume before keeping a wider index.[^lab19]
+
+**Pattern** · A tiny relation may favor a sequential scan. Run `sql-indexes.sql` in a fresh scratch session.
+
+```sql
+-- A tiny relation may favor a sequential scan.
+CREATE TEMP TABLE jobs(id int,company_id int,title text);
+CREATE INDEX feed ON jobs(company_id,id DESC) INCLUDE(title);
+EXPLAIN SELECT id,title FROM jobs WHERE company_id=7 ORDER BY id DESC LIMIT 10;
+```
+
+**Read the result** · The plan is evidence for this table size only. PostgreSQL may also use a multicolumn B-tree via skip scan when a leading key has few distinct values. Verify the production distribution before relying on it.[^lab19]
+
+> [!ai] Verified on 2026-12-15
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+See [[SQL Ordering and Pagination]].
+
 ## Check yourself
 
 > [!question]- You have an index on `(company_id, status)`. Does `WHERE status = 'open'` use it well?
@@ -157,3 +177,5 @@ drizzle-kit generated `CREATE INDEX "jobs_open_posted_at_idx" ON "jobs" ("posted
 [^8]: [[src 2026-11-29 sql docs]]: drizzle `pg/indexes-constraints` (Indexes)
 [^9]: [[src 2026-11-29 sql docs]]: postgres `CREATE INDEX` (Building Indexes Concurrently)
 [^10]: [[src 2026-11-29 sql docs]]: postgres `indices` (Index Types: B-Tree)
+
+[^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
