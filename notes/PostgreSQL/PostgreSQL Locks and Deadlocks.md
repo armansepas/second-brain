@@ -44,7 +44,28 @@ ROLLBACK;
 **Read the result** · The advisory call returns true in this isolated session. The relation list includes locks from creating the fixture. Granted row locks usually live on disk, so a missing tuple record in pg_locks is inconclusive. Inspect pg_blocking_pids for the waiting session.[^lab19]
 
 > [!ai] Verified on 2026-12-15
-> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The single-session example illustrates the mechanism. Operational scenarios below are reasoning exercises.
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1).
+
+## Claim one queue item
+
+Start with the two ready rows from [[PostgreSQL Serializable Transactions and Retries#Reproduce write skew]] before running its offer transactions. Run this block on A, leave the transaction open and run the same block on B. Roll both back afterward.
+
+```sql
+BEGIN;
+-- Lock and transition a single candidate in the same statement.
+WITH next AS (
+ SELECT id FROM race WHERE state='ready' ORDER BY id
+ FOR UPDATE SKIP LOCKED LIMIT 1
+)
+UPDATE race r SET state='running' FROM next
+WHERE r.id=next.id RETURNING r.id;
+```
+
+> [!ai] Two-session result · PostgreSQL 19.0
+> A claimed 1. B returned 2 immediately while A still held 1. A strict FIFO queue would have waited. An empty result can mean all remaining work is locked.
+
+> [!tip] Design exercise
+> In a real worker, commit the claim before external work. Track an expiry and a claim token so a restarted worker can recover abandoned jobs and a stale worker cannot mark a newer attempt complete. Make the external effect idempotent. The row lock covers only the claim transaction.[^lab19]
 
 ## Check yourself
 
