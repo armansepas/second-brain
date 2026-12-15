@@ -57,7 +57,7 @@ One process-wide controller would detach unrelated panels. Timers and other reso
 
 ## Say it in 30 seconds
 
-Create a controller on mount and expose an idempotent disposer. One process-wide controller would detach unrelated panels. Each panel owns its own subscriptions, including callbacks registered during setup.
+Each panel owns its own subscriptions, including callbacks registered during setup. Create a controller on mount and expose an idempotent disposer. Exercise two mounts and repeated disposal.
 
 ## Check yourself
 
