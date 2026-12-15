@@ -54,7 +54,7 @@ An empty import returning zero fabricates an observation. Store the count if lat
 
 ## Say it in 30 seconds
 
-Visit only finite numeric values. An empty import returning zero fabricates an observation. Exclude unknown rows and include an actual zero.
+Exclude unknown rows and include an actual zero. Visit only finite numeric values. Update both fields together. Return null on no observations so the display can distinguish no data from zero.
 
 ## Check yourself
 
