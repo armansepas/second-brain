@@ -63,7 +63,7 @@ Write the map as a table, one row per concept: **covered now** (✓ / thin / ✗
 
 Send the map with your harness's "show the user" tool if it has one, so it's read in full.
 
-Include planned interview sets and counts in the map. For a subtopic, cover only the requested material and preserve unrelated sets.
+Include the release tracker and planned interview sets and counts in the map. For a subtopic, cover only the requested material and preserve unrelated sets.
 
 ## 4. Write
 
@@ -74,6 +74,15 @@ Include planned interview sets and counts in the map. For a subtopic, cover only
 - **Cite everything** from the fresh sources. When a fresh source disagrees with an older note, add a `[!conflict]` and ask (trust rule 5). When an API changed, move the old fact to `## History`.
 - **Mark the note:** add `enriched` to its `tags`.
 - Commit after each note or small group of notes (`feat(<topic>): enrich <subtopic>`).
+
+### Keep a living What Is New note
+
+Follow [[JavaScript What Is New]]. For each versioned topic create or update one `<Topic> What Is New` note in place, even on a subtopic pass. Limit that pass to relevant changes. For unversioned concepts use a dated Coverage entry when there is no release stream.
+
+1. Read the previous checkpoint. Fetch official releases, migration notes and compatibility references through the latest stable version. Cite dated source notes and record the old and new versions, release dates when known, and date checked. On the first pass establish a baseline.
+2. Explain each relevant change through a concrete before/after example, its impact, compatibility limits and upgrade action. Link the exact teaching sections. Distinguish new upstream features from newly documented older concepts and previews. Separate standards from implementation support.
+3. Keep a dated History of earlier checkpoints. On a repeat check with no change, record that once without duplicating entries. Refresh affected lessons and interview questions, preserve prior behavior with its version, and test examples against named versions.
+4. Set review_after to one month from the check. Include the official URLs and last compared version for the next refresh. Link the tracker from the entry note, Coverage and index. Report the checkpoint in the log.
 
 ### Interview questions after lessons
 
