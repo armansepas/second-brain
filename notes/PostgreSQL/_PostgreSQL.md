@@ -17,6 +17,14 @@ tags: [postgresql, enriched, map]
 > [!abstract] Senior engineering on the Job Board
 > Start with [[_SQL|SQL]] for the language. Here the same jobs and applications face concurrent recruiters, skewed tenants, online changes and replica lag. [[PostgreSQL What Is New]] separates release changes from established behavior.
 
+## Start here if you are learning
+
+The 20 server lessons assume SQL experience. Use these three checkpoints to decide where to start. Return to the reading order below once you can explain the second checkpoint.
+
+1. **Junior · Read a job listing.** Follow [[_SQL#Learn in three passes]] from tables through joins. Predict which jobs survive a left join and why a job with no applicants can produce one output row. Test yourself with [[SQL Interview - Integrity and Relationships]] Q1–3.
+2. **Mid · Change a job safely.** Run [[SQL Data Modification#Change only the intended state]] and [[SQL Transactions and Isolation#Distinguish stale decisions from lost writes]]. Repeat an update with the original revision. Explain why the second attempt returns nothing and what the app should do next. Check [[SQL Interview - Serving and Change]] Q3.
+3. **Senior · Protect a rule across rows.** Compare [[PostgreSQL MVCC and Snapshots#Two connections, one decision]] with [[PostgreSQL Serializable Transactions and Retries#Reproduce write skew]]. Predict the outcome before running it. You’re ready when you can choose between a constraint and a whole-transaction retry and explain what changes if the limit becomes two offers. Try [[PostgreSQL Interview - Concurrent Decisions]] Q4–12.
+
 ## The journey
 
 ```mermaid

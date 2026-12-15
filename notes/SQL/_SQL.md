@@ -23,6 +23,14 @@ tags: [enriched, sql, database, postgresql, drizzle]
 This topic adds `candidate_profiles` (a 1:1 example) and `application_experiences` (the application's past jobs as rows).
 Every note builds on the same seeded data: 3 companies, 6 jobs, 6 applications. The full schema is in [[SQL Tables and Keys]] and [[SQL Relationships]].
 
+## Learn in three passes
+
+Follow one question through the job board. How many applications does each job have, and what happens when two recruiters act at once?
+
+1. **Junior · Predict the rows.** Start with [[SQL Overview]], [[SQL Tables and Keys]], [[SQL Joins]] and [[SQL Aggregation]]. Draw one job with two applicants and another with none. Predict both counts after a left join, then check your answer in [[SQL Aggregation#How it works]]. Try the easy questions in [[SQL Interview - Integrity and Relationships]].
+2. **Mid · Build the report.** Add [[SQL Window Functions]] and [[SQL Ordering and Pagination]]. Rank jobs by application count and return the next page when two jobs tie. You’re ready when you can explain why their ranks can match while their cursor positions differ. Try [[SQL Interview - Reporting]] and [[SQL Interview - Delivery and Writes]].
+3. **Senior · Defend a decision.** Read [[SQL Constraints]], [[SQL Indexes]] and [[SQL Transactions and Isolation]]. Two recruiters each see no offers and choose different applicants. Explain why the count alone cannot enforce the limit. Compare the options in [[SQL Transactions and Isolation#5. Three ways to protect "one offer per job"]], then run [[PostgreSQL Serializable Transactions and Retries#Reproduce write skew]]. Try Q7 and Q11 in [[SQL Interview - Serving and Change]].
+
 ## The journey
 
 ```mermaid
