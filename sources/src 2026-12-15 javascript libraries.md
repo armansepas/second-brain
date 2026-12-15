@@ -22,8 +22,8 @@ Six package snapshots for comparing implementation costs with built-ins. Version
 - [date-fns v4.4.0](https://github.com/date-fns/date-fns/releases/tag/v4.4.0), 2026-05-29, date-fns maintainers. Distributed differenceInCalendarDays.js, “Get the number of calendar days between the given dates.”
 - [axios v1.22.0](https://github.com/axios/axios/releases/tag/v1.22.0), 2026-12-02, axios maintainers. [README](https://github.com/axios/axios/tree/v1.22.0), “By default, Axios rejects responses with status codes outside the 2xx range.”
 - [p-limit v7.3.3](https://github.com/sindresorhus/p-limit/releases/tag/v7.3.3), 2026-09-18, sindresorhus maintainers. [README](https://github.com/sindresorhus/p-limit/tree/v7.3.3), “Run multiple promise-returning & async functions with limited concurrency”
-- [vitest v5.1.2](https://github.com/vitest-dev/vitest/releases/tag/v5.1.2), 2026-11-25, vitest-dev maintainers. [Guide](https://vitest.dev/guide/) and README, “Jest-compatible mocking, stubbing, and spies.”
+- [vitest v5.1.2](https://github.com/vitest-dev/vitest/releases/tag/v5.1.2), 2026-11-25, vitest-dev maintainers. [Guide](https://vitest.dev/guide/) and [timer guide](https://vitest.dev/guide/mocking/timers), README, “Jest-compatible mocking, stubbing, and spies.”
 
 ## Used by
 
-[[_JavaScript|JavaScript]] package comparisons, practice and tests.
+[[JavaScript Lodash and Native Utilities]] · [[JavaScript Zod and Runtime Validation]] · [[JavaScript Date Fns and Native Dates]] · [[JavaScript Axios and Native Fetch]] · [[JavaScript P Limit and Task Queues]] · [[JavaScript Vitest and Native Testing]] · [[JavaScript Capstone - Searchable Job Feed]].

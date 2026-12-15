@@ -49,7 +49,7 @@ tags: [javascript, enriched, interview]
 ### Q4 · medium · What does every return on an empty array, and why? #level/mid
 
 > [!success]- Answer
-> No element violates the condition. Require positive length separately when at least one match must exist.
+> It returns `true` because no element violates the condition. Require positive length separately when at least one match must exist.
 >
 > **Learn it** · [[JavaScript Array Method Selection#What does every return on an empty array, and why?]]
 

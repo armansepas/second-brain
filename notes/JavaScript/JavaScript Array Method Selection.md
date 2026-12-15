@@ -37,7 +37,7 @@ Predicates usually receive value, index and array. Supply thisArg for ordinary c
 
 ### What does every return on an empty array, and why? #level/mid
 
-No element violates the condition. Require positive length separately when at least one match must exist.[^lab]
+It returns `true` because no element violates the condition. Require positive length separately when at least one match must exist.[^lab]
 
 ```mermaid
 flowchart LR

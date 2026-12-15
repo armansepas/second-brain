@@ -19,7 +19,7 @@ The December snapshot separates language guarantees, host behavior and compatibi
 
 Fetched 2026-12-15 into `raw/2026-12-15 javascript-enrich/`.
 
-- Ecma TC39, [ECMA-262 draft](https://tc39.es/ecma262/) dated 2026-11-24 and [ECMA-402 draft](https://tc39.es/ecma402/), 2027 editions. [Finished proposals](https://github.com/tc39/proposals/blob/main/finished-proposals.md), [pipeline](https://github.com/tc39/proposals) and [process](https://tc39.es/process-document/). The finished table now includes “Import Text”. Stage 4 describes completion, independent of deployment.
+- Ecma TC39, [ECMA-262 draft](https://tc39.es/ecma262/) dated 2026-11-24 and [ECMA-402 draft](https://tc39.es/ecma402/) dated 2026-12-12, 2027 editions. [Finished proposals](https://github.com/tc39/proposals/blob/main/finished-proposals.md), [pipeline](https://github.com/tc39/proposals) and [process](https://tc39.es/process-document/). The finished table now includes “Import Text”. Stage 4 describes completion, independent of deployment.
 - MDN contributors, [JavaScript guide and reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript) and Web API documentation at [544ba1de34](https://github.com/mdn/content/tree/544ba1de341583a75c4bf8578f6a7dc87203b68c/files/en-us/web), 2026-12-15. [Browser compatibility data 8.1.13](https://github.com/mdn/browser-compat-data/tree/v8.1.13). Support rows below refer to Chrome / Firefox / Safari / Node.
 - WHATWG, [Fetch Living Standard](https://fetch.spec.whatwg.org/), updated 2026-12-08. MDN [Using Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) covers request construction, CORS, abort and body readers.
 - Node.js contributors, [26.15.0 API](https://nodejs.org/download/release/v26.15.0/docs/api/) and [26.x changes](https://github.com/nodejs/node/blob/v26.15.0/doc/changelogs/CHANGELOG_V26.md), 2026-12-09. Globals on fetch, “No longer experimental.” (21.0.0). Worker threads, “Workers (threads) are useful for performing CPU-intensive JavaScript operations.” See also process, timers, perf_hooks, test, packages, modules and esm.
@@ -35,10 +35,17 @@ Fetched 2026-12-15 into `raw/2026-12-15 javascript-enrich/`.
 | Math.sumPrecise | 147 | 137 | 26.2 | unsupported |
 | Temporal | 144 | 139 | 27.3 | 26 |
 
+## Fetch and runtime evidence
+
+- MDN [Using Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) explains that rejection can occur “on some errors, but not if the server responds with an error status”. Inspect the status before reading the body.
+- MDN [Response.clone](https://developer.mozilla.org/en-US/docs/Web/API/Response/clone) describes the error when “the response body has already been used”. The [AbortSignal.any](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal/any_static) input is an iterable of signals. The first abort determines the result.
+- [Node globals](https://nodejs.org/download/release/v26.15.0/docs/api/globals.html#fetch) lists 16.15.0 and 17.5.0 as the first releases, 18.0.0 for removal of the experimental flag and 21.0.0 for stable status.
+- See [Node’s event loop guide](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick) for the I/O callback ordering example and [process.nextTick](https://nodejs.org/download/release/v26.15.0/docs/api/process.html#processnexttickcallback-args) for module scheduling.
+
 ## Key excerpts
 
 - [array/reduce](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce) — “The **`reduce()`** method of Array instances executes a user-supplied "reducer" callback function on each element of the array, in order, passing in the…”
-- [array/map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) — “The **`map()`** method of Array instances creates…” See the original for the new result array and skipped holes.
+- [array/map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) — “`callbackFn` is invoked only for array indexes which have assigned values.”
 - [array/filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) — “The **`filter()`** method of Array instances creates a [shallow copy](https://developer.mozilla.org/en-US/docs/Glossary/Shallow_copy) of a portion of a given array, filtered down to just the elements…”
 - [array/find](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find) — “The **`find()`** method of Array instances returns the first element in the provided array that satisfies the provided testing function.”
 - [array/sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) — “The **`sort()`** method of Array instances sorts the elements of an array _[in place](https://en.wikipedia.org/wiki/In-place_algorithm)_ and returns the reference to the same array, now…”
@@ -60,4 +67,4 @@ Fetched 2026-12-15 into `raw/2026-12-15 javascript-enrich/`.
 
 ## Used by
 
-[[_JavaScript|JavaScript]] language lessons, runtime examples, practice and interview answers. See also [[src 2026-11-29 javascript docs]].
+[[JavaScript What Is New]] · [[JavaScript Fetch and Cancellation]] · [[JavaScript Event Loop]] · [[_JavaScript|JavaScript]] language lessons, runtime examples, practice and interview answers. See also [[src 2026-11-29 javascript docs]].
