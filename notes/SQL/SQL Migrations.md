@@ -1,15 +1,15 @@
 ---
 type: howto
 status: draft
-sources: ["[[src 2026-11-29 sql docs]]"]
+sources: ["[[src 2026-12-15 sql language and queries]]", "[[src 2026-11-29 sql docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [mid, senior]
 aliases: [schema migration, up down migration, expand and contract, expand-contract, zero-downtime migration, lock_timeout, NOT VALID, CREATE INDEX CONCURRENTLY]
-tags: [sql, migrations, postgresql, drizzle, deployment]
+tags: [enriched, sql, migrations, postgresql, drizzle, deployment]
 ---
 
 # SQL Migrations
@@ -160,6 +160,26 @@ The kit commands are `generate`, `migrate`, `push`, `pull`, `check`, `up`, `stud
 > [!warning] A migration is code that runs once
 > Never edit a migration that has already run somewhere. Add a new one. Drizzle v1 applies "every local migration whose full folder name is missing from the database", so renaming a folder re-runs it.[^13]
 
+## Prove the cutover before contraction #level/senior
+
+A completed backfill can immediately fall behind an old writer. Deploy compatible writers first or keep both representations synchronized. Backfill bounded key ranges with a predicate that makes a second run safe. Reconcile differences after old writers drain, switch reads, then retain the old column through the rollback window.[^lab19]
+
+**Pattern** · Treat a missing new value as a mismatch too. Run `sql-migrations.sql` in a fresh scratch session.
+
+```sql
+-- Treat a missing new value as a mismatch too.
+WITH jobs(remote,mode) AS (VALUES (true,'remote'),(false,NULL))
+SELECT count(*) FROM jobs
+WHERE mode IS DISTINCT FROM CASE WHEN remote THEN 'remote' ELSE 'office' END;
+```
+
+**Read the result** · One row disagrees. A plain inequality would miss NULL. If a new hybrid mode cannot map back to a boolean, postpone that value until rollback no longer needs the old representation.[^lab19]
+
+> [!ai] Verified on 2026-12-15
+> Ran the SQL above on PostgreSQL 19.0 (Debian 19.0-1.pgdg12+1). The fixture is independent of the full Job Board seed.
+
+See [[SQL Constraints]].
+
 ## Check yourself
 
 > [!question]- Why not just `RENAME COLUMN remote TO work_mode`?
@@ -191,3 +211,5 @@ The kit commands are `generate`, `migrate`, `push`, `pull`, `check`, `up`, `stud
 [^11]: [[src 2026-11-29 sql docs]]: drizzle `pg/kit-overview`, `pg/drizzle-kit-generate`
 [^12]: [[src 2026-11-29 sql docs]]: drizzle `pg/migrations` (options 2–4), `pg/kit-custom-migrations`
 [^13]: [[src 2026-11-29 sql docs]]: drizzle `pg/upgrade-v1` (drop removed, folder names, `check`)
+
+[^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
