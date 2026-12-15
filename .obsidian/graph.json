@@ -181,6 +181,13 @@
         "a": 1,
         "rgb": 1010575
       }
+    },
+    {
+      "query": "path:\"notes/PostgreSQL\"",
+      "color": {
+        "a": 1,
+        "rgb": 3767221
+      }
     }
   ],
   "collapse-display": true,
