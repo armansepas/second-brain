@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 JSDoc param and returns describe inputs and results. A template parameter relates the item type to the return value. Use an import type expression in a comment to reference a shared model without adding a runtime dependency.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `main.js`. Predict the result before running it.
+#level/mid **Try it** · Create the files below at the indicated paths in one empty scratch folder. Predict the result before running it.
 
 **`main.js`**
 

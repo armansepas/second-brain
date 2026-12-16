@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 A .d.ts file supplies type information and emits no runtime implementation. Look for bundled declarations first, then matching community @types packages from DefinitelyTyped. If neither exists, write a narrow declaration for the part you actually use.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `main.ts`. Predict the result before running it.
+#level/mid **Try it** · Create the files below at the indicated paths in one empty scratch folder. Predict the result before running it.
 
 **`main.ts`**
 

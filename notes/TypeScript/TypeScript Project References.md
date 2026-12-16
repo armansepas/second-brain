@@ -21,7 +21,14 @@ tags: [typescript, enriched, concept]
 
 Use composite on referenced projects. Include every implementation file and keep emitted declarations in a known output directory. A solution config with files set to an empty list can point to leaf projects without compiling everything twice.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `tsconfig.json`. Predict the result before running it.
+```mermaid
+flowchart LR
+  A["Solution"] -->|references| B["App"] -->|references| C["Model"]
+  C -->|emits| D["job.d.ts"] -->|consumed by| B
+```
+*The app points to the model but build order starts with the dependency.*[^dec16]
+
+#level/mid **Try it** · Create the files below at the indicated paths in one empty scratch folder. Predict the result before running it.
 
 **`tsconfig.json`**
 

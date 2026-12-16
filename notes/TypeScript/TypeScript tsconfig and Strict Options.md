@@ -177,7 +177,7 @@ A patch may omit a title, while a dictionary lookup can miss an id. These are di
 
 exactOptionalPropertyTypes separates omitted fields from explicit undefined on writes. Reading the optional property can still produce undefined. noUncheckedIndexedAccess adds the possibility of a miss for undeclared indexed keys.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `main.ts`. Predict the result before running it.
+**Try it** · Create the files below at the indicated paths in one empty scratch folder. Predict the result before running it.
 
 **`main.ts`**
 
@@ -219,6 +219,7 @@ Run `tsc -p . && node dist/main.js` from the scratch folder.
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `QA null undefined`.
+> Explicitly setting title to undefined produced TS2379.
 
 Continue with [[TypeScript Project References]].
 

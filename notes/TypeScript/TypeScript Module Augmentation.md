@@ -21,7 +21,16 @@ tags: [typescript, enriched, concept]
 
 An augmentation reopens a named export in an existing module. Resolve the module specifier the same way as an import. A matching interface can describe the instance method, while a prototype assignment installs the implementation.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `package.json`. Predict the result before running it.
+```mermaid
+flowchart LR
+  A["Merge the interface"] --> B["Checker accepts label"]
+  C["Load the plugin"] --> D["Prototype receives label"]
+  B --> E["Checked working call"]
+  D --> E
+```
+*The declaration and executable patch serve different consumers.*[^dec16]
+
+#level/mid **Try it** · Create the files below at the indicated paths in one empty scratch folder. Predict the result before running it.
 
 **`package.json`**
 
