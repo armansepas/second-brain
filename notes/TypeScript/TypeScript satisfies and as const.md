@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [mid]
+levels: [mid, senior]
 aliases: [satisfies, as const, const assertion, type assertion, const type parameters]
-tags: [typescript, language]
+tags: [enriched, typescript, language]
 ---
 
 # TypeScript satisfies and as const
@@ -114,6 +114,31 @@ More on generics in [[TypeScript Generics]].
 > [!warning] `as const` is only about types, and only on literals
 > It doesn't freeze anything at runtime, and it doesn't reach into a variable you reference: `{ contents: arr } as const` still lets you `foo.contents.push(5)`. It also only applies to literal expressions, not `(60 * 60 * 1000) as const`.[^5]
 
+## Check completeness without losing details
+
+An employer configures separate badges for open and closed jobs. The config must supply both keys while retaining each label.[^dec16]
+
+A const assertion keeps literal values and makes literal properties readonly. Add satisfies to check compatibility with a Record without replacing every value with the wider target type.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+
+```ts
+// A removed key fails at the definition.
+type Status = "open" | "closed";
+const labels = { open:"Apply", closed:"Ended" } as const satisfies Record<Status, string>;
+const exact: "Apply" = labels.open;
+console.log(exact);
+```
+
+**Result** · The literal Apply is retained and both keys are required. No runtime freezing is performed.[^dec16]
+
+#level/senior Contextual typing still participates in satisfies. Test the exact type you intend to export. An existing wider object can satisfy the target structurally, so a fresh literal is the best place to catch accidental extra keys. An assertion with as can instead conceal a mismatch.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `Apply`.
+
+Continue with [[TypeScript Type Tests]].
+
 ## Check yourself
 
 > [!question]- What does `satisfies` do that a `: T` annotation doesn't?
@@ -137,3 +162,5 @@ More on generics in [[TypeScript Generics]].
 [^3]: [[src 2026-11-29 typescript docs]]: handbook Everyday Types (Type Assertions)
 [^4]: [[src 2026-11-29 typescript docs]]: release notes 5.0 (`const` Type Parameters)
 [^5]: [[src 2026-11-29 typescript docs]]: release notes 3.4 (`const` assertions → Caveats)
+
+[^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
