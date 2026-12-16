@@ -51,17 +51,17 @@ async def apply_once(db: AsyncSession, job_id: int, person: int) -> int:
 > from sqlalchemy import select
 > from sqlalchemy.dialects.postgresql import insert
 > from sqlalchemy.ext.asyncio import AsyncSession
-> 
+>
 > from app.models import Application, Event, Job
-> 
-> 
+>
+>
 > async def owned_job(db: AsyncSession, org: int, job_id: int) -> Job:
 >     job = await db.scalar(select(Job).where(Job.id == job_id, Job.org == org))
 >     if job is None:
 >         raise HTTPException(404, "Job not found")
 >     return job
-> 
-> 
+>
+>
 > async def apply_once(db: AsyncSession, job_id: int, person: int) -> int:
 >     stmt = (
 >         insert(Application)

@@ -49,15 +49,15 @@ In `app/worker.py`
 > [!example]- `app/worker.py` · complete file
 > ```python
 > import asyncio
-> 
+>
 > from redis.asyncio import Redis
 > from sqlalchemy import select
 > from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
-> 
+>
 > from app.dependencies import settings
 > from app.models import Event
-> 
-> 
+>
+>
 > async def deliver() -> int | None:
 >     config = settings()
 >     engine = create_async_engine(config.database_url.get_secret_value())
@@ -85,8 +85,8 @@ In `app/worker.py`
 >             return event.application_id
 >     finally:
 >         await engine.dispose()
-> 
-> 
+>
+>
 > if __name__ == "__main__":
 >     print(asyncio.run(deliver()))
 > ```

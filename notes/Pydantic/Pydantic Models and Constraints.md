@@ -39,25 +39,25 @@ class CreateJob(BaseModel):
 > [!example]- `app/schemas.py` · complete file
 > ```python
 > from typing import Annotated
-> 
+>
 > from pydantic import BaseModel, ConfigDict, Field, StringConstraints
-> 
+>
 > Title = Annotated[
 >     str, StringConstraints(strip_whitespace=True, min_length=1, max_length=100)
 > ]
-> 
-> 
+>
+>
 > class CreateJob(BaseModel):
 >     model_config = ConfigDict(extra="forbid")
 >     title: Title
 >     description: str | None = Field(default=None, max_length=2000)
-> 
-> 
+>
+>
 > class EditJob(BaseModel):
 >     model_config = ConfigDict(extra="forbid")
 >     description: str | None = Field(default=None, max_length=2000)
-> 
-> 
+>
+>
 > class PublicJob(BaseModel):
 >     model_config = ConfigDict(from_attributes=True)
 >     id: int

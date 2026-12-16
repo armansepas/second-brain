@@ -41,19 +41,19 @@ async def review(user: User, db: DB) -> dict[int, int]:
 > [!example]- `app/routes.py` · complete file
 > ```python
 > from typing import Annotated
-> 
+>
 > from fastapi import APIRouter, Query
 > from sqlalchemy import select
 > from sqlalchemy.orm import selectinload
-> 
+>
 > from app.dependencies import DB, User, require
 > from app.models import Job
 > from app.schemas import CreateJob, EditJob, PublicJob
 > from app.service import apply_once, owned_job
-> 
+>
 > router = APIRouter(prefix="/jobs", tags=["jobs"])
-> 
-> 
+>
+>
 > @router.post("", status_code=201)
 > async def create(data: CreateJob, user: User, db: DB) -> PublicJob:
 >     require(user, "editor")
@@ -63,8 +63,8 @@ async def review(user: User, db: DB) -> dict[int, int]:
 >         await db.flush()  # obtain the generated key
 >         result = PublicJob.model_validate(job)
 >     return result
-> 
-> 
+>
+>
 > @router.get("")
 > async def listing(
 >     user: User,
@@ -79,8 +79,8 @@ async def review(user: User, db: DB) -> dict[int, int]:
 >         .limit(limit)
 >     )
 >     return [PublicJob.model_validate(row) for row in rows]
-> 
-> 
+>
+>
 > @router.patch("/{job_id}")
 > async def edit(job_id: int, data: EditJob, user: User, db: DB) -> PublicJob:
 >     require(user, "editor")
@@ -89,16 +89,16 @@ async def review(user: User, db: DB) -> dict[int, int]:
 >         if "description" in data.model_fields_set:
 >             job.description = data.description
 >         return PublicJob.model_validate(job)
-> 
-> 
+>
+>
 > @router.post("/{job_id}/applications", status_code=201)
 > async def apply(job_id: int, user: User, db: DB) -> dict[str, int]:
 >     require(user, "candidate")
 >     async with db.begin():
 >         await owned_job(db, user[0], job_id)
 >         return {"id": await apply_once(db, job_id, user[1])}
-> 
-> 
+>
+>
 > @router.get("/review/counts")
 > async def review(user: User, db: DB) -> dict[int, int]:
 >     require(user, "editor")

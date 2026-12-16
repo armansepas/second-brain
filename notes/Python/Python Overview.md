@@ -50,9 +50,9 @@ It is **interpreted**: you run source files directly, without building an execut
 |---|---|---|
 | Everything is an object | ints, functions, classes and modules all have an identity, a type and a value | [[Python Objects Names and Mutability]] |
 | Dynamic typing | names have no type; **objects** do, and a name can point at anything | [[Python Objects Names and Mutability]] |
-| Strong typing | no silent conversions: `"Payne" + 1` raises `TypeError: can only concatenate str (not "int") to str` (real 3.15.2 output) | [[Python Built-in Types and Comprehensions]] |
+| Strong typing | no implicit string concatenation with numbers: `"Payne" + 1` raises `TypeError: can only concatenate str (not "int") to str` (real 3.15.2 output) | [[Python Built-in Types and Comprehensions]] |
 | Optional static types | annotations are hints; a separate checker (mypy, pyright) reads them | [[Python Type Hints and Type Checkers]] |
-| Indentation is syntax | leading whitespace groups statements; mixing tabs and spaces raises `TabError` | below |
+| Indentation is syntax | leading whitespace groups statements; ambiguous mixtures of tabs and spaces raise `TabError` | below |
 
 ### 2. A file runs top to bottom
 Running `python clean.py` executes the module's statements in order. `def`, `class` and `import` are statements too: they run and **bind a name** when execution reaches them.[^3]

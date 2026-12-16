@@ -41,14 +41,14 @@ In `explorer.py`
 > [!example]- `explorer.py` · complete file
 > ```python
 > import asyncio
-> 
+>
 > from sqlalchemy import delete, func, select, update
 > from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
-> 
+>
 > from app.dependencies import settings
 > from app.models import Application, Job
-> 
-> 
+>
+>
 > async def explore() -> None:
 >     engine = create_async_engine(settings().database_url.get_secret_value())
 >     try:
@@ -70,8 +70,8 @@ In `explorer.py`
 >             await db.rollback()  # leave no sample data
 >     finally:
 >         await engine.dispose()
-> 
-> 
+>
+>
 > if __name__ == "__main__":
 >     asyncio.run(explore())
 > ```

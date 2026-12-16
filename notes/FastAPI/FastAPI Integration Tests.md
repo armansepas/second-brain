@@ -45,22 +45,22 @@ In `test_board.py`
 > import asyncio
 > from concurrent.futures import ThreadPoolExecutor
 > from unittest.mock import patch
-> 
+>
 > import pytest
 > from fastapi.testclient import TestClient
 > from redis import Redis
 > from redis.exceptions import ConnectionError as RedisFailure
 > from sqlalchemy import create_engine, text
-> 
+>
 > from app.dependencies import settings
 > from app.main import app
 > from app.worker import deliver
-> 
-> 
+>
+>
 > def auth(token: str) -> dict[str, str]:
 >     return {"Authorization": f"Bearer {token}"}
-> 
-> 
+>
+>
 > def test_boundary() -> None:
 >     with TestClient(app) as c:
 >         assert c.get("/live").json() == {"alive": True}
@@ -73,8 +73,8 @@ In `test_board.py`
 >             c.post("/jobs", headers=auth("candidate"), json={"title": "QA"}).status_code
 >             == 403
 >         )
-> 
-> 
+>
+>
 > def test_workflow() -> None:
 >     with TestClient(app) as c:
 >         editor = auth("editor")
@@ -102,14 +102,14 @@ In `test_board.py`
 >         )
 >         assert c.get(f"/jobs?after={jid}", headers=editor).json() == []
 >         assert c.get("/jobs", headers=other).json() == []
-> 
+>
 >         def submit(_: int) -> int:
 >             return c.post(path + "/applications", headers=auth("candidate")).status_code
-> 
+>
 >         with ThreadPoolExecutor(2) as pool:
 >             assert sorted(pool.map(submit, range(2))) == [201, 409]
 >         assert c.get("/jobs/review/counts", headers=editor).json()[str(jid)] == 1
-> 
+>
 >     # Run only against an isolated lab with no other producers or workers.
 >     with (
 >         patch("app.worker.Redis.set", side_effect=RedisFailure("offline")),

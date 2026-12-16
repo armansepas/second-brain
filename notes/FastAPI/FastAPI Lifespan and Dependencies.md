@@ -49,41 +49,41 @@ Factory = Annotated[async_sessionmaker[AsyncSession], Depends(pool, scope="lifes
 > ```python
 > from collections.abc import AsyncIterator
 > from typing import Annotated
-> 
+>
 > from fastapi import Depends, HTTPException
 > from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 > from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
-> 
+>
 > from app.config import Role, Settings
-> 
-> 
+>
+>
 > def settings() -> Settings:
 >     return Settings()  # type: ignore[call-arg]
-> 
-> 
+>
+>
 > Config = Annotated[Settings, Depends(settings, scope="lifespan")]
-> 
-> 
+>
+>
 > async def pool(config: Config) -> AsyncIterator[async_sessionmaker[AsyncSession]]:
 >     engine = create_async_engine(config.database_url.get_secret_value())
 >     try:
 >         yield async_sessionmaker(engine, expire_on_commit=False)
 >     finally:
 >         await engine.dispose()
-> 
-> 
+>
+>
 > Factory = Annotated[async_sessionmaker[AsyncSession], Depends(pool, scope="lifespan")]
-> 
-> 
+>
+>
 > async def session(factory: Factory) -> AsyncIterator[AsyncSession]:
 >     async with factory() as db:
 >         yield db
-> 
-> 
+>
+>
 > DB = Annotated[AsyncSession, Depends(session, scope="function")]
 > type Actor = tuple[int, int, Role]
-> 
-> 
+>
+>
 > async def identify(
 >     config: Config,
 >     token: Annotated[HTTPAuthorizationCredentials, Depends(HTTPBearer())],
@@ -95,11 +95,11 @@ Factory = Annotated[async_sessionmaker[AsyncSession], Depends(pool, scope="lifes
 >             401, "Unknown token", headers={"WWW-Authenticate": "Bearer"}
 >         )
 >     return actor
-> 
-> 
+>
+>
 > User = Annotated[Actor, Depends(identify)]
-> 
-> 
+>
+>
 > def require(user: Actor, role: Role) -> None:
 >     if user[2] != role:
 >         raise HTTPException(403, "Role required")

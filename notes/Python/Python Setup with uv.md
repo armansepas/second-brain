@@ -18,7 +18,7 @@ tags: [enriched, python]
 
 ## Install once
 
-Open Terminal on macOS or Linux, or PowerShell on Windows. Type `uv --version` and press Enter. If it prints a version, skip installation. This guide uses **uv 0.13.16** and **Python 3.15.3** (16 December 2026). An older uv may lack this Python build.[^1]
+Open Terminal on macOS or Linux, or PowerShell on Windows. Type `uv --version` and press Enter. If it prints 0.13.16 or newer, skip installation. This guide uses **uv 0.13.16** and **Python 3.15.3** (16 December 2026). An older uv may lack this Python build.[^1]
 
 Choose **one** official installer. These commands execute a downloaded script. [Inspect it first](https://docs.astral.sh/uv/getting-started/installation/) or use a listed package manager if you prefer.
 

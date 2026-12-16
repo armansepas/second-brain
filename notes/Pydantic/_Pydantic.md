@@ -14,7 +14,7 @@ tags: [enriched, pydantic]
 
 # Pydantic
 
-> [!abstract] Validate the payload before touching storage. Run contracts.py from [[FastAPI Local Lab]] to see the three distinct errors and update cases.
+> [!abstract] Validate the payload before touching storage. Run contracts.py from [[FastAPI Local Lab]] to see validation errors and update cases.
 
 ## The journey
 

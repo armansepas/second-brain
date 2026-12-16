@@ -45,13 +45,13 @@ async def trace(request: Request, call_next: RequestResponseEndpoint) -> Respons
 > ```python
 > from collections.abc import AsyncIterator
 > from uuid import uuid4
-> 
+>
 > from fastapi import FastAPI, Request, Response
 > from fastapi.middleware.cors import CORSMiddleware
 > from fastapi.sse import EventSourceResponse
 > from fastapi.testclient import TestClient
 > from starlette.middleware.base import RequestResponseEndpoint
-> 
+>
 > app = FastAPI()
 > origin = "http://localhost:5173"
 > app.add_middleware(
@@ -61,26 +61,26 @@ async def trace(request: Request, call_next: RequestResponseEndpoint) -> Respons
 >     allow_headers=["Authorization"],
 >     expose_headers=["X-Request-ID"],
 > )
-> 
-> 
+>
+>
 > @app.middleware("http")
 > async def trace(request: Request, call_next: RequestResponseEndpoint) -> Response:
 >     response = await call_next(request)
 >     response.headers["X-Request-ID"] = uuid4().hex
 >     return response
-> 
-> 
+>
+>
 > @app.get("/export")
 > async def export() -> AsyncIterator[dict[str, int]]:
 >     for job in (4, 8):
 >         yield {"id": job}
-> 
-> 
+>
+>
 > @app.get("/events", response_class=EventSourceResponse)
 > async def events() -> AsyncIterator[dict[str, int]]:
 >     yield {"id": 8}
-> 
-> 
+>
+>
 > if __name__ == "__main__":
 >     with TestClient(app) as c:
 >         preflight = c.options(

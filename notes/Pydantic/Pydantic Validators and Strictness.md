@@ -47,22 +47,22 @@ class Band(BaseModel):
 >     ValidationError,
 >     model_validator,
 > )
-> 
+>
 > from app.schemas import CreateJob, EditJob
-> 
-> 
+>
+>
 > class Band(BaseModel):
 >     model_config = ConfigDict(strict=True)
 >     low: int = Field(ge=0)
 >     high: int = Field(ge=0)
-> 
+>
 >     @model_validator(mode="after")
 >     def ordered(self) -> Band:
 >         if self.low > self.high:
 >             raise ValueError("reversed band")
 >         return self
-> 
-> 
+>
+>
 > if __name__ == "__main__":
 >     for value in (
 >         {"low": "1", "high": 2},

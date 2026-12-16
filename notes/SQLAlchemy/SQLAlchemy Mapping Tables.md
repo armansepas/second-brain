@@ -50,12 +50,12 @@ class Job(Base):
 > ```python
 > from sqlalchemy import ForeignKey, Index, String, UniqueConstraint
 > from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
-> 
-> 
+>
+>
 > class Base(DeclarativeBase):
 >     pass
-> 
-> 
+>
+>
 > class Job(Base):
 >     __tablename__ = "job"
 >     __table_args__ = (Index("ix_job_org_id", "org", "id"),)
@@ -64,16 +64,16 @@ class Job(Base):
 >     title: Mapped[str] = mapped_column(String(100))
 >     description: Mapped[str | None]
 >     applications: Mapped[list[Application]] = relationship(lazy="raise")
-> 
-> 
+>
+>
 > class Application(Base):
 >     __tablename__ = "application"
 >     __table_args__ = (UniqueConstraint("job_id", "person", name="uq_job_person"),)
 >     id: Mapped[int] = mapped_column(primary_key=True)
 >     job_id: Mapped[int] = mapped_column(ForeignKey("job.id"))
 >     person: Mapped[int]
-> 
-> 
+>
+>
 > class Event(Base):
 >     __tablename__ = "event"
 >     id: Mapped[int] = mapped_column(primary_key=True)
