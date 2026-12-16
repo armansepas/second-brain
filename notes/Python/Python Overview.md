@@ -3,19 +3,23 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior]
 aliases: [Python, CPython, how Python runs, Python versions, free-threaded Python]
-tags: [python, overview]
+tags: [enriched, python, overview]
 ---
 
 # Python Overview
 
 > [!abstract] In one breath
-> Python is a very-high-level, interpreted language: CPython compiles your `.py` file to bytecode and runs it on a virtual machine, top to bottom. The current release is **3.15.2** (3.15 came out on 9 October 2026), and this topic teaches how the language really works, using the job board's scraper package as the running example.
+> Python is a very-high-level, interpreted language: CPython compiles your `.py` file to bytecode and runs it on a virtual machine, top to bottom. The December baseline is **3.15.3** (see [[Python What Is New]]) (3.15 came out on 9 October 2026), and this topic teaches how the language really works, using the job board's scraper package as the running example.
+
+## History
+
+The November table and measured outputs below retain their original 3.15.2 baseline.
 
 ## The story
 
@@ -159,6 +163,13 @@ The raw input looks like this (one line of `data/raw/jobs.jsonl`):
 
 > [!warning] Tabs and spaces
 > A block indented with a tab on one line and spaces on the next raises `TabError: inconsistent use of tabs and spaces in indentation` (real output).[^4] Let your editor insert 4 spaces.
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Setup with uv]]
+> Separate the interpreter path from the language version. Two environments can report the same version and import different packages.
+>
+> Print both sys.executable and sys.version in each environment before debugging imports.
 
 ## Check yourself
 

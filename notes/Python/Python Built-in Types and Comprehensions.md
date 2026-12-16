@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [Python built-in types, list comprehension, dict comprehension, Python truthiness, Python unpacking, frozendict, Python match statement]
-tags: [python, types, comprehensions, fundamentals]
+tags: [enriched, python, types, comprehensions, fundamentals]
 ---
 
 # Python Built-in Types and Comprehensions
@@ -202,6 +202,13 @@ describe({"salary": "€50k–70k"}), describe({"title": "Dev", "remote": True})
 
 > [!warning] `sorted()` returns a new list; `list.sort()` returns `None`
 > `jobs = jobs.sort()` throws your list away: `sort()` works in place and "does not return the sorted sequence".[^14] Use `sorted(jobs, key=lambda r: r["salary_max"] or 0, reverse=True)` when you want the result.
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Sorting and Ranking]]
+> A feed repeats an ID with a corrected title. A dict comprehension keeps the last value but the first insertion position.
+>
+> For a first-wins policy use setdefault in a loop. Check both order and values with input IDs 4, 8, 4.
 
 ## Check yourself
 

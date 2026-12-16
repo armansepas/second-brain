@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [Python data model, names and objects, is vs ==, mutable vs immutable, Python references, shallow copy, deep copy, mutable default argument]
-tags: [python, data-model, fundamentals]
+tags: [enriched, python, data-model, fundamentals]
 ---
 
 # Python Objects Names and Mutability
@@ -193,6 +193,13 @@ The tool for "always close it" is `with`: see [[Python Exceptions and Context Ma
 
 > [!warning] `[[]] * 3` repeats the same inner list
 > "Items in the sequence *s* are not copied; they are referenced multiple times." So `lists = [[]] * 3; lists[0].append(3)` gives `[[3], [3], [3]]`.[^8] Build separate lists with a comprehension: `[[] for _ in range(3)]`.
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Loops and Lists]]
+> Predict the result of `rows = [[]] * 2` followed by `rows[0].append("API")`. Both rows show API because repetition copied a reference.
+>
+> Create independent buckets with `[[] for _ in range(2)]`. Check row identity as well as contents.
 
 ## Check yourself
 

@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid, senior]
 aliases: [Python classes, dunder methods, special methods, Python MRO, __eq__ and __hash__, Python property]
-tags: [python, classes, data-model]
+tags: [enriched, python, classes, data-model]
 ---
 
 # Python Classes and Dunder Methods
@@ -204,6 +204,13 @@ Precedence: data descriptors beat instance variables, which beat non-data descri
 
 > [!warning] `__x` is name-mangled
 > `self.__secret` inside class `C` becomes `self._C__secret`. It avoids clashes with subclasses; it is not privacy. A single `_x` is the "internal" convention.[^2]
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Dispatch and Class Hooks]]
+> A property and an instance field compete for the same name. A property is a data descriptor, so reads still use the getter even if the instance dictionary contains that key.
+>
+> Put the underlying amount in a different field such as _amount. Reading self.amount inside its own getter would recurse.
 
 ## Check yourself
 

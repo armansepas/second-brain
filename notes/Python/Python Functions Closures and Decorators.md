@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [Python functions, LEGB, Python scope, nonlocal, global, Python closures, Python decorators, functools.wraps, args and kwargs, keyword-only arguments]
-tags: [python, functions, closures, decorators, fundamentals]
+tags: [enriched, python, functions, closures, decorators, fundamentals]
 ---
 
 # Python Functions Closures and Decorators
@@ -224,6 +224,13 @@ Other built-in decorators you'll meet: `@property`, `@classmethod`, `@staticmeth
 
 > [!warning] Retrying non-idempotent calls
 > Retrying a `POST` that half-succeeded can create two records. Retry only calls that are safe to repeat; the default `on=` here lists network errors only.
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Dispatch and Class Hooks]]
+> Build callbacks with `[lambda: i for i in range(3)]`. Invoke them after the loop and all three return 2. Each looks up the shared binding at call time.
+>
+> Use `lambda i=i: i` to evaluate a default at definition time. It binds the object and does not deep-copy mutable contents.
 
 ## Check yourself
 
