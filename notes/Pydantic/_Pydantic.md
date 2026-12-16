@@ -36,6 +36,12 @@ flowchart LR
 
 ## Practice
 
+| Kind | Note | Trains |
+|---|---|---|
+| Interview | [[_Pydantic Interview\|Pydantic interview bank]] | 12 questions, easy → expert |
+
+Start with [[Pydantic Interview - Validation and Settings#Easy|the opening questions]]. After the exercises try [[Pydantic Interview - Validation and Settings#Medium|a debugging round]]. Finish with [[Pydantic Interview - Validation and Settings#Expert|the design review]].
+
 Explain why whitespace is rejected, why explicit null clears a value and where the organization comes from.
 
 ## Coverage
