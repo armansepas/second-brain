@@ -12,7 +12,7 @@ aliases: []
 tags: [typescript, enriched, source]
 ---
 
-# Typescript Language And Compiler
+# TypeScript Language and Compiler
 
 > [!abstract] Microsoft TypeScript · captured 2026-12-16
 > Stable compiler 7.0.2 and preview 7.1.1-rc. The earlier [[src 2026-11-29 typescript docs]] used 7.0.2 with 7.1 beta. Stable is unchanged. The release candidate supersedes the beta for preview testing.

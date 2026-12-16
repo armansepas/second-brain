@@ -12,7 +12,7 @@ aliases: []
 tags: [typescript, enriched, source]
 ---
 
-# Typescript Projects And Releases
+# TypeScript Projects and Releases
 
 > [!abstract] Microsoft TypeScript · captured 2026-12-16
 > Stable compiler 7.0.2 and preview 7.1.1-rc. The earlier [[src 2026-11-29 typescript docs]] used 7.0.2 with 7.1 beta. Stable is unchanged. The release candidate supersedes the beta for preview testing.
@@ -54,11 +54,11 @@ tags: [typescript, enriched, source]
 
 > You may find that increasing this number can further speed up builds on larger codebases where typical machines have more CPU cores, but will typically come at the cost of increased memory usage.
 
-[TypeScript 7.1.beta](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/) · Daniel Rosenwasser · 2026-10-20
+[TypeScript 7.1 Beta](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/) · Daniel Rosenwasser · 2026-10-20
 
 > Today we’re excited to announce the beta release of TypeScript 7.1!
 
-[TypeScript 7.1.rc](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/) · Daniel Rosenwasser · 2026-12-04
+[TypeScript 7.1 RC](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/) · Daniel Rosenwasser · 2026-12-04
 
 > TypeScript 7.1 now supports es2026 as a stable --target and --lib option.
 
@@ -69,3 +69,15 @@ tags: [typescript, enriched, source]
 > Additionally, an experimental WebAssembly package has been published which makes it easier for TypeScript 7.1 to run in the browser and within WASI runtimes.
 
 On 2026-12-16 the [npm registry](https://registry.npmjs.org/typescript/dist-tags) reported `latest` as 7.0.2 and `rc` as 7.1.1-rc. Both installed binaries reported these versions.
+
+## Preview compatibility
+
+[7.1 RC announcement](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/) · 2026-12-04
+
+> Only default imports can be written with import source.
+
+> That said, make sure you don’t mix and match objects derived from one snapshot’s program, project, or checker.
+
+> Stronger Checks When Using Distributive Type Parameters
+
+The ES2026 library list includes `Math.sumPrecise()`, `Iterator.concat()` and `Array.fromAsync()`. The announcement labels WebAssembly support experimental. The [content mapper guide](https://github.com/microsoft/TypeScript-Website/blob/901a3821bed47ea8f2e5eaa749f3f4f381a05f42/packages/documentation/copy/en/content-mappers/Introduction.md) describes the plugin boundary.
