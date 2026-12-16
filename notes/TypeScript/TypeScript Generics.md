@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [generics, type parameters, generic constraints, keyof]
-tags: [typescript, language]
+tags: [enriched, typescript, language]
 ---
 
 # TypeScript Generics
@@ -118,6 +118,32 @@ export async function getJson<T>(url: string): Promise<T> {
 > [!warning] Don't pass type arguments you could infer
 > `groupBy<Job, "seniority">(jobs, "seniority")` works but repeats what inference already knows, and goes stale when the data changes.
 
+## Keep keys tied to values
+
+A job card needs one configurable field. Returning a union of every field would force even a title reader to check for a number.[^dec16]
+
+#level/mid Capture the object as T and its key as K extends keyof T. The indexed access T[K] returns the exact field type for a literal key. A union key yields the corresponding union of values.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+
+```ts
+// The key changes the return type.
+function field<T, K extends keyof T>(row: T, key: K): T[K] {
+  return row[key];
+}
+const job = { title: "QA", views: 12 };
+console.log(field(job, "title").toLowerCase(), field(job, "views").toFixed(1));
+```
+
+**Result** · The title supports string operations and views supports numeric formatting. A misspelled key fails at the call.[^dec16]
+
+#level/senior A constraint is the minimum shape available inside the implementation. A fresh object satisfying the constraint might omit extra properties required by a caller’s subtype. Preserve the input or return a deliberately narrower type. A default type argument fills a gap when inference has no candidate.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `qa 12.0`.
+
+Continue with [[TypeScript Compatibility and Variance]].
+
 ## Check yourself
 
 > [!question]- What's the difference between `first(items: any[]): any` and `first<T>(items: T[]): T | undefined`?
@@ -140,3 +166,5 @@ export async function getJson<T>(url: string): Promise<T> {
 [^2]: [[src 2026-11-29 typescript docs]]: handbook Generics (Generic Types; Generic Parameter Defaults)
 [^3]: [[src 2026-11-29 typescript docs]]: handbook Generics (Generic Constraints)
 [^4]: [[src 2026-11-29 typescript docs]]: handbook Generics (Using Type Parameters in Generic Constraints); Keyof Type Operator; Indexed Access Types
+
+[^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
