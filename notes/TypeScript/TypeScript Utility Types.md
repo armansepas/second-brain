@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [Partial, Pick, Omit, Record, ReturnType, Awaited, keyof, typeof, indexed access types]
-tags: [typescript, language]
+tags: [enriched, typescript, language]
 ---
 
 # TypeScript Utility Types
@@ -114,6 +114,34 @@ Without `NoInfer`, TypeScript infers `S` from both arguments (`"junior" | "mid" 
 > [!warning] `Partial` is shallow
 > `Partial<Job>` makes `tags` optional, not each tag. Nested objects stay fully required.
 
+## Preserve each variant in a public DTO
+
+A public event must drop a private trace field and keep each variant’s own payload. The built-in Omit can lose variant-only fields because it works from the keys available across the union.[^dec16]
+
+#level/mid Apply Omit separately to each member using a conditional with a bare type parameter. A key constraint can catch a misspelling when the removed property belongs to every member.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+
+```ts
+// Distribute the projection before narrowing by kind.
+type EventRow = {kind:"view"; id:string; trace:string} |
+  {kind:"search"; query:string; trace:string};
+type Public<T> = T extends unknown ? Omit<T,"trace"> : never;
+function label(e: Public<EventRow>) {
+  return e.kind === "view" ? e.id : e.query;
+}
+console.log(label({kind:"search", query:"ts"}));
+```
+
+**Result** · The search payload keeps query. The public type alone cannot redact data from an existing object.[^dec16]
+
+#level/senior Partial makes top-level properties optional. Required reverses optionality and Readonly restricts writes. Neither transforms nested values recursively. Pick and Omit describe a view. Construct the public object separately so the trace field is actually removed.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `ts`.
+
+Continue with [[TypeScript Mapped and Conditional Types]].
+
 ## Check yourself
 
 > [!question]- How do you type the body of "edit a job" so the id can't be changed?
@@ -134,3 +162,5 @@ Without `NoInfer`, TypeScript infers `S` from both arguments (`"junior" | "mid" 
 
 [^1]: [[src 2026-11-29 typescript docs]]: reference Utility Types
 [^2]: [[src 2026-11-29 typescript docs]]: handbook Keyof Type Operator; Typeof Type Operator; Indexed Access Types
+
+[^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
