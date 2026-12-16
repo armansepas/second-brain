@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [Python dataclass, dataclasses, typing.Protocol, structural typing, Python ABC, frozen dataclass]
-tags: [python, classes, dataclasses, typing]
+tags: [enriched, python, classes, dataclasses, typing]
 ---
 
 # Python Dataclasses and Protocols
@@ -225,6 +225,13 @@ The job board uses a Protocol: `JsonlSource` and `FakeApiSource` share no code, 
 
 > [!warning] `kw_only` and `order` change the API
 > `Opts(5)` on a `kw_only=True` dataclass fails with `TypeError: Opts.__init__() takes 1 positional argument but 2 were given` (real). With `order=True`, field order becomes sort order, so reordering fields silently changes sorting.[^2]
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Enums and Exhaustive Matching]]
+> A frozen dataclass containing a list still permits appending to that list. Freezing stops assignment to the field. Hashing can still fail on the list.
+>
+> Use a tuple of immutable tags if the object must serve as a key. Verify equal objects have equal hashes.
 
 ## Check yourself
 

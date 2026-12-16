@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [Python exceptions, try except, raise from, ExceptionGroup, except*, with statement, context manager, contextlib]
-tags: [python, exceptions, context-managers]
+tags: [enriched, python, exceptions, context-managers]
 ---
 
 # Python Exceptions and Context Managers
@@ -229,6 +229,13 @@ with ExitStack() as stack:          # however many seniorities the data has
 
 > [!warning] `except*` always hands you a group
 > Inside `except* CleanError as eg`, `eg` is an `ExceptionGroup`, not a `CleanError`; loop over `eg.exceptions`. You can't mix `except` and `except*` in one `try`.[^6]
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Tracebacks and Debugging]]
+> Returning from a finally clause can discard a pending error. This turns a failed import into an apparent success and can trigger a SyntaxWarning.
+>
+> Use finally for resource cleanup. Return the successful result after the block and test a failing conversion.
 
 ## Check yourself
 

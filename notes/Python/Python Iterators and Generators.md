@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [Python iterator, Python generator, yield, yield from, generator expression, iterator protocol, itertools]
-tags: [python, iterators, generators]
+tags: [enriched, python, iterators, generators]
 ---
 
 # Python Iterators and Generators
@@ -175,6 +175,13 @@ For real aggregations over many rows, [[pandas GroupBy and Aggregation]] is the 
 
 > [!warning] Abandoned generators clean up late
 > If you stop early (`islice(…, 2)`), the generator stays paused with its file open until it's closed or garbage-collected; then `close()` runs pending `finally` blocks.[^7] Call `gen.close()` or wrap it in `contextlib.closing` when the timing matters (see [[Python Exceptions and Context Managers]]).
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Queues and Dependency Graphs]]
+> Counting a one-shot iterator with `sum(1 for _ in rows)` exhausts it. A subsequent export sees zero jobs.
+>
+> Count while exporting. Materialize only when the input fits memory and a second pass is necessary.
 
 ## Check yourself
 

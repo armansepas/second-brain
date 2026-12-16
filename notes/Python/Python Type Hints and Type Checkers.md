@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [type hints, typing, mypy, pyright, TypedDict, annotationlib, Python generics]
-tags: [python, typing, mypy, pyright]
+tags: [enriched, python, typing, mypy, pyright]
 ---
 
 # Python Type Hints and Type Checkers
@@ -183,6 +183,13 @@ def salary_label():                      # no annotations at all
 
 > [!warning] Your own package needs `py.typed` to be checked from outside
 > Checking a file *outside* `src/` that imports `scrape`, mypy said: `Skipping analyzing "scrape.jobs": module is installed, but missing library stubs or py.typed marker`. Check `src/` itself, or add an empty `src/scrape/py.typed` (what `uv init --lib` creates, see [[Python Projects with uv]]).
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Enums and Exhaustive Matching]]
+> A cast tells a checker to accept a claimed type. It leaves the runtime value untouched. A string ID can therefore survive a cast to int.
+>
+> Parse external data before narrowing. Use isinstance for a runtime branch and a checker to confirm both paths.
 
 ## Check yourself
 

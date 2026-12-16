@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [Python imports, Python modules, Python packages, sys.path, sys.modules, __main__, relative imports, lazy import, circular import]
-tags: [python, modules, imports]
+tags: [enriched, python, modules, imports]
 ---
 
 # Python Modules Packages and Imports
@@ -204,6 +204,13 @@ def main(argv: list[str]) -> str:
 
 > [!warning] Editing a module doesn't reload it in a running process
 > Each module is imported only once per interpreter session, so restart the REPL, or use `importlib.reload(module)` for one module you're testing interactively.[^2]
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Setup with uv]]
+> A local file called json.py can shadow the standard library when its directory comes first. The resulting partial import can resemble a dependency cycle.
+>
+> Inspect the imported module’s __file__, rename the conflicting file and start a fresh process to eliminate cached modules.
 
 ## Check yourself
 
