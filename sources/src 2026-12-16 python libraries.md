@@ -44,3 +44,9 @@ The developer tools check different properties of one package. The client librar
 - NumPy broadcasting, general rules — “they are equal, or” / “one of them is 1.”
 - See [[_Python]] for the runnable lessons and [[_pandas]] and [[_Web Scraping]] for the larger workflows. Redis client examples belong to the API path.
 - Redis [SET command](https://redis.io/docs/latest/commands/set/) includes EX seconds. Redis 8.12.0 tested with redis-py 8.2.1 on 2026-12-16. The worker in [[FastAPI Outbox Worker]] sets a marker without expiry. The cache exercise uses a TTL.
+
+## Reproduce the checks
+
+- [pytest scopes](https://docs.pytest.org/en/stable/how-to/fixtures.html#fixture-scopes) — “Possible values for ``scope`` are” function, class, module, package or session. [[Python pytest Isolation]] changes only that lifetime.
+- [Ruff linter](https://docs.astral.sh/ruff/linter/) and [formatter](https://docs.astral.sh/ruff/formatter/) · [[Python Ruff and Type Checks]] compares both commands with the mypy check.
+- [HTTPX transports](https://www.python-httpx.org/advanced/transports/) · [Requests quickstart](https://requests.readthedocs.io/en/latest/user/quickstart/) · [NumPy broadcasting](https://numpy.org/doc/stable/user/basics.broadcasting.html) · [pandas merge guide](https://pandas.pydata.org/docs/user_guide/merging.html). The lessons use local fixtures.

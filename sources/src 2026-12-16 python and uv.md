@@ -37,3 +37,12 @@ The tutorial starts with the interpreter, values and control flow. The reference
 ## Notes
 
 [[_Python]] lists the first programs, language, library and project lessons. [[Python What Is New]] records the upgrade. Examples and failure cases are original exercises.
+
+## Library references
+
+- [Sorting HOWTO](https://docs.python.org/3.15/howto/sorting.html) — “Sorts are guaranteed to be” stable. Examples compare stable ties with a secondary key.
+- [functools](https://docs.python.org/3.15/library/functools.html#functools.singledispatch) — “dispatch happens on the type of the first argument”.
+- [asyncio queues](https://docs.python.org/3.15/library/asyncio-queue.html) — “``await put()`` blocks when the queue reaches *maxsize*”.
+- [CSV](https://docs.python.org/3.15/library/csv.html) — “it should be opened with ``newline=''``”.
+- [uv workspaces](https://docs.astral.sh/uv/concepts/projects/workspaces/) — “the workspace shares a single lockfile”.
+- [Library index](https://docs.python.org/3.15/library/index.html) · [Language reference](https://docs.python.org/3.15/reference/index.html) · [Tutorial](https://docs.python.org/3.15/tutorial/index.html). The lesson footnotes name the sections in the captured release.
