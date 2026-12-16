@@ -36,6 +36,12 @@ flowchart LR
 
 ## Practice
 
+| Kind | Note | Trains |
+|---|---|---|
+| Interview | [[_LangChain Interview\|LangChain questions]] | 12 questions, easy → expert |
+
+Start with [[LangChain Interview - Retrieval and Evidence#Easy|the first three]], then try [[LangChain Interview - Retrieval and Evidence#Medium|applied questions]] and [[LangChain Interview - Retrieval and Evidence#Expert|design trade-offs]].
+
 Upload one policy, retrieve it as its owner and inspect the result as another tenant. Explain why checking a quote and verifying a claim require different tests.
 
 ## Coverage
