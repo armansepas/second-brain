@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript projects and releases]]", "[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior]
+levels: [junior, mid, senior]
 aliases: [what is TypeScript, tsc, TypeScript 7]
-tags: [typescript, language]
+tags: [enriched, typescript, language]
 ---
 
 # TypeScript Overview
@@ -108,6 +108,31 @@ npm install -D typescript   # 7.0.2 today; gives you `npx tsc`
 > [!warning] Editor plugins and 7.0
 > If your project uses Vue, Svelte, Astro or MDX, stay on TypeScript 6.0 for the editor for now. Their language tools need the compiler API that 7.0 doesn't have.[^4]
 
+## Separate the checker from the program
+
+A recruiter sends a job with an unexpected salary field. A type describes what callers may rely on. Erasure removes the annotation before JavaScript runs.[^dec16]
+
+#level/mid Assign a wider object to a narrower view and inspect its keys. A structural check compares required members. It does not copy, validate or remove the others.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+
+```ts
+// Compare the two objects at runtime.
+const internal = { id: "j1", salary: 90 };
+const view: { id: string } = internal;
+const published = { id: view.id };
+console.log(Object.keys(view).join(","), Object.keys(published).join(","));
+```
+
+**Result** · The view still has both keys. Only the newly constructed object omits salary.[^dec16]
+
+#level/senior An API returning an internal record through a public return annotation can still disclose internal fields. Construct an explicit public object at the boundary. Separate the build decision to emit JavaScript from the CI decision to accept a change.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `id,salary id`.
+
+Continue with [[TypeScript Types and Interfaces]].
+
 ## Check yourself
 
 > [!question]- What does `tsc` leave in the output JavaScript?
@@ -132,3 +157,5 @@ npm install -D typescript   # 7.0.2 today; gives you `npx tsc`
 [^4]: [[src 2026-11-29 typescript docs]]: Announcing TypeScript 7.0 (2026-07-08)
 [^5]: [[src 2026-11-29 typescript docs]]: release notes 6.0 (Breaking Changes and Deprecations)
 [^6]: [[src 2026-11-29 typescript docs]]: Announcing TypeScript 7.1 Beta (2026-10-20)
+
+[^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
