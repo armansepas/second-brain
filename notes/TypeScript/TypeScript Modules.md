@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript projects and releases]]", "[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [import type, verbatimModuleSyntax, moduleResolution, bundler vs nodenext, ES modules]
-tags: [typescript, language, modules]
+tags: [enriched, typescript, language, modules]
 ---
 
 # TypeScript Modules
@@ -112,6 +112,69 @@ These module options are now hard errors in 7.0 (as of 2026-11):[^7]
 > [!warning] `process` is suddenly unknown
 > `types` defaults to `[]` since 6.0, so `@types/node` isn't loaded automatically: *TS2591: Cannot find name 'process'*. Add `"types": ["node"]`.[^7]
 
+## Trace an import into emitted JavaScript
+
+Loading the job registry registers a formatter. Importing its Job type alone must not be relied on to perform that work.[^dec16]
+
+#level/mid A type-only import disappears. A separate side-effect import explicitly asks the host to evaluate a module. With verbatimModuleSyntax, value imports remain visible and incompatible file formats surface during checking.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `package.json`. Predict the result before running it.
+
+**`package.json`**
+
+```json
+{"type":"module"}
+```
+
+**`registry.ts`**
+
+```ts
+// This log stands in for registration.
+export type Job = { title: string };
+console.log("registered");
+```
+
+**`main.ts`**
+
+```ts
+import type { Job } from "./registry.js";
+import "./registry.js"; // Keep the registration.
+const job: Job = { title: "QA" };
+console.log(job.title);
+```
+
+> [!example]- tsconfig.json
+> ```json
+> {
+>   "compilerOptions": {
+>     "target": "es2022",
+>     "module": "nodenext",
+>     "strict": true,
+>     "outDir": "dist",
+>     "rootDir": ".",
+>     "noUncheckedIndexedAccess": true,
+>     "exactOptionalPropertyTypes": true,
+>     "verbatimModuleSyntax": true
+>   },
+>   "include": [
+>     "*.ts",
+>     "*.tsx",
+>     "*.js"
+>   ]
+> }
+> ```
+
+Run `tsc -p . && node dist/main.js` from the scratch folder.
+
+**Result** · The explicit side-effect import causes registered to print before QA. Remove that import to see only QA.[^dec16]
+
+#level/senior In a NodeNext ESM project, write relative specifiers for the output host. A .js specifier can resolve to a .ts source during checking. A paths alias changes compiler resolution without rewriting the emitted string. Verify the build in the same host that will run it.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `registered · QA`.
+
+Continue with [[TypeScript Package Exports]].
+
 ## Check yourself
 
 > [!question]- Why does `import { Job }` fail under `verbatimModuleSyntax` when `Job` is an interface?
@@ -137,3 +200,5 @@ These module options are now hard errors in 7.0 (as of 2026-11):[^7]
 [^5]: [[src 2026-11-29 typescript docs]]: TSConfig `erasableSyntaxOnly`
 [^6]: [[src 2026-11-29 typescript docs]]: TSConfig `rewriteRelativeImportExtensions`
 [^7]: [[src 2026-11-29 typescript docs]]: Announcing TypeScript 7.0 (Updates Since 5.x, and New Behaviors from 6.0); release notes 6.0 (`rootDir`, `types`)
+
+[^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
