@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 An implements clause checks the resulting instance shape without adding methods or typing an unannotated method parameter. Extend a base when there is one shared identity. A constrained mixin can require a particular base capability and reuse it across several classes.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Build a new class and keep state per instance.

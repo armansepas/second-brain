@@ -118,7 +118,7 @@ Loading the job registry registers a formatter. Importing its Job type alone mus
 
 #level/mid A type-only import disappears. A separate side-effect import explicitly asks the host to evaluate a module. With verbatimModuleSyntax, value imports remain visible and incompatible file formats surface during checking.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `package.json`. Predict the result before running it.
+**Try it** · Create the files below at the indicated paths in one empty scratch folder. Predict the result before running it.
 
 **`package.json`**
 

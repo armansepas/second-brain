@@ -21,7 +21,14 @@ tags: [typescript, enriched, concept]
 
 Keep the receiver, argument tuple and return value generic. Forward the dynamic receiver with call. Decorating a method and invoking the wrapper are separate moments. Log calls inside the replacement.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+```mermaid
+flowchart LR
+  A["Class definition"] --> B["Decorator receives method"] --> C["Replacement installed"]
+  C --> D["Instance call"] --> E["Trace"] --> F["Original with receiver"]
+```
+*Installation runs before any traced instance call.*[^dec16]
+
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Use standard decorator semantics without experimentalDecorators.

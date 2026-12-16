@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-12-16 typescript projects and releases]]", "[[src 2026-12-16 typescript language and compiler]]"]
+sources: ["[[src 2026-12-16 typescript projects and releases]]", "[[src 2026-12-16 typescript projects and releases]]", "[[src 2026-12-16 typescript language and compiler]]"]
 created: 2026-12-16
 updated: 2026-12-16
 verified:
@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 Numeric enum members normally receive reverse mappings from values to names. String members keep readable values and lack that reverse mapping. A namespace can group runtime functions alongside related declarations. Prefer module exports for file boundaries.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Compare reverse lookup with a string-valued status.
@@ -42,6 +42,7 @@ console.log(Step[1], Badge.label(State.Open), value);
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `Open OPEN open`.
+> Enabling `--erasableSyntaxOnly` raised TS1294 on both enums and the namespace.
 
 ## Check yourself
 
@@ -55,4 +56,4 @@ console.log(Step[1], Badge.label(State.Open), value);
 
 [[TypeScript Modules]] · [[_TypeScript|TypeScript learning path]]
 
-[^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+[^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.

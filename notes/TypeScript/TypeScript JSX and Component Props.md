@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 Use a .tsx file. An uppercase name resolves to a value such as a function component. A lowercase tag is checked against JSX.IntrinsicElements. This fixture uses a tiny classic factory named h so the call can run without a UI library.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `main.tsx`. Predict the result before running it.
+#level/mid **Try it** · Create the files below at the indicated paths in one empty scratch folder. Predict the result before running it.
 
 **`main.tsx`**
 
@@ -65,6 +65,7 @@ Run `tsc -p . && node dist/main.js` from the scratch folder.
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `QA`.
+> Removing the required title prop produced TS2741.
 
 ## Check yourself
 

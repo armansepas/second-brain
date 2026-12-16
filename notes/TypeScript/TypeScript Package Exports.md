@@ -21,7 +21,15 @@ tags: [typescript, enriched, concept]
 
 Provide a root entry and explicit subpaths. Put the types condition before the default runtime target. Match the module format of the declaration and implementation. A package marked type module treats its .js entry as ESM.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `package.json`. Predict the result before running it.
+```mermaid
+flowchart LR
+  A["Import job-label"] --> B["Root export"]
+  B -->|types| C["index.d.ts"]
+  B -->|default| D["index.js"]
+```
+*The declaration and runtime entry must describe the same API.*[^dec16]
+
+#level/mid **Try it** · Create the files below at the indicated paths in one empty scratch folder. Predict the result before running it.
 
 **`package.json`**
 
@@ -83,6 +91,7 @@ Run `tsc -p . && node dist/main.js` from the scratch folder.
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `job/j1`.
+> Changing the import to `job-label/index.js` failed with TS2307.
 
 ## Check yourself
 
