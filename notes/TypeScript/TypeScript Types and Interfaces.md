@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior]
+levels: [junior, mid, senior]
 aliases: [type vs interface, type alias, interface, intersection types, object types]
-tags: [typescript, language]
+tags: [enriched, typescript, language]
 ---
 
 # TypeScript Types and Interfaces
@@ -111,6 +111,32 @@ A variable that already exists skips this check, which is why the scraped row in
 > [!warning] Aliases don't create new types
 > `type CompanyId = string` is just another name for `string`. A `JobId` can still be passed where a `CompanyId` is expected.[^1]
 
+## Read access and shared ownership
+
+Two panels share one job. One panel can edit it and the other should only display it.[^dec16]
+
+#level/mid A readonly property prevents reassignment through that particular reference. Nested arrays and other writable aliases can still change the same underlying data.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+
+```ts
+// Compare a shared view with a copied array.
+const source = { tags: ["sql"] };
+const panel: { readonly tags: readonly string[] } = source;
+const snapshot = [...panel.tags];
+source.tags.push("ts");
+console.log(panel.tags.length, snapshot.length);
+```
+
+**Result** · The panel sees two tags and the snapshot sees one. Copying the array suffices here because its items are strings.[^dec16]
+
+#level/senior Use readonly arrays to restrict mutation through a public API. For a stable snapshot, copy every mutable layer that the source may later change. A fresh literal gets extra checks for excess fields, while an existing compatible object can pass through.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `2 1`.
+
+Continue with [[TypeScript Inference and Literal Types]].
+
 ## Check yourself
 
 > [!question]- Which can describe `"junior" | "mid"`: a `type` or an `interface`?
@@ -134,3 +160,5 @@ A variable that already exists skips this check, which is why the scraped row in
 [^3]: [[src 2026-11-29 typescript docs]]: handbook Object Types (Extending Types; Intersection Types)
 [^4]: [[src 2026-11-29 typescript docs]]: handbook Object Types (Excess Property Checks)
 [^5]: [[src 2026-11-29 typescript docs]]: handbook Object Types (Interface Extension vs. Intersection)
+
+[^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
