@@ -124,7 +124,7 @@ A job card needs one configurable field. Returning a union of every field would 
 
 #level/mid Capture the object as T and its key as K extends keyof T. The indexed access T[K] returns the exact field type for a literal key. A union key yields the corresponding union of values.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+**Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // The key changes the return type.
@@ -141,6 +141,7 @@ console.log(field(job, "title").toLowerCase(), field(job, "views").toFixed(1));
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `qa 12.0`.
+> Selecting the nonexistent key `unknown` raised TS2345.
 
 Continue with [[TypeScript Compatibility and Variance]].
 

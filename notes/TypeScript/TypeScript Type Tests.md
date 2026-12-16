@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 Keep one valid use and one deliberately invalid use next to the API. A ts-expect-error directive requires an error on the following line. An unused directive becomes a diagnostic if the bad call starts compiling.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // A positive assignment also checks the returned literal.
@@ -40,6 +40,7 @@ console.log(ok);
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `open`.
+> Widening the constraint to string made the directive unused (TS2578).
 
 ## Check yourself
 

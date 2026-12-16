@@ -21,7 +21,14 @@ tags: [typescript, enriched, concept]
 
 A producer can return a richer job because its consumer only reads shared fields. A consumer of all jobs can stand in for a consumer of paid jobs. Reversing that substitution could pass an unpaid job into salary formatting.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+```mermaid
+flowchart LR
+  A["Produces Paid"] -->|safe substitution| B["Produces Job"]
+  C["Consumes Job"] -->|safe substitution| D["Consumes Paid"]
+```
+*Producers and function-property consumers accept substitutions in opposite directions.*[^dec16]
+
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // A general renderer accepts the paid subtype.
@@ -39,6 +46,7 @@ console.log(paid.show({title:"QA", salary:90}));
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `QA`.
+> Assigning `paid` back to a variable typed `Sink<Job>` failed with TS2322.
 
 ## Check yourself
 

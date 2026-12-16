@@ -21,12 +21,19 @@ tags: [typescript, enriched, concept]
 
 A leaf gives the recursion a stopping case. For nested readonly arrays, infer the element and recurse until the value stops matching an array. Use a smaller input on every step.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+```mermaid
+flowchart LR
+  A["Pages"] --> B["One page"] --> C["Job"]
+  C --> D["Stop at the first non-array type"]
+```
+*Each inference step strips one array layer from the type.*[^dec16]
+
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Unwrap array layers but keep the job itself.
 type Leaf<T> = T extends readonly (infer U)[] ? Leaf<U> : T;
-const pages = [[{id:"j1"}], [{id:"j2"}]] as const;
+const pages = [ [{id:"j1"}], [{id:"j2"}] ] as const;
 type Job = Leaf<typeof pages>;
 function label(job: Job) { return job.id; }
 console.log(label(pages[0][0]));

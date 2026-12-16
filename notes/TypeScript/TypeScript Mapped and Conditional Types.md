@@ -136,7 +136,7 @@ A bulk action can proceed only if every selected state is open. Asking which alt
 
 A conditional with T directly on the left distributes over union members. Wrap both sides in singleton tuples to test the entire union once. The difference is visible with a mixed state.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+**Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // A mixed state fails the all-open policy.

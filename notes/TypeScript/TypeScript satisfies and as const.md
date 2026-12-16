@@ -15,7 +15,7 @@ tags: [enriched, typescript, language]
 # TypeScript satisfies and as const
 
 > [!abstract] In one breath
-> `as const` keeps the **exact** literal types of a value and makes it readonly. `satisfies T` **checks** a value against `T` without changing its inferred type. Together they give you config objects that are both checked and precise, which a plain annotation (`: T`) or an assertion (`as T`) can't.
+> `as const` keeps the **exact** literal types of a value and makes it readonly. `satisfies T` **checks** a value against `T` while retaining the expression’s specific type, subject to contextual typing. Together they give you config objects that are both checked and precise, which a plain annotation (`: T`) or an assertion (`as T`) can't.
 
 ## The story
 
@@ -120,7 +120,7 @@ An employer configures separate badges for open and closed jobs. The config must
 
 A const assertion keeps literal values and makes literal properties readonly. Add satisfies to check compatibility with a Record without replacing every value with the wider target type.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+**Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // A removed key fails at the definition.
@@ -136,6 +136,7 @@ console.log(exact);
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `Apply`.
+> Deleting the closed label produced TS2741 at the configuration.
 
 Continue with [[TypeScript Type Tests]].
 

@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 Interpolate a string key into an event name. During inference the matching prefix can recover K, and indexed access gives Job[K]. Key remapping with as can generate equivalent handler properties. Filtering a key to never removes it.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Keep the name and payload in one mapped type.

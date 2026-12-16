@@ -120,7 +120,7 @@ A public event must drop a private trace field and keep each variant’s own pay
 
 #level/mid Apply Omit separately to each member using a conditional with a bare type parameter. A key constraint can catch a misspelling when the removed property belongs to every member.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+**Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Distribute the projection before narrowing by kind.
