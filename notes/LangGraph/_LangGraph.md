@@ -34,6 +34,12 @@ flowchart LR
 
 ## Practice
 
+| Kind | Note | Trains |
+|---|---|---|
+| Interview | [[_LangGraph Interview\|LangGraph questions]] | 12 questions, easy → expert |
+
+Start with [[LangGraph Interview - Parallel Agent Workflows#Easy|the first three]], then try [[LangGraph Interview - Parallel Agent Workflows#Medium|applied questions]] and [[LangGraph Interview - Parallel Agent Workflows#Expert|design trade-offs]].
+
 Predict both branch outputs before running demo.py. Stop the status process, preserve the document answer and explain which data survives an API restart.
 
 ## Coverage
