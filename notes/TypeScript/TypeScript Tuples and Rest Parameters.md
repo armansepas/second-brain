@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 A tuple records the type at each position. Labels document roles and optional slots admit shorter calls. A rest parameter can collect a tuple and spreading it restores the original call shape.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Preserve the caller’s trailing arguments.

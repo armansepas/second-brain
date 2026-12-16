@@ -152,7 +152,7 @@ A salary filter must distinguish zero from no limit. A truthiness check discards
 
 #level/mid Test for undefined explicitly, then use a discriminant such as kind to correlate a case with its payload. After an early return, control flow excludes that case.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+**Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Keep zero as an intentional limit.
@@ -174,6 +174,7 @@ console.log(show({kind:"max",value:0}));
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `0`.
+> Adding a min variant without a branch broke the never assignment with TS2322.
 
 Continue with [[TypeScript Assertion Functions]].
 

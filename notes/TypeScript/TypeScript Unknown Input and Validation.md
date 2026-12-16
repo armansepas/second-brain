@@ -21,7 +21,17 @@ tags: [typescript, enriched, concept]
 
 Rule out null and primitives, establish that title exists, then check its value. Return a freshly constructed object to expose only the accepted field.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+```mermaid
+flowchart LR
+  A["Unknown job"] --> B{"Object with title?"}
+  B -->|No| E["Reject"]
+  B -->|Yes| C{"String title?"}
+  C -->|No| E
+  C -->|Yes| D["Return title only"]
+```
+*Each check eliminates one invalid case before projection.*[^dec16]
+
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Project only the accepted data.

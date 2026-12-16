@@ -117,7 +117,7 @@ Two panels share one job. One panel can edit it and the other should only displa
 
 #level/mid A readonly property prevents reassignment through that particular reference. Nested arrays and other writable aliases can still change the same underlying data.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+**Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Compare a shared view with a copied array.
@@ -134,6 +134,7 @@ console.log(panel.tags.length, snapshot.length);
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `2 1`.
+> Calling `panel.tags.push` failed with TS2339, while the write through source succeeded.
 
 Continue with [[TypeScript Inference and Literal Types]].
 

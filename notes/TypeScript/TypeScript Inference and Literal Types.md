@@ -98,7 +98,7 @@ A screen has a fixed set of legal status values. A local constant holding one li
 
 #level/mid Contextual typing flows from the expected function signature into a callback. Type the reusable boundary once and let ordinary calls infer their parameters.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+**Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Give the callback a context and the result an explicit contract.

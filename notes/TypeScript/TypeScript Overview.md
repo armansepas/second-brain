@@ -15,7 +15,9 @@ tags: [enriched, typescript, language]
 # TypeScript Overview
 
 > [!abstract] In one breath
-> TypeScript is JavaScript with a type system on top: `tsc` checks your code for type errors before it runs, then the types are **erased** and plain JavaScript runs. The current version is **TypeScript 7.0.2** (as of 2026-11), a native rewrite of the compiler in Go that is about 10x faster.
+> TypeScript is JavaScript with a type system on top: `tsc` checks your code for type errors before it runs, then the types are **erased** and plain JavaScript runs. The stable version is **TypeScript 7.0.2** (checked 2026-12-16), a native rewrite of the compiler in Go that is about 10x faster.
+
+For the stable compiler, the 7.1 preview and an upgrade experiment, open [[TypeScript What Is New]].
 
 ## The story
 
@@ -71,18 +73,18 @@ salaryLabel(fromApi)       // "NaNk-60k"   (real output)
 ```
 That's why the job board validates data at the edges with [[_Zod|Zod]], and uses TypeScript for everything inside.
 
-### 4. What's new: TypeScript 7 (as of 2026-11)
+### 4. TypeScript 7 release timeline
 
 | Version | Date | What changed |
 |---|---|---|
 | **7.0** | 2026-07-08 | compiler ported to **Go**, typically **8–12x faster** full builds, multithreaded, same type-checking as 6.0[^4] |
 | 6.0 | 2026-03-23 | "transition release": new defaults and deprecations to prepare for 7.0[^5] |
-| 7.1 | beta 2026-10-20 | new programmatic API, `es2026` target[^6] |
+| 7.1 | RC 2026-12-04 | [[TypeScript What Is New]] covers the preview API and `es2026` target.[^dec16] |
 
 What you'll notice moving to 7.0:
 - **New defaults** (from 6.0): `strict` is on, `module` is `esnext`, `types` is `[]`, `rootDir` is `./`. See [[TypeScript tsconfig and Strict Options]].[^4]
 - **Old options are hard errors**: `target: es5`, `baseUrl`, `moduleResolution: node`, `module: amd/umd/systemjs`.[^4]
-- **No API in 7.0.** Tools that call the compiler from code (typescript-eslint, Vue, Svelte, Astro, MDX) still need 6.0 until 7.1. The `@typescript/typescript6` package installs side by side and gives a `tsc6` binary.[^4]
+- **Tool compatibility** · 7.0 shipped without the new programmatic API. Check each integration against its supported compiler versions before migrating.[^4]
 - New CLI flags: `--checkers` (type-checker workers, default 4), `--builders` (parallel project builds) and `--singleThreaded`.[^4]
 
 **Install** (the package name didn't change):
@@ -114,7 +116,7 @@ A recruiter sends a job with an unexpected salary field. A type describes what c
 
 #level/mid Assign a wider object to a narrower view and inspect its keys. A structural check compares required members. It does not copy, validate or remove the others.[^dec16]
 
-**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+**Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // Compare the two objects at runtime.
@@ -146,6 +148,10 @@ Continue with [[TypeScript Types and Interfaces]].
 
 > [!ai] Verified (2026-11-29, typescript 7.0.2, Node 24.22)
 > `salaryLabel` and the scraped-row call type-check under `strict`. The TS2322 error and the `"NaNk-60k"` runtime output are real (`tsc` then `node`). `tsc --help --all` lists `--checkers`, `--builders` and `--singleThreaded`.
+
+## History
+
+- 2026-11-29 · The original comparison used 7.1 beta, released 2026-10-20.[^6]
 
 ## Related
 

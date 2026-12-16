@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 A predicate returns a boolean for branching. A function with an asserts signature promises that every normal return establishes its condition. Throw on failure when execution cannot continue.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // A declaration makes the assertion signature explicit.
@@ -42,6 +42,7 @@ try { path(" "); } catch { console.log("rejected"); }
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `/jobs/j1 · rejected`.
+> Removing the assertion made the trim call fail with TS18046.
 
 ## Check yourself
 

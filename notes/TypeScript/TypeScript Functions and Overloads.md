@@ -21,7 +21,7 @@ tags: [typescript, enriched, concept]
 
 An overload signature advertises one supported call. The implementation must handle every advertised shape. For a shared return type prefer one union parameter. A callback parameter marked optional means the caller may omit that argument.[^dec16]
 
-#level/mid **Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+#level/mid **Try it** · Predict the result, then run `job.ts` using the [[_TypeScript#Run the examples|scratch commands]].
 
 ```ts
 // These public declarations preserve the input and output pairing.
@@ -40,6 +40,7 @@ console.log(title("qa"), title(["js"]).join(), link.call({base:"/"}, "j1"));
 
 > [!ai] Verified on 2026-12-16
 > TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `QA JS /j1`.
+> Passing a conditional choice between a string and a string array produced TS2769. Narrow the input first.
 
 ## Check yourself
 
