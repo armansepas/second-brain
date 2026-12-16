@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [union types, narrowing, type guards, discriminated unions, exhaustiveness check, never]
-tags: [typescript, language]
+tags: [enriched, typescript, language]
 ---
 
 # TypeScript Unions and Narrowing
@@ -146,6 +146,37 @@ const places = ["Berlin", null, "Remote"].filter((x) => x !== null)   // string[
 > [!warning] Truthiness drops `0` and `""`
 > `if (!salaryMin)` treats a real `0` as missing. Check `=== undefined` (or `== null`) when `0` is valid.[^2]
 
+## Preserve zero and exhaust the alternatives
+
+A salary filter must distinguish zero from no limit. A truthiness check discards both.[^dec16]
+
+#level/mid Test for undefined explicitly, then use a discriminant such as kind to correlate a case with its payload. After an early return, control flow excludes that case.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+
+```ts
+// Keep zero as an intentional limit.
+type Limit = { kind: "none" } | { kind: "max"; value: number };
+function show(x: Limit): string {
+  switch (x.kind) {
+    case "none": return "any";
+    case "max": return String(x.value);
+  }
+  const missed: never = x;
+  return missed;
+}
+console.log(show({kind:"max",value:0}));
+```
+
+**Result** · Zero prints as 0. Add a min variant without a case and the never assignment fails.[^dec16]
+
+#level/senior Assign the remainder of a switch to never. Adding a variant then forces a decision at the consumer. A catch-all return would let an unhandled state look successful.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `0`.
+
+Continue with [[TypeScript Assertion Functions]].
+
 ## Check yourself
 
 > [!question]- Why can't you call `.toUpperCase()` on `string | number`?
@@ -170,3 +201,5 @@ const places = ["Berlin", null, "Remote"].filter((x) => x !== null)   // string[
 [^4]: [[src 2026-11-29 typescript docs]]: handbook Narrowing (The `never` type; Exhaustiveness checking)
 [^5]: [[src 2026-11-29 typescript docs]]: handbook Narrowing (Using type predicates)
 [^6]: [[src 2026-11-29 typescript docs]]: release notes 5.5 (Inferred Type Predicates)
+
+[^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
