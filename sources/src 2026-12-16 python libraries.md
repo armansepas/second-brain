@@ -43,3 +43,4 @@ The developer tools check different properties of one package. The client librar
 - Rich tables — “a variety of ways to render tabular data to the terminal.”
 - NumPy broadcasting, general rules — “they are equal, or” / “one of them is 1.”
 - See [[_Python]] for the runnable lessons and [[_pandas]] and [[_Web Scraping]] for the larger workflows. Redis client examples belong to the API path.
+- Redis [SET command](https://redis.io/docs/latest/commands/set/) includes EX seconds. Redis 8.12.0 tested with redis-py 8.2.1 on 2026-12-16. The worker in [[FastAPI Outbox Worker]] sets a marker without expiry. The cache exercise uses a TTL.

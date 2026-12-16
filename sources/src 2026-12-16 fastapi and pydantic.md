@@ -34,3 +34,7 @@ Pydantic turns incoming values into validated data. FastAPI connects parameter d
 - FastAPI tutorial response model — “It will **limit and filter** the output data to what is defined in the return type.”
 - [Release notes](https://fastapi.tiangolo.com/release-notes/) 0.168.0 — “Support `@contextmanager` and `@asynccontextmanager` dependencies.” 0.168.1 documents the upgrade guide.
 - [[_FastAPI]] lists the applied lessons. The tenant model, workflows and trade-offs are original teaching examples.
+- FastAPI release 0.166.0 (December 9) — “Add lifespan dependencies.” [Lifespan](https://fastapi.tiangolo.com/advanced/lifespan/) — “FastAPI runs that cleanup at shutdown.”
+- [Pydantic history](https://github.com/pydantic/pydantic/blob/v2.14.4/HISTORY.md), 2.14.4 — “This addresses memory issues introduced by the previous jiter release.”
+- [Uvicorn settings](https://uvicorn.dev/settings/) and [releases](https://github.com/Kludex/uvicorn/releases), Uvicorn contributors 0.57.0. [HTTPX2](https://github.com/pydantic/httpx2) by Pydantic, 2.18.1. TestClient emitted a deprecation warning with HTTPX 0.29.0 alone. The replacement passed the tests.
+- [Docker container run](https://docs.docker.com/reference/cli/docker/container/run/), Docker 29.10.1. All supporting references retrieved December 16. See [[FastAPI Local Lab]].

@@ -34,3 +34,5 @@ SQLAlchemy maps classes to rows and coordinates changes in a session. Psycopg co
 - ORM asyncio extension — “A single instance of :class:`_asyncio.AsyncSession` is **not safe for use in multiple, concurrent tasks**.”
 - Alembic autogenerate — “autogenerate is not intended to be perfect”.
 - [[_SQLAlchemy]] connects the examples to [migration notes](https://docs.sqlalchemy.org/en/21/changelog/migration_21.html), [async ORM](https://docs.sqlalchemy.org/en/21/orm/extensions/asyncio.html) and [Alembic](https://alembic.sqlalchemy.org/en/latest/autogenerate.html).
+- [PostgreSQL 17 SELECT](https://www.postgresql.org/docs/17/sql-select.html) — “Skipping locked rows provides an inconsistent view of the data”. [INSERT](https://www.postgresql.org/docs/17/sql-insert.html) covers conflict targeting and RETURNING. PostgreSQL Global Development Group, server 17.11 tested.
+- Migration 2.1 — “regardless of whether an ORM statement or Core statement is being executed”. See [[SQLAlchemy What Is New]].
