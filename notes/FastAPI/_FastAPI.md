@@ -52,6 +52,12 @@ Read [[_Pydantic|Pydantic]] before writing the schemas. Use [[_SQLAlchemy|SQLAlc
 
 ## Practice
 
+| Kind | Note | Trains |
+|---|---|---|
+| Interview | [[_FastAPI Interview\|FastAPI interview bank]] | 60 questions, easy → expert |
+
+Start with [[FastAPI Interview - HTTP Contracts#Easy|the opening questions]]. After the exercises try [[FastAPI Interview - Job Operations#Medium|a debugging round]]. Finish with [[FastAPI Interview - Transport and Deployment#Expert|the design review]].
+
 Show an isolated tenant, a duplicate submission and a failed delivery that can be retried. Explain the limits of the local tokens, one-shot worker and loopback server before planning deployment.
 
 ## Coverage
