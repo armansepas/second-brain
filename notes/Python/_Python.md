@@ -113,11 +113,11 @@ Then follow [[_Pydantic|Pydantic]] → [[_SQLAlchemy|SQLAlchemy]] → [[_FastAPI
 
 ## Practice
 
-*Coming next: a scenario and a capstone for this topic.*
-
 | Kind | Note | Trains |
 |---|---|---|
-| — | none yet | — |
+| Interview | [[_Python Interview\|Python interview bank]] | 120 questions, easy → expert |
+
+Start with [[Python Interview - First Programs#Easy|the opening questions]]. After the exercises try [[Python Interview - Files and Failures#Medium|a debugging round]]. Finish with [[Python Interview - Data Pipelines#Expert|the design review]].
 
 ## November tool versions
 
