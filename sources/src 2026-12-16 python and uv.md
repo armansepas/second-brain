@@ -32,6 +32,8 @@ The tutorial starts with the interpreter, values and control flow. The reference
 - [Errors](https://docs.python.org/3.15/tutorial/errors.html) — “The last line of the error message indicates what happened.”
 - [Library](https://docs.python.org/3.15/library/) — heapq, “its smallest element is always the root”. Each lesson names the relevant module or HOWTO in its footnote.
 
+- CPython 3.15.3, gh-162525 — “It now writes their characters, like the pure Python encoder.” gh-159449 — “Fix a free-threaded asyncio race leading to segfaults.”
+
 ## Notes
 
 [[_Python]] lists the first programs, language, library and project lessons. [[Python What Is New]] records the upgrade. Examples and failure cases are original exercises.
