@@ -7,7 +7,7 @@ The human-facing live dashboard is [[Home]].
 
 - [[_TanStack Form|TanStack Form]]: headless, type-inferred React form library; 9 lessons + a scenario and a capstone (v1.33.6)
 - [[_Zod|Zod]]: TypeScript-first schema validation; parse, infer, objects, refinements, error messages (6 notes, v4.6.7)
-- [[_TypeScript|TypeScript]]: types, unions and narrowing, generics, utility/mapped/conditional types, satisfies, modules and strict tsconfig, built on the job board's domain model (v7.0.2, the native Go compiler, as of 2026-11)
+- [[_TypeScript|TypeScript]] — 27 lessons from job cards to typed API clients and packages, [[TypeScript What Is New|updates]], an analytics scenario, a capstone and [[_TypeScript Interview|144 interview questions]]
 - [[_Auth Concepts|Auth Concepts]]: authn vs authz, Argon2id, session cookies, CSRF/SameSite, JWT, refresh rotation, token storage vs XSS, OAuth/OIDC + PKCE, RBAC (OWASP + OAuth RFCs, as of 2026-11)
 - [[_Web Platform|Web Platform]]: HTTP methods, status codes and headers, fetch, cookies
 - [[_Caching|Caching]]: app and HTTP caching: cache-aside and other patterns, keys, TTL and invalidation, stampede protection, LRU vs Redis/Valkey, Cache-Control, ETag/304, CDNs (RFC 9111/5861, Redis 8.12, Valkey 9.2, as of 2026-11)
