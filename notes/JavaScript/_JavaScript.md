@@ -3,7 +3,7 @@ type: map
 status: draft
 sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-12-15 javascript algorithms]]", "[[src 2026-12-15 javascript libraries]]", "[[src 2026-11-29 javascript docs]]"]
 created: 2026-11-29
-updated: 2026-12-15
+updated: 2026-12-16
 verified:
 review_after: 2027-06-15
 generated_by: "gpt-6.3-astra · medium · Codex (T3 Code)"
@@ -21,6 +21,28 @@ tags: [enriched, javascript, language]
 
 - **[[JavaScript What Is New|Language and runtime updates]]** tracks additions by edition, changes since November, browser support and the Node 26.15.0 baseline. It is a dated snapshot. Check the linked release sources before relying on newer features.
 - **[[JavaScript Fetch and Cancellation|Fetch in practice]]** covers HTTP status, one-use bodies, timeouts and cancellation. Reproduce the race in [[JavaScript Scenario - Stale Search Results]] and compare [[JavaScript Axios and Native Fetch|Axios and Fetch]] against the same local 404.
+
+## Learn in three passes
+
+Build the same job search three times. Start at the first checkpoint you can’t yet complete on your own. The numbered reading order below is there when you want to go deeper.
+
+### Junior · Search a local list
+
+Read [[JavaScript Values and Types]], [[JavaScript Scope and Closures]] and [[JavaScript Array Method Selection#Design and behavior]]. Start with three jobs, two open and one closed. Predict which titles should appear, then write a function that returns the open titles in their original order.
+
+**Ready for mid** when you can repeat the exercise from a blank file, handle an empty list and explain how the answer changes if the caller wants only the first matching job. Try [[JavaScript Interview - Array Methods]] Q1–3 and Q5.
+
+### Mid · Load the list from a server
+
+Follow [[JavaScript Event Loop]] → [[JavaScript Promises and Async Await]] → [[JavaScript Fetch and Cancellation#Trace a request]]. Replace the local list with a request. Use [[JavaScript Designing Testable Modules]] to test the filter without making a network call.
+
+**Ready for senior** when you can demonstrate three outcomes independently. A successful empty response shows no jobs, a 404 shows an error, and malformed JSON never reaches the filter. Explain which step handles each case. Try [[JavaScript Interview - Network Requests]] Q1, Q4 and Q6.
+
+### Senior · Keep the right results under load
+
+Work through [[JavaScript Scenario - Stale Search Results]] and [[JavaScript Concurrency and Backpressure]]. Then follow [[JavaScript Scenario - Duplicate Jobs Across Pages]] and [[JavaScript Stable Merge Sort]]. Use the [[JavaScript Capstone - Searchable Job Feed#Acceptance tests|capstone acceptance tests]] before opening its solution.
+
+**Ready to defend the design** when you can force an older request to fail after a newer search succeeds, prove that the newer results stay visible and show that at most two page reads run at once. Explain why an edited job can disappear from the results and what happens when scores tie. Try [[JavaScript Interview - Network Requests]] Q10 and [[JavaScript Interview - Concurrency Control]] Q10–11.
 
 ## How to study
 
