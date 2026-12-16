@@ -41,3 +41,4 @@ Append-only. Newest entries at the bottom.
 - [2026-12-15] enrich | [[_PostgreSQL]] → +20 lessons, +1 source and [[PostgreSQL What Is New]] (19.0). Ran all 20 fixtures, two-session isolation and queue tests, and a physical standby replay test.
 - [2026-12-15] interview | [[_PostgreSQL Interview]] → +132 questions (11/22/55/44) across eleven sets. Lessons in [[_PostgreSQL#Reading order]] plus both release checkpoints. Validated all 204 interview links and all 16 SQL and PostgreSQL diagrams.
 - [2026-12-16] organize | [[_JavaScript#Learn in three passes]] → junior, mid and senior job search checkpoints with matching practice in [[_JavaScript Interview#Practice the three passes]].
+- [2026-12-16] enrich | [[_Python]] → +14 lessons, ~15 updated and [[Python What Is New]] (3.15.3, uv 0.13.16)

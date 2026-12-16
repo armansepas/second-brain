@@ -1,21 +1,42 @@
 ---
 type: map
 status: draft
-sources: ["[[src 2026-11-30 python docs]]"]
+sources: ["[[src 2026-12-16 python and uv]]", "[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
-generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
+generated_by: "gpt-6.3-astra · medium · Codex (T3 Code)"
 aliases: [Python, Python map]
-tags: [python]
+levels: [junior, mid, senior]
+tags: [python, enriched]
 ---
 
 # Python
 
-> [!abstract] What this topic is
-> How modern Python really works (CPython 3.15.2, 2026-11): objects and names, built-in types, functions and closures, classes and the data model, iterators, exceptions, imports, type hints, asyncio, plus the tools around it (uv 0.13.10, pytest 9.2.0, mypy 2.4.1, pyright 1.1.414).
-> By the end you can read any Python code and predict what it does, and build, type-check and test the job board's scraper package from scratch.
+> [!abstract] Start with a blank terminal
+> Build a listing, turn a feed into a typed scraper, then serve jobs from an API. The December path uses Python 3.15.3 and uv 0.13.16. See [[Python What Is New]] for the upgrade and the older lessons’ recorded baselines.
+
+## Start here
+
+1. **First session** · [[Python Setup with uv]] → [[Python First File and REPL]] → [[Python Values and Input]]. Can you run a saved file and explain why adding text gives 22?
+2. **Control flow** · [[Python Decisions and Indentation]] → [[Python Loops and Lists]] → [[Python Tracebacks and Debugging]]. Skip a blank vacancy and diagnose a bad count without discarding the rest.
+3. **Language** · Follow the original sequence below. After built-ins, try [[Python Unicode and Encodings]] → [[Python Regular Expressions]] → [[Python Decimal Money]].
+4. **Algorithms** · [[Python Sorting and Ranking]] → [[Python Heaps and Binary Search]] → [[Python Queues and Dependency Graphs]]. Can you make ties repeatable and detect a dependency cycle?
+5. **Extension points** · [[Python Enums and Exhaustive Matching]] → [[Python Dispatch and Class Hooks]]. Add a state and a new feed without weakening existing checks.
+
+```mermaid
+flowchart LR
+ A["Python Setup with uv"] --> B["Python First File and REPL"] --> C["Python Values and Input"]
+ C --> D["Python Decisions and Indentation"] --> E["Python Loops and Lists"] --> F["Python Tracebacks and Debugging"]
+ F --> G["Python Overview"]
+ class A,B,C,D,E,F,G internal-link
+```
+*Run each example before following the next link.*
+
+## Coverage
+
+2026-12-16 · [[Python What Is New]] · [[src 2026-12-16 python and uv]] · The 15 original chapters retain their November measurements and add diagnostic exercises.
 
 ## The running example
 
@@ -88,7 +109,7 @@ flowchart LR
 |---|---|---|
 | — | none yet | — |
 
-## Tools in this topic
+## November tool versions
 
 | Tool | Role | Topic |
 |---|---|---|
@@ -112,10 +133,9 @@ flowchart LR
 
 - `concurrent.interpreters` (3.14 subinterpreters), `threading` and `multiprocessing` in depth, writing free-threading-safe code
 - Descriptors, metaclasses and `__init_subclass__` beyond the basics
-- `enum` in depth, `functools.singledispatch`, `operator`
 - Packaging and publishing to PyPI (`uv build`, `uv publish`), workspaces
 - C extensions, the stable ABI (`abi3t` in 3.15), Cython
-- Debugging with `pdb` and the 3.14 remote debugger interface
+- The 3.14 remote debugger interface
 - Linting and formatting (Ruff), pre-commit hooks for Python
 - The 3.16 changes (in alpha as of 2026-11)
 
