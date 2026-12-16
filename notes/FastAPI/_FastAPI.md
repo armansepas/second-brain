@@ -1,7 +1,7 @@
 ---
 type: map
 status: draft
-sources: ["[[src 2026-12-16 fastapi and pydantic]]", "[[src 2026-12-16 sqlalchemy and alembic]]", "[[src 2026-12-16 python libraries]]"]
+sources: ["[[src 2026-12-16 langchain and langgraph]]", "[[src 2026-12-16 pgvector and rag services]]", "[[src 2026-12-16 fastapi and pydantic]]", "[[src 2026-12-16 sqlalchemy and alembic]]", "[[src 2026-12-16 python libraries]]"]
 created: 2026-12-16
 updated: 2026-12-16
 verified:
@@ -14,18 +14,32 @@ tags: [enriched, fastapi]
 
 # FastAPI
 
-> [!abstract] Build an alternative Python API for the [[_Job Board|Job Board]]. Start after [[Python Setup with uv]] and [[Python Type Hints and Type Checkers]]. The first route needs no database.
+> [!abstract] Build the Runbook Assistant
+> Two LangChain agents answer a support question using a private policy and a live service observation. LangGraph joins the evidence. FastAPI enforces the request contract and tenant scope. Start with [[Python Setup with uv]], then open [[FastAPI RAG Local Lab]].
 
 ## The journey
 
 ```mermaid
-flowchart LR
-  A["FastAPI First Route"] --> B["FastAPI Lifespan and Dependencies"] --> C["FastAPI Cursor Pagination"] --> D["FastAPI Errors and OpenAPI"] --> E["FastAPI Streaming Responses"] --> F["FastAPI Deployment and Rollouts"]
-  class A,B,C,D,E,F internal-link
+flowchart TD
+ A["FastAPI RAG Local Lab"] --> B["FastAPI RAG Request Contracts"] --> C["FastAPI RAG Ingestion and Migrations"]
+ C --> D["LangChain pgvector Retrieval"] --> E["LangChain Agents and Tool Messages"]
+ E --> F["LangGraph Parallel Specialists"] --> G["FastAPI RAG Service Calls"]
+ G --> H["FastAPI RAG Quotas and Deadlines"] --> I["FastAPI RAG Evaluation"]
+ class A,B,C,D,E,F,G,H,I internal-link
 ```
-*Select a milestone, then use the table for the intermediate steps.*
+*Follow the main application from setup to failure testing. Each diagram node opens its lesson.*
 
-## Reading order
+## Main project · multi-agent RAG
+
+1. **First run.** Read [[FastAPI First Route]] for the minimal HTTP example. Use [[FastAPI RAG Local Lab]] for the full project. Confirm that Alice sees a private policy and Bob sees only public service health.
+2. **API and storage.** Follow [[FastAPI RAG Request Contracts]], [[_Pydantic|Pydantic]], [[FastAPI RAG Ingestion and Migrations]] and [[_SQLAlchemy|SQLAlchemy]]. Predict why repeating the upload returns 409.
+3. **Retrieval and agents.** Work through [[_LangChain|LangChain]] in order. Inspect a retrieved passage, the tool observation and the accepted citation before enabling a provider.
+4. **Orchestration.** Read [[_LangGraph|LangGraph]] and [[FastAPI RAG Service Calls]]. Stop the monitor, predict the result and prove the document branch still works.
+5. **Operations.** Run [[FastAPI RAG Quotas and Deadlines]] and [[FastAPI RAG Evaluation]]. Explain why a valid source ID cannot prove the answer is true. Use [[FastAPI Deployment and Rollouts]] for service planning.
+
+## Companion reference · Job Board
+
+The original application below is independent. Its routes, tokens, database and migration history belong to that project. Use it to study individual HTTP concepts, transactional workflows and the outbox worker.
 
 Read [[_Pydantic|Pydantic]] before writing the schemas. Use [[_SQLAlchemy|SQLAlchemy]] for persistence. [[FastAPI Local Lab#Assemble the files]] links every complete file in dependency order.
 
@@ -62,4 +76,4 @@ Show an isolated tenant, a duplicate submission and a failed delivery that can b
 
 ## Coverage
 
-2026-12-16 · 0.168.1, Uvicorn 0.57.0 and HTTPX2 2.18.1 · [[FastAPI What Is New]]. Scope is the Job Board application path. Source versions and evidence are in [[src 2026-12-16 fastapi and pydantic]] and [[src 2026-12-16 sqlalchemy and alembic]] and [[src 2026-12-16 python libraries]].
+2026-12-16 · 0.168.1, Uvicorn 0.57.0 and HTTPX2 2.18.1 · [[FastAPI What Is New]]. The Runbook Assistant is the primary path. The Job Board remains a separate reference. See [[src 2026-12-16 langchain and langgraph]] and [[src 2026-12-16 pgvector and rag services]]. Source versions and evidence are in [[src 2026-12-16 fastapi and pydantic]] and [[src 2026-12-16 sqlalchemy and alembic]] and [[src 2026-12-16 python libraries]].

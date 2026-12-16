@@ -64,3 +64,5 @@ Append-only. Newest entries at the bottom.
 - [2026-12-16] interview | [[FastAPI Interview - Workflows and Recovery]] → +12 questions (3/3/3/3), lessons used: [[FastAPI Application Workflow]], [[FastAPI Outbox Worker]], [[FastAPI Integration Tests]]
 - [2026-12-16] interview | [[FastAPI Interview - Transport and Deployment]] → +12 questions (3/3/3/3), lessons used: [[FastAPI Middleware and CORS]], [[FastAPI Streaming Responses]], [[FastAPI Deployment and Rollouts]]
 - [2026-12-16] enrich | [[_Python]] → +4 beginner lessons on slicing, dictionaries, functions and the first module
+- [2026-12-16] organize | primary FastAPI project → [[FastAPI RAG Local Lab]], retain the Job Board reference, connect two new topic maps and graph colors
+- [2026-12-16] enrich | [[_FastAPI]] → +6 RAG lessons, [[_LangChain]] → +6 lessons and [[LangChain What Is New]] 1.7.0, [[_LangGraph]] → +4 lessons and [[LangGraph What Is New]] 1.3.3

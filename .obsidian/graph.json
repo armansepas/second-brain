@@ -209,6 +209,20 @@
         "a": 1,
         "rgb": 3532968
       }
+    },
+    {
+      "query": "path:\"notes/LangChain\"",
+      "color": {
+        "a": 1,
+        "rgb": 7376702
+      }
+    },
+    {
+      "query": "path:\"notes/LangGraph\"",
+      "color": {
+        "a": 1,
+        "rgb": 5521835
+      }
     }
   ],
   "collapse-display": true,

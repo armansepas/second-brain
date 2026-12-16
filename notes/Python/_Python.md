@@ -111,7 +111,7 @@ flowchart LR
 - **Collect feeds** · [[Python Requests and HTTP Status]] → [[Python HTTPX Clients and Transports]] → [[Python Beautiful Soup Selectors]]. Test bad HTTP responses and missing links without network access.
 - **Operate the pipeline** · [[Python Typer Commands]] → [[Python Rich Terminal Reports]] → [[Python NumPy Arrays and Broadcasting]] → [[Python pandas Join Checks]] → [[Python Redis Cache Expiry]]. Reject an accidental many-to-many join and explain a stale cache fill.
 
-Then follow [[_Pydantic|Pydantic]] → [[_SQLAlchemy|SQLAlchemy]] → [[_FastAPI|FastAPI]]. Start the project in [[FastAPI Local Lab]]. See [[src 2026-12-16 python libraries]] for dependency versions.
+Then follow [[_Pydantic|Pydantic]] → [[_SQLAlchemy|SQLAlchemy]] → [[_FastAPI|FastAPI]]. Build the multi-agent support service in [[FastAPI RAG Local Lab]] with [[_LangChain|LangChain]] and [[_LangGraph|LangGraph]]. The original [[FastAPI Local Lab|Job Board]] is a separate reference. See [[src 2026-12-16 python libraries]] for dependency versions.
 
 ## Practice
 
