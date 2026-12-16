@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [mid, senior]
 aliases: [mapped types, conditional types, infer, key remapping, template literal types, distributive conditional types]
-tags: [typescript, language]
+tags: [enriched, typescript, language]
 ---
 
 # TypeScript Mapped and Conditional Types
@@ -130,6 +130,34 @@ type WithoutDates<T> = { [K in keyof T as T[K] extends Date ? never : K]: T[K] }
 > [!warning] Clever types cost the next reader
 > A deeply nested conditional type is hard to read and to debug from its error messages. Prefer two simple named types over one puzzle.
 
+## Choose distribution deliberately
+
+A bulk action can proceed only if every selected state is open. Asking which alternatives are open answers a different question.[^dec16]
+
+A conditional with T directly on the left distributes over union members. Wrap both sides in singleton tuples to test the entire union once. The difference is visible with a mixed state.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+
+```ts
+// A mixed state fails the all-open policy.
+type OpenOnly<T> = T extends "open" ? T : never;
+type AllOpen<T> = [T] extends [never] ? false :
+  [T] extends ["open"] ? true : false;
+const one: OpenOnly<"open" | "closed"> = "open";
+const all: AllOpen<"open" | "closed"> = false;
+const empty: AllOpen<never> = false;
+console.log(one, all, empty);
+```
+
+**Result** · Filtering keeps open. Testing the complete selection returns false. For a runtime list a separate length check is still necessary.[^dec16]
+
+#level/senior A distributive conditional applied to never produces never because there are no members. A wrapped never extends every type. Guard the empty case explicitly if an empty selection should be denied. Conditional infer binds the matching part of a type, such as the row inside an array.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `open false false`.
+
+Continue with [[TypeScript Recursive Types]].
+
 ## Check yourself
 
 > [!question]- How is `Partial<T>` written as a mapped type?
@@ -153,3 +181,5 @@ type WithoutDates<T> = { [K in keyof T as T[K] extends Date ? never : K]: T[K] }
 [^3]: [[src 2026-11-29 typescript docs]]: handbook Conditional Types (Inferring Within Conditional Types)
 [^4]: [[src 2026-11-29 typescript docs]]: handbook Conditional Types (Distributive Conditional Types)
 [^5]: [[src 2026-11-29 typescript docs]]: handbook Template Literal Types
+
+[^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
