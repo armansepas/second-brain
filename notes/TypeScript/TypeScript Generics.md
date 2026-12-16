@@ -161,7 +161,7 @@ Continue with [[TypeScript Compatibility and Variance]].
 
 ## Related
 
-[[TypeScript Utility Types]] · [[TypeScript Mapped and Conditional Types]] · [[TypeScript satisfies and as const]] (`const` type parameters) · [[_TanStack Query|TanStack Query]]
+[[TypeScript Utility Types]] · [[TypeScript Mapped and Conditional Types]] · [[TypeScript satisfies and as const]] (`const` type parameters) · TanStack Query
 
 [^1]: [[src 2026-11-29 typescript docs]]: handbook Generics (Hello World of Generics)
 [^2]: [[src 2026-11-29 typescript docs]]: handbook Generics (Generic Types; Generic Parameter Defaults)

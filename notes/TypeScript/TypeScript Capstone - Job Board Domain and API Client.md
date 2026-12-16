@@ -533,7 +533,7 @@ export type Tests = [
 ```
 
 > [!ai] Added context, not from a source
-> The `Equal` trick comes from the TypeScript community (type-challenges), not the handbook. `node --test` and Node's type stripping are Node.js features; Node has no vault topic with a source yet (see [[_Node Backend|Node Backend]]). The "source-only internal package" setup (`exports` → `.ts`) is a common monorepo pattern; how Next.js compiles such a package belongs to the [[_Next.js|Next.js]] and [[_Turborepo|Turborepo]] slices.
+> The `Equal` trick comes from the TypeScript community (type-challenges), not the handbook. `node --test` and Node's type stripping are Node.js features; Node has no vault topic with a source yet (see [[_Node Backend|Node Backend]]). The "source-only internal package" setup (`exports` → `.ts`) is a common monorepo pattern; how Next.js compiles such a package belongs to the Next.js and Turborepo slices.
 
 **Now we have:** `npm run typecheck` and `npm test`, with no build step.
 

@@ -93,7 +93,7 @@ npm install -D typescript   # 7.0.2 today; gives you `npx tsc`
 ```
 
 > [!ai] Added context, not from a source
-> In practice, frameworks like Vite and Next.js strip types with their own fast compiler (esbuild, SWC) and never run `tsc` while serving. `tsc --noEmit` is then just the **checker**, run in the editor and in CI. Node.js can also run `.ts` files directly by stripping types (see [[TypeScript Modules]]). Vite has *no topic yet*. See [[_Next.js|Next.js]] and [[_Node Backend|Node Backend]].
+> In practice, frameworks like Vite and Next.js strip types with their own fast compiler (esbuild, SWC) and never run `tsc` while serving. `tsc --noEmit` is then just the **checker**, run in the editor and in CI. Node.js can also run `.ts` files directly by stripping types (see [[TypeScript Modules]]). Vite has *no topic yet*. See Next.js and [[_Node Backend|Node Backend]].
 
 ## Use it when / skip it when
 

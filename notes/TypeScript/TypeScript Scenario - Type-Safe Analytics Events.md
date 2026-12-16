@@ -408,7 +408,7 @@ A batch of four items (one with `remote: "yes"`) returned three rows and `reject
 | Tool | What it does here | Learn it |
 |---|---|---|
 | Zod | Validates each event's props on the API, typed against `EventMap` | [[_Zod\|Zod]] · [[Zod Basics]] · [[Zod Objects and Arrays]] |
-| Hono | Would host `POST /api/events`, which only calls `ingestBatch` (not shown) | [[_Hono\|Hono]] |
+| Hono | Would host `POST /api/events`, which only calls `ingestBatch` (not shown) | Hono |
 
 ## If they push further
 

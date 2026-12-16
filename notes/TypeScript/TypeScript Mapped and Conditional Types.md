@@ -174,7 +174,7 @@ Continue with [[TypeScript Recursive Types]].
 
 ## Related
 
-[[TypeScript Utility Types]] · [[TypeScript Generics]] · [[_nuqs|nuqs]] (URL filter state, which the setters model)
+[[TypeScript Utility Types]] · [[TypeScript Generics]] · nuqs (URL filter state, which the setters model)
 
 [^1]: [[src 2026-11-29 typescript docs]]: handbook Mapped Types (intro; Mapping Modifiers; Key Remapping via `as`)
 [^2]: [[src 2026-11-29 typescript docs]]: handbook Conditional Types (intro)

@@ -191,7 +191,7 @@ Continue with [[TypeScript Package Exports]].
 
 ## Related
 
-[[TypeScript tsconfig and Strict Options]] · [[TypeScript Overview]] · [[_Node Backend|Node Backend]] · [[_Next.js|Next.js]] · [[_Turborepo|Turborepo]] (the monorepo's shared config)
+[[TypeScript tsconfig and Strict Options]] · [[TypeScript Overview]] · [[_Node Backend|Node Backend]] · Next.js · Turborepo (the monorepo's shared config)
 
 [^1]: [[src 2026-11-29 typescript docs]]: modules guide Choosing Compiler Options (I'm using a bundler; I'm compiling and running the outputs in Node.js)
 [^2]: [[src 2026-11-29 typescript docs]]: handbook Modules (How JavaScript Modules are Defined; Non-modules)

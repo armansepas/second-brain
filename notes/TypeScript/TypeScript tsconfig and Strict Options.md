@@ -169,7 +169,7 @@ The two that break most upgrades: add `"types": ["node"]` (or whatever globals y
 > It skips all declaration files, not only `node_modules`. Fine for apps, but worth knowing when you publish types.
 
 > [!ai] Added context, not from a source
-> The two gotchas above and the "pin `target`" tip are common practice, not quotes from the docs. The real Next.js tsconfig may differ: check [[_Next.js|Next.js]] when that topic exists.
+> The two gotchas above and the "pin `target`" tip are common practice, not quotes from the docs. The real Next.js tsconfig may differ: check the project configuration directly.
 
 ## Model absent keys and missing lookups
 
@@ -239,7 +239,7 @@ Continue with [[TypeScript Project References]].
 
 ## Related
 
-[[TypeScript Modules]] · [[TypeScript Overview]] · [[TypeScript Unions and Narrowing]] · [[_Turborepo|Turborepo]] · [[_Code Quality|Code Quality]]
+[[TypeScript Modules]] · [[TypeScript Overview]] · [[TypeScript Unions and Narrowing]] · Turborepo · [[_Code Quality|Code Quality]]
 
 [^1]: [[src 2026-11-29 typescript docs]]: modules guide Choosing Compiler Options
 [^2]: [[src 2026-11-29 typescript docs]]: TSConfig `strict`; the strict family list in `tsconfigRules.ts`
