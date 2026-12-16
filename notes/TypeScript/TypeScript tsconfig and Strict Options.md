@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript projects and releases]]", "[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [mid]
+levels: [mid, senior]
 aliases: [tsconfig.json, strict mode, noUncheckedIndexedAccess, exactOptionalPropertyTypes, TypeScript 6 defaults]
-tags: [typescript, language, config]
+tags: [enriched, typescript, language, config]
 ---
 
 # TypeScript tsconfig and Strict Options
@@ -171,6 +171,57 @@ The two that break most upgrades: add `"types": ["node"]` (or whatever globals y
 > [!ai] Added context, not from a source
 > The two gotchas above and the "pin `target`" tip are common practice, not quotes from the docs. The real Next.js tsconfig may differ: check [[_Next.js|Next.js]] when that topic exists.
 
+## Model absent keys and missing lookups
+
+A patch may omit a title, while a dictionary lookup can miss an id. These are different sources of missing data.[^dec16]
+
+exactOptionalPropertyTypes separates omitted fields from explicit undefined on writes. Reading the optional property can still produce undefined. noUncheckedIndexedAccess adds the possibility of a miss for undeclared indexed keys.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `main.ts`. Predict the result before running it.
+
+**`main.ts`**
+
+```ts
+type Patch = { title?: string | null };
+const titles: Record<string,string> = { j1:"QA" };
+function edit(id: string, patch: Patch) {
+  // Absence preserves the old value. Null clears it.
+  return "title" in patch ? patch.title : titles[id];
+}
+console.log(edit("j1",{}), edit("j1",{title:null}), edit("gone",{}));
+```
+
+> [!example]- tsconfig.json
+> ```json
+> {
+>   "compilerOptions": {
+>     "target": "es2022",
+>     "module": "nodenext",
+>     "strict": true,
+>     "outDir": "dist",
+>     "rootDir": ".",
+>     "noUncheckedIndexedAccess": true,
+>     "exactOptionalPropertyTypes": true
+>   },
+>   "include": [
+>     "*.ts",
+>     "*.tsx",
+>     "*.js"
+>   ]
+> }
+> ```
+
+Run `tsc -p . && node dist/main.js` from the scratch folder.
+
+**Result** · The three results are QA, null and undefined. Passing title explicitly as undefined is a type error here. The compiler settings encode the distinction before serialization.[^dec16]
+
+#level/senior Enable both explicitly alongside strict. For patches, specify whether null means clear and absence means preserve. A truthiness check can discard the empty string. Narrow the result of a lookup once and carry that local value through the branch.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `QA null undefined`.
+
+Continue with [[TypeScript Project References]].
+
 ## Check yourself
 
 > [!question]- Name three checks that `strict` turns on.
@@ -197,3 +248,5 @@ The two that break most upgrades: add `"types": ["node"]` (or whatever globals y
 [^6]: [[src 2026-11-29 typescript docs]]: TSConfig `noImplicitReturns`, `noFallthroughCasesInSwitch`, `noImplicitOverride`
 [^7]: [[src 2026-11-29 typescript docs]]: Announcing TypeScript 7.0 (Updates Since 5.x, and New Behaviors from 6.0)
 [^8]: [[src 2026-11-29 typescript docs]]: release notes 6.0 (Simple Default Changes; `rootDir` now defaults to `.`; `types` now defaults to `[]`)
+
+[^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
