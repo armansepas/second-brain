@@ -20,7 +20,7 @@ tags: [python, enriched]
 ## Start here
 
 1. **First session** · [[Python Setup with uv]] → [[Python First File and REPL]] → [[Python Values and Input]]. Can you run a saved file and explain why adding text gives 22?
-2. **Control flow** · [[Python Decisions and Indentation]] → [[Python Loops and Lists]] → [[Python Tracebacks and Debugging]]. Skip a blank vacancy and diagnose a bad count without discarding the rest.
+2. **Control flow** · [[Python Decisions and Indentation]] → [[Python Loops and Lists]] → [[Python Slicing and Unpacking]] → [[Python Dictionaries and Missing Values]] → [[Python Functions from Scratch]] → [[Python Tracebacks and Debugging]] → [[Python First Importable Module]]. Skip a blank vacancy and diagnose a bad count without discarding the rest.
 3. **Language** · Follow the original sequence below. After built-ins, try [[Python Unicode and Encodings]] → [[Python Regular Expressions]] → [[Python Decimal Money]].
 4. **Algorithms** · [[Python Sorting and Ranking]] → [[Python Heaps and Binary Search]] → [[Python Queues and Dependency Graphs]]. Can you make ties repeatable and detect a dependency cycle?
 5. **Extension points** · [[Python Enums and Exhaustive Matching]] → [[Python Dispatch and Class Hooks]]. Add a state and a new feed without weakening existing checks.
@@ -28,9 +28,11 @@ tags: [python, enriched]
 ```mermaid
 flowchart LR
  A["Python Setup with uv"] --> B["Python First File and REPL"] --> C["Python Values and Input"]
- C --> D["Python Decisions and Indentation"] --> E["Python Loops and Lists"] --> F["Python Tracebacks and Debugging"]
- F --> G["Python Overview"]
- class A,B,C,D,E,F,G internal-link
+ C --> D["Python Decisions and Indentation"] --> E["Python Loops and Lists"]
+ E --> H["Python Slicing and Unpacking"] --> I["Python Dictionaries and Missing Values"]
+ I --> J["Python Functions from Scratch"] --> F["Python Tracebacks and Debugging"]
+ F --> K["Python First Importable Module"] --> G["Python Overview"]
+ class A,B,C,D,E,F,G,H,I,J,K internal-link
 ```
 *Run each example before following the next link.*
 

@@ -63,3 +63,4 @@ Append-only. Newest entries at the bottom.
 - [2026-12-16] interview | [[FastAPI Interview - Job Operations]] → +12 questions (3/3/3/3), lessons used: [[FastAPI Create and Response Models]], [[FastAPI Cursor Pagination]], [[FastAPI Patch Semantics]], [[FastAPI Review Endpoint]]
 - [2026-12-16] interview | [[FastAPI Interview - Workflows and Recovery]] → +12 questions (3/3/3/3), lessons used: [[FastAPI Application Workflow]], [[FastAPI Outbox Worker]], [[FastAPI Integration Tests]]
 - [2026-12-16] interview | [[FastAPI Interview - Transport and Deployment]] → +12 questions (3/3/3/3), lessons used: [[FastAPI Middleware and CORS]], [[FastAPI Streaming Responses]], [[FastAPI Deployment and Rollouts]]
+- [2026-12-16] enrich | [[_Python]] → +4 beginner lessons on slicing, dictionaries, functions and the first module
