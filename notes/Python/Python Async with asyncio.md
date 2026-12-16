@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [asyncio, async await, TaskGroup, coroutine, event loop]
-tags: [python, asyncio, concurrency]
+tags: [enriched, python, asyncio, concurrency]
 ---
 
 # Python Async with asyncio
@@ -207,6 +207,13 @@ The docs: "TaskGroup will, while gather will not, cancel the remaining scheduled
 
 > [!warning] Bare `create_task` tasks can vanish
 > "The event loop only keeps weak references to tasks", so an unreferenced task "may get garbage collected at any time". A TaskGroup keeps them for you.[^10]
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Queues and Dependency Graphs]]
+> Creating a million tasks behind a ten-slot semaphore still allocates a million tasks. The semaphore bounds entry into a section.
+>
+> Feed a fixed worker group through a bounded queue. Await puts so the producer slows when the queue fills.
 
 ## Check yourself
 

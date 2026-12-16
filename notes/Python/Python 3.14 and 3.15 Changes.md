@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [mid]
 aliases: [What's new in Python 3.15, What's new in Python 3.14, Python 3.15, Python 3.14, t-strings, template strings, lazy imports, free-threading status, Python JIT status]
-tags: [python, release-notes, migration]
+tags: [enriched, python, release-notes, migration]
 ---
 
 # Python 3.14 and 3.15 Changes
@@ -168,6 +168,13 @@ The hint is added by the traceback display: `str(e)` is still just `'list' objec
 
 > [!warning] Tutorials from before October 2026 assume 3.14 or older
 > Check for `lazy`, `frozendict`, `sentinel` and the UTF-8 default before porting snippets *back* to 3.14: they're `SyntaxError`/`NameError` there.
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python What Is New]]
+> A feature can exist in the 3.15 grammar while a production worker still parses with 3.14. A runtime branch cannot hide unsupported syntax in the same module.
+>
+> Run the minimum supported interpreter in CI. Keep incompatible syntax in a separate module imported only on supported releases.
 
 ## Check yourself
 

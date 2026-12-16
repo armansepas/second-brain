@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [pytest, fixtures, parametrize, conftest.py, tmp_path, monkeypatch]
-tags: [python, testing, pytest]
+tags: [enriched, python, testing, pytest]
 ---
 
 # Python Testing with pytest
@@ -201,6 +201,13 @@ def test_sandbox_lists_jobs() -> None:
 
 > [!warning] Type-check tests together with `src`
 > `mypy --strict tests` alone says `Skipping analyzing "scrape": module is installed, but missing library stubs or py.typed marker`. Run `mypy --strict src tests` (passes), or add `py.typed` (see [[Python Type Hints and Type Checkers]]).
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Tracebacks and Debugging]]
+> A mutable fixture scoped to the module can carry changes from one test to another. Run each test separately and then both together to expose state leakage.
+>
+> Keep mutable examples function-scoped or construct fresh values from a shared immutable seed.
 
 ## Check yourself
 

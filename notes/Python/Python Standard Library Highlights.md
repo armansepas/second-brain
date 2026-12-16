@@ -3,13 +3,13 @@ type: concept
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [Python stdlib, standard library, batteries included, argparse, pathlib, collections Counter]
-tags: [python, stdlib]
+tags: [enriched, python, stdlib]
 ---
 
 # Python Standard Library Highlights
@@ -204,6 +204,13 @@ nsamples   sample%  ...  filename:lineno(function)
 
 > [!warning] `groupby` only groups neighbours
 > It "generates a break or new group every time the value of the key function changes", so "the iterable needs to already be sorted on the same key function".[^11] Real output on sorted words: `{'d': ['django'], 'g': ['go'], 'p': ['python', 'pandas']}`.
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Decimal Money]]
+> A source supplies both an hourly rate and a closing time. Choose the representation before computing a summary.
+>
+> Keep the original rate text for Decimal and use an aware datetime for the instant. Reject absent units and offsets at the boundary.
 
 ## Check yourself
 

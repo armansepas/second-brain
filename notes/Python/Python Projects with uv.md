@@ -3,13 +3,13 @@ type: howto
 status: draft
 sources: ["[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 verified:
 review_after: 2027-05-30
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
 levels: [junior, mid]
 aliases: [uv, pyproject.toml, uv.lock, uv run, uvx, virtual environment, venv, inline script metadata]
-tags: [python, uv, tooling, packaging]
+tags: [enriched, python, uv, tooling, packaging]
 ---
 
 # Python Projects with uv
@@ -17,6 +17,9 @@ tags: [python, uv, tooling, packaging]
 > [!abstract] In one breath
 > **uv** is one fast tool for the whole project: it installs Python, creates the `.venv`, adds dependencies to `pyproject.toml`, pins exact versions in `uv.lock`, and runs your code with `uv run` (uv 0.13.10, as of 2026-11).
 > Learn five commands: `uv init`, `uv add`, `uv run`, `uv sync`, `uv lock --upgrade-package`.
+
+> [!tip] New project in December 2026
+> Start with [[Python Setup with uv]] on 0.13.16. The November examples below retain the versions used for their recorded runs.
 
 ## The story
 
@@ -194,6 +197,13 @@ Use `uvx` for tools you don't need pinned; use `uv add --dev` for tools the proj
 
 > [!warning] `uv run` keeps packages you removed from the lockfile
 > "`uv run` does not remove extraneous packages … from the environment by default."[^1] Run `uv sync` to make `.venv` exactly match.
+
+## Diagnose it in the Job Board
+
+> [!ai] Exercise · [[Python Setup with uv]]
+> A lockfile can be consistent while the editor uses another interpreter. Compare the path in the editor with the path printed by uv run.
+>
+> Run uv sync --locked from a clean checkout first. A stale lock should fail CI before tests can mutate the resolution.
 
 ## Check yourself
 
