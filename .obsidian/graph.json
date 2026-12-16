@@ -188,6 +188,27 @@
         "a": 1,
         "rgb": 3767221
       }
+    },
+    {
+      "query": "path:\"notes/Pydantic\"",
+      "color": {
+        "a": 1,
+        "rgb": 11030631
+      }
+    },
+    {
+      "query": "path:\"notes/SQLAlchemy\"",
+      "color": {
+        "a": 1,
+        "rgb": 14050918
+      }
+    },
+    {
+      "query": "path:\"notes/FastAPI\"",
+      "color": {
+        "a": 1,
+        "rgb": 3532968
+      }
     }
   ],
   "collapse-display": true,

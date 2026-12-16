@@ -1,7 +1,7 @@
 ---
 type: map
 status: draft
-sources: ["[[src 2026-12-16 python and uv]]", "[[src 2026-11-30 python docs]]"]
+sources: ["[[src 2026-12-16 python libraries]]", "[[src 2026-12-16 python and uv]]", "[[src 2026-11-30 python docs]]"]
 created: 2026-11-30
 updated: 2026-12-16
 verified:
@@ -78,7 +78,7 @@ flowchart LR
 ```
 *Click a box to open that note. Read left to right; the first four are the foundation everything else stands on.*
 
-## Reading order
+## Original scraper sequence
 
 | # | Note | You'll learn | The scraper package gets… |
 |---|---|---|---|
@@ -100,6 +100,16 @@ flowchart LR
 
 > [!note] `src/scrape/` here, `scrape/` in Web Scraping
 > uv 0.12+ makes a `src/` layout by default, so this topic uses `scripts/scrape/src/scrape/`. The [[_Web Scraping|Web Scraping]] notes show the flat `scripts/scrape/scrape/`. Same package, same imports; see [[Python Projects with uv]].
+
+## Build the importer and API
+
+- **Store data** · [[Python Paths and Atomic Files]] → [[Python CSV and JSON Lines]] → [[Python Dates and Time Zones]] → [[Python SQLite Transactions]]. Preserve a quoted comma and distinguish two repeated local times.
+- **Run reliably** · [[Python Subprocesses and Exit Codes]] → [[Python Threads Processes and Interpreters]] → [[Python Async Queues and Backpressure]] → [[Python Logging and Diagnostics]]. Bound queued work and explain what happens when a worker fails.
+- **Ship a package** · [[Python Ruff and Type Checks]] → [[Python pytest Isolation]] → [[Python Wheels and Publishing]] → [[Python uv Workspaces]]. Run a wheel from a clean environment and prove the fixture cannot leak.
+- **Collect feeds** · [[Python Requests and HTTP Status]] → [[Python HTTPX Clients and Transports]] → [[Python Beautiful Soup Selectors]]. Test bad HTTP responses and missing links without network access.
+- **Operate the pipeline** · [[Python Typer Commands]] → [[Python Rich Terminal Reports]] → [[Python NumPy Arrays and Broadcasting]] → [[Python pandas Join Checks]] → [[Python Redis Cache Expiry]]. Reject an accidental many-to-many join and explain a stale cache fill.
+
+Then follow [[_Pydantic|Pydantic]] → [[_SQLAlchemy|SQLAlchemy]] → [[_FastAPI|FastAPI]]. Start the project in [[FastAPI Local Lab]]. See [[src 2026-12-16 python libraries]] for dependency versions.
 
 ## Practice
 
@@ -133,10 +143,9 @@ flowchart LR
 
 - `concurrent.interpreters` (3.14 subinterpreters), `threading` and `multiprocessing` in depth, writing free-threading-safe code
 - Descriptors, metaclasses and `__init_subclass__` beyond the basics
-- Packaging and publishing to PyPI (`uv build`, `uv publish`), workspaces
 - C extensions, the stable ABI (`abi3t` in 3.15), Cython
 - The 3.14 remote debugger interface
-- Linting and formatting (Ruff), pre-commit hooks for Python
+- Pre-commit hooks for Python
 - The 3.16 changes (in alpha as of 2026-11)
 
 Source: [[src 2026-11-30 python docs]]
