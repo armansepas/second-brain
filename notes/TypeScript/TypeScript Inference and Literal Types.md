@@ -1,15 +1,15 @@
 ---
 type: concept
 status: draft
-sources: ["[[src 2026-11-29 typescript docs]]"]
+sources: ["[[src 2026-12-16 typescript language and compiler]]", "[[src 2026-11-29 typescript docs]]"]
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 verified:
 review_after: 2027-05-29
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
-levels: [junior, mid]
+levels: [junior, mid, senior]
 aliases: [type inference, contextual typing, literal types, widening]
-tags: [typescript, language]
+tags: [enriched, typescript, language]
 ---
 
 # TypeScript Inference and Literal Types
@@ -92,6 +92,31 @@ The fixes are `as const` or `satisfies`, in [[TypeScript satisfies and as const]
 > [!warning] Inference stops at the edge
 > Inference reads only *your* code. A value from `JSON.parse` or `fetch` is `any` and infers nothing useful. Validate it (see [[Zod Basics]]).
 
+## Preserve the intended result type
+
+A screen has a fixed set of legal status values. A local constant holding one literal can keep that literal, while a mutable object field often widens.[^dec16]
+
+#level/mid Contextual typing flows from the expected function signature into a callback. Type the reusable boundary once and let ordinary calls infer their parameters.[^dec16]
+
+**Try it** · Save this example in a separate scratch folder as `job.ts`. Predict the result before running it.
+
+```ts
+// Give the callback a context and the result an explicit contract.
+type State = "open" | "closed";
+const label: (state: State) => string = state => state.toUpperCase();
+function read(open: boolean): State { return open ? "open" : "closed"; }
+console.log(label(read(false)));
+```
+
+**Result** · The branch returns closed. Context supplies State to the callback without a second annotation.[^dec16]
+
+#level/senior An exported function with an inferred return can silently gain a new case after a refactor. An explicit return union checks changes at the implementation. Keep local inference where an accidental widening cannot alter a public promise.[^dec16]
+
+> [!ai] Verified on 2026-12-16
+> TypeScript 7.0.2 with strict checks and Node 24.22.3. Observed output was `CLOSED`.
+
+Continue with [[TypeScript satisfies and as const]].
+
 ## Check yourself
 
 > [!question]- What's the type of `const s = "open"` and of `let s = "open"`?
@@ -114,3 +139,5 @@ The fixes are `as const` or `satisfies`, in [[TypeScript satisfies and as const]
 [^2]: [[src 2026-11-29 typescript docs]]: reference Type Inference (Contextual Typing)
 [^3]: [[src 2026-11-29 typescript docs]]: handbook Everyday Types (Literal Types; Literal Inference)
 [^4]: [[src 2026-11-29 typescript docs]]: handbook Everyday Types (`noImplicitAny`)
+
+[^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
