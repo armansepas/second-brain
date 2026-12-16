@@ -40,6 +40,12 @@ flowchart LR
 
 ## Practice
 
+| Kind | Note | Trains |
+|---|---|---|
+| Interview | [[_SQLAlchemy Interview\|SQLAlchemy interview bank]] | 24 questions, easy → expert |
+
+Start with [[SQLAlchemy Interview - Mapping and Transactions#Easy|the opening questions]]. After the exercises try [[SQLAlchemy Interview - Queries and Concurrency#Medium|a debugging round]]. Finish with [[SQLAlchemy Interview - Queries and Concurrency#Expert|the design review]].
+
 Predict which writes survive a failure and prove that a concurrent duplicate creates one application and one pending event.
 
 ## Coverage
