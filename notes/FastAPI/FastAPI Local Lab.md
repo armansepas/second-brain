@@ -18,7 +18,7 @@ tags: [enriched, fastapi]
 
 ## Start with one endpoint
 
-Use [[Python Setup with uv]] first. The examples use Linux shell commands, Python 3.15.3 and uv 0.13.16. If you have the bundled board project, enter its root, run `uv sync --locked` and skip project creation. For a manual build use an empty directory.[^1]
+Use [[Python Setup with uv]] first. The examples use Linux shell commands, Python 3.15.3 and uv 0.13.16. If you have the board project from `python-board-2026-12-16.zip`, enter its root, run `uv sync --locked` and skip project creation. For a manual build use an empty directory.[^1]
 
 ```sh
 uv init --bare --python 3.15.3 --vcs none board
@@ -57,7 +57,7 @@ Copy the complete files from the linked examples in order. Keep the root beside 
 > Use fresh containers on loopback with no shared data. The demo password and three fixture tokens are public examples. Both containers discard their data when stopped. Run shell exports again in each new terminal.
 
 ```sh
-docker run --rm -d --name board-lab-pg -p 127.0.0.1:55432:5432 -e POSTGRES_PASSWORD=local_lab -e POSTGRES_DB=board postgres:17.11-alpine
+docker run --rm -d --name board-lab-pg -p 127.0.0.1:55432:5432 -e POSTGRES_PASSWORD=local_lab -e POSTGRES_DB=board postgres:17-alpine
 docker run --rm -d --name board-lab-redis -p 127.0.0.1:56379:6379 redis:8.12.0
 export BOARD_DATABASE_URL=postgresql+psycopg://postgres:local_lab@127.0.0.1:55432/board
 export BOARD_REDIS_URL=redis://127.0.0.1:56379/0

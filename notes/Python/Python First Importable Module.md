@@ -36,7 +36,7 @@ The direct run prints QA. Now save the following caller as preview.py in the sam
 
 ## Change one thing
 
-Use the imported name in another function. Then temporarily remove the guard and leave its print at the top level. Restart the caller and watch the unwanted QA line appear before API.
+Save the caller shown below. Then temporarily remove the guard and leave its print at the top level. Restart the caller and watch the unwanted QA line appear before API.
 
 ```python
 from first_importable_module import clean_title
