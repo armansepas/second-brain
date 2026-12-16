@@ -36,7 +36,7 @@ Read [[JavaScript Values and Types]], [[JavaScript Scope and Closures]] and [[Ja
 
 Follow [[JavaScript Event Loop]] → [[JavaScript Promises and Async Await]] → [[JavaScript Fetch and Cancellation#Trace a request]]. Replace the local list with a request. Use [[JavaScript Designing Testable Modules]] to test the filter without making a network call.
 
-**Ready for senior** when you can demonstrate three outcomes independently. A successful empty response shows no jobs, a 404 shows an error, and malformed JSON never reaches the filter. Explain which step handles each case. Try [[JavaScript Interview - Network Requests]] Q1, Q4 and Q6.
+**Ready for senior** when you can demonstrate three outcomes independently. A successful response containing an empty array shows no jobs, a 404 shows an error, and malformed JSON never reaches the filter. Explain which step handles each case. Try [[JavaScript Interview - Network Requests]] Q1, Q4 and Q6.
 
 ### Senior · Keep the right results under load
 

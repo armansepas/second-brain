@@ -3,7 +3,7 @@ type: map
 status: draft
 sources: ["[[src 2026-12-15 javascript language and runtimes]]", "[[src 2026-12-15 javascript algorithms]]", "[[src 2026-12-15 javascript libraries]]"]
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 verified:
 review_after: 2027-06-15
 generated_by: "gpt-6.3-astra · medium · Codex (T3 Code)"
@@ -17,6 +17,16 @@ tags: [javascript, enriched, map]
 
 > [!abstract] 204 questions in 17 sets
 > Start with an unfamiliar set. For each answer, explain what happens, why, and one way to verify it. Every collapsed answer points to the relevant section in [[_JavaScript|JavaScript]].
+
+## Practice the three passes
+
+Follow [[_JavaScript#Learn in three passes|the job search learning path]]. After each round, use the answer’s **Learn it** link to revisit a missed concept, then change one input and predict the new result.
+
+| Stage | Questions to try | What to demonstrate |
+|---|---|---|
+| Junior | [[JavaScript Interview - Array Methods]] Q1–3 and Q5 | Choose a method for a yes/no answer, one job or a list of titles. |
+| Mid | [[JavaScript Interview - Network Requests]] Q1, Q4 and Q6 | Trace a request from the response status through JSON parsing and error handling. |
+| Senior | [[JavaScript Interview - Network Requests]] Q10 and [[JavaScript Interview - Concurrency Control]] Q10–11 | Explain how you would test a stale response, overload and a stalled queue separately. |
 
 ## Files
 
