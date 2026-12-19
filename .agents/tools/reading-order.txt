@@ -1,0 +1,641 @@
+_Programming Fundamentals
+Programming Fundamentals How Programs Run
+Programming Fundamentals Memory, Stack and Heap
+Programming Fundamentals Big-O and Complexity
+Programming Fundamentals Arrays, Lists, Stacks and Queues
+Programming Fundamentals Hash Maps and Sets
+Programming Fundamentals Trees, Heaps and Tries
+Programming Fundamentals Graphs, BFS and DFS
+Programming Fundamentals Searching and Sorting
+Programming Fundamentals Recursion and Dynamic Programming
+Programming Fundamentals Paradigms
+Programming Fundamentals SOLID and Clean Code
+Programming Fundamentals Error Handling
+Programming Fundamentals Concurrency and Parallelism
+Programming Fundamentals Testing Basics
+
+_Git
+Git Overview
+Git Object Model
+Git Refs and HEAD
+Git Three Areas
+Git History
+Git Branching and Merging
+Git Merge Conflicts
+Git Rebase
+Git Remotes
+Git Undoing Things
+Git Stash Worktrees and Bisect
+Git Workflows and Commit Messages
+Git SSH Authentication
+
+_Code Quality
+Code Quality Overview
+Code Quality Choosing a Toolchain
+Code Quality Biome Setup
+Code Quality Biome Linting
+Code Quality Oxlint
+Code Quality Oxfmt
+Code Quality Editor Setup
+Code Quality Git Hooks
+Code Quality Commit Messages
+Code Quality CI
+
+_Networking
+Networking Overview
+Networking IP Addresses and Ports
+Networking TCP and UDP
+Networking DNS Resolution
+Networking Routing NAT and Proxies
+Networking TLS and Certificates
+Networking HTTP Versions
+Networking NGINX Basics
+Networking NGINX in Production
+
+_Web Platform
+Web Platform Overview
+Web Platform HTTP Methods
+Web Platform HTTP Status Codes
+Web Platform HTTP Headers
+Web Platform Fetch API
+Web Platform Cookies
+Web Platform CORS and Preflight
+Web Platform Web Storage
+Web Platform IndexedDB
+Web Platform Scenario - Sign-In Works in Postman but Not in the Browser
+
+_JavaScript
+JavaScript Overview
+JavaScript Values and Types
+JavaScript Scope and Closures
+JavaScript this Keyword
+JavaScript Prototypes and Classes
+JavaScript Modules
+JavaScript Event Loop
+JavaScript Promises and Async Await
+JavaScript Iterators and Generators
+JavaScript Error Handling
+JavaScript Collections and Immutability
+JavaScript Temporal
+JavaScript What Is New
+JavaScript Operators and Destructuring
+JavaScript Array Method Selection
+JavaScript Implementing Map Filter and Find
+JavaScript Implementing Array Methods
+JavaScript Function Composition and Memoization
+JavaScript Strings and Unicode
+JavaScript Numbers BigInt and JSON
+JavaScript Regular Expressions
+JavaScript Property Descriptors and Symbols
+JavaScript Proxy and Reflect
+JavaScript Internationalization
+JavaScript Binary Data and Typed Arrays
+JavaScript Fetch and Cancellation
+JavaScript Concurrency and Backpressure
+JavaScript Retry and Cancellation Policy
+JavaScript Memory and Resource Lifetimes
+JavaScript Workers and Shared Memory
+JavaScript Measuring Performance
+JavaScript Designing Testable Modules
+JavaScript Complexity and Correctness Proofs
+JavaScript Hashing and Two Sum
+JavaScript Two Pointers and Sliding Windows
+JavaScript Binary Search and Boundaries
+JavaScript Stable Merge Sort
+JavaScript Linked Lists Stacks and Queues
+JavaScript Heaps and Top K
+JavaScript Search Trees and Tries
+JavaScript Graph Traversal and Shortest Paths
+JavaScript Dependency Ordering and Cycles
+JavaScript Backtracking and Subsets
+JavaScript Dynamic Programming and Edit Distance
+JavaScript Greedy Interval Scheduling
+JavaScript Lodash and Native Utilities
+JavaScript Zod and Runtime Validation
+JavaScript Date Fns and Native Dates
+JavaScript Axios and Native Fetch
+JavaScript P Limit and Task Queues
+JavaScript Vitest and Native Testing
+JavaScript Scenario - Stale Search Results
+JavaScript Scenario - Importing Sparse Salaries
+JavaScript Scenario - Duplicate Jobs Across Pages
+JavaScript Scenario - A Failing Company Batch
+JavaScript Scenario - Cache Eviction Under Load
+JavaScript Scenario - Unstable Ranked Pages
+JavaScript Scenario - Prerequisite Cycle Report
+JavaScript Scenario - Unicode Search Highlights
+JavaScript Scenario - Expiring an Interview Deadline
+JavaScript Scenario - Disposing a Live Feed
+JavaScript Capstone - Searchable Job Feed
+
+_JavaScript Interview
+JavaScript Interview - Standards and Modules
+JavaScript Interview - Values and Coercion
+JavaScript Interview - Functions and Closures
+JavaScript Interview - Objects and Prototypes
+JavaScript Interview - Array Methods
+JavaScript Interview - Collections and Iteration
+JavaScript Interview - Text and Localization
+JavaScript Interview - Time and Scheduling
+JavaScript Interview - Promises and the Event Loop
+JavaScript Interview - Network Requests
+JavaScript Interview - Concurrency Control
+JavaScript Interview - Performance and Workers
+JavaScript Interview - Testing and Design
+JavaScript Interview - Complexity and Searching
+JavaScript Interview - Ordering and Selection
+JavaScript Interview - Data Structures and Traversal
+JavaScript Interview - Recursive Algorithms
+
+_TypeScript
+TypeScript Overview
+TypeScript Types and Interfaces
+TypeScript Inference and Literal Types
+TypeScript Unions and Narrowing
+TypeScript Unknown Input and Validation
+TypeScript Assertion Functions
+TypeScript Functions and Overloads
+TypeScript Tuples and Rest Parameters
+TypeScript Generics
+TypeScript Compatibility and Variance
+TypeScript satisfies and as const
+TypeScript Utility Types
+TypeScript Mapped and Conditional Types
+TypeScript Template Literal Types
+TypeScript Recursive Types
+TypeScript Type Tests
+TypeScript Classes and Mixins
+TypeScript Decorators
+TypeScript Enums and Namespaces
+TypeScript JSX and Component Props
+TypeScript Modules
+TypeScript tsconfig and Strict Options
+TypeScript Declaration Files
+TypeScript Module Augmentation
+TypeScript Migrating JavaScript with JSDoc
+TypeScript Package Exports
+TypeScript Project References
+TypeScript Scenario - Type-Safe Analytics Events
+TypeScript Capstone - Job Board Domain and API Client
+TypeScript What Is New
+
+_TypeScript Interview
+TypeScript Interview - Modeling Job Data
+TypeScript Interview - Narrowing and Trust
+TypeScript Interview - Functions and Tuples
+TypeScript Interview - Generic API Design
+TypeScript Interview - Deriving Types
+TypeScript Interview - Type Level Algorithms
+TypeScript Interview - Inference Contracts
+TypeScript Interview - Classes and Decorators
+TypeScript Interview - Runtime Syntax
+TypeScript Interview - Modules and Packages
+TypeScript Interview - Declarations and Migration
+TypeScript Interview - Compiler and Builds
+
+_React
+React Overview
+React Components and Props
+React State and Rendering
+React Reducers and Context
+React Effects
+React Refs and the DOM
+React Rules of Hooks and Custom Hooks
+React Memoization
+React Transitions and Deferred Values
+React Actions and Forms
+React Suspense and Error Boundaries
+React Compiler
+
+_Zod
+Zod Overview
+Zod Basics
+Zod Primitives and Strings
+Zod Objects and Arrays
+Zod Refinements and Transforms
+Zod Error Messages
+Zod Scenario - Validate Job Postings from an ATS Webhook
+Zod Capstone - Job Board Shared Validators
+
+_TanStack Form
+TanStack Form Overview
+TanStack Form Setup
+TanStack Form Core Concepts
+TanStack Form Validation
+TanStack Form Reactivity
+TanStack Form Listeners and Linked Fields
+TanStack Form Composition
+TanStack Form Project Structure
+TanStack Form Scenario - Standardize Forms Across an App
+TanStack Form Capstone - Multi-Step Job Application
+TanStack Form Options Cheatsheet
+
+_Front-end Interview
+Front-end Interview - JavaScript Basics
+Front-end Interview - JavaScript Intermediate
+Front-end Interview - JavaScript Senior
+Front-end Interview - JavaScript Expert
+Front-end Interview - TypeScript Basics
+Front-end Interview - TypeScript Intermediate
+Front-end Interview - TypeScript Senior
+Front-end Interview - TypeScript Expert
+Front-end Interview - HTML and CSS Basics
+Front-end Interview - HTML and CSS Intermediate
+Front-end Interview - HTML and CSS Senior
+Front-end Interview - HTML and CSS Expert
+Front-end Interview - React Basics
+Front-end Interview - React Intermediate
+Front-end Interview - React Senior
+Front-end Interview - React Expert
+Front-end Interview - State and Data Fetching Basics
+Front-end Interview - State and Data Fetching Intermediate
+Front-end Interview - State and Data Fetching Senior
+Front-end Interview - State and Data Fetching Expert
+Front-end Interview - Next.js Basics
+Front-end Interview - Next.js Intermediate
+Front-end Interview - Next.js Senior
+Front-end Interview - Next.js Expert
+Front-end Interview - Performance Basics
+Front-end Interview - Performance Intermediate
+Front-end Interview - Performance Senior
+Front-end Interview - Performance Expert
+Front-end Interview - PWA Basics
+Front-end Interview - PWA Intermediate
+Front-end Interview - PWA Senior
+Front-end Interview - PWA Expert
+Front-end Interview - Testing Basics
+Front-end Interview - Testing Intermediate
+Front-end Interview - Testing Senior
+Front-end Interview - Testing Expert
+Front-end Interview - Accessibility Basics
+Front-end Interview - Accessibility Intermediate
+Front-end Interview - Accessibility Senior
+Front-end Interview - Accessibility Expert
+Front-end Interview - Security and Auth Basics
+Front-end Interview - Security and Auth Intermediate
+Front-end Interview - Security and Auth Senior
+Front-end Interview - Security and Auth Expert
+Front-end Interview - Git and CI-CD Basics
+Front-end Interview - Git and CI-CD Intermediate
+Front-end Interview - Git and CI-CD Senior
+Front-end Interview - Git and CI-CD Expert
+Front-end Interview - Architecture Basics
+Front-end Interview - Architecture Intermediate
+Front-end Interview - Architecture Senior
+Front-end Interview - Architecture Expert
+Front-end Interview - Live Coding Basics
+Front-end Interview - Live Coding Intermediate
+Front-end Interview - Live Coding Senior
+Front-end Interview - Live Coding Expert
+Front-end Interview - Behavioral Basics
+Front-end Interview - Behavioral Intermediate
+Front-end Interview - Behavioral Senior
+Front-end Interview - Behavioral Expert
+Front-end Interview - One-off Tapsell
+Front-end Interview - One-off SnappBox
+Front-end Interview - One-off Azki
+
+_Job Board
+
+_Node Backend
+Node Backend Overview
+Node Backend Event Loop
+Node Backend Modules and TypeScript
+Node Backend Process and Config
+Node Backend HTTP Server
+Node Backend Middleware
+Node Backend Error Handling
+Node Backend Structured Logging
+Node Backend Graceful Shutdown
+Node Backend Streams
+Node Backend Fetch
+Node Backend Testing
+
+_Auth Concepts
+Auth Concepts Overview
+Auth Concepts Password Hashing
+Auth Concepts Sessions and Cookies
+Auth Concepts CSRF and SameSite
+Auth Concepts JWT
+Auth Concepts Access and Refresh Tokens
+Auth Concepts Token Storage and XSS
+Auth Concepts OAuth and OIDC
+Auth Concepts RBAC
+Auth Concepts Scenario - Revoke Access Immediately
+Auth Concepts Capstone - Job Board Token API
+
+_SQL
+SQL Overview
+SQL Tables and Keys
+SQL Normalization
+SQL Constraints
+SQL Nulls and Predicates
+SQL Types and Expressions
+SQL Relationships
+SQL Joins
+SQL Set Operations
+SQL Aggregation
+SQL Window Functions
+SQL Ordering and Pagination
+SQL Views and Materialized Views
+SQL Subqueries and CTEs
+SQL Indexes
+SQL Transactions and Isolation
+SQL Data Modification
+SQL Merge and Upserts
+SQL Migrations
+SQL What Is New
+
+_SQL Interview
+SQL Interview - Modeling
+SQL Interview - Integrity and Relationships
+SQL Interview - Expressions and Sets
+SQL Interview - Reporting
+SQL Interview - Delivery and Writes
+SQL Interview - Serving and Change
+
+_PostgreSQL
+PostgreSQL MVCC and Snapshots
+PostgreSQL Serializable Transactions and Retries
+PostgreSQL Locks and Deadlocks
+PostgreSQL Vacuum and Freezing
+PostgreSQL Explain Analyze and Buffers
+PostgreSQL Statistics and Selectivity
+PostgreSQL Index Methods and Visibility
+PostgreSQL Prepared Plans
+PostgreSQL Partitioning and Retention
+PostgreSQL Ranges and Temporal Keys
+PostgreSQL JSONB and GIN
+PostgreSQL Full Text Search
+PostgreSQL Roles and Row Security
+PostgreSQL Connection Pools and Session State
+PostgreSQL Monitoring and Incident Triage
+PostgreSQL Online Schema Changes
+PostgreSQL WAL and Point in Time Recovery
+PostgreSQL Physical Replication and Failover
+PostgreSQL Standby Reads and WAIT
+PostgreSQL Logical Replication and Cutovers
+PostgreSQL What Is New
+
+_PostgreSQL Interview
+PostgreSQL Interview - Concurrent Decisions
+PostgreSQL Interview - Contention and Maintenance
+PostgreSQL Interview - Plans and Estimates
+PostgreSQL Interview - Access Paths
+PostgreSQL Interview - Data Layout
+PostgreSQL Interview - Documents and Search
+PostgreSQL Interview - Tenant Boundaries
+PostgreSQL Interview - Production Changes
+PostgreSQL Interview - Durability and Failover
+PostgreSQL Interview - Replication Contracts
+PostgreSQL Interview - Release and Upgrade Decisions
+
+_Caching
+Caching Overview
+Caching Patterns
+Caching Keys
+Caching TTL and Invalidation
+Caching Stampede Protection
+Caching In-Memory LRU vs Redis
+Caching HTTP Cache-Control
+Caching HTTP Validation with ETag
+Caching CDNs and Shared Caches
+Caching Scenario - Salary Insights Under a Staleness Budget
+Caching Capstone - Jobs API Cache Layer
+
+_Elasticsearch
+Elasticsearch Overview
+Elasticsearch Local Setup
+Elasticsearch Documents and Indexing
+Elasticsearch Mappings
+Elasticsearch Text Analysis
+Elasticsearch Query DSL
+Elasticsearch Relevance Tuning
+Elasticsearch Pagination Sorting and Highlighting
+Elasticsearch Aggregations
+Elasticsearch Node.js Client
+Elasticsearch ESQL
+Elasticsearch Vector and Hybrid Search
+Elasticsearch Aliases and Reindexing
+Elasticsearch Syncing from PostgreSQL
+Elasticsearch Shards Replicas and Scaling
+
+_Go
+Go Overview
+Go Packages and Modules
+Go Types and Structs
+Go Slices and Maps
+Go Methods and Interfaces
+Go Errors
+Go Generics
+Go Goroutines and Channels
+Go Sync and Context
+Go JSON
+Go HTTP Server
+Go Testing and Tooling
+
+_Python
+Python Setup with uv
+Python First File and REPL
+Python Values and Input
+Python Decisions and Indentation
+Python Loops and Lists
+Python Slicing and Unpacking
+Python Dictionaries and Missing Values
+Python Functions from Scratch
+Python Tracebacks and Debugging
+Python First Importable Module
+Python Overview
+Python Objects Names and Mutability
+Python Built-in Types and Comprehensions
+Python Unicode and Encodings
+Python Regular Expressions
+Python Decimal Money
+Python Functions Closures and Decorators
+Python Classes and Dunder Methods
+Python Dataclasses and Protocols
+Python Iterators and Generators
+Python Exceptions and Context Managers
+Python Modules Packages and Imports
+Python Type Hints and Type Checkers
+Python Async with asyncio
+Python Standard Library Highlights
+Python Projects with uv
+Python Testing with pytest
+Python 3.14 and 3.15 Changes
+Python Sorting and Ranking
+Python Heaps and Binary Search
+Python Queues and Dependency Graphs
+Python Enums and Exhaustive Matching
+Python Dispatch and Class Hooks
+Python Paths and Atomic Files
+Python CSV and JSON Lines
+Python Dates and Time Zones
+Python SQLite Transactions
+Python Subprocesses and Exit Codes
+Python Threads Processes and Interpreters
+Python Async Queues and Backpressure
+Python Logging and Diagnostics
+Python Ruff and Type Checks
+Python pytest Isolation
+Python Wheels and Publishing
+Python uv Workspaces
+Python Requests and HTTP Status
+Python HTTPX Clients and Transports
+Python Beautiful Soup Selectors
+Python Typer Commands
+Python Rich Terminal Reports
+Python NumPy Arrays and Broadcasting
+Python pandas Join Checks
+Python Redis Cache Expiry
+Python What Is New
+
+_Python Interview
+Python Interview - First Programs
+Python Interview - Objects and Functions
+Python Interview - Classes and Types
+Python Interview - Text Money and Time
+Python Interview - Iteration and Algorithms
+Python Interview - Files and Failures
+Python Interview - Concurrency
+Python Interview - Packaging and Quality
+Python Interview - HTTP and Automation
+Python Interview - Data Pipelines
+
+_Web Scraping
+Web Scraping Overview
+Web Scraping Fetching with httpx
+Web Scraping Parsing HTML
+Web Scraping CSS Selectors
+Web Scraping Politeness and Legality
+Web Scraping Retries and Backoff
+Web Scraping Pagination
+Web Scraping Dynamic Pages with Playwright
+Web Scraping Use an API Instead
+Web Scraping Storing Results
+
+_pandas
+pandas Overview
+pandas Series and DataFrame
+pandas 3 Changes and Copy-on-Write
+pandas Reading and Writing Data
+pandas Selecting Data
+pandas Cleaning Data
+pandas Text and Dates
+pandas GroupBy and Aggregation
+pandas Merge Join and Concat
+pandas Pivot and Melt
+pandas Time Series Basics
+pandas Plotting
+pandas Analytics Workflow
+
+_Pydantic
+Pydantic Models and Constraints
+Pydantic Validators and Strictness
+Pydantic Partial Updates and Serialization
+Pydantic Settings and Environment
+Pydantic What Is New
+
+_Pydantic Interview
+Pydantic Interview - Validation and Settings
+
+_SQLAlchemy
+SQLAlchemy Mapping Tables
+SQLAlchemy Alembic Migrations
+SQLAlchemy Engines and Sessions
+SQLAlchemy Transactions and Flush
+SQLAlchemy Queries and Aggregation
+SQLAlchemy Relationship Loading
+SQLAlchemy Conflict Handling
+SQLAlchemy Row Locks and Workers
+SQLAlchemy What Is New
+
+_SQLAlchemy Interview
+SQLAlchemy Interview - Mapping and Transactions
+SQLAlchemy Interview - Queries and Concurrency
+
+_FastAPI
+FastAPI First Route
+FastAPI RAG Local Lab
+FastAPI RAG Request Contracts
+FastAPI RAG Ingestion and Migrations
+FastAPI RAG Service Calls
+FastAPI RAG Quotas and Deadlines
+FastAPI RAG Evaluation
+FastAPI Local Lab
+FastAPI Request Parameters
+FastAPI Routers and Project Layout
+FastAPI Lifespan and Dependencies
+FastAPI Authentication and Roles
+FastAPI Tenant Isolation
+FastAPI Create and Response Models
+FastAPI Cursor Pagination
+FastAPI Patch Semantics
+FastAPI Application Workflow
+FastAPI Review Endpoint
+FastAPI Errors and OpenAPI
+FastAPI Integration Tests
+FastAPI Outbox Worker
+FastAPI Middleware and CORS
+FastAPI Streaming Responses
+FastAPI Deployment and Rollouts
+FastAPI What Is New
+
+_FastAPI Interview
+FastAPI Interview - HTTP Contracts
+FastAPI Interview - Resources and Access
+FastAPI Interview - Job Operations
+FastAPI Interview - Workflows and Recovery
+FastAPI Interview - Transport and Deployment
+FastAPI Interview - RAG Services
+
+_LangChain
+LangChain Retrieval and Generation
+LangChain Splitting and Embeddings
+LangChain pgvector Retrieval
+LangChain Agents and Tool Messages
+LangChain Evidence and Structured Output
+LangChain Model Providers
+LangChain What Is New
+
+_LangChain Interview
+LangChain Interview - Retrieval and Evidence
+
+_LangGraph
+LangGraph State and Nodes
+LangGraph Parallel Specialists
+LangGraph Answer Assembly
+LangGraph Persistence and Recovery
+LangGraph What Is New
+
+_LangGraph Interview
+LangGraph Interview - Parallel Agent Workflows
+
+_Project Architectures
+Project Architectures Overview
+Project Architectures Dependency Direction and Boundaries
+Project Architectures Layered Architecture
+Project Architectures Hexagonal Ports and Adapters
+Project Architectures Clean Architecture
+Project Architectures Domain-Driven Design Basics
+Project Architectures Feature Folders and Vertical Slices
+Project Architectures Feature-Sliced Design
+Project Architectures Monolith vs Microservices vs Serverless
+Project Architectures Monorepo vs Polyrepo
+Project Architectures Folder Structures for Next.js and Hono
+Project Architectures Choosing an Architecture
+
+_System Design
+System Design Overview
+System Design Requirements and Estimates
+System Design Scaling and Load Balancing
+System Design Caching and CDNs
+System Design Databases and Sharding
+System Design Consistency and CAP
+System Design Queues and Events
+System Design Idempotency and Rate Limiting
+System Design Reliability Patterns
+System Design Observability
+System Design Search
+System Design Interview Playbook
+System Design Scenario - Daily Job Alert Emails
