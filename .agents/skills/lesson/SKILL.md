@@ -46,6 +46,7 @@ Follow "Levels" in `AGENTS.md`. In short:
 
 ## Verify
 
+- **Diagram readability:** Use `flowchart TB` for long journeys and chains of labeled nodes. Keep compact flows horizontal when they fit. Check dense diagrams at a normal note width (about 600–750 px). Preserve clickable node titles and check that wide branches scroll to both edges with the vault’s `mermaid-readable` snippet. Syntax checks alone cannot detect tiny labels.
 - **Diagrams:** `node .agents/tools/mermaid-check/check.mjs "notes/<Topic>/"*.md` (run `npm i` in that folder first if needed). Quote labels with symbols: `A["useForm()"]`.
 - **Code:** type-check it in a scratch project with the real packages, and run it if you can. Record what was verified, with versions, in an `[!ai]` "Verified" callout.
 - **Links:** every `[[link]]` resolves.
