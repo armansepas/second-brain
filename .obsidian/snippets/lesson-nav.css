@@ -1,0 +1,28 @@
+/* Keep lesson navigation usable as ordinary links without this snippet. */
+.callout[data-callout="lesson-nav"] {
+  --callout-icon: lucide-book-open;
+  --callout-color: var(--interactive-accent-rgb);
+}
+.callout[data-callout="lesson-nav"] .callout-content p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0.6rem 0 0;
+  color: var(--text-faint);
+}
+.callout[data-callout="lesson-nav"] a.internal-link {
+  flex: 1 0 auto;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--button-radius, 6px);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  text-align: center;
+  text-decoration: none;
+}
+.callout[data-callout="lesson-nav"] a.internal-link:is(:hover, :focus-visible) {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}

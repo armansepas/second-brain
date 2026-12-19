@@ -2,6 +2,7 @@
   "showRibbon": false,
   "cssTheme": "Maple",
   "enabledCssSnippets": [
-    "levels"
+    "levels",
+    "lesson-nav"
   ]
 }
