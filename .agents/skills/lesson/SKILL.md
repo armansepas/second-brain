@@ -57,6 +57,14 @@ When a lesson leans on a tool or concept with no topic yet (TanStack Form → Zo
 - **When the topic is finished, ask once:** "This leaned on Zod. Want a Zod topic?" Also offer practice (the `practice` skill).
 - Once the topic exists, replace *no topic yet* with a link (`[[_Zod|Zod]]`).
 
+## Reading journey
+
+Maintain the same Previous, map and Next footer for ordinary and enriched topics. The journey starts at the link in `index.md` and continues across topics. Choose what a reader should study next, even when the subjects differ. Keep Related links for optional detours.
+
+1. Update the topic map first. Mirror its reading order in `.agents/tools/reading-order.txt`. Use one exact filename without the extension per line. Start each group with its underscore map and separate groups with a blank line. Include each map, lesson, reference, scenario, capstone and interview set once. Keep interview sets together under their own map in bank order. For overlapping paths, place shared notes once and leave alternate routes on the map.
+2. When adding, moving, renaming or removing a note, update the order and run `python3 .agents/tools/navigation.py --write` from the vault root. Keep all authored material above the final generated `[!lesson-nav]` callout. The tool refreshes progress, neighbors and map links, including across group boundaries. Only the first and last pages omit a direction.
+3. Run `python3 .agents/tools/navigation.py` and require zero pending changes. Review the diff including neighboring topics and commit the order and affected footers with the change. If the first map changes, update the start link in `index.md` too. Footer-only edits preserve provenance and verification dates.
+
 ## Wire up
 
 - Notes go in `notes/<Topic>/`, with an entry note `_<Topic>.md` (reading order, a journey diagram with clickable nodes, a Practice table).

@@ -72,3 +72,4 @@ Append-only. Newest entries at the bottom.
 - [2026-12-16] enrich | [[_TypeScript]] → +17 lessons, ~10 extended, +2 sources, [[TypeScript What Is New]] and a junior → mid → senior path through the existing analytics scenario and API client capstone. Stable 7.0.2 unchanged, preview moved from 7.1 beta to 7.1.1-rc. Rebuilt all 27 new lesson examples from Markdown with TypeScript 7.0.2 and Node 24.22.3, checked 12 intentional compiler failures and 25 Mermaid diagrams.
 - [2026-12-16] interview | [[_TypeScript Interview]] → +144 questions (36/36/36/36) in 12 sets. Lessons added and extended are listed in [[_TypeScript#Reading order]]. All answer links checked against lesson headings.
 - [2026-12-19] organize | [[index]] → one reading journey through 603 notes across 29 topics, with Previous, map and Next links
+- [2026-12-19] skills | lesson, enrich, practice, interview and organize → maintain and verify reading order and navigation after changes

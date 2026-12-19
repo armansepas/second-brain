@@ -29,6 +29,8 @@ Do **one operation per commit** (see the `commit` skill).
 
 ## How
 
+For changes to learning notes or maps, follow the lesson skill’s **Reading journey** steps. Update the order file and regenerate and check footers after restructuring. Keep personal captures outside the journey.
+
 **New topic:**
 1. Create `notes/<Topic>/`. The name is a broad noun in Title Case (`React`, not `React Hook Tips`).
 2. **Only if it needs one** (a reading order, or ~5+ notes), create the entry note `notes/<Topic>/_<Topic>.md` from `templates/Map.md`, with alias `<Topic>`. Capture folders don't get one.

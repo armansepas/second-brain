@@ -92,6 +92,8 @@ Each question is an `###` heading, numbered across the file, then the answer in 
 
 ## Wire it up
 
+Follow the lesson skill’s **Reading journey** steps when the bank changes. Place its map after the topic’s material and follow the bank table in order. Check the transitions into and out of the bank.
+
 1. Update the index's counts, and link the index from the entry note's **Practice** table (`| Interview | [[_<Topic> Interview\|<Topic> interview bank]] | N questions, easy → expert |`).
 2. Append to `log.md`: `- [date] interview | <Topic> <subtopic> → +N questions (e/m/h/x), lessons updated: [[…]]`.
 3. Commit (`feat(<topic>): add interview questions <subtopic>`; lesson fixes get their own commits first), and push.

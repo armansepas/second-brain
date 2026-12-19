@@ -111,6 +111,8 @@ Then do the **completeness check**: every docs page in scope maps to a note sect
 
 ## 6. Wire it up
 
+After updating the maps, follow the lesson skill’s **Reading journey** steps for the whole affected route, including What Is New, existing lessons and interview sets. Preserve links across the edges of a partial enrichment.
+
 1. **Entry note:** update the reading order and journey diagram. Add or update its `## Coverage` section: what was enriched, when, and against which version, e.g. `- 2026-12-01 · enriched: types and interfaces (TypeScript 7.0.2)`. A whole-topic enrich also adds `enriched` to the entry note's `tags`.
 2. **`index.md`:** refresh the topic's line if its scope grew.
 3. **Interview bank:** recount actual headings by tier and set, refresh the bank index and link it from Practice and the topic’s index line. Verify every answer and section link. Log the question delta and lessons changed per the `interview` skill. Skip this step only on explicit opt-out.

@@ -56,6 +56,8 @@ A good capstone: a small but real app whose features map one-to-one onto the top
 
 ## 6. Wire it up and ask
 
+Follow the lesson skill’s **Reading journey** steps. Place scenarios and capstones after the lessons in Practice order and before the interview bank.
+
 1. Add the note to the entry note's **Practice** table. Append to `log.md`. Commit (`feat(<topic>): add scenario <problem>`) and push.
 2. If supporting tools have *no topic yet*, ask once, with options: "This used Zod. Want a Zod topic?"
 3. If the note depends equally on two or more topics, suggest an integration folder, and only create it on a yes.
