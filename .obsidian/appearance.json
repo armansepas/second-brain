@@ -3,6 +3,7 @@
   "cssTheme": "Maple",
   "enabledCssSnippets": [
     "levels",
-    "lesson-nav"
+    "lesson-nav",
+    "mermaid-readable"
   ]
 }

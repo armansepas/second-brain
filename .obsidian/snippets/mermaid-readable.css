@@ -1,0 +1,22 @@
+/* Let a wide diagram scroll inside its own block in Live Preview and Reading view. */
+@media screen {
+  .markdown-rendered .mermaid {
+    max-width: 100%;
+    overflow-x: auto;
+    justify-content: safe center;
+  }
+
+  /* Obsidian's renderer supplies numeric SVG dimensions. Keep that natural width. */
+  .markdown-rendered .mermaid > svg[width]:not([width*="%"]) {
+    max-width: none !important;
+    height: auto !important;
+  }
+
+  /* Mermaid also emits percentage widths with the natural width as an inline
+     pixel max-width. Let that cap size the image instead of the note column. */
+  .markdown-rendered .mermaid > svg[width="100%"][style*="max-width: "][style*="px"] {
+    width: 2400px;
+    height: auto;
+    flex-shrink: 0;
+  }
+}

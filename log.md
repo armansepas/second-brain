@@ -73,3 +73,4 @@ Append-only. Newest entries at the bottom.
 - [2026-12-16] interview | [[_TypeScript Interview]] → +144 questions (36/36/36/36) in 12 sets. Lessons added and extended are listed in [[_TypeScript#Reading order]]. All answer links checked against lesson headings.
 - [2026-12-19] organize | [[index]] → one reading journey through 603 notes across 29 topics, with Previous, map and Next links
 - [2026-12-19] skills | lesson, enrich, practice, interview and organize → maintain and verify reading order and navigation after changes
+- [2026-12-19] maintain | 103 wide Mermaid flows in 99 notes → top-to-bottom layout. Enabled horizontal scrolling for diagrams wider than the note. Checked 432 diagrams and tested both Obsidian views with Maple.
