@@ -55,3 +55,6 @@ console.log(ui.onTitleChanged(" QA "), ui.onViewsChanged(12));
 [[TypeScript Mapped and Conditional Types]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 14 of 30
+> [[TypeScript Mapped and Conditional Types|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Recursive Types|Next → Recursive Types]]

@@ -179,3 +179,6 @@ Inspect rag_chunk in the disposable database. Compare the same question as alice
 [[SQLAlchemy Queries and Aggregation]] · [[LangChain Model Providers]] · [[FastAPI RAG Local Lab]] · [[_LangChain]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — pgvector SQLAlchemy adapter, exact search and filtering.
+
+> [!lesson-nav] LangChain · 3 of 7
+> [[LangChain Splitting and Embeddings|← Previous]] · [[_LangChain|Topic map]] · [[LangChain Agents and Tool Messages|Next → Agents and Tool Messages]]

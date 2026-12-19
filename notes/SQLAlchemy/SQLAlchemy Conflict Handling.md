@@ -103,3 +103,6 @@ Change the candidate ID and submit again. Both people should be allowed. A uniqu
 [[FastAPI Application Workflow]] · [[SQLAlchemy Transactions and Flush]] · [[FastAPI Local Lab]] · [[_SQLAlchemy]]
 
 [^1]: [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 fastapi and pydantic]] — PostgreSQL dialect INSERT, ON CONFLICT, RETURNING and session transactions.
+
+> [!lesson-nav] SQLAlchemy · 7 of 9
+> [[SQLAlchemy Relationship Loading|← Previous]] · [[_SQLAlchemy|Topic map]] · [[SQLAlchemy Row Locks and Workers|Next → Row Locks and Workers]]

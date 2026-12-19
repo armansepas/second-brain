@@ -151,3 +151,6 @@ The docs' own path: **first upgrade to pandas 2.3 and fix every warning, then up
 [^7]: [[src 2026-11-29 pandas docs]]: whatsnew v3.1.0 (Deprecated `inplace` keyword for various methods)
 [^8]: [[src 2026-11-29 pandas docs]]: whatsnew v3.0.0 (Initial support for `pd.col()`)
 [^9]: [[src 2026-11-29 pandas docs]]: whatsnew v3.0.0 (intro note)
+
+> [!lesson-nav] pandas · 3 of 13
+> [[pandas Series and DataFrame|← Previous]] · [[_pandas|Topic map]] · [[pandas Reading and Writing Data|Next → Reading and Writing Data]]

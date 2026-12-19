@@ -54,3 +54,6 @@ FROM pg_stat_archiver;
 [[SQL Transactions and Isolation]] · [[PostgreSQL Physical Replication and Failover]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 17 of 21
+> [[PostgreSQL Online Schema Changes|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Physical Replication and Failover|Next → Physical Replication and Failover]]

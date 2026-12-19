@@ -102,3 +102,6 @@ flowchart LR
 - Tests for scrapers (httpx `MockTransport`, saved HTML fixtures)
 
 Source: [[src 2026-11-29 web-scraping docs]]
+
+> [!lesson-nav] Web Scraping
+> [[Python Interview - Data Pipelines|← Previous]] · [[index|All topics]] · [[Web Scraping Overview|Next → Overview]]

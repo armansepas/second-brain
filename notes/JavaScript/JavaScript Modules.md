@@ -206,3 +206,6 @@ Mutate a.store and check both other imports.
 [^5]: [[src 2026-11-29 javascript docs]]: MDN, Using modules on the web
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN modules and Node ESM resolution. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 6 of 62
+> [[JavaScript Prototypes and Classes|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Event Loop|Next → Event Loop]]

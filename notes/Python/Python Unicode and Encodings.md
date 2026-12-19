@@ -61,3 +61,6 @@ Matching keys are candidates for deduplication. Two employers can share a name. 
 [[Python Built-in Types and Comprehensions]] · [[Python Regular Expressions]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — Unicode HOWTO, unicodedata and str.casefold.
+
+> [!lesson-nav] Python · 14 of 54
+> [[Python Built-in Types and Comprehensions|← Previous]] · [[_Python|Topic map]] · [[Python Regular Expressions|Next → Regular Expressions]]

@@ -429,3 +429,6 @@ The same client runs ES|QL: `esClient.esql.query(...)`, or the `esClient.helpers
 [^5]: [[src 2026-12-01 elasticsearch docs]]: elasticsearch-js `typescript.md`
 [^6]: [[src 2026-12-01 elasticsearch docs]]: elasticsearch-js `connecting.md` (Error handling)
 [^7]: [[src 2026-12-01 elasticsearch docs]]: docs-content `solutions/search/the-search-api.md` (Search timeout, Search cancellation)
+
+> [!lesson-nav] Elasticsearch · 10 of 15
+> [[Elasticsearch Aggregations|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch ESQL|Next → ESQL]]

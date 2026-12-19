@@ -64,3 +64,6 @@ for (const raw of [null, {title: 3}, {title: "QA", secret: 1}])
 [[TypeScript Unions and Narrowing]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 5 of 30
+> [[TypeScript Unions and Narrowing|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Assertion Functions|Next → Assertion Functions]]

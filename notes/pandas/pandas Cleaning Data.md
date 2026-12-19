@@ -154,3 +154,6 @@ jobs["salaryMax"].describe()     # mean 79667, 50% 74000, max 150000
 [^3]: [[src 2026-11-29 pandas docs]]: indexing (Duplicate data)
 [^4]: [[src 2026-11-29 pandas docs]]: missing_data (Calculations with missing data, Dropping, Filling)
 [^5]: [[src 2026-11-29 pandas docs]]: basics (descriptive statistics, `quantile`)
+
+> [!lesson-nav] pandas · 6 of 13
+> [[pandas Selecting Data|← Previous]] · [[_pandas|Topic map]] · [[pandas Text and Dates|Next → Text and Dates]]

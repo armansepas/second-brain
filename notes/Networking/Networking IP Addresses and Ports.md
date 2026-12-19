@@ -141,3 +141,6 @@ Inside a container, `127.0.0.1` is the *container's* loopback. Docker's port for
 [^4]: [[src 2026-11-29 networking docs]]: RFC 1918 §3 (private address space)
 [^5]: [[src 2026-11-29 networking docs]]: Go `net/netip.Addr.IsPrivate` docs (RFC 1918 and RFC 4193 ranges, "not a security property")
 [^6]: [[src 2026-11-29 networking docs]]: RFC 6335 §6 (port number ranges)
+
+> [!lesson-nav] Networking · 2 of 9
+> [[Networking Overview|← Previous]] · [[_Networking|Topic map]] · [[Networking TCP and UDP|Next → TCP and UDP]]

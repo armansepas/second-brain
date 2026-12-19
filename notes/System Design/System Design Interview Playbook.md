@@ -116,3 +116,6 @@ Restate how the design meets each SLO, name the biggest risk, and say what you'd
 [[_System Design|System Design]] · [[System Design Overview]] · [[System Design Requirements and Estimates]] · [[_Job Board|Job Board]] · [[_Project Architectures|Project Architectures]]
 
 [^1]: [[src 2026-11-29 system-design docs]]: SRE workbook ch. 12 (What Is NALSD?, Design Process, AdWords example)
+
+> [!lesson-nav] System Design · 12 of 13
+> [[System Design Search|← Previous]] · [[_System Design|Topic map]] · [[System Design Scenario - Daily Job Alert Emails|Next → Scenario - Daily Job Alert Emails]]

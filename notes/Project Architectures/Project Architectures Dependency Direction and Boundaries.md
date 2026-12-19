@@ -198,3 +198,6 @@ Fowler adds: "A dozen or two people can have deep and informal communications, s
 [^4]: [[src 2026-11-29 project-architectures docs]]: Shopify, "Componentization".
 [^5]: [[src 2026-11-29 project-architectures docs]]: Fowler, "Microservice Premium".
 [^6]: [[src 2026-11-29 project-architectures docs]]: Fowler, "Conway's Law".
+
+> [!lesson-nav] Project Architectures · 2 of 12
+> [[Project Architectures Overview|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Layered Architecture|Next → Layered Architecture]]

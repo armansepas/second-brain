@@ -63,3 +63,6 @@ A format test cannot establish that a currency exists. Keep business checks sepa
 [[Python Unicode and Encodings]] · [[Python Decimal Money]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — re, regular expression syntax and search versus match.
+
+> [!lesson-nav] Python · 15 of 54
+> [[Python Unicode and Encodings|← Previous]] · [[_Python|Topic map]] · [[Python Decimal Money|Next → Decimal Money]]

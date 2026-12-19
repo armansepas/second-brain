@@ -183,3 +183,6 @@ Continue with [[TypeScript Recursive Types]].
 [^5]: [[src 2026-11-29 typescript docs]]: handbook Template Literal Types
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 13 of 30
+> [[TypeScript Utility Types|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Template Literal Types|Next → Template Literal Types]]

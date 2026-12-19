@@ -144,3 +144,6 @@ Use explicit settings instead (`LOG_LEVEL=debug`, not `if (NODE_ENV === 'develop
 [^3]: [[src 2026-11-29 node-backend docs]]: environment_variables (DotEnv)
 [^4]: [[src 2026-11-29 node-backend docs]]: learn "Node.js, the difference between development and production"
 [^5]: [[src 2026-11-29 node-backend docs]]: esm (Top-level await, exit code 13)
+
+> [!lesson-nav] Node Backend · 4 of 12
+> [[Node Backend Modules and TypeScript|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend HTTP Server|Next → HTTP Server]]

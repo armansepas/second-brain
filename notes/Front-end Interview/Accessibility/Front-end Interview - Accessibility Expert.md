@@ -131,3 +131,6 @@ tags: [interview, front-end-interview, accessibility]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Accessibility Basics]] · [[Front-end Interview - Accessibility Intermediate]] · [[Front-end Interview - Accessibility Senior]]
+
+> [!lesson-nav] Front-end Interview · 40 of 63
+> [[Front-end Interview - Accessibility Senior|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Security and Auth Basics|Next → Security and Auth Basics]]

@@ -59,3 +59,6 @@ A list slice makes a new outer list and shares the objects inside. Replacing a t
 [[Python Loops and Lists]] · [[Python Objects Names and Mutability]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — tutorial introduction, data structures and assignment statements.
+
+> [!lesson-nav] Python · 6 of 54
+> [[Python Loops and Lists|← Previous]] · [[_Python|Topic map]] · [[Python Dictionaries and Missing Values|Next → Dictionaries and Missing Values]]

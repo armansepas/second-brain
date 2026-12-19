@@ -326,3 +326,6 @@ go func() {
 [^1]: [[src 2026-11-29 go docs]]: net/http ServeMux package doc (Patterns, Precedence, Compatibility); blog routing-enhancements (2024-02-13)
 [^2]: [[src 2026-11-29 go docs]]: doc/go1.26 (net/http: trailing slash redirects use 307)
 [^3]: [[src 2026-11-29 go docs]]: net/http Server.ListenAndServe package doc
+
+> [!lesson-nav] Go · 11 of 12
+> [[Go JSON|← Previous]] · [[_Go|Topic map]] · [[Go Testing and Tooling|Next → Testing and Tooling]]

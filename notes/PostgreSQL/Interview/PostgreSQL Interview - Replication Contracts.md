@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 10 of 11
+> [[PostgreSQL Interview - Durability and Failover|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[PostgreSQL Interview - Release and Upgrade Decisions|Next → Release and Upgrade Decisions]]

@@ -97,3 +97,6 @@ Coming next: no scenarios or capstone yet.
 - CDNs and anycast, WebSockets through NGINX, gRPC proxying
 - NGINX `stream` module (L4 proxying), the new control API and JSON module, active health checks, `map`/`geo`, logging and metrics
 - Firewalls, VPNs, `iptables`/`nftables`
+
+> [!lesson-nav] Networking
+> [[Code Quality CI|← Previous]] · [[index|All topics]] · [[Networking Overview|Next → Overview]]

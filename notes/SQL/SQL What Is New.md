@@ -62,3 +62,6 @@ FROM (VALUES (1)) AS j(id) WHERE false;
 Compare [stable release notes](https://www.postgresql.org/docs/current/release.html) with [19.0](https://www.postgresql.org/docs/19/release-19.html). Re-run both examples, inspect migration warnings and update the relevant [[_SQL Interview|questions]].
 
 [^1]: [[src 2026-12-15 sql language and queries]]
+
+> [!lesson-nav] SQL · 20 of 20
+> [[SQL Migrations|← Previous]] · [[_SQL|Topic map]] · [[_SQL Interview|Next → SQL Interview]]

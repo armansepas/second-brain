@@ -119,3 +119,6 @@ Start with [[SQL What Is New]] to review the release-specific examples.
 ## History
 
 - Until 2026-12-15 the gap list described temporal tables as new in 19. Temporal constraints arrived in 18. Release 19 added a documentation section. See [[src 2026-12-15 sql language and queries]].
+
+> [!lesson-nav] SQL
+> [[Auth Concepts Capstone - Job Board Token API|← Previous]] · [[index|All topics]] · [[SQL Overview|Next → Overview]]

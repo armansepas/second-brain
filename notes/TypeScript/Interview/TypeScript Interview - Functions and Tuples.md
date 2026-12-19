@@ -120,3 +120,6 @@ questions: 12
 ## Related
 
 [[_TypeScript Interview|All TypeScript interviews]] · [[_TypeScript|Study path]]
+
+> [!lesson-nav] TypeScript Interview · 3 of 12
+> [[TypeScript Interview - Narrowing and Trust|← Previous]] · [[_TypeScript Interview|Interview map]] · [[TypeScript Interview - Generic API Design|Next → Generic API Design]]

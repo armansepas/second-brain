@@ -55,3 +55,6 @@ console.log(ok);
 [[TypeScript Generics]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 16 of 30
+> [[TypeScript Recursive Types|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Classes and Mixins|Next → Classes and Mixins]]

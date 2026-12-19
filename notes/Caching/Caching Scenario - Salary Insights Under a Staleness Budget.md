@@ -641,3 +641,6 @@ ETag: "r70mU6H0rUfTOE-wRzUSYFkDD1c"
 [^11]: [[src 2026-11-29 caching docs]]: MDN Cache-Control reference (`s-maxage`, `private`)
 [^12]: [[src 2026-11-29 caching docs]]: RFC 9111 §2 (cache key) and §4.1 (Vary)
 [^13]: [[src 2026-11-29 caching docs]]: RFC 9110 §15.4.5
+
+> [!lesson-nav] Caching · 10 of 11
+> [[Caching CDNs and Shared Caches|← Previous]] · [[_Caching|Topic map]] · [[Caching Capstone - Jobs API Cache Layer|Next → Capstone - Jobs API Cache Layer]]

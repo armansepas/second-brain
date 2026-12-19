@@ -164,3 +164,6 @@ Continue with [[TypeScript Mapped and Conditional Types]].
 [^2]: [[src 2026-11-29 typescript docs]]: handbook Keyof Type Operator; Typeof Type Operator; Indexed Access Types
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 12 of 30
+> [[TypeScript satisfies and as const|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Mapped and Conditional Types|Next → Mapped and Conditional Types]]

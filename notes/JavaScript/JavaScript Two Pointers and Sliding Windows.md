@@ -89,3 +89,6 @@ Break a sum-at-most-3 window that eagerly discards large prefixes.
 [[_JavaScript|JavaScript]] · [[JavaScript Hashing and Two Sum]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] — Algorithms · MIT 6.006 lecture 1, monotone boundary exercise. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 35 of 62
+> [[JavaScript Hashing and Two Sum|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Binary Search and Boundaries|Next → Binary Search and Boundaries]]

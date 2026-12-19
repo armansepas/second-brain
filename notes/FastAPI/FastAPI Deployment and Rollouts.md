@@ -55,3 +55,6 @@ Budget connections for replicas × workers × (pool size + max overflow), then a
 [[SQLAlchemy Alembic Migrations]] · [[_System Design]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI deployment concepts and server workers, Uvicorn settings and SQLAlchemy pooling.
+
+> [!lesson-nav] FastAPI · 24 of 25
+> [[FastAPI Streaming Responses|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI What Is New|Next → What Is New]]

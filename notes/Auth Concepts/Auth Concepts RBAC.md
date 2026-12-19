@@ -165,3 +165,6 @@ This is a small step towards what OWASP actually recommends: it says **ABAC** (a
 [^4]: [[src 2026-11-29 auth-concepts docs]]: OWASP Authorization (Deny by Default; Validate the Permissions on Every Request)
 [^5]: [[src 2026-11-29 auth-concepts docs]]: OWASP Authorization (Verify that Authorization Checks are Performed in the Right Location)
 [^6]: [[src 2026-11-29 auth-concepts docs]]: OWASP Authorization (Exit Safely when Authorization Checks Fail; Implement Appropriate Logging; Create Unit and Integration Test Cases)
+
+> [!lesson-nav] Auth Concepts · 9 of 11
+> [[Auth Concepts OAuth and OIDC|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts Scenario - Revoke Access Immediately|Next → Scenario - Revoke Access Immediately]]

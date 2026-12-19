@@ -87,3 +87,6 @@ Make two tasks depend on tags. Does that form a cycle?
 [[_JavaScript|JavaScript]] · [[JavaScript Graph Traversal and Shortest Paths]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] — Algorithms · MIT 6.006 lecture 10 and [[Programming Fundamentals Graphs, BFS and DFS]]. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 42 of 62
+> [[JavaScript Graph Traversal and Shortest Paths|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Backtracking and Subsets|Next → Backtracking and Subsets]]

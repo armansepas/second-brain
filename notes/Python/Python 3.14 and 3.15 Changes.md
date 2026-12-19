@@ -210,3 +210,6 @@ The hint is added by the traceback display: `str(e)` is still just `'list' objec
 [^14]: [[src 2026-11-30 python docs]]: howto/free-threading-python.rst (intro)
 [^15]: [[src 2026-11-30 python docs]]: whatsnew/3.15.rst, "PEP 799: A dedicated profiling package"
 [^16]: [[src 2026-11-30 python docs]]: whatsnew/3.15.rst, "PEP 829: Package startup configuration files"
+
+> [!lesson-nav] Python · 28 of 54
+> [[Python Testing with pytest|← Previous]] · [[_Python|Topic map]] · [[Python Sorting and Ranking|Next → Sorting and Ranking]]

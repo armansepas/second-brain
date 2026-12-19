@@ -167,3 +167,6 @@ export class Queue<T> {
 [^1]: [[src 2026-11-30 programming-fundamentals docs]]: MIT 6.006 L2 (sequence interface, arrays, linked lists, dynamic arrays, amortized analysis)
 [^2]: [[src 2026-11-30 programming-fundamentals docs]]: Python `collections` docs (`deque`)
 [^3]: [[src 2026-11-30 programming-fundamentals docs]]: Go spec (Slice types)
+
+> [!lesson-nav] Programming Fundamentals · 4 of 14
+> [[Programming Fundamentals Big-O and Complexity|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Hash Maps and Sets|Next → Hash Maps and Sets]]

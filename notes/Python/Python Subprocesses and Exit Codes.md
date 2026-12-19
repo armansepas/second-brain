@@ -58,3 +58,6 @@ Captured output accumulates in memory. Redirect a large export to a file. Keep s
 [[Python Standard Library Highlights]] · [[Python Paths and Atomic Files]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — subprocess.run and exceptions.
+
+> [!lesson-nav] Python · 38 of 54
+> [[Python SQLite Transactions|← Previous]] · [[_Python|Topic map]] · [[Python Threads Processes and Interpreters|Next → Threads Processes and Interpreters]]

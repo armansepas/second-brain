@@ -548,3 +548,6 @@ sequenceDiagram
 [^12]: `@hono/node-server` README, https://github.com/honojs/node-server (fetched 2026-11-29, commit `3c19634`; v2.1.11): `serve({ fetch: app.fetch, port })`
 [^13]: [[src 2026-11-29 web-platform docs]]: Using HTTP cookies (regenerate session cookies on authentication, third-party cookie blocking)
 [^14]: [[src 2026-11-29 web-platform docs]]: HTTP response status codes (401, 403, 415)
+
+> [!lesson-nav] Web Platform · 10 of 10
+> [[Web Platform IndexedDB|← Previous]] · [[_Web Platform|Topic map]] · [[_JavaScript|Next → JavaScript]]

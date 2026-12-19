@@ -157,3 +157,6 @@ That object plugs straight into a TanStack Form `onSubmitAsync` result as `{ fie
 [^1]: [[src 2026-11-29 zod docs]]: error-formatting (treeifyError, prettifyError, flattenError)
 [^2]: [[src 2026-11-29 zod docs]]: error-customization (The error param, Include input in issues)
 [^3]: [[src 2026-11-29 zod docs]]: error-customization (Error precedence)
+
+> [!lesson-nav] Zod · 6 of 8
+> [[Zod Refinements and Transforms|← Previous]] · [[_Zod|Topic map]] · [[Zod Scenario - Validate Job Postings from an ATS Webhook|Next → Scenario - Validate Job Postings from an ATS Webhook]]

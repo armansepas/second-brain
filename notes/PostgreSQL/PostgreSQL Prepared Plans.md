@@ -67,3 +67,6 @@ ROLLBACK;
 [[SQL Indexes]] · [[PostgreSQL Statistics and Selectivity]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 8 of 21
+> [[PostgreSQL Index Methods and Visibility|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Partitioning and Retention|Next → Partitioning and Retention]]

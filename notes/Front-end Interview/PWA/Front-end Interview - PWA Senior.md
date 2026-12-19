@@ -208,3 +208,6 @@ tags: [interview, front-end-interview, pwa]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - PWA Basics]] · [[Front-end Interview - PWA Intermediate]] · [[Front-end Interview - PWA Expert]]
+
+> [!lesson-nav] Front-end Interview · 31 of 63
+> [[Front-end Interview - PWA Intermediate|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - PWA Expert|Next → PWA Expert]]

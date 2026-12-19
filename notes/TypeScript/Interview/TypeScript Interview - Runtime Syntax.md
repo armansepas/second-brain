@@ -120,3 +120,6 @@ questions: 12
 ## Related
 
 [[_TypeScript Interview|All TypeScript interviews]] · [[_TypeScript|Study path]]
+
+> [!lesson-nav] TypeScript Interview · 9 of 12
+> [[TypeScript Interview - Classes and Decorators|← Previous]] · [[_TypeScript Interview|Interview map]] · [[TypeScript Interview - Modules and Packages|Next → Modules and Packages]]

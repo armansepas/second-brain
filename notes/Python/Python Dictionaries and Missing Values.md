@@ -60,3 +60,6 @@ Using `value or fallback` also replaces zero, False and empty text. It can chang
 [[Python Loops and Lists]] · [[Python Functions from Scratch]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — tutorial data structures, dictionaries and standard mapping operations.
+
+> [!lesson-nav] Python · 7 of 54
+> [[Python Slicing and Unpacking|← Previous]] · [[_Python|Topic map]] · [[Python Functions from Scratch|Next → Functions from Scratch]]

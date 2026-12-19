@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_FastAPI Interview]] · [[_FastAPI]]
+
+> [!lesson-nav] FastAPI Interview · 2 of 6
+> [[FastAPI Interview - HTTP Contracts|← Previous]] · [[_FastAPI Interview|Interview map]] · [[FastAPI Interview - Job Operations|Next → Job Operations]]

@@ -162,3 +162,6 @@ State libraries like [[_Zustand|Zustand]] are built on this Hook pattern.
 [^5]: [[src 2026-11-29 react docs]]: learn/reusing-logic-with-custom-hooks
 [^6]: [[src 2026-11-29 react docs]]: reference/useSyncExternalStore (Parameters, Caveats)
 [^7]: [[src 2026-11-29 react docs]]: reference/useDebugValue
+
+> [!lesson-nav] React · 7 of 12
+> [[React Refs and the DOM|← Previous]] · [[_React|Topic map]] · [[React Memoization|Next → Memoization]]

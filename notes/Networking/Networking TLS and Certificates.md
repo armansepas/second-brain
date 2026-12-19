@@ -242,3 +242,6 @@ http {
 [^11]: [[src 2026-11-29 networking docs]]: Let's Encrypt FAQ; blog "Decreasing Certificate Lifetimes to 45 Days" (2025-12-02); blog "64-Day Certificate Lifetimes Coming Feb 2027" (2026-10-07)
 [^12]: [[src 2026-11-29 networking docs]]: Let's Encrypt blog "OCSP Service Has Reached End of Life" (2025-08-06)
 [^13]: [[src 2026-11-29 networking docs]]: nginx `ngx_http_acme_module` docs; Let's Encrypt blog "Native ACME Support Comes to NGINX" (2025-09-11)
+
+> [!lesson-nav] Networking · 6 of 9
+> [[Networking Routing NAT and Proxies|← Previous]] · [[_Networking|Topic map]] · [[Networking HTTP Versions|Next → HTTP Versions]]

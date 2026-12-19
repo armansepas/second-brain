@@ -181,3 +181,6 @@ Fix it with a size limit (an LRU, see [[Caching In-Memory LRU vs Redis]]), a TTL
 [^4]: [[src 2026-11-30 programming-fundamentals docs]]: MDN, *JavaScript data types and data structures* (primitive values)
 [^5]: [[src 2026-11-30 programming-fundamentals docs]]: Go FAQ (heap or stack) and *A Guide to the Go Garbage Collector*
 [^6]: [[src 2026-11-30 programming-fundamentals docs]]: V8 blog, *Trash talk: the Orinoco garbage collector*
+
+> [!lesson-nav] Programming Fundamentals · 2 of 14
+> [[Programming Fundamentals How Programs Run|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Big-O and Complexity|Next → Big-O and Complexity]]

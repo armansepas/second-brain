@@ -31,3 +31,6 @@ tags: [enriched, fastapi-interview]
 ## Return to the lessons
 
 [[_FastAPI|FastAPI]]
+
+> [!lesson-nav] FastAPI Interview
+> [[FastAPI What Is New|← Previous]] · [[index|All topics]] · [[FastAPI Interview - HTTP Contracts|Next → HTTP Contracts]]

@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 6 of 11
+> [[PostgreSQL Interview - Data Layout|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[PostgreSQL Interview - Tenant Boundaries|Next → Tenant Boundaries]]

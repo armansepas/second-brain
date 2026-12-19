@@ -217,3 +217,6 @@ Real view from `apps/api` behind that config: `"host":"jobs.example.com"`, `"xFo
 [^2]: [[src 2026-11-29 networking docs]]: nginx core module, `location`
 [^3]: [[src 2026-11-29 networking docs]]: nginx proxy module, `proxy_pass`
 [^4]: [[src 2026-11-29 networking docs]]: nginx proxy module, `proxy_set_header`
+
+> [!lesson-nav] Networking · 8 of 9
+> [[Networking HTTP Versions|← Previous]] · [[_Networking|Topic map]] · [[Networking NGINX in Production|Next → NGINX in Production]]

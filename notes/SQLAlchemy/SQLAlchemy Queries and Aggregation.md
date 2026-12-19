@@ -103,3 +103,6 @@ Compare count(Application.id) with count(*) for the same outer join. The latter 
 [[SQLAlchemy Relationship Loading]] · [[_PostgreSQL]] · [[FastAPI Local Lab]] · [[_SQLAlchemy]]
 
 [^1]: [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 fastapi and pydantic]] — ORM querying guide, SELECT, DML and SQL functions.
+
+> [!lesson-nav] SQLAlchemy · 5 of 9
+> [[SQLAlchemy Transactions and Flush|← Previous]] · [[_SQLAlchemy|Topic map]] · [[SQLAlchemy Relationship Loading|Next → Relationship Loading]]

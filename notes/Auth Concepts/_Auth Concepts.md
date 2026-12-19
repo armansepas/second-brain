@@ -96,3 +96,6 @@ flowchart LR
 - OAuth 2.1 (still an IETF draft), device flow, client credentials, SAML
 - ABAC/ReBAC policy engines and multi-tenant authorization
 - Content Security Policy in depth (belongs in Web Platform)
+
+> [!lesson-nav] Auth Concepts
+> [[Node Backend Testing|← Previous]] · [[index|All topics]] · [[Auth Concepts Overview|Next → Overview]]

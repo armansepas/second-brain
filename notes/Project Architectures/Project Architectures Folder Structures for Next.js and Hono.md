@@ -232,3 +232,6 @@ serve({ fetch: app.fetch, port: Number(process.env.PORT ?? 3001) })
 [^1]: [[src 2026-11-29 project-architectures docs]]: Next.js docs, "Project structure and organization → Organizing your project" and "Examples".
 [^2]: [[src 2026-11-29 project-architectures docs]]: FSD, "Usage with Next.js".
 [^3]: [[src 2026-11-29 project-architectures docs]]: Hono docs, "Best Practices → Building a larger application".
+
+> [!lesson-nav] Project Architectures · 11 of 12
+> [[Project Architectures Monorepo vs Polyrepo|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Choosing an Architecture|Next → Choosing an Architecture]]

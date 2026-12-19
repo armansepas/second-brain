@@ -64,3 +64,6 @@ Reuse a client across a batch and close it at the batch boundary. A pool timeout
 [[Python Requests and HTTP Status]] · [[_Web Scraping]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — HTTPX clients, async support, transports and timeouts.
+
+> [!lesson-nav] Python · 47 of 54
+> [[Python Requests and HTTP Status|← Previous]] · [[_Python|Topic map]] · [[Python Beautiful Soup Selectors|Next → Beautiful Soup Selectors]]

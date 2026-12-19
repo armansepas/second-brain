@@ -136,3 +136,6 @@ Bins include the right edge by default, so 60,000 falls in `<60k`.
 [^2]: [[src 2026-11-29 pandas docs]]: reshaping (`pivot_table`, Adding margins)
 [^3]: [[src 2026-11-29 pandas docs]]: reshaping (`crosstab`)
 [^4]: [[src 2026-11-29 pandas docs]]: reshaping (`cut`)
+
+> [!lesson-nav] pandas · 10 of 13
+> [[pandas Merge Join and Concat|← Previous]] · [[_pandas|Topic map]] · [[pandas Time Series Basics|Next → Time Series Basics]]

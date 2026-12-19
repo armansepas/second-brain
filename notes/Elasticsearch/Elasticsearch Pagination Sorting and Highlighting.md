@@ -227,3 +227,6 @@ The highlight marks the **original** words that matched after analysis: `Build` 
 [^3]: [[src 2026-12-01 elasticsearch docs]]: docs-content `solutions/search/the-search-api.md` (Track total hits)
 [^4]: [[src 2026-12-01 elasticsearch docs]]: es reference `elasticsearch/rest-apis/highlighting.md`
 [^5]: [[src 2026-12-01 elasticsearch docs]]: es reference `elasticsearch/rest-apis/highlighting-settings.md`
+
+> [!lesson-nav] Elasticsearch · 8 of 15
+> [[Elasticsearch Relevance Tuning|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Aggregations|Next → Aggregations]]

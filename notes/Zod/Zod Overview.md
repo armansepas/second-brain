@@ -130,3 +130,6 @@ A library that accepts "any Standard Schema" can take a Zod schema without a spe
 [^3]: [[src 2026-11-29 zod docs]]: api (Coercion, Stringbools, Defaults)
 [^4]: [[src 2026-11-29 zod docs]]: library-authors
 [^5]: [[src 2026-11-29 zod docs]]: index (Requirements)
+
+> [!lesson-nav] Zod · 1 of 8
+> [[_Zod|← Previous]] · [[_Zod|Topic map]] · [[Zod Basics|Next → Basics]]

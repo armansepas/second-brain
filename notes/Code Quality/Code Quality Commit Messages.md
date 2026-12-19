@@ -114,3 +114,6 @@ pnpm exec commitlint --from HEAD~1 --to HEAD --verbose                 # check t
 
 [^1]: [[src 2026-11-29 code-quality docs]]: commitlint local-setup (Add hook, Test)
 [^2]: [[src 2026-11-29 code-quality docs]]: commitlint getting-started
+
+> [!lesson-nav] Code Quality · 9 of 10
+> [[Code Quality Git Hooks|← Previous]] · [[_Code Quality|Topic map]] · [[Code Quality CI|Next → CI]]

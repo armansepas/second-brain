@@ -127,3 +127,6 @@ pandas 3.0 needs Python 3.11+, and 3.1 needs NumPy 2.0.2+.[^3] PyArrow (*no topi
 [^1]: [[src 2026-11-29 pandas docs]]: io (reader/writer table)
 [^2]: [[src 2026-11-29 pandas docs]]: dsintro (Series, DataFrame, alignment)
 [^3]: [[src 2026-11-29 pandas docs]]: whatsnew v3.0.0 and v3.1.0 (string dtype, Copy-on-Write, minimum versions)
+
+> [!lesson-nav] pandas · 1 of 13
+> [[_pandas|← Previous]] · [[_pandas|Topic map]] · [[pandas Series and DataFrame|Next → Series and DataFrame]]

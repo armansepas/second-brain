@@ -189,3 +189,6 @@ slices.SortStableFunc(jobs, func(x, y Job) int { return cmp.Compare(x.SalaryMax,
 [^5]: [[src 2026-11-30 programming-fundamentals docs]]: MDN `Array.prototype.sort`, ECMA-262 Introduction (ES2019 stable sort)
 [^6]: [[src 2026-11-30 programming-fundamentals docs]]: V8 blog, *Getting things sorted in V8*, and V8 `array-sort.tq` at 14.6.202.34 vs main
 [^7]: [[src 2026-11-30 programming-fundamentals docs]]: CPython `Objects/listsort.txt` and Python *Sorting Techniques*
+
+> [!lesson-nav] Programming Fundamentals · 8 of 14
+> [[Programming Fundamentals Graphs, BFS and DFS|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Recursion and Dynamic Programming|Next → Recursion and Dynamic Programming]]

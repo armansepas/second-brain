@@ -192,3 +192,6 @@ See [[SQL Transactions and Isolation]].
 [^8]: [[src 2026-11-29 sql docs]]: drizzle `pg/indexes-constraints` (Unique, Check)
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 4 of 20
+> [[SQL Normalization|← Previous]] · [[_SQL|Topic map]] · [[SQL Nulls and Predicates|Next → Nulls and Predicates]]

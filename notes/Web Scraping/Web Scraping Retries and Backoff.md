@@ -144,3 +144,6 @@ def get_with_retry(client: httpx.Client, url: str, max_attempts: int = 5) -> htt
 [^2]: [[src 2026-11-29 web-scraping docs]]: RFC 6585 §4 (429 Too Many Requests)
 [^3]: [[src 2026-11-29 web-scraping docs]]: RFC 9110 §9.2.2 (Idempotent Methods)
 [^4]: [[src 2026-11-29 web-scraping docs]]: RFC 9110 §10.2.3 (Retry-After)
+
+> [!lesson-nav] Web Scraping · 6 of 10
+> [[Web Scraping Politeness and Legality|← Previous]] · [[_Web Scraping|Topic map]] · [[Web Scraping Pagination|Next → Pagination]]

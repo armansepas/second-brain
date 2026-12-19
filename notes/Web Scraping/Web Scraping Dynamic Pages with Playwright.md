@@ -168,3 +168,6 @@ Now you know the endpoint, and you can drop the browser and call it with httpx (
 [^7]: [[src 2026-11-29 web-scraping docs]]: Playwright network (Network events, `expect_response`)
 [^8]: [[src 2026-11-29 web-scraping docs]]: Playwright browsers (Google Chrome & Microsoft Edge)
 [^9]: [[src 2026-11-29 web-scraping docs]]: Playwright release notes 1.65 (Announcements)
+
+> [!lesson-nav] Web Scraping · 8 of 10
+> [[Web Scraping Pagination|← Previous]] · [[_Web Scraping|Topic map]] · [[Web Scraping Use an API Instead|Next → Use an API Instead]]

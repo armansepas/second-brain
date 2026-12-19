@@ -88,3 +88,6 @@ A different format for topics that only one or two postings ask for: nested call
 ## Related topics
 
 [[_JavaScript|JavaScript]] · [[_TypeScript|TypeScript]] · [[_React|React]] · [[_Auth Concepts|Auth Concepts]] · [[_Web Platform|Web Platform]] · [[_Caching|Caching]] · [[_Git|Git]] · [[_Project Architectures|Project Architectures]] · [[_System Design|System Design]]
+
+> [!lesson-nav] Front-end Interview
+> [[TanStack Form Options Cheatsheet|← Previous]] · [[index|All topics]] · [[Front-end Interview - JavaScript Basics|Next → JavaScript Basics]]

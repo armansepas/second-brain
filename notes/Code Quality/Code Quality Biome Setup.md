@@ -188,3 +188,6 @@ pnpm exec biome migrate eslint --write     # ports rules Biome has (identical on
 [^5]: [[src 2026-11-29 code-quality docs]]: Biome big-projects (Monorepo)
 [^6]: [[src 2026-11-29 code-quality docs]]: Biome migrate-from-other-tools
 [^7]: [[src 2026-11-29 code-quality docs]]: Biome linter (CLI caution)
+
+> [!lesson-nav] Code Quality · 3 of 10
+> [[Code Quality Choosing a Toolchain|← Previous]] · [[_Code Quality|Topic map]] · [[Code Quality Biome Linting|Next → Biome Linting]]

@@ -120,3 +120,6 @@ questions: 12
 ## Related
 
 [[_TypeScript Interview|All TypeScript interviews]] · [[_TypeScript|Study path]]
+
+> [!lesson-nav] TypeScript Interview · 1 of 12
+> [[_TypeScript Interview|← Previous]] · [[_TypeScript Interview|Interview map]] · [[TypeScript Interview - Narrowing and Trust|Next → Narrowing and Trust]]

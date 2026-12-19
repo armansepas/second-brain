@@ -183,3 +183,6 @@ Why it's only defense in depth:[^3]
 [^4]: [[src 2026-11-29 auth-concepts docs]]: OWASP CSRF (Synchronizer Token Pattern; Signed Double-Submit Cookie; Naive Double-Submit Cookie)
 [^5]: [[src 2026-11-29 auth-concepts docs]]: OWASP Authentication (Require Re-authentication for Sensitive Features)
 [^6]: [[src 2026-11-29 auth-concepts docs]]: OWASP CSRF (Possible CSRF Vulnerabilities in Login Forms)
+
+> [!lesson-nav] Auth Concepts · 4 of 11
+> [[Auth Concepts Sessions and Cookies|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts JWT|Next → JWT]]

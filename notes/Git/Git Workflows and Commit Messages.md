@@ -125,3 +125,6 @@ The `type(scope): subject` format is **Conventional Commits**, enforced with com
 [^4]: [[src 2026-11-30 git docs]]: git-commit(1), Discussion
 [^5]: [[src 2026-11-30 git docs]]: Git SubmittingPatches, Describe your changes well
 [^6]: [[src 2026-11-30 git docs]]: config `blame.ignoreRevsFile`
+
+> [!lesson-nav] Git · 12 of 13
+> [[Git Stash Worktrees and Bisect|← Previous]] · [[_Git|Topic map]] · [[Git SSH Authentication|Next → SSH Authentication]]

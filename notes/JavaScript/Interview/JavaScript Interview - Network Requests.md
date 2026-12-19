@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Fetch and Cancellation]] · [[JavaScript Axios and Native Fetch]] · [[JavaScript Retry and Cancellation Policy]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 10 of 17
+> [[JavaScript Interview - Promises and the Event Loop|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Concurrency Control|Next → Concurrency Control]]

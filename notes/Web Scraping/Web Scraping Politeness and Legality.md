@@ -165,3 +165,6 @@ RFC 9309 says the product token SHOULD be part of your `User-Agent` header.[^2] 
 [^1]: [[src 2026-11-29 web-scraping docs]]: RFC 9309 §1, §2.2.2, §2.2.3, §2.2.4, §2.3, §2.3.1.3, §2.3.1.4, §2.4, §2.5
 [^2]: [[src 2026-11-29 web-scraping docs]]: RFC 9309 §2.2.1 (user-agent line, product token)
 [^3]: [[src 2026-11-29 web-scraping docs]]: Python 3.14 `urllib.robotparser`
+
+> [!lesson-nav] Web Scraping · 5 of 10
+> [[Web Scraping CSS Selectors|← Previous]] · [[_Web Scraping|Topic map]] · [[Web Scraping Retries and Backoff|Next → Retries and Backoff]]

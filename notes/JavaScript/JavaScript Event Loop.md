@@ -177,3 +177,6 @@ Schedule both callbacks inside one timer instead.
 [^3]: [[src 2026-11-29 javascript docs]]: MDN, async function
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — Node process, timers and MDN execution model. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 7 of 62
+> [[JavaScript Modules|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Promises and Async Await|Next → Promises and Async Await]]

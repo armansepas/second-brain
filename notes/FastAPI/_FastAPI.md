@@ -77,3 +77,6 @@ Show an isolated tenant, a duplicate submission and a failed delivery that can b
 ## Coverage
 
 2026-12-16 · 0.168.1, Uvicorn 0.57.0 and HTTPX2 2.18.1 · [[FastAPI What Is New]]. The Runbook Assistant is the primary path. The Job Board remains a separate reference. See [[src 2026-12-16 langchain and langgraph]] and [[src 2026-12-16 pgvector and rag services]]. Source versions and evidence are in [[src 2026-12-16 fastapi and pydantic]] and [[src 2026-12-16 sqlalchemy and alembic]] and [[src 2026-12-16 python libraries]].
+
+> [!lesson-nav] FastAPI
+> [[SQLAlchemy Interview - Queries and Concurrency|← Previous]] · [[index|All topics]] · [[FastAPI First Route|Next → First Route]]

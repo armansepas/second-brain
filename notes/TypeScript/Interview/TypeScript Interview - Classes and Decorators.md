@@ -120,3 +120,6 @@ questions: 12
 ## Related
 
 [[_TypeScript Interview|All TypeScript interviews]] · [[_TypeScript|Study path]]
+
+> [!lesson-nav] TypeScript Interview · 8 of 12
+> [[TypeScript Interview - Inference Contracts|← Previous]] · [[_TypeScript Interview|Interview map]] · [[TypeScript Interview - Runtime Syntax|Next → Runtime Syntax]]

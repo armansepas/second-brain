@@ -67,3 +67,6 @@ flowchart LR
 [[SQL Indexes]] · [[PostgreSQL Statistics and Selectivity]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 5 of 21
+> [[PostgreSQL Vacuum and Freezing|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Statistics and Selectivity|Next → Statistics and Selectivity]]

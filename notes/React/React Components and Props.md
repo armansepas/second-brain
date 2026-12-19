@@ -144,3 +144,6 @@ Given the same props, state and context, a component returns the same JSX, and i
 [^3]: [[src 2026-11-29 react docs]]: learn/conditional-rendering
 [^4]: [[src 2026-11-29 react docs]]: learn/rendering-lists
 [^5]: [[src 2026-11-29 react docs]]: reference/rules (components and hooks must be pure; React calls components)
+
+> [!lesson-nav] React · 2 of 12
+> [[React Overview|← Previous]] · [[_React|Topic map]] · [[React State and Rendering|Next → State and Rendering]]

@@ -64,3 +64,6 @@ The arithmetic explains the first estimate. One company covers 1% of the fixture
 [[SQL Aggregation]] · [[PostgreSQL Prepared Plans]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 6 of 21
+> [[PostgreSQL Explain Analyze and Buffers|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Index Methods and Visibility|Next → Index Methods and Visibility]]

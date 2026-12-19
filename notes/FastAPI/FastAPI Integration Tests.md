@@ -155,3 +155,6 @@ Change the other token’s organization to 1. The cross-tenant assertion should 
 [[FastAPI Application Workflow]] · [[Python pytest Isolation]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI testing lifespan, Starlette TestClient via FastAPI, pytest and unittest.mock.
+
+> [!lesson-nav] FastAPI · 20 of 25
+> [[FastAPI Errors and OpenAPI|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Outbox Worker|Next → Outbox Worker]]

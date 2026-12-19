@@ -193,3 +193,6 @@ Real run (fresh 1 s, stale 10 s, 200 ms load): cold read 200 ms; the read after 
 [^4]: [[src 2026-11-29 caching docs]]: lru-cache 11.5.4 `fetch()` type docs
 [^5]: [[src 2026-11-29 caching docs]]: Redis and Valkey `SET` (Patterns), Redis `DELEX`, Valkey `DELIFEQ` and `DELEX`
 [^6]: [[src 2026-11-29 caching docs]]: RFC 5861 §3
+
+> [!lesson-nav] Caching · 5 of 11
+> [[Caching TTL and Invalidation|← Previous]] · [[_Caching|Topic map]] · [[Caching In-Memory LRU vs Redis|Next → In-Memory LRU vs Redis]]

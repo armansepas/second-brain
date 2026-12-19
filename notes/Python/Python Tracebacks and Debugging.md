@@ -66,3 +66,6 @@ A conversion error is different from a missing field. Catch `ValueError` around 
 [[Python Loops and Lists]] · [[Python Exceptions and Context Managers]] · [[Python Functions Closures and Decorators]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — tutorial errors and control flow, library pdb and built-in breakpoint.
+
+> [!lesson-nav] Python · 9 of 54
+> [[Python Functions from Scratch|← Previous]] · [[_Python|Topic map]] · [[Python First Importable Module|Next → First Importable Module]]

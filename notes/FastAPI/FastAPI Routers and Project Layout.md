@@ -71,3 +71,6 @@ Create an empty app/__init__.py. Add a second router for reports and include it 
 [[Python Modules Packages and Imports]] · [[FastAPI Lifespan and Dependencies]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — bigger applications, router inclusion and path operation configuration.
+
+> [!lesson-nav] FastAPI · 10 of 25
+> [[FastAPI Request Parameters|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Lifespan and Dependencies|Next → Lifespan and Dependencies]]

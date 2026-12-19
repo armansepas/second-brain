@@ -156,3 +156,6 @@ process.on('uncaughtException', (err, origin) => {
 [^4]: [[src 2026-11-29 node-backend docs]]: events (Error events, Capture rejections of promises)
 [^5]: [[src 2026-11-29 node-backend docs]]: cli (`--unhandled-rejections=mode`)
 [^6]: [[src 2026-11-29 node-backend docs]]: Express 5 "Error handling" (default error handler, `res.headersSent`)
+
+> [!lesson-nav] Node Backend · 7 of 12
+> [[Node Backend Middleware|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Structured Logging|Next → Structured Logging]]

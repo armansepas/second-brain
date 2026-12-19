@@ -128,3 +128,6 @@ router.get('/jobs/export.ndjson', async ({ res }) => {
 
 [^1]: [[src 2026-11-29 node-backend docs]]: stream (Types of streams, Buffering, `stream.pipeline`, `getDefaultHighWaterMark`, `readable.pipe` caveat)
 [^2]: [[src 2026-11-29 node-backend docs]]: learn "Backpressuring in Streams"
+
+> [!lesson-nav] Node Backend · 10 of 12
+> [[Node Backend Graceful Shutdown|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Fetch|Next → Fetch]]

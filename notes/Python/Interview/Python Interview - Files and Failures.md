@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Python Interview]] · [[_Python]]
+
+> [!lesson-nav] Python Interview · 6 of 10
+> [[Python Interview - Iteration and Algorithms|← Previous]] · [[_Python Interview|Interview map]] · [[Python Interview - Concurrency|Next → Concurrency]]

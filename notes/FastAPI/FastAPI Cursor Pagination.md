@@ -68,3 +68,6 @@ Try replacing > with >= on the local branch. The last item repeats. With a one-i
 [[Python Sorting and Ranking]] · [[_PostgreSQL]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI query constraints and SQLAlchemy SELECT ordering and limiting.
+
+> [!lesson-nav] FastAPI · 15 of 25
+> [[FastAPI Create and Response Models|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Patch Semantics|Next → Patch Semantics]]

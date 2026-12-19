@@ -242,3 +242,6 @@ describe({"salary": "€50k–70k"}), describe({"title": "Dev", "remote": True})
 [^12]: [[src 2026-11-30 python docs]]: reference/expressions.rst, "Unpacking in comprehensions"; whatsnew/3.15.rst, "PEP 798"
 [^13]: [[src 2026-11-30 python docs]]: reference/compound_stmts.rst, "The match statement", "Mapping Patterns"
 [^14]: [[src 2026-11-30 python docs]]: builtins/stdtypes.rst, "Lists" (`list.sort`)
+
+> [!lesson-nav] Python · 13 of 54
+> [[Python Objects Names and Mutability|← Previous]] · [[_Python|Topic map]] · [[Python Unicode and Encodings|Next → Unicode and Encodings]]

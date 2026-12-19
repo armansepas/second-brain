@@ -151,3 +151,6 @@ Start with [[Python Interview - First Programs#Easy|the opening questions]]. Aft
 - The 3.16 changes (in alpha as of 2026-11)
 
 Source: [[src 2026-11-30 python docs]]
+
+> [!lesson-nav] Python
+> [[Go Testing and Tooling|← Previous]] · [[index|All topics]] · [[Python Setup with uv|Next → Setup with uv]]

@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Strings and Unicode]] · [[JavaScript Regular Expressions]] · [[JavaScript Internationalization]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 7 of 17
+> [[JavaScript Interview - Collections and Iteration|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Time and Scheduling|Next → Time and Scheduling]]

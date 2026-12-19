@@ -63,3 +63,6 @@ Restart only the API, keeping both databases running. Repeat the same question. 
 [[LangGraph Parallel Specialists]] · [[FastAPI Outbox Worker]] · [[FastAPI RAG Local Lab]] · [[_LangGraph]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — LangGraph persistence, threads, stores and graph compilation.
+
+> [!lesson-nav] LangGraph · 4 of 5
+> [[LangGraph Answer Assembly|← Previous]] · [[_LangGraph|Topic map]] · [[LangGraph What Is New|Next → What Is New]]

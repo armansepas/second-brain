@@ -639,3 +639,6 @@ All 12 files, exactly as tested (comments added afterwards).
 [^3]: [[src 2026-11-29 tanstack form docs]]: reactivity
 [^4]: [[src 2026-11-29 tanstack form docs]]: async-initial-values
 [^5]: [[src 2026-11-29 tanstack form docs]]: ui-libraries
+
+> [!lesson-nav] TanStack Form · 8 of 11
+> [[TanStack Form Composition|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Scenario - Standardize Forms Across an App|Next → Scenario - Standardize Forms Across an App]]

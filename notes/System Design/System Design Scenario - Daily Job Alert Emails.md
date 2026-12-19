@@ -656,3 +656,6 @@ In production, give the digest less than the whole budget (say 8 of 10 requests/
 [^13]: [[src 2026-11-29 system-design scenario docs]]: Resend unsubscribe (RFC 8058, Gmail and Yahoo, 5,000 messages/day)
 [^14]: [[src 2026-11-29 system-design scenario docs]]: Resend errors (400 `validation_error`, 429 `rate_limit_exceeded`, 500 `application_error`, 503 `service_unavailable`)
 [^15]: [[src 2026-11-29 system-design docs]]: SRE book ch. 6 (Four Golden Signals)
+
+> [!lesson-nav] System Design · 13 of 13
+> [[System Design Interview Playbook|← Previous]] · [[_System Design|Topic map]]

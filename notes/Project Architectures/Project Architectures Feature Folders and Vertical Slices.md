@@ -143,3 +143,6 @@ export function sliceApp(pool: pg.Pool) {
 [^1]: [[src 2026-11-29 project-architectures docs]]: Bogard, "Vertical Slice Architecture".
 [^2]: [[src 2026-11-29 project-architectures docs]]: Martin, "Screaming Architecture".
 [^3]: [[src 2026-11-29 project-architectures docs]]: Hono docs, "Best Practices".
+
+> [!lesson-nav] Project Architectures · 7 of 12
+> [[Project Architectures Domain-Driven Design Basics|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Feature-Sliced Design|Next → Feature-Sliced Design]]

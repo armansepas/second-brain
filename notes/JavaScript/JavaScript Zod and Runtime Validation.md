@@ -77,3 +77,6 @@ Change the id to whitespace and require an actual nonblank value.
 [[_JavaScript|JavaScript]] · [[JavaScript Lodash and Native Utilities]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript libraries]] — package · Zod 4.6.7 basics and object schemas. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 47 of 62
+> [[JavaScript Lodash and Native Utilities|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Date Fns and Native Dates|Next → Date Fns and Native Dates]]

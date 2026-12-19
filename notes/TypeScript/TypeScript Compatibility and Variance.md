@@ -61,3 +61,6 @@ console.log(paid.show({title:"QA", salary:90}));
 [[TypeScript Functions and Overloads]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 10 of 30
+> [[TypeScript Generics|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript satisfies and as const|Next → satisfies and as const]]

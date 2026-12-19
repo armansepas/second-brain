@@ -65,3 +65,6 @@ These are preview migration checks based on the RC announcement. The target test
 Compare [npm release tags](https://registry.npmjs.org/typescript/dist-tags) and [Microsoft announcements](https://devblogs.microsoft.com/typescript/) with this checkpoint. Review any intervening migration notes, rerun the target comparison and the package consumer, and record changes here before revising [[_TypeScript Interview|interview answers]].
 
 [^1]: [[src 2026-12-16 typescript projects and releases#Compiler releases]] and [[src 2026-12-16 typescript projects and releases#Preview compatibility]].
+
+> [!lesson-nav] TypeScript · 30 of 30
+> [[TypeScript Capstone - Job Board Domain and API Client|← Previous]] · [[_TypeScript|Topic map]] · [[_TypeScript Interview|Next → TypeScript Interview]]

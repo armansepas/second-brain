@@ -59,3 +59,6 @@ Empty text and zero mean different things. Ask again for a missing count. Preser
 [[Python First File and REPL]] · [[Python Decisions and Indentation]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — tutorial introduction, built-in functions int, input and bool, standard types.
+
+> [!lesson-nav] Python · 3 of 54
+> [[Python First File and REPL|← Previous]] · [[_Python|Topic map]] · [[Python Decisions and Indentation|Next → Decisions and Indentation]]

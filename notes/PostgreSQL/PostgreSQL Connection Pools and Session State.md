@@ -56,3 +56,6 @@ SELECT current_setting('work_mem'),pg_backend_pid();
 [[SQL Transactions and Isolation]] · [[PostgreSQL Roles and Row Security]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 14 of 21
+> [[PostgreSQL Roles and Row Security|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Monitoring and Incident Triage|Next → Monitoring and Incident Triage]]

@@ -83,3 +83,6 @@ Count values equal to t in two searches.
 [[_JavaScript|JavaScript]] · [[JavaScript Two Pointers and Sliding Windows]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] — Algorithms · Princeton binary search and [[Programming Fundamentals Searching and Sorting]]. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 36 of 62
+> [[JavaScript Two Pointers and Sliding Windows|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Stable Merge Sort|Next → Stable Merge Sort]]

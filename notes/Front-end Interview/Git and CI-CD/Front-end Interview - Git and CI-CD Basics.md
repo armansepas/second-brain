@@ -128,3 +128,6 @@ tags: [interview, front-end-interview, git-and-ci-cd]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Git and CI-CD Intermediate]] · [[Front-end Interview - Git and CI-CD Senior]] · [[Front-end Interview - Git and CI-CD Expert]]
+
+> [!lesson-nav] Front-end Interview · 45 of 63
+> [[Front-end Interview - Security and Auth Expert|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Git and CI-CD Intermediate|Next → Git and CI-CD Intermediate]]

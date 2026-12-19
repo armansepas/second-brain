@@ -92,3 +92,6 @@ Change QA to spaces. Inspect the error location. The leading index identifies th
 [[Pydantic Validators and Strictness]] · [[Python Type Hints and Type Checkers]] · [[FastAPI Local Lab]] · [[_Pydantic]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] — Pydantic models, fields, string constraints and type adapters.
+
+> [!lesson-nav] Pydantic · 1 of 5
+> [[_Pydantic|← Previous]] · [[_Pydantic|Topic map]] · [[Pydantic Validators and Strictness|Next → Validators and Strictness]]

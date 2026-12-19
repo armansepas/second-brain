@@ -166,3 +166,6 @@ Hardware gets cheaper, so parameters must rise. The usual approach is to "wait u
 [^4]: [[src 2026-11-29 auth-concepts docs]]: OWASP Authentication (Authentication Responses; Compare Password Hashes Using Safe Functions)
 [^5]: [[src 2026-11-29 auth-concepts docs]]: OWASP Password Storage (Upgrading the Work Factor; Upgrading Legacy Hashes; International Characters)
 [^6]: [[src 2026-11-29 auth-concepts docs]]: OWASP Password Storage (bcrypt → Input Limits, Pre-Hashing Passwords with bcrypt)
+
+> [!lesson-nav] Auth Concepts · 2 of 11
+> [[Auth Concepts Overview|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts Sessions and Cookies|Next → Sessions and Cookies]]

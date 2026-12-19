@@ -55,3 +55,6 @@ FROM pg_stat_replication;
 [[SQL Transactions and Isolation]] · [[PostgreSQL Standby Reads and WAIT]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 18 of 21
+> [[PostgreSQL WAL and Point in Time Recovery|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Standby Reads and WAIT|Next → Standby Reads and WAIT]]

@@ -283,3 +283,6 @@ tags: [interview, front-end-interview, react]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - React Basics]] · [[Front-end Interview - React Senior]] · [[Front-end Interview - React Expert]]
+
+> [!lesson-nav] Front-end Interview · 14 of 63
+> [[Front-end Interview - React Basics|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - React Senior|Next → React Senior]]

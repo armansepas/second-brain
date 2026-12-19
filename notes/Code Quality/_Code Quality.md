@@ -82,3 +82,6 @@ flowchart LR
 Biome GritQL and JavaScript plugins · Oxlint JS plugins (ESLint plugins in Oxlint) · Oxlint multi-file analysis and nested configs · Oxfmt embedded formatting and Tailwind class sorting · Vite+ · Lefthook and the pre-commit framework · commitlint custom rules and prompts · pre-push hooks · running checks through Turborepo caching
 
 Source: [[src 2026-11-29 code-quality docs]]
+
+> [!lesson-nav] Code Quality
+> [[Git SSH Authentication|← Previous]] · [[index|All topics]] · [[Code Quality Overview|Next → Overview]]

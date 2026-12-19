@@ -160,3 +160,6 @@ The docs recommend these options, so the checker rejects what Node can't strip.[
 [^2]: [[src 2026-11-29 node-backend docs]]: packages (Determining module system, Subpath imports)
 [^3]: [[src 2026-11-29 node-backend docs]]: typescript (Type stripping, TypeScript features, Importing types, Type stripping in dependencies, Paths aliases)
 [^4]: [[src 2026-11-29 node-backend docs]]: modules (Loading ECMAScript modules using `require()`)
+
+> [!lesson-nav] Node Backend · 3 of 12
+> [[Node Backend Event Loop|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Process and Config|Next → Process and Config]]

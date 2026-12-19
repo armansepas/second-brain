@@ -57,3 +57,6 @@ console.log(Step[1], Badge.label(State.Open), value);
 [[TypeScript Modules]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 19 of 30
+> [[TypeScript Decorators|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript JSX and Component Props|Next → JSX and Component Props]]

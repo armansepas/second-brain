@@ -208,3 +208,6 @@ Compare a new Listing with a structured clone.
 [^3]: [[src 2026-11-29 javascript docs]]: MDN, Private elements
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN private elements, inheritance and class fields. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 5 of 62
+> [[JavaScript this Keyword|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Modules|Next → Modules]]

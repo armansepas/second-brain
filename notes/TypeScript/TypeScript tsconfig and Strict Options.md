@@ -251,3 +251,6 @@ Continue with [[TypeScript Project References]].
 [^8]: [[src 2026-11-29 typescript docs]]: release notes 6.0 (Simple Default Changes; `rootDir` now defaults to `.`; `types` now defaults to `[]`)
 
 [^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 22 of 30
+> [[TypeScript Modules|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Declaration Files|Next → Declaration Files]]

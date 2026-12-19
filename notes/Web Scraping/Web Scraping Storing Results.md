@@ -197,3 +197,6 @@ The analysis itself belongs to [[_pandas|pandas]].
 
 [^1]: [[src 2026-11-29 web-scraping docs]]: Python 3.14 `csv` (DictWriter, footnote 1 on `newline=''`)
 [^2]: [[src 2026-11-29 web-scraping docs]]: Python 3.14 `json` (`ensure_ascii`)
+
+> [!lesson-nav] Web Scraping · 10 of 10
+> [[Web Scraping Use an API Instead|← Previous]] · [[_Web Scraping|Topic map]] · [[_pandas|Next → pandas]]

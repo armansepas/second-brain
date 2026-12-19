@@ -85,3 +85,6 @@ Append a new value during the first callback. Should it count?
 [[_JavaScript|JavaScript]] · [[JavaScript Array Method Selection]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN reduce, map, filter, sparse arrays and ECMA indexed collections. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 17 of 62
+> [[JavaScript Implementing Map Filter and Find|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Function Composition and Memoization|Next → Function Composition and Memoization]]

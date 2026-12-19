@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Stable Merge Sort]] · [[JavaScript Heaps and Top K]] · [[JavaScript Two Pointers and Sliding Windows]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 15 of 17
+> [[JavaScript Interview - Complexity and Searching|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Data Structures and Traversal|Next → Data Structures and Traversal]]

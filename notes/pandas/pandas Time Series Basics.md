@@ -150,3 +150,6 @@ Useful as a full calendar to `reindex` against, so missing months appear as 0.
 [^5]: [[src 2026-11-29 pandas docs]]: timeseries (Shifting / lagging)
 [^6]: [[src 2026-11-29 pandas docs]]: reshaping (`pivot_table` with `Grouper`); groupby (Grouping with a grouper specification)
 [^7]: [[src 2026-11-29 pandas docs]]: timeseries (Resampling, default `label` and `closed` warning)
+
+> [!lesson-nav] pandas · 11 of 13
+> [[pandas Pivot and Melt|← Previous]] · [[_pandas|Topic map]] · [[pandas Plotting|Next → Plotting]]

@@ -63,3 +63,6 @@ Inspect the Content-Type of each response. For a larger stream test with a real 
 [[Python CSV and JSON Lines]] · [[FastAPI Lifespan and Dependencies]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI JSON Lines, server-sent events, WebSockets and dependencies with yield.
+
+> [!lesson-nav] FastAPI · 23 of 25
+> [[FastAPI Middleware and CORS|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Deployment and Rollouts|Next → Deployment and Rollouts]]

@@ -157,3 +157,6 @@ EAFP avoids a real bug: with LBYL "in a multi-threaded environment … [there's]
 [^1]: [[src 2026-11-30 programming-fundamentals docs]]: *The Rust Programming Language*, ch. 9 *Error Handling* and 9.2
 [^2]: [[src 2026-11-30 programming-fundamentals docs]]: Go blog, *Errors are values* (Rob Pike, 2015)
 [^3]: [[src 2026-11-30 programming-fundamentals docs]]: Python glossary (EAFP, LBYL)
+
+> [!lesson-nav] Programming Fundamentals · 12 of 14
+> [[Programming Fundamentals SOLID and Clean Code|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Concurrency and Parallelism|Next → Concurrency and Parallelism]]

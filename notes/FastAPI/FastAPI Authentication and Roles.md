@@ -66,3 +66,6 @@ Run test_boundary. Then send the same valid body with each token. Keep the body 
 [[_Auth Concepts]] · [[FastAPI Tenant Isolation]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — security first steps, HTTPBearer reference and application tests.
+
+> [!lesson-nav] FastAPI · 12 of 25
+> [[FastAPI Lifespan and Dependencies|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Tenant Isolation|Next → Tenant Isolation]]

@@ -185,3 +185,6 @@ React DevTools shows a **"Memo ✨"** badge on compiled components, and the buil
 [^4]: [[src 2026-11-29 react docs]]: reference/eslint-plugin-react-hooks
 [^5]: [[src 2026-11-29 react docs]]: reference/react-compiler/directives, reference/react-compiler/compilationMode
 [^6]: [[src 2026-11-29 react docs]]: reference/memo (Do I still need React.memo if I use React Compiler?)
+
+> [!lesson-nav] React · 12 of 12
+> [[React Suspense and Error Boundaries|← Previous]] · [[_React|Topic map]] · [[_Zod|Next → Zod]]

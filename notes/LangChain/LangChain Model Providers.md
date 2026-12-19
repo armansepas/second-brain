@@ -70,3 +70,6 @@ First enable only chat. The existing lexical index remains usable. Next enable e
 [[LangChain Splitting and Embeddings]] · [[FastAPI RAG Evaluation]] · [[FastAPI RAG Local Lab]] · [[_LangChain]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — LangChain OpenAI chat and embedding integrations, backend configuration.
+
+> [!lesson-nav] LangChain · 6 of 7
+> [[LangChain Evidence and Structured Output|← Previous]] · [[_LangChain|Topic map]] · [[LangChain What Is New|Next → What Is New]]

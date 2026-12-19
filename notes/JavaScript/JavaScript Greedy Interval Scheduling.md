@@ -82,3 +82,6 @@ Give the long interval a value of 100 and the others 1 each.
 [[_JavaScript|JavaScript]] · [[JavaScript Dynamic Programming and Edit Distance]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] — Algorithms · exchange argument applied to MIT 6.006 lecture 1 proof criteria. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 45 of 62
+> [[JavaScript Dynamic Programming and Edit Distance|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Lodash and Native Utilities|Next → Lodash and Native Utilities]]

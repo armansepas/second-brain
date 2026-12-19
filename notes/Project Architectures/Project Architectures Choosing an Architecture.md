@@ -119,3 +119,6 @@ The job board does exactly that: modular monolith → hexagonal `hiring`, sliced
 [^7]: [[src 2026-11-29 project-architectures docs]]: Bogard, "Vertical Slice Architecture".
 [^8]: [[src 2026-11-29 project-architectures docs]]: Fowler, "Monolith First", footnote 1.
 [^9]: [[src 2026-11-29 project-architectures docs]]: Fowler, "Conway's Law".
+
+> [!lesson-nav] Project Architectures · 12 of 12
+> [[Project Architectures Folder Structures for Next.js and Hono|← Previous]] · [[_Project Architectures|Topic map]] · [[_System Design|Next → System Design]]

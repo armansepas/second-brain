@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 11 of 11
+> [[PostgreSQL Interview - Replication Contracts|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[_Caching|Next → Caching]]

@@ -132,3 +132,6 @@ Real run:
 [^4]: [[src 2026-11-29 caching docs]]: RFC 9110 §8.8.1, §8.8.3
 [^5]: [[src 2026-11-29 caching docs]]: RFC 9110 §13.1.2
 [^6]: [[src 2026-11-29 caching docs]]: RFC 9110 §15.4.5
+
+> [!lesson-nav] Caching · 8 of 11
+> [[Caching HTTP Cache-Control|← Previous]] · [[_Caching|Topic map]] · [[Caching CDNs and Shared Caches|Next → CDNs and Shared Caches]]

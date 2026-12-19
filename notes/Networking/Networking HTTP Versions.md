@@ -175,3 +175,6 @@ Alt-Svc: h3=":443"; ma=86400
 [^6]: [[src 2026-11-29 networking docs]]: RFC 9000 §1 (Overview), §9 (Connection Migration)
 [^7]: [[src 2026-11-29 networking docs]]: RFC 9114 §3.1.1 (HTTP Alternative Services); nginx `ngx_http_v3_module` example
 [^8]: [[src 2026-11-29 networking docs]]: nginx CHANGES (1.31.x)
+
+> [!lesson-nav] Networking · 7 of 9
+> [[Networking TLS and Certificates|← Previous]] · [[_Networking|Topic map]] · [[Networking NGINX Basics|Next → NGINX Basics]]

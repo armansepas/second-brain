@@ -202,3 +202,6 @@ func BenchmarkPaginate(b *testing.B) {
 [^7]: [[src 2026-11-29 go docs]]: cmd/gofmt
 [^8]: [[src 2026-11-29 go docs]]: cmd/vet
 [^9]: [[src 2026-11-29 go docs]]: doc/go1.26 (go fix revamped as the home of modernizers)
+
+> [!lesson-nav] Go · 12 of 12
+> [[Go HTTP Server|← Previous]] · [[_Go|Topic map]] · [[_Python|Next → Python]]

@@ -139,3 +139,6 @@ Replace the collection load with the outer join in [[SQLAlchemy Queries and Aggr
 [[SQLAlchemy Relationship Loading]] · [[FastAPI Cursor Pagination]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI response models, SQLAlchemy loader options and JSON object keys.
+
+> [!lesson-nav] FastAPI · 18 of 25
+> [[FastAPI Application Workflow|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Errors and OpenAPI|Next → Errors and OpenAPI]]

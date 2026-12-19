@@ -123,3 +123,6 @@ tags: [interview, front-end-interview, performance]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Performance Intermediate]] · [[Front-end Interview - Performance Senior]] · [[Front-end Interview - Performance Expert]]
+
+> [!lesson-nav] Front-end Interview · 25 of 63
+> [[Front-end Interview - Next.js Expert|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Performance Intermediate|Next → Performance Intermediate]]

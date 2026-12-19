@@ -200,3 +200,6 @@ export function OptimisticSaveButton({ jobId, initialSaved = false }: { jobId: s
 [^5]: [[src 2026-11-29 react docs]]: react-dom/hooks/useFormStatus
 [^6]: [[src 2026-11-29 react docs]]: reference/useOptimistic (How optimistic state works)
 [^7]: [[src 2026-11-29 react docs]]: blog React 19.3 (Changelog)
+
+> [!lesson-nav] React · 10 of 12
+> [[React Transitions and Deferred Values|← Previous]] · [[_React|Topic map]] · [[React Suspense and Error Boundaries|Next → Suspense and Error Boundaries]]

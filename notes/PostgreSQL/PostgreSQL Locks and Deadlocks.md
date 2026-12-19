@@ -78,3 +78,6 @@ WHERE r.id=next.id RETURNING r.id;
 [[SQL Transactions and Isolation]] · [[PostgreSQL Monitoring and Incident Triage]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 3 of 21
+> [[PostgreSQL Serializable Transactions and Retries|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Vacuum and Freezing|Next → Vacuum and Freezing]]

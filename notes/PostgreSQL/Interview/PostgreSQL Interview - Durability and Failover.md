@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 9 of 11
+> [[PostgreSQL Interview - Production Changes|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[PostgreSQL Interview - Replication Contracts|Next → Replication Contracts]]

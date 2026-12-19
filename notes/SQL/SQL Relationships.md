@@ -186,3 +186,6 @@ See [[SQL Joins]].
 [^6]: [[src 2026-11-29 sql docs]]: drizzle `pg/v0-v1-changes` (Relational Queries v1 removed)
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 7 of 20
+> [[SQL Types and Expressions|← Previous]] · [[_SQL|Topic map]] · [[SQL Joins|Next → Joins]]

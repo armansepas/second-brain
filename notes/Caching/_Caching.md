@@ -77,3 +77,6 @@ flowchart LR
 Redis client-side caching in node-redis (`clientSideCache`) · Redlock (multi-server locks) · `CDN-Cache-Control` (RFC 9213) and vendor headers like `Surrogate-Control` · service worker Cache API · the Fetch standard's `cache` modes · `Last-Modified`/`If-Modified-Since` in code · database-level caches (PostgreSQL buffer cache, materialized views) · cache metrics and alerting · semantic caching for LLM responses
 
 Source: [[src 2026-11-29 caching docs]]
+
+> [!lesson-nav] Caching
+> [[PostgreSQL Interview - Release and Upgrade Decisions|← Previous]] · [[index|All topics]] · [[Caching Overview|Next → Overview]]

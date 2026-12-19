@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Scope and Closures]] · [[JavaScript this Keyword]] · [[JavaScript Function Composition and Memoization]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 3 of 17
+> [[JavaScript Interview - Values and Coercion|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Objects and Prototypes|Next → Objects and Prototypes]]

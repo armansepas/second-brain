@@ -139,3 +139,6 @@ apps/api/
 [^2]: [[src 2026-11-29 node-backend docs]]: nodejs.org previous-releases page
 [^3]: [[src 2026-11-29 node-backend docs]]: nodejs.org/dist/index.json (latest per line, 2026-11-29)
 [^4]: [[src 2026-11-29 node-backend docs]]: CHANGELOG_V26, 26.0.0 notable changes
+
+> [!lesson-nav] Node Backend · 1 of 12
+> [[_Node Backend|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Event Loop|Next → Event Loop]]

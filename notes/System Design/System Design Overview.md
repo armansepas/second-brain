@@ -114,3 +114,6 @@ The AWS caching article puts it bluntly: cached data "necessarily grows inconsis
 [^1]: [[src 2026-11-29 system-design docs]]: synthesis of the building blocks covered in this topic; each box is cited in its own note
 [^2]: [[src 2026-11-29 system-design docs]]: SRE workbook ch. 12 (What Is NALSD?, Design Process, Why "Non-Abstract"?)
 [^3]: [[src 2026-11-29 system-design docs]]: AWS Builders' Library, "Caching challenges and strategies"
+
+> [!lesson-nav] System Design · 1 of 13
+> [[_System Design|← Previous]] · [[_System Design|Topic map]] · [[System Design Requirements and Estimates|Next → Requirements and Estimates]]

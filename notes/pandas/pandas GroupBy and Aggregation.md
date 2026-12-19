@@ -152,3 +152,6 @@ tags["tag"].value_counts().head(5)
 [^6]: [[src 2026-11-29 pandas docs]]: reshaping (`explode`)
 [^7]: [[src 2026-11-29 pandas docs]]: groupby (intro note; Flexible apply)
 [^8]: [[src 2026-11-29 pandas docs]]: groupby (GroupBy dropna)
+
+> [!lesson-nav] pandas · 8 of 13
+> [[pandas Text and Dates|← Previous]] · [[_pandas|Topic map]] · [[pandas Merge Join and Concat|Next → Merge Join and Concat]]

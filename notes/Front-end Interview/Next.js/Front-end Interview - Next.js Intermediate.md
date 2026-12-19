@@ -275,3 +275,6 @@ tags: [interview, front-end-interview, nextjs]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Next.js Basics]] · [[Front-end Interview - Next.js Senior]] · [[Front-end Interview - Next.js Expert]]
+
+> [!lesson-nav] Front-end Interview · 22 of 63
+> [[Front-end Interview - Next.js Basics|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Next.js Senior|Next → Next.js Senior]]

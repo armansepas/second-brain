@@ -477,3 +477,6 @@ A batch of four items (one with `remote: "yes"`) returned three rows and `reject
 [^12]: [[src 2026-11-29 typescript docs]]: handbook Narrowing (The `never` type; Exhaustiveness checking)
 [^13]: [[src 2026-11-29 typescript docs]]: handbook Object Types (Tuple Types: "Tuples types can be used in rest parameters and arguments"); More on Functions (Rest Parameters)
 [^14]: [[src 2026-11-29 typescript docs]]: handbook Conditional Types (intro)
+
+> [!lesson-nav] TypeScript · 28 of 30
+> [[TypeScript Project References|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Capstone - Job Board Domain and API Client|Next → Capstone - Job Board Domain and API Client]]

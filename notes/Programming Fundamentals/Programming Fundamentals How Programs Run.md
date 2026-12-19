@@ -176,3 +176,6 @@ The result is **wrong** (string concatenation), and the fast code was thrown awa
 [^2]: [[src 2026-11-30 programming-fundamentals docs]]: Python glossary (bytecode, interpreted)
 [^3]: [[src 2026-11-30 programming-fundamentals docs]]: Go FAQ (statically-linked binaries)
 [^4]: [[src 2026-11-30 programming-fundamentals docs]]: What's New in Python 3.14 (experimental JIT) and 3.15 (JIT upgrade)
+
+> [!lesson-nav] Programming Fundamentals · 1 of 14
+> [[_Programming Fundamentals|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Memory, Stack and Heap|Next → Memory, Stack and Heap]]

@@ -109,3 +109,6 @@ These are this topic's design decisions for the running example, each justified 
 [^4]: [[src 2026-11-29 auth-concepts docs]]: OWASP Authorization (Introduction; Prefer ABAC and ReBAC over RBAC)
 [^5]: [[src 2026-11-29 auth-concepts docs]]: RFC 10017 §6.1 (BFF) and §7.1 (single-domain apps)
 [^6]: [[src 2026-11-29 auth-concepts docs]]: OWASP Password Storage (Introduction)
+
+> [!lesson-nav] Auth Concepts · 1 of 11
+> [[_Auth Concepts|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts Password Hashing|Next → Password Hashing]]

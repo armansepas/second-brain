@@ -161,3 +161,6 @@ err := jsonv2.Unmarshal(data, &j, jsonv2.RejectUnknownMembers(true)) // options 
 [^2]: [[src 2026-11-29 go docs]]: encoding/json package doc (Migrating to v2)
 [^3]: [[src 2026-11-29 go docs]]: doc/go1.27 (New encoding/json/v2 and encoding/json/jsontext packages)
 [^4]: [[src 2026-11-29 go docs]]: encoding/json Unmarshal package doc (interface values, case-insensitive match)
+
+> [!lesson-nav] Go · 10 of 12
+> [[Go Sync and Context|← Previous]] · [[_Go|Topic map]] · [[Go HTTP Server|Next → HTTP Server]]

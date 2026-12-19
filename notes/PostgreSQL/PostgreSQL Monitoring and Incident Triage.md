@@ -56,3 +56,6 @@ ORDER BY xact_start NULLS LAST;
 [[SQL Transactions and Isolation]] · [[PostgreSQL Locks and Deadlocks]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 15 of 21
+> [[PostgreSQL Connection Pools and Session State|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Online Schema Changes|Next → Online Schema Changes]]

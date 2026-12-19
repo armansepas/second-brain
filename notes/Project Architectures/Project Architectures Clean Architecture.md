@@ -137,3 +137,6 @@ Martin lists Cockburn's hexagonal architecture first among the ideas he integrat
 
 [^1]: [[src 2026-11-29 project-architectures docs]]: Martin, "The Clean Architecture" (all sections).
 [^2]: [[src 2026-11-29 project-architectures docs]]: Bogard, "Vertical Slice Architecture".
+
+> [!lesson-nav] Project Architectures · 5 of 12
+> [[Project Architectures Hexagonal Ports and Adapters|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Domain-Driven Design Basics|Next → Domain-Driven Design Basics]]

@@ -163,3 +163,6 @@ flowchart TD
 [^3]: [[src 2026-11-29 react docs]]: reference/Activity; blog React 19.2
 [^4]: [[src 2026-11-29 react docs]]: reference/startTransition (Caveats)
 [^5]: [[src 2026-11-29 react docs]]: reference/Suspense (Caveats)
+
+> [!lesson-nav] React · 9 of 12
+> [[React Memoization|← Previous]] · [[_React|Topic map]] · [[React Actions and Forms|Next → Actions and Forms]]

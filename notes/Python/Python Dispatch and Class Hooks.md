@@ -77,3 +77,6 @@ Both registries depend on executing definitions. A plugin module that is never i
 [[Python Classes and Dunder Methods]] · [[Python Functions Closures and Decorators]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — functools.singledispatch, data model customizing class creation.
+
+> [!lesson-nav] Python · 33 of 54
+> [[Python Enums and Exhaustive Matching|← Previous]] · [[_Python|Topic map]] · [[Python Paths and Atomic Files|Next → Paths and Atomic Files]]

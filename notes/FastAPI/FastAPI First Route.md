@@ -75,3 +75,6 @@ Change the path to /jobs/12 and omit preview. The handler sees False. Try an inv
 [[FastAPI Request Parameters]] · [[Python Modules Packages and Imports]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI first steps, path parameters, testing and Uvicorn settings.
+
+> [!lesson-nav] FastAPI · 1 of 25
+> [[_FastAPI|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI RAG Local Lab|Next → RAG Local Lab]]

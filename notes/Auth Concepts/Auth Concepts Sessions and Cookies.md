@@ -218,3 +218,6 @@ RFC 10017 warns that "too often, simple applications are made needlessly complex
 [^6]: [[src 2026-11-29 auth-concepts docs]]: OWASP Session Management (Session Expiration; Web Content Caching and Clear-Site-Data)
 [^7]: [[src 2026-11-29 auth-concepts docs]]: OWASP Session Management (Session Management Implementation; Used vs. Accepted Session ID Exchange Mechanisms)
 [^8]: [[src 2026-11-29 auth-concepts docs]]: OWASP Session Management (Logging Sessions Life Cycle)
+
+> [!lesson-nav] Auth Concepts · 3 of 11
+> [[Auth Concepts Password Hashing|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts CSRF and SameSite|Next → CSRF and SameSite]]

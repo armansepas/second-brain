@@ -61,3 +61,6 @@ ROLLBACK;
 [[SQL Views and Materialized Views]] · [[PostgreSQL Connection Pools and Session State]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 13 of 21
+> [[PostgreSQL Full Text Search|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Connection Pools and Session State|Next → Connection Pools and Session State]]

@@ -82,3 +82,6 @@ Replace shared counting with messages.
 [[_JavaScript|JavaScript]] · [[JavaScript Memory and Resource Lifetimes]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — Node worker_threads, MDN workers, Atomics and structured clone. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 30 of 62
+> [[JavaScript Memory and Resource Lifetimes|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Measuring Performance|Next → Measuring Performance]]

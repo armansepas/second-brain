@@ -149,3 +149,6 @@ Two siblings that need the same value (the list's stars and the "3 saved" header
 [^4]: [[src 2026-11-29 react docs]]: reference/useState (Parameters, Caveats, Troubleshooting)
 [^5]: [[src 2026-11-29 react docs]]: learn/updating-objects-in-state, learn/updating-arrays-in-state
 [^6]: [[src 2026-11-29 react docs]]: learn/sharing-state-between-components
+
+> [!lesson-nav] React · 3 of 12
+> [[React Components and Props|← Previous]] · [[_React|Topic map]] · [[React Reducers and Context|Next → Reducers and Context]]

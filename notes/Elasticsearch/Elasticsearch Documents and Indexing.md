@@ -325,3 +325,6 @@ Run against the cluster, two callers that both read the document first returned 
 [^8]: [[src 2026-12-01 elasticsearch docs]]: docs-content `manage-data/data-store/manage-data-from-the-command-line.md` (Bulk indexing) and `solutions/search/get-started/quickstarts.md`
 [^9]: [[src 2026-12-01 elasticsearch docs]]: reference `elasticsearch/rest-apis/refresh-parameter.md`
 [^10]: [[src 2026-12-01 elasticsearch docs]]: elasticsearch-js `docs/reference/client-helpers.md`, `bulk_examples.md`
+
+> [!lesson-nav] Elasticsearch · 3 of 15
+> [[Elasticsearch Local Setup|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Mappings|Next → Mappings]]

@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Temporal]] · [[JavaScript Date Fns and Native Dates]] · [[JavaScript Greedy Interval Scheduling]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 8 of 17
+> [[JavaScript Interview - Text and Localization|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Promises and the Event Loop|Next → Promises and the Event Loop]]

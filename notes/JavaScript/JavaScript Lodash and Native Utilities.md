@@ -78,3 +78,6 @@ What changes if the user types forever?
 [[_JavaScript|JavaScript]] · [[JavaScript Greedy Interval Scheduling]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript libraries]] — package · Lodash 4.18.1 debounce, throttle and MDN timers. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 46 of 62
+> [[JavaScript Greedy Interval Scheduling|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Zod and Runtime Validation|Next → Zod and Runtime Validation]]

@@ -39,3 +39,6 @@ tags: [enriched, fastapi]
 [[FastAPI Lifespan and Dependencies]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] — linked release history and migration notes.
+
+> [!lesson-nav] FastAPI · 25 of 25
+> [[FastAPI Deployment and Rollouts|← Previous]] · [[_FastAPI|Topic map]] · [[_FastAPI Interview|Next → FastAPI Interview]]

@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_SQL Interview]]
+
+> [!lesson-nav] SQL Interview · 6 of 6
+> [[SQL Interview - Delivery and Writes|← Previous]] · [[_SQL Interview|Interview map]] · [[_PostgreSQL|Next → PostgreSQL]]

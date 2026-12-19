@@ -139,3 +139,6 @@ job-board/scripts/scrape/        # Python tooling, kept outside the TS build
 [^1]: [[src 2026-11-29 web-scraping docs]]: httpx quickstart; Beautiful Soup (Making the soup, CSS selectors)
 [^2]: [[src 2026-11-29 web-scraping docs]]: RFC 9309 §1, §2.3.1.3
 [^3]: [[src 2026-11-29 web-scraping docs]]: Fake Python sandbox (robots.txt → 404)
+
+> [!lesson-nav] Web Scraping · 1 of 10
+> [[_Web Scraping|← Previous]] · [[_Web Scraping|Topic map]] · [[Web Scraping Fetching with httpx|Next → Fetching with httpx]]

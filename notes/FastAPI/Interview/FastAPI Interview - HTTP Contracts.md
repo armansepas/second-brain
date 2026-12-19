@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_FastAPI Interview]] · [[_FastAPI]]
+
+> [!lesson-nav] FastAPI Interview · 1 of 6
+> [[_FastAPI Interview|← Previous]] · [[_FastAPI Interview|Interview map]] · [[FastAPI Interview - Resources and Access|Next → Resources and Access]]

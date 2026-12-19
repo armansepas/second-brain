@@ -83,3 +83,6 @@ Change <= to < and rerun the tagged example.
 [[_JavaScript|JavaScript]] · [[JavaScript Binary Search and Boundaries]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] — Algorithms · MIT 6.006 lecture 3 and Princeton sorting tables. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 37 of 62
+> [[JavaScript Binary Search and Boundaries|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Linked Lists Stacks and Queues|Next → Linked Lists Stacks and Queues]]

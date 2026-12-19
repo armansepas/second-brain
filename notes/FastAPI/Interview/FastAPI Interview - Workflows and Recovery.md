@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_FastAPI Interview]] · [[_FastAPI]]
+
+> [!lesson-nav] FastAPI Interview · 4 of 6
+> [[FastAPI Interview - Job Operations|← Previous]] · [[_FastAPI Interview|Interview map]] · [[FastAPI Interview - Transport and Deployment|Next → Transport and Deployment]]

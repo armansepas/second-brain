@@ -165,3 +165,6 @@ The Go team's rule: "avoid type parameters until you notice that you are about t
 [^2]: [[src 2026-11-29 go docs]]: blog intro-generics (type sets, underlying types `~`); spec (Type constraints)
 [^3]: [[src 2026-11-29 go docs]]: doc/go1.27 (generic methods); spec (Method declarations, "[Go 1.27]")
 [^4]: [[src 2026-11-29 go docs]]: blog when-generics (Write code; Don't replace interface types; One simple guideline)
+
+> [!lesson-nav] Go · 7 of 12
+> [[Go Errors|← Previous]] · [[_Go|Topic map]] · [[Go Goroutines and Channels|Next → Goroutines and Channels]]

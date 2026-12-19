@@ -236,3 +236,6 @@ tags: [interview, front-end-interview, html-and-css]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - HTML and CSS Intermediate]] · [[Front-end Interview - HTML and CSS Senior]] · [[Front-end Interview - HTML and CSS Expert]]
+
+> [!lesson-nav] Front-end Interview · 9 of 63
+> [[Front-end Interview - TypeScript Expert|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - HTML and CSS Intermediate|Next → HTML and CSS Intermediate]]

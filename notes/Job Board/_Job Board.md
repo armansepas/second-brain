@@ -90,3 +90,6 @@ job-board/
 - **Use the names above.** Don't rename entities or fields; add only what your slice needs, and say so.
 - **Stay runnable alone.** Mock or stub the parts owned by other slices (e.g. a hardcoded jobs array instead of the DB) and say which slice owns the real version.
 - **Data:** scraping practice uses the scraping sandbox <https://realpython.github.io/fake-jobs/>, which is built for this. Never scrape real job sites in examples.
+
+> [!lesson-nav] Job Board
+> [[Front-end Interview - One-off Azki|← Previous]] · [[index|All topics]] · [[_Node Backend|Next → Node Backend]]

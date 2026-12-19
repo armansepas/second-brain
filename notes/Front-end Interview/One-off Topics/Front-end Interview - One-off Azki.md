@@ -168,3 +168,6 @@ tags: [interview, front-end-interview, flashcards, azki]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - One-off Tapsell]] · [[Front-end Interview - One-off SnappBox]]
+
+> [!lesson-nav] Front-end Interview · 63 of 63
+> [[Front-end Interview - One-off SnappBox|← Previous]] · [[_Front-end Interview|Topic map]] · [[_Job Board|Next → Job Board]]

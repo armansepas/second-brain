@@ -78,3 +78,6 @@ Parse the same packet embedded after one prefix byte.
 [[_JavaScript|JavaScript]] · [[JavaScript Internationalization]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN typed arrays, DataView and ArrayBuffer. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 25 of 62
+> [[JavaScript Internationalization|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Fetch and Cancellation|Next → Fetch and Cancellation]]

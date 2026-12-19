@@ -1022,3 +1022,6 @@ npm run dev
 [^5]: [[src 2026-11-29 tanstack form docs]]: form-composition
 [^6]: [[src 2026-11-29 tanstack form docs]]: dynamic-validation
 [^7]: [[src 2026-11-29 tanstack form docs]]: reactivity
+
+> [!lesson-nav] TanStack Form · 10 of 11
+> [[TanStack Form Scenario - Standardize Forms Across an App|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Options Cheatsheet|Next → Options Cheatsheet]]

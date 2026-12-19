@@ -142,3 +142,6 @@ tags: [interview, front-end-interview, typescript]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - TypeScript Basics]] · [[Front-end Interview - TypeScript Senior]] · [[Front-end Interview - TypeScript Expert]]
+
+> [!lesson-nav] Front-end Interview · 6 of 63
+> [[Front-end Interview - TypeScript Basics|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - TypeScript Senior|Next → TypeScript Senior]]

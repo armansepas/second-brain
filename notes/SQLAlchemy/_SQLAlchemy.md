@@ -51,3 +51,6 @@ Predict which writes survive a failure and prove that a concurrent duplicate cre
 ## Coverage
 
 2026-12-16 · 2.1.10, Psycopg 3.3.10 and Alembic 1.20.1 · [[SQLAlchemy What Is New]]. Scope is the Job Board application path. Source versions and evidence are in [[src 2026-12-16 sqlalchemy and alembic]] and [[src 2026-12-16 fastapi and pydantic]].
+
+> [!lesson-nav] SQLAlchemy
+> [[Pydantic Interview - Validation and Settings|← Previous]] · [[index|All topics]] · [[SQLAlchemy Mapping Tables|Next → Mapping Tables]]

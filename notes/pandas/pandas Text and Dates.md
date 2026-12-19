@@ -140,3 +140,6 @@ pandas 3 uses the standard library's `zoneinfo` for time zones.[^6]
 [^5]: [[src 2026-11-29 pandas docs]]: timeseries (Converting to timestamps, Providing a format argument, Invalid data)
 [^6]: [[src 2026-11-29 pandas docs]]: whatsnew v3.0.0 (zoneinfo instead of pytz)
 [^7]: [[src 2026-11-29 pandas docs]]: migration (setitem operations raise for non-string data)
+
+> [!lesson-nav] pandas · 7 of 13
+> [[pandas Cleaning Data|← Previous]] · [[_pandas|Topic map]] · [[pandas GroupBy and Aggregation|Next → GroupBy and Aggregation]]

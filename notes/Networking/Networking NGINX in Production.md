@@ -291,3 +291,6 @@ On older NGINX, repeat the headers in each location, or `include` a shared snipp
 [^8]: [[src 2026-11-29 networking docs]]: nginx v2 module (`http2 on`), v3 module (`listen … quic`, `Alt-Svc` example)
 [^9]: [[src 2026-11-29 networking docs]]: MDN `Strict-Transport-Security`
 [^10]: [[src 2026-11-29 networking docs]]: nginx headers module (`add_header`, `add_header_inherit`)
+
+> [!lesson-nav] Networking · 9 of 9
+> [[Networking NGINX Basics|← Previous]] · [[_Networking|Topic map]] · [[_Web Platform|Next → Web Platform]]

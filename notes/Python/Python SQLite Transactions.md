@@ -63,3 +63,6 @@ Bind values with placeholders. Identifiers require an allowlist. SQLite is conve
 [[Python Exceptions and Context Managers]] · [[_SQL]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — sqlite3 transaction control, parameters and connection context manager.
+
+> [!lesson-nav] Python · 37 of 54
+> [[Python Dates and Time Zones|← Previous]] · [[_Python|Topic map]] · [[Python Subprocesses and Exit Codes|Next → Subprocesses and Exit Codes]]

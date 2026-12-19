@@ -71,3 +71,6 @@ Run the workflow with status enabled, then disabled. Check the status service lo
 [[LangGraph State and Nodes]] · [[Python Async with asyncio]] · [[FastAPI RAG Local Lab]] · [[_LangGraph]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — LangGraph use-graph-api parallel execution and reducers.
+
+> [!lesson-nav] LangGraph · 2 of 5
+> [[LangGraph State and Nodes|← Previous]] · [[_LangGraph|Topic map]] · [[LangGraph Answer Assembly|Next → Answer Assembly]]

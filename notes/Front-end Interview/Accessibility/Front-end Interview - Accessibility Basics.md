@@ -140,3 +140,6 @@ tags: [interview, front-end-interview, accessibility]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Accessibility Intermediate]] · [[Front-end Interview - Accessibility Senior]] · [[Front-end Interview - Accessibility Expert]]
+
+> [!lesson-nav] Front-end Interview · 37 of 63
+> [[Front-end Interview - Testing Expert|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Accessibility Intermediate|Next → Accessibility Intermediate]]

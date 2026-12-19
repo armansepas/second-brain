@@ -107,3 +107,6 @@ Both Biome and Oxc are written in Rust and are many times faster than Prettier a
 [^6]: [[src 2026-11-29 code-quality docs]]: commitlint local-setup (Test the hook)
 [^7]: [[src 2026-11-29 code-quality docs]]: Biome why-biome; Oxlint and Oxfmt overview pages
 [^8]: [[src 2026-11-29 code-quality docs]]: Biome editors (tip)
+
+> [!lesson-nav] Code Quality · 1 of 10
+> [[_Code Quality|← Previous]] · [[_Code Quality|Topic map]] · [[Code Quality Choosing a Toolchain|Next → Choosing a Toolchain]]

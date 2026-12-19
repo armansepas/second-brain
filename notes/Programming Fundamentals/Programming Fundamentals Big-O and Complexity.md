@@ -160,3 +160,6 @@ One number rarely tells the whole story, so complexity claims carry a qualifier:
 [^1]: [[src 2026-11-30 programming-fundamentals docs]]: MIT 6.006 L1 (efficiency, asymptotic notation, Word-RAM, birthday matching)
 [^2]: [[src 2026-11-30 programming-fundamentals docs]]: MIT 6.006 L4 (hash tables, expected O(1))
 [^3]: [[src 2026-11-30 programming-fundamentals docs]]: MIT 6.006 L2 (dynamic arrays, amortized analysis)
+
+> [!lesson-nav] Programming Fundamentals · 3 of 14
+> [[Programming Fundamentals Memory, Stack and Heap|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Arrays, Lists, Stacks and Queues|Next → Arrays, Lists, Stacks and Queues]]

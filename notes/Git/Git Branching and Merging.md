@@ -152,3 +152,6 @@ Merge keeps what happened (two parents, a true record). Rebase rewrites your com
 [^4]: [[src 2026-11-30 git docs]]: git-merge(1), How conflicts are presented
 [^5]: [[src 2026-11-30 git docs]]: merge strategies (`ort`)
 [^6]: [[src 2026-11-30 git docs]]: merge options (`--squash`)
+
+> [!lesson-nav] Git · 6 of 13
+> [[Git History|← Previous]] · [[_Git|Topic map]] · [[Git Merge Conflicts|Next → Merge Conflicts]]

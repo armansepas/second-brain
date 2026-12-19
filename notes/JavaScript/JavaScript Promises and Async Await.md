@@ -206,3 +206,6 @@ Make both mirrors fail in reverse order.
 [^8]: [[src 2026-11-29 javascript docs]]: Node docs, cli → `--unhandled-rejections`
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN promises, Promise.any and AggregateError. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 8 of 62
+> [[JavaScript Event Loop|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Iterators and Generators|Next → Iterators and Generators]]

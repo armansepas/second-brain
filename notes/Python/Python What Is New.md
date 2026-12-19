@@ -68,3 +68,6 @@ The patch also fixes a free-threaded asyncio race (gh-159449). Exercise the buil
 [[Python Overview]] · [[Python Projects with uv]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-11-30 python docs]] — release notes and project sync.
+
+> [!lesson-nav] Python · 54 of 54
+> [[Python Redis Cache Expiry|← Previous]] · [[_Python|Topic map]] · [[_Python Interview|Next → Python Interview]]

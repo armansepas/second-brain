@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Dependency Ordering and Cycles]] · [[JavaScript Backtracking and Subsets]] · [[JavaScript Dynamic Programming and Edit Distance]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 17 of 17
+> [[JavaScript Interview - Data Structures and Traversal|← Previous]] · [[_JavaScript Interview|Interview map]] · [[_TypeScript|Next → TypeScript]]

@@ -157,3 +157,6 @@ func (r *statusRecorder) WriteHeader(code int) { // our version wins over the pr
 
 [^1]: [[src 2026-11-29 go docs]]: effective_go (Interfaces, Interface checks)
 [^2]: [[src 2026-11-29 go docs]]: spec (Method sets)
+
+> [!lesson-nav] Go · 5 of 12
+> [[Go Slices and Maps|← Previous]] · [[_Go|Topic map]] · [[Go Errors|Next → Errors]]

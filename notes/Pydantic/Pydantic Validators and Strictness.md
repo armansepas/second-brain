@@ -105,3 +105,6 @@ Remove strict mode. The numeric string can now become an integer. Test a Boolean
 [[Pydantic Models and Constraints]] · [[Python Decimal Money]] · [[FastAPI Local Lab]] · [[_Pydantic]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] — Pydantic strict mode, conversion table and validators.
+
+> [!lesson-nav] Pydantic · 2 of 5
+> [[Pydantic Models and Constraints|← Previous]] · [[_Pydantic|Topic map]] · [[Pydantic Partial Updates and Serialization|Next → Partial Updates and Serialization]]

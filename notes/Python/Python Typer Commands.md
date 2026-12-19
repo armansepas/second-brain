@@ -65,3 +65,6 @@ Adding another command can introduce a subcommand layer. Treat the old invocatio
 [[Python Rich Terminal Reports]] · [[Python Standard Library Highlights]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — Typer first steps, options, testing and parameter validation.
+
+> [!lesson-nav] Python · 49 of 54
+> [[Python Beautiful Soup Selectors|← Previous]] · [[_Python|Topic map]] · [[Python Rich Terminal Reports|Next → Rich Terminal Reports]]

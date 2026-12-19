@@ -469,3 +469,6 @@ Run against PostgreSQL 19 with the real files (`scripts/scenario.ts` in the scra
 [^5]: [[src 2026-11-29 auth-concepts docs]]: RFC 9700 §4.14.2 (Refresh Token Protection: revocation on security events)
 [^6]: [[src 2026-11-29 auth-concepts docs]]: RFC 7519 §2 (NumericDate: seconds since the epoch)
 [^7]: [[src 2026-11-29 auth-concepts docs]]: RFC 6749 §1.4 (Access Token)
+
+> [!lesson-nav] Auth Concepts · 10 of 11
+> [[Auth Concepts RBAC|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts Capstone - Job Board Token API|Next → Capstone - Job Board Token API]]

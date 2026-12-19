@@ -63,3 +63,6 @@ Add a private database attribute to an experimental branch. Keep PublicJob uncha
 [[Pydantic Partial Updates and Serialization]] · [[SQLAlchemy Transactions and Flush]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — response models, status codes and returning a response directly.
+
+> [!lesson-nav] FastAPI · 14 of 25
+> [[FastAPI Tenant Isolation|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Cursor Pagination|Next → Cursor Pagination]]

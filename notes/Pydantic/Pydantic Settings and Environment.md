@@ -67,3 +67,6 @@ Temporarily use a role called owner in the local fixture. Start the app and insp
 [[FastAPI Lifespan and Dependencies]] · [[FastAPI Local Lab]] · [[_Pydantic]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] — Pydantic Settings environment parsing, secret types and field representation.
+
+> [!lesson-nav] Pydantic · 4 of 5
+> [[Pydantic Partial Updates and Serialization|← Previous]] · [[_Pydantic|Topic map]] · [[Pydantic What Is New|Next → What Is New]]

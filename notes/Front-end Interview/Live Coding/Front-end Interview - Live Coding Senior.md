@@ -263,3 +263,6 @@ tags: [interview, front-end-interview, live-coding]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Live Coding Basics]] · [[Front-end Interview - Live Coding Intermediate]] · [[Front-end Interview - Live Coding Expert]]
+
+> [!lesson-nav] Front-end Interview · 55 of 63
+> [[Front-end Interview - Live Coding Intermediate|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Live Coding Expert|Next → Live Coding Expert]]

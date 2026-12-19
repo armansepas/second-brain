@@ -170,3 +170,6 @@ tags: [interview, front-end-interview, state-and-data-fetching]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - State and Data Fetching Basics]] · [[Front-end Interview - State and Data Fetching Intermediate]] · [[Front-end Interview - State and Data Fetching Senior]]
+
+> [!lesson-nav] Front-end Interview · 20 of 63
+> [[Front-end Interview - State and Data Fetching Senior|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Next.js Basics|Next → Next.js Basics]]

@@ -220,3 +220,6 @@ Sending `GARBAGE\r\n\r\n` with `nc` got back `HTTP/1.1 400 Bad Request`, and the
 [^1]: [[src 2026-11-29 node-backend docs]]: learn "Anatomy of an HTTP Transaction"
 [^2]: [[src 2026-11-29 node-backend docs]]: http (`server.headersTimeout`, `requestTimeout`, `keepAliveTimeout`, `'clientError'`, `response.headersSent`)
 [^3]: [[src 2026-11-29 node-backend docs]]: CHANGELOG_V26, 26.0.0 (http: move writeHeader to end-of-life)
+
+> [!lesson-nav] Node Backend · 5 of 12
+> [[Node Backend Process and Config|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Middleware|Next → Middleware]]

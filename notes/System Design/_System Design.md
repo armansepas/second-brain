@@ -88,3 +88,6 @@ flowchart LR
 Consensus (Raft, Paxos) and leader election · distributed transactions and sagas · multi-region active-active and geo-routing · object storage and file uploads at scale · autoscaling policies and capacity planning · chaos engineering · cost modelling · real-time push (WebSockets, SSE) · batch and stream processing (MapReduce, Kafka Streams)
 
 Source: [[src 2026-11-29 system-design docs]]
+
+> [!lesson-nav] System Design
+> [[Project Architectures Choosing an Architecture|← Previous]] · [[index|All topics]] · [[System Design Overview|Next → Overview]]

@@ -85,3 +85,6 @@ Explain why ab to ba costs two.
 [[_JavaScript|JavaScript]] · [[JavaScript Backtracking and Subsets]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] — Algorithms · MIT 6.006 lecture 16, recitation 16 and [[Programming Fundamentals Recursion and Dynamic Programming]]. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 44 of 62
+> [[JavaScript Backtracking and Subsets|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Greedy Interval Scheduling|Next → Greedy Interval Scheduling]]

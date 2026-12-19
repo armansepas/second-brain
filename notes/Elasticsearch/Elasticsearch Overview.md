@@ -199,3 +199,6 @@ Some features are marked as paid in the docs, for example synthetic `_source` ("
 [^9]: [[src 2026-12-01 elasticsearch docs]]: docs-content `deploy-manage/distributed-architecture/clusters-nodes-shards/node-roles.md`
 [^9b]: [[src 2026-12-01 elasticsearch docs]]: docs-content `deploy-manage/distributed-architecture/shard-allocation-relocation-recovery.md`
 [^pg]: [[System Design Search]] (the vault's Postgres-vs-engine table, itself from the Elasticsearch "Index basics" page and the PostgreSQL docs)
+
+> [!lesson-nav] Elasticsearch · 1 of 15
+> [[_Elasticsearch|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Local Setup|Next → Local Setup]]

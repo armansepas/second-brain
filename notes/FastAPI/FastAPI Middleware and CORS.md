@@ -126,3 +126,6 @@ Change the request Origin to http://localhost:5174 without changing the allowlis
 [[FastAPI Streaming Responses]] · [[_Web Platform]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI middleware and CORS, Starlette middleware via FastAPI.
+
+> [!lesson-nav] FastAPI · 22 of 25
+> [[FastAPI Outbox Worker|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Streaming Responses|Next → Streaming Responses]]

@@ -122,3 +122,6 @@ Cookies' `SameSite` rule uses *site*, not origin (see [[Web Platform Cookies]]).
 [^3]: [[src 2026-11-29 web-platform docs]]: glossary/origin
 [^4]: [[src 2026-11-29 web-platform docs]]: glossary/site
 [^5]: [[src 2026-11-29 web-platform docs]]: cookies guide (Data storage), Web Storage API, IndexedDB API
+
+> [!lesson-nav] Web Platform · 1 of 10
+> [[_Web Platform|← Previous]] · [[_Web Platform|Topic map]] · [[Web Platform HTTP Methods|Next → HTTP Methods]]

@@ -142,3 +142,6 @@ tags: [interview, front-end-interview, accessibility]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Accessibility Basics]] · [[Front-end Interview - Accessibility Intermediate]] · [[Front-end Interview - Accessibility Expert]]
+
+> [!lesson-nav] Front-end Interview · 39 of 63
+> [[Front-end Interview - Accessibility Intermediate|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Accessibility Expert|Next → Accessibility Expert]]

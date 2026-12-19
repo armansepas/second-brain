@@ -124,3 +124,6 @@ Connection pooling, proxies and keep-alive settings live in undici's `Dispatcher
 
 [^1]: [[src 2026-11-29 node-backend docs]]: globals (`fetch`, Custom dispatcher, `AbortSignal.timeout`, `AbortSignal.any`)
 [^2]: [[src 2026-11-29 node-backend docs]]: learn "Using the Fetch API with Undici in Node.js"
+
+> [!lesson-nav] Node Backend · 11 of 12
+> [[Node Backend Streams|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Testing|Next → Testing]]

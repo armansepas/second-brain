@@ -154,3 +154,6 @@ df.to_parquet("t.parquet", index=False)    # schema: ['a', 'b']
 [^7]: [[src 2026-11-29 pandas docs]]: io (`dtype_backend`, "The dtype_backends are still experimental")
 [^8]: [[src 2026-11-29 pandas docs]]: io (Reading JSON); whatsnew v3.1.0 (deprecated `convert_dates`)
 [^9]: [[src 2026-11-29 pandas docs]]: io (Reading large files in parallel); whatsnew v3.1.0
+
+> [!lesson-nav] pandas · 4 of 13
+> [[pandas 3 Changes and Copy-on-Write|← Previous]] · [[_pandas|Topic map]] · [[pandas Selecting Data|Next → Selecting Data]]

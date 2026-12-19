@@ -44,3 +44,6 @@ Use [[LangChain Agents and Tool Messages]]. Run the six tests against the candid
 [[LangChain Agents and Tool Messages]] · [[_LangChain]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — official release tag and changelog.
+
+> [!lesson-nav] LangChain · 7 of 7
+> [[LangChain Model Providers|← Previous]] · [[_LangChain|Topic map]] · [[_LangChain Interview|Next → LangChain Interview]]

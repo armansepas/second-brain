@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Python Interview]] · [[_Python]]
+
+> [!lesson-nav] Python Interview · 1 of 10
+> [[_Python Interview|← Previous]] · [[_Python Interview|Interview map]] · [[Python Interview - Objects and Functions|Next → Objects and Functions]]

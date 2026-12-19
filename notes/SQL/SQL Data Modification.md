@@ -53,3 +53,6 @@ DELETE FROM jobs WHERE state='draft' RETURNING id;
 [[SQL Transactions and Isolation]]
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 17 of 20
+> [[SQL Transactions and Isolation|← Previous]] · [[_SQL|Topic map]] · [[SQL Merge and Upserts|Next → Merge and Upserts]]

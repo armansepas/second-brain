@@ -103,3 +103,6 @@ So a cache that holds only the hot working set can absorb most of the load.
 [^1]: [[src 2026-11-29 caching docs]]: MDN HTTP caching (intro, Types of caches) and RFC 9111 §1, §4.2
 [^2]: [[src 2026-11-29 caching docs]]: Redis cache-aside use case and FusionCache page (L1 memory + L2 Redis)
 [^3]: [[src 2026-11-29 caching docs]]: Redis Key eviction (intro, rule of thumb, Using the INFO command) and Valkey Key eviction
+
+> [!lesson-nav] Caching · 1 of 11
+> [[_Caching|← Previous]] · [[_Caching|Topic map]] · [[Caching Patterns|Next → Patterns]]

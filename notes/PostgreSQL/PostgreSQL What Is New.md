@@ -74,3 +74,6 @@ Compare [stable releases](https://www.postgresql.org/docs/current/release.html) 
 
 [^1]: [[src 2026-12-15 postgresql server and operations]]
 [^2]: [[src 2026-12-15 sql language and queries]]
+
+> [!lesson-nav] PostgreSQL · 21 of 21
+> [[PostgreSQL Logical Replication and Cutovers|← Previous]] · [[_PostgreSQL|Topic map]] · [[_PostgreSQL Interview|Next → PostgreSQL Interview]]

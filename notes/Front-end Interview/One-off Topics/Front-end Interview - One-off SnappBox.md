@@ -180,3 +180,6 @@ tags: [interview, front-end-interview, flashcards, snappbox]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - One-off Tapsell]] · [[Front-end Interview - One-off Azki]] · [[Front-end Interview - Architecture Expert]]
+
+> [!lesson-nav] Front-end Interview · 62 of 63
+> [[Front-end Interview - One-off Tapsell|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - One-off Azki|Next → One-off Azki]]

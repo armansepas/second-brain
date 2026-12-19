@@ -165,3 +165,6 @@ The blog's rule: wrapping exposes the inner error as part of your API, so don't 
 [^2]: [[src 2026-11-29 go docs]]: doc/go1.26 (errors.AsType) and the errors.AsType package doc
 [^3]: [[src 2026-11-29 go docs]]: errors package doc (Join, Is: "depth-first traversal")
 [^4]: [[src 2026-11-29 go docs]]: doc/go1.27 (Vet: printf analyzer and `%w` of `*E`)
+
+> [!lesson-nav] Go · 6 of 12
+> [[Go Methods and Interfaces|← Previous]] · [[_Go|Topic map]] · [[Go Generics|Next → Generics]]

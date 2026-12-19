@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 4 of 11
+> [[PostgreSQL Interview - Plans and Estimates|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[PostgreSQL Interview - Data Layout|Next → Data Layout]]

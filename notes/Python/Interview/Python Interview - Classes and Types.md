@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Python Interview]] · [[_Python]]
+
+> [!lesson-nav] Python Interview · 3 of 10
+> [[Python Interview - Objects and Functions|← Previous]] · [[_Python Interview|Interview map]] · [[Python Interview - Text Money and Time|Next → Text Money and Time]]

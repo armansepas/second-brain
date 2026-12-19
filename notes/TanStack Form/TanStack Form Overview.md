@@ -154,3 +154,6 @@ The official comparison table claims TanStack Form is the only library in its li
 [^2]: [[src 2026-11-29 tanstack form docs]]: philosophy
 [^3]: [[src 2026-11-29 tanstack form docs]]: form-composition (intro)
 [^4]: [[src 2026-11-29 tanstack form docs]]: comparison, devtools
+
+> [!lesson-nav] TanStack Form · 1 of 11
+> [[_TanStack Form|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Setup|Next → Setup]]

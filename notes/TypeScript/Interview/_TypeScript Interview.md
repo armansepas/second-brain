@@ -45,3 +45,6 @@ topics: ["[[_TypeScript]]"]
 ## Apply a missed answer
 
 For a payload mismatch, revisit [[TypeScript Scenario - Type-Safe Analytics Events#The plan]]. For a package that compiles but fails at runtime, use [[TypeScript Capstone - Job Board Domain and API Client#Mistakes we avoided]]. Check version-dependent assumptions against [[TypeScript What Is New]].
+
+> [!lesson-nav] TypeScript Interview
+> [[TypeScript What Is New|← Previous]] · [[index|All topics]] · [[TypeScript Interview - Modeling Job Data|Next → Modeling Job Data]]

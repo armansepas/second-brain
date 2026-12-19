@@ -64,3 +64,6 @@ Replace exclude_unset with exclude_none. Both dumps now lose the key. Restore th
 [[FastAPI Patch Semantics]] · [[SQLAlchemy Relationship Loading]] · [[FastAPI Local Lab]] · [[_Pydantic]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] — Pydantic fields, models from attributes and serialization.
+
+> [!lesson-nav] Pydantic · 3 of 5
+> [[Pydantic Validators and Strictness|← Previous]] · [[_Pydantic|Topic map]] · [[Pydantic Settings and Environment|Next → Settings and Environment]]

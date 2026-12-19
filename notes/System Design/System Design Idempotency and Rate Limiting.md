@@ -203,3 +203,6 @@ Stripe's advice:[^5]
 [^4]: [[src 2026-11-29 system-design docs]]: PostgreSQL docs, INSERT (`ON CONFLICT`)
 [^5]: [[src 2026-11-29 system-design docs]]: Stripe blog, "Scaling your API with rate limiters" (Paul Tarjan, 2017)
 [^6]: [[src 2026-11-29 system-design docs]]: RFC 6585 §4 (429 Too Many Requests)
+
+> [!lesson-nav] System Design · 8 of 13
+> [[System Design Queues and Events|← Previous]] · [[_System Design|Topic map]] · [[System Design Reliability Patterns|Next → Reliability Patterns]]

@@ -145,3 +145,6 @@ Task running and caching belong to [[_Turborepo|Turborepo]].
 
 [^1]: [[src 2026-11-29 project-architectures docs]]: monorepo.tools (by Nx), "What is a Monorepo?", "The Polyrepo Tax".
 [^2]: [[src 2026-11-29 project-architectures docs]]: Turborepo docs, "Structuring a repository" and "Internal Packages".
+
+> [!lesson-nav] Project Architectures · 10 of 12
+> [[Project Architectures Monolith vs Microservices vs Serverless|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Folder Structures for Next.js and Hono|Next → Folder Structures for Next.js and Hono]]

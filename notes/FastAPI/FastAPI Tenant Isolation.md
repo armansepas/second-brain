@@ -59,3 +59,6 @@ Run test_workflow and inspect its cross-tenant PATCH and listing assertions. Add
 [[FastAPI Authentication and Roles]] · [[SQLAlchemy Mapping Tables]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI dependencies, error handling and SQLAlchemy filtering.
+
+> [!lesson-nav] FastAPI · 13 of 25
+> [[FastAPI Authentication and Roles|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Create and Response Models|Next → Create and Response Models]]

@@ -241,3 +241,6 @@ def main(argv: list[str]) -> str:
 [^9]: [[src 2026-11-30 python docs]]: library/__main__.rst, "What is the top-level code environment?" and "__main__.py in Python Packages" (Idiomatic Usage)
 [^10]: [[src 2026-11-30 python docs]]: reference/simple_stmts.rst, "Lazy imports" and "Compatibility via __lazy_modules__"
 [^11]: [[src 2026-11-30 python docs]]: whatsnew/3.15.rst, "PEP 810: Explicit lazy imports"
+
+> [!lesson-nav] Python · 22 of 54
+> [[Python Exceptions and Context Managers|← Previous]] · [[_Python|Topic map]] · [[Python Type Hints and Type Checkers|Next → Type Hints and Type Checkers]]

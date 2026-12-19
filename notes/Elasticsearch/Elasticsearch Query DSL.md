@@ -257,3 +257,6 @@ The `explain` tree shows `N` (documents with the field) and `n` (documents with 
 [^6]: [[src 2026-12-01 elasticsearch docs]]: es reference `query-languages/query-dsl/query-dsl-term-query.md`
 [^7]: [[src 2026-12-01 elasticsearch docs]]: es reference `query-languages/query-dsl/query-dsl-range-query.md`
 [^8]: [[src 2026-12-01 elasticsearch docs]]: docs-content `solutions/search/full-text/how-full-text-works.md`
+
+> [!lesson-nav] Elasticsearch · 6 of 15
+> [[Elasticsearch Text Analysis|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Relevance Tuning|Next → Relevance Tuning]]

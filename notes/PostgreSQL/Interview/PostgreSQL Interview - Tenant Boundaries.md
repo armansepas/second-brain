@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 7 of 11
+> [[PostgreSQL Interview - Documents and Search|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[PostgreSQL Interview - Production Changes|Next → Production Changes]]

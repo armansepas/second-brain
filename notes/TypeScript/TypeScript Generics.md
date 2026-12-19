@@ -169,3 +169,6 @@ Continue with [[TypeScript Compatibility and Variance]].
 [^4]: [[src 2026-11-29 typescript docs]]: handbook Generics (Using Type Parameters in Generic Constraints); Keyof Type Operator; Indexed Access Types
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 9 of 30
+> [[TypeScript Tuples and Rest Parameters|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Compatibility and Variance|Next → Compatibility and Variance]]

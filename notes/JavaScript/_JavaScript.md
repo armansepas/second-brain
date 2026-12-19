@@ -194,3 +194,6 @@ flowchart LR
 ## Further study
 
 The focus is application engineering. Further topics include tagged template DSLs, full Temporal calendars, every Proxy trap, weighted graph algorithms, balanced tree rotations and browser performance traces. Check the updates page for proposed features before trying them.
+
+> [!lesson-nav] JavaScript
+> [[Web Platform Scenario - Sign-In Works in Postman but Not in the Browser|← Previous]] · [[index|All topics]] · [[JavaScript Overview|Next → Overview]]

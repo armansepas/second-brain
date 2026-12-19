@@ -88,3 +88,6 @@ Stop only the process on port 8011. Repeat an Alice question with include_status
 [[Python HTTPX Clients and Transports]] · [[LangGraph Answer Assembly]] · [[FastAPI RAG Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — HTTPX clients and timeouts, FastAPI lifespan and Pydantic response validation.
+
+> [!lesson-nav] FastAPI · 5 of 25
+> [[FastAPI RAG Ingestion and Migrations|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI RAG Quotas and Deadlines|Next → RAG Quotas and Deadlines]]

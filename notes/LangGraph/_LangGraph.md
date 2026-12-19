@@ -45,3 +45,6 @@ Predict both branch outputs before running demo.py. Stop the status process, pre
 ## Coverage
 
 2026-12-16 · LangGraph 1.3.3 · [[LangGraph What Is New]] · [[src 2026-12-16 langchain and langgraph]]. This path covers the Runbook Assistant. It leaves production identity, hosted model evaluation and durable conversation storage as design exercises.
+
+> [!lesson-nav] LangGraph
+> [[LangChain Interview - Retrieval and Evidence|← Previous]] · [[index|All topics]] · [[LangGraph State and Nodes|Next → State and Nodes]]

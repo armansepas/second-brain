@@ -55,3 +55,6 @@ console.log(title("qa"), title(["js"]).join(), link.call({base:"/"}, "j1"));
 [[TypeScript Tuples and Rest Parameters]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 7 of 30
+> [[TypeScript Assertion Functions|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Tuples and Rest Parameters|Next → Tuples and Rest Parameters]]

@@ -120,3 +120,6 @@ questions: 12
 ## Related
 
 [[_TypeScript Interview|All TypeScript interviews]] · [[_TypeScript|Study path]]
+
+> [!lesson-nav] TypeScript Interview · 5 of 12
+> [[TypeScript Interview - Generic API Design|← Previous]] · [[_TypeScript Interview|Interview map]] · [[TypeScript Interview - Type Level Algorithms|Next → Type Level Algorithms]]

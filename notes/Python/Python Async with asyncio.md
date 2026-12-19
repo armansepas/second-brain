@@ -243,3 +243,6 @@ The docs: "TaskGroup will, while gather will not, cancel the remaining scheduled
 [^8]: [[src 2026-11-30 python docs]]: whatsnew/3.15.rst, asyncio
 [^9]: [[src 2026-11-30 python docs]]: library/asyncio-task.rst, `gather` (note on TaskGroup)
 [^10]: [[src 2026-11-30 python docs]]: library/asyncio-task.rst, "Task cancellation" and `create_task` (important box)
+
+> [!lesson-nav] Python · 24 of 54
+> [[Python Type Hints and Type Checkers|← Previous]] · [[_Python|Topic map]] · [[Python Standard Library Highlights|Next → Standard Library Highlights]]

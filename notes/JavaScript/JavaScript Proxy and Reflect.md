@@ -80,3 +80,6 @@ Forward with target[key] instead. Which access disappears?
 [[_JavaScript|JavaScript]] · [[JavaScript Property Descriptors and Symbols]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN metaprogramming, Proxy traps and Reflect. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 23 of 62
+> [[JavaScript Property Descriptors and Symbols|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Internationalization|Next → Internationalization]]

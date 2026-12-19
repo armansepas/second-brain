@@ -137,3 +137,6 @@ MDN: "There is no way to delete responses on an intermediate server that have be
 [^4]: [[src 2026-11-29 caching docs]]: Redis FusionCache page (What FusionCache stores in Redis)
 [^5]: [[src 2026-11-29 caching docs]]: RFC 9111 §4.4
 [^6]: [[src 2026-11-29 caching docs]]: MDN HTTP caching (Deleting stored responses)
+
+> [!lesson-nav] Caching · 4 of 11
+> [[Caching Keys|← Previous]] · [[_Caching|Topic map]] · [[Caching Stampede Protection|Next → Stampede Protection]]

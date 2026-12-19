@@ -165,3 +165,6 @@ Continue with [[TypeScript Types and Interfaces]].
 [^6]: [[src 2026-11-29 typescript docs]]: Announcing TypeScript 7.1 Beta (2026-10-20)
 
 [^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 1 of 30
+> [[_TypeScript|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Types and Interfaces|Next → Types and Interfaces]]

@@ -61,3 +61,6 @@ Try after=-1, limit=0, limit=50 and limit=abc. Inspect the location in each erro
 [[FastAPI Cursor Pagination]] · [[Pydantic Models and Constraints]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — query parameters, numeric validation and request body.
+
+> [!lesson-nav] FastAPI · 9 of 25
+> [[FastAPI Local Lab|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Routers and Project Layout|Next → Routers and Project Layout]]

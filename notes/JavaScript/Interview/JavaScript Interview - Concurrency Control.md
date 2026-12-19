@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Concurrency and Backpressure]] · [[JavaScript P Limit and Task Queues]] · [[JavaScript Lodash and Native Utilities]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 11 of 17
+> [[JavaScript Interview - Network Requests|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Performance and Workers|Next → Performance and Workers]]

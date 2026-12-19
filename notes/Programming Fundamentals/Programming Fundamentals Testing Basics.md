@@ -149,3 +149,6 @@ His rule for bugs found there: "before fixing a bug exposed by a high level test
 
 [^1]: [[src 2026-11-30 programming-fundamentals docs]]: Martin Fowler, *TestPyramid* (2012)
 [^2]: [[src 2026-11-30 programming-fundamentals docs]]: Node.js test runner docs (v26.13.1)
+
+> [!lesson-nav] Programming Fundamentals · 14 of 14
+> [[Programming Fundamentals Concurrency and Parallelism|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[_Git|Next → Git]]

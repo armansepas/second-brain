@@ -152,3 +152,6 @@ res.headers.get("Location");   // null, unless the API sends Access-Control-Expo
 [^4]: [[src 2026-11-29 web-platform docs]]: Fetch spec (forbidden request-header), glossary/forbidden_request_header
 [^5]: [[src 2026-11-29 web-platform docs]]: glossary/cors-safelisted_response_header
 [^6]: [[src 2026-11-29 web-platform docs]]: Set-Cookie (warning box)
+
+> [!lesson-nav] Web Platform · 4 of 10
+> [[Web Platform HTTP Status Codes|← Previous]] · [[_Web Platform|Topic map]] · [[Web Platform Fetch API|Next → Fetch API]]

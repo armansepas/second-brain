@@ -34,3 +34,6 @@ topics: ["[[_PostgreSQL]]"]
 | [[PostgreSQL Interview - Replication Contracts]] | 1 | 2 | 5 | 4 | 12 |
 | [[PostgreSQL Interview - Release and Upgrade Decisions]] | 1 | 2 | 5 | 4 | 12 |
 | **Total** | 11 | 22 | 55 | 44 | 132 |
+
+> [!lesson-nav] PostgreSQL Interview
+> [[PostgreSQL What Is New|← Previous]] · [[index|All topics]] · [[PostgreSQL Interview - Concurrent Decisions|Next → Concurrent Decisions]]

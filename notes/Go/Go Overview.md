@@ -117,3 +117,6 @@ Across this topic you build **`jobfeed`**, a small Go service for the [[_Job Boa
 [^2]: [[src 2026-11-29 go docs]]: doc/code.html (Your first program)
 [^3]: [[src 2026-11-29 go docs]]: doc/go1.27 and blog "Go 1.27 is released"
 [^4]: [[src 2026-11-29 go docs]]: doc/go1.26 (language, errors, runtime)
+
+> [!lesson-nav] Go · 1 of 12
+> [[_Go|← Previous]] · [[_Go|Topic map]] · [[Go Packages and Modules|Next → Packages and Modules]]

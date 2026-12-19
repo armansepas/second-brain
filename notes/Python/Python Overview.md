@@ -200,3 +200,6 @@ The raw input looks like this (one line of `data/raw/jobs.jsonl`):
 [^9]: [[src 2026-11-30 python docs]]: howto/free-threading-python.rst (intro); whatsnew/3.14.rst, "Free-threaded Python is officially supported"
 [^10]: [[src 2026-11-30 python docs]]: howto/free-threading-python.rst, "Identifying free-threaded Python"
 [^11]: [[src 2026-11-30 python docs]]: whatsnew/3.14.rst, "Binary releases for the experimental just-in-time compiler"
+
+> [!lesson-nav] Python · 11 of 54
+> [[Python First Importable Module|← Previous]] · [[_Python|Topic map]] · [[Python Objects Names and Mutability|Next → Objects Names and Mutability]]

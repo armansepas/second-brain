@@ -132,3 +132,6 @@ dig _acme-challenge.jobs.example.com TXT    # check a DNS-01 challenge (see TLS 
 [^1]: [[src 2026-11-29 networking docs]]: RFC 1034 §2.3 (recursive vs iterative); MDN glossary DNS
 [^2]: [[src 2026-11-29 networking docs]]: RFC 1034 §3.6 (resource records, CNAME); Let's Encrypt Challenge Types (`_acme-challenge` TXT)
 [^3]: [[src 2026-11-29 networking docs]]: RFC 1034 §3.6 (TTL)
+
+> [!lesson-nav] Networking · 4 of 9
+> [[Networking TCP and UDP|← Previous]] · [[_Networking|Topic map]] · [[Networking Routing NAT and Proxies|Next → Routing NAT and Proxies]]

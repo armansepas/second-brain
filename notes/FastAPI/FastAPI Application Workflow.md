@@ -66,3 +66,6 @@ Run test_workflow. Two caller threads submit the same candidate and job. Expect 
 [[SQLAlchemy Conflict Handling]] · [[FastAPI Outbox Worker]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI dependencies, SQLAlchemy transactions and PostgreSQL insert conflict handling.
+
+> [!lesson-nav] FastAPI · 17 of 25
+> [[FastAPI Patch Semantics|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Review Endpoint|Next → Review Endpoint]]

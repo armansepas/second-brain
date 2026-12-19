@@ -87,3 +87,6 @@ Leave the terminal here and open [[Python First File and REPL]].
 [[Python First File and REPL]] · [[Python Projects with uv]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — uv installation, Python versions, project creation, layout and running commands.
+
+> [!lesson-nav] Python · 1 of 54
+> [[_Python|← Previous]] · [[_Python|Topic map]] · [[Python First File and REPL|Next → First File and REPL]]

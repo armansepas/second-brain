@@ -231,3 +231,6 @@ Pass valid JSON with the wrong shape.
 [^8]: [[src 2026-11-29 javascript docs]]: browser-compat-data 8.1.11; tc39 finished-proposals.md (Explicit Resource Management, 2027)
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Error.cause, AggregateError and finally. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 10 of 62
+> [[JavaScript Iterators and Generators|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Collections and Immutability|Next → Collections and Immutability]]

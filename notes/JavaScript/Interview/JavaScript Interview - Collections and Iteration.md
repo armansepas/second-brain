@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Collections and Immutability]] · [[JavaScript Iterators and Generators]] · [[JavaScript Memory and Resource Lifetimes]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 6 of 17
+> [[JavaScript Interview - Array Methods|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Text and Localization|Next → Text and Localization]]

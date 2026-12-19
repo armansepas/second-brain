@@ -148,3 +148,6 @@ router.get('/health', ({ res }) => {
 [^1]: [[src 2026-11-29 node-backend docs]]: http (`server.close()`, `closeAllConnections()`, `closeIdleConnections()`, `server[Symbol.asyncDispose]()`)
 [^2]: [[src 2026-11-29 node-backend docs]]: process (Signal events)
 [^3]: [[src 2026-11-29 node-backend docs]]: process (`process.exit`, `process.exitCode`)
+
+> [!lesson-nav] Node Backend · 9 of 12
+> [[Node Backend Structured Logging|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Streams|Next → Streams]]

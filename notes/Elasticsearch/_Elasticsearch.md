@@ -98,3 +98,6 @@ Most of this topic runs on the free **basic** license. In testing on 9.5.7, the 
 Data streams, ILM and time-series data (logs and metrics use cases) · ingest pipelines and processors · search templates and query rules · `semantic_text` with a dense model (E5) and reranking with a cross-encoder · learning to rank · cross-cluster search and replication · snapshots in practice · Elastic Cloud and Serverless specifics · security beyond API keys (roles, document- and field-level security) · OpenSearch differences · the Search UI library.
 
 Source: [[src 2026-12-01 elasticsearch docs]]
+
+> [!lesson-nav] Elasticsearch
+> [[Caching Capstone - Jobs API Cache Layer|← Previous]] · [[index|All topics]] · [[Elasticsearch Overview|Next → Overview]]

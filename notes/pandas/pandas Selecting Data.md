@@ -131,3 +131,6 @@ Never `jobs["status"][mask] = "closed"`: on pandas 3 that's chained assignment a
 [^3]: [[src 2026-11-29 pandas docs]]: indexing (Boolean indexing)
 [^4]: [[src 2026-11-29 pandas docs]]: whatsnew v3.1.0 (Filtering with a boolean mask in `DataFrame.filter`)
 [^5]: [[src 2026-11-29 pandas docs]]: migration (Chained Assignment)
+
+> [!lesson-nav] pandas · 5 of 13
+> [[pandas Reading and Writing Data|← Previous]] · [[_pandas|Topic map]] · [[pandas Cleaning Data|Next → Cleaning Data]]

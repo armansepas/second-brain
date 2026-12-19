@@ -66,3 +66,6 @@ Document 409 on the application decorator with a responses mapping keyed by 409 
 [[FastAPI Integration Tests]] · [[_Web Platform]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — handling errors, metadata, additional responses and OpenAPI.
+
+> [!lesson-nav] FastAPI · 19 of 25
+> [[FastAPI Review Endpoint|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Integration Tests|Next → Integration Tests]]

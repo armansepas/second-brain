@@ -52,3 +52,6 @@ Review the distribution name, version, author metadata, public files and index d
 [[Python Projects with uv]] · [[Python Modules Packages and Imports]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — uv packaging guide and building distributions.
+
+> [!lesson-nav] Python · 44 of 54
+> [[Python pytest Isolation|← Previous]] · [[_Python|Topic map]] · [[Python uv Workspaces|Next → uv Workspaces]]

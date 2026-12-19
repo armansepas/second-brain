@@ -173,3 +173,6 @@ Why change: practical SHA-1 collision attacks (SHAttered 2017, Shambles 2020), a
 [^3]: [[src 2026-11-30 git docs]]: Pro Git ch10, Plumbing and Porcelain
 [^4]: [[src 2026-11-30 git docs]]: BreakingChanges, Git 3.0 (sha256)
 [^5]: [[src 2026-11-30 git docs]]: release notes 2.52.0
+
+> [!lesson-nav] Git · 2 of 13
+> [[Git Overview|← Previous]] · [[_Git|Topic map]] · [[Git Refs and HEAD|Next → Refs and HEAD]]

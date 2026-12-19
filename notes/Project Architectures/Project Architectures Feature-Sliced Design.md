@@ -167,3 +167,6 @@ FSD "is right for your project if: You're doing **frontend** … You're building
 [^5]: [[src 2026-11-29 project-architectures docs]]: FSD, "Migration from v2.0 to v2.1".
 [^6]: [[src 2026-11-29 project-architectures docs]]: FSD, "Usage with Next.js".
 [^7]: [[src 2026-11-29 project-architectures docs]]: FSD, "Overview → Is it right for me?".
+
+> [!lesson-nav] Project Architectures · 8 of 12
+> [[Project Architectures Feature Folders and Vertical Slices|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Monolith vs Microservices vs Serverless|Next → Monolith vs Microservices vs Serverless]]

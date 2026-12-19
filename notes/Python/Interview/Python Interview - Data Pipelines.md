@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Python Interview]] · [[_Python]]
+
+> [!lesson-nav] Python Interview · 10 of 10
+> [[Python Interview - HTTP and Automation|← Previous]] · [[_Python Interview|Interview map]] · [[_Web Scraping|Next → Web Scraping]]

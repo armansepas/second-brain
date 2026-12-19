@@ -150,3 +150,6 @@ If the jobs are already in PostgreSQL, this beats all three TypeScript versions:
 
 [^1]: [[src 2026-11-30 programming-fundamentals docs]]: Python *Functional Programming HOWTO*, Introduction
 [^2]: [[src 2026-11-30 programming-fundamentals docs]]: Go FAQ, *Is Go an object-oriented language?*
+
+> [!lesson-nav] Programming Fundamentals · 10 of 14
+> [[Programming Fundamentals Recursion and Dynamic Programming|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals SOLID and Clean Code|Next → SOLID and Clean Code]]

@@ -120,3 +120,6 @@ Tools here with no topic yet: Varnish *(no topic yet)*, CDNs in general *(no top
 [^5]: [[src 2026-11-29 caching docs]]: RFC 9111 §4 (collapse requests)
 [^6]: [[src 2026-11-29 caching docs]]: RFC 9111 §4.1
 [^7]: [[src 2026-11-29 caching docs]]: RFC 9111 §7.1
+
+> [!lesson-nav] Caching · 9 of 11
+> [[Caching HTTP Validation with ETag|← Previous]] · [[_Caching|Topic map]] · [[Caching Scenario - Salary Insights Under a Staleness Budget|Next → Scenario - Salary Insights Under a Staleness Budget]]

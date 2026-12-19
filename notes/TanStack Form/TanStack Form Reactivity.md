@@ -190,3 +190,6 @@ flowchart TD
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: reactivity, basic-concepts
 [^2]: [[src 2026-11-29 tanstack form docs]]: form-composition
+
+> [!lesson-nav] TanStack Form · 5 of 11
+> [[TanStack Form Validation|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Listeners and Linked Fields|Next → Listeners and Linked Fields]]

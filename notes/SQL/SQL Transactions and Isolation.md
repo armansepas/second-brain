@@ -217,3 +217,6 @@ See [[SQL Data Modification]].
 [^11]: [[src 2026-11-29 sql docs]]: postgres `mvcc` (Table-Level Locks: held until end of transaction)
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 16 of 20
+> [[SQL Indexes|← Previous]] · [[_SQL|Topic map]] · [[SQL Data Modification|Next → Data Modification]]

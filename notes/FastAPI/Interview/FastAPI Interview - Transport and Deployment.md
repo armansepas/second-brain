@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_FastAPI Interview]] · [[_FastAPI]]
+
+> [!lesson-nav] FastAPI Interview · 5 of 6
+> [[FastAPI Interview - Workflows and Recovery|← Previous]] · [[_FastAPI Interview|Interview map]] · [[FastAPI Interview - RAG Services|Next → RAG Services]]

@@ -63,3 +63,6 @@ Handlers on a child and its ancestor can duplicate events via propagation. Attac
 [[Python Testing with pytest]] · [[Python CSV and JSON Lines]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — logging HOWTO, handlers and propagation.
+
+> [!lesson-nav] Python · 41 of 54
+> [[Python Async Queues and Backpressure|← Previous]] · [[_Python|Topic map]] · [[Python Ruff and Type Checks|Next → Ruff and Type Checks]]

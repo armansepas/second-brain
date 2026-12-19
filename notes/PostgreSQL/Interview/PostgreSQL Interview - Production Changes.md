@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 8 of 11
+> [[PostgreSQL Interview - Tenant Boundaries|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[PostgreSQL Interview - Durability and Failover|Next → Durability and Failover]]

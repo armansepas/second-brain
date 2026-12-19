@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Python Interview]] · [[_Python]]
+
+> [!lesson-nav] Python Interview · 4 of 10
+> [[Python Interview - Classes and Types|← Previous]] · [[_Python Interview|Interview map]] · [[Python Interview - Iteration and Algorithms|Next → Iteration and Algorithms]]

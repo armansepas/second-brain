@@ -62,3 +62,6 @@ Replacing tzinfo relabels wall fields. astimezone converts an instant. For a rec
 [[Python Standard Library Highlights]] · [[Python CSV and JSON Lines]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — datetime comparisons, UTC, zoneinfo and fold.
+
+> [!lesson-nav] Python · 36 of 54
+> [[Python CSV and JSON Lines|← Previous]] · [[_Python|Topic map]] · [[Python SQLite Transactions|Next → SQLite Transactions]]

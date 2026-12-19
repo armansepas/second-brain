@@ -62,3 +62,6 @@ Separate shared infrastructure from mutable state. Reuse the database server, cr
 [[Python Testing with pytest]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — pytest fixture scopes, parametrization and test selection.
+
+> [!lesson-nav] Python · 43 of 54
+> [[Python Ruff and Type Checks|← Previous]] · [[_Python|Topic map]] · [[Python Wheels and Publishing|Next → Wheels and Publishing]]

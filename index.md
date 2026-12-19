@@ -3,6 +3,8 @@
 Every topic in the vault, one line each. Start here, then open a topic's map, which lists its notes.
 The human-facing live dashboard is [[Home]].
 
+[[_Programming Fundamentals|Start the reading journey →]] · Follow **Next** at the end of each note, or jump to any topic below.
+
 ## Dev
 
 - [[_TanStack Form|TanStack Form]]: headless, type-inferred React form library; 9 lessons + a scenario and a capstone (v1.33.6)

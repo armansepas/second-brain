@@ -1329,3 +1329,6 @@ npm test -w @job-board/validators
 [^10]: [[src 2026-11-29 zod docs]]: basics (`.safeParse()` returns a discriminated union); api (Optionals → Exact optionals; `z.discriminatedUnion()`; ISO datetimes; Transforms)
 [^11]: [[src 2026-11-29 typescript docs]]: handbook Everyday Types (Interfaces: "structurally typed"; Type Assertions: "removed at compile-time"; `any`)
 [^12]: [[src 2026-11-29 typescript docs]]: Announcing TypeScript 7.0 (`types` defaults to `[]`); release notes 6.0
+
+> [!lesson-nav] TypeScript · 29 of 30
+> [[TypeScript Scenario - Type-Safe Analytics Events|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript What Is New|Next → What Is New]]

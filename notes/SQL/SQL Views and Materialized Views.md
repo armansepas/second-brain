@@ -58,3 +58,6 @@ ROLLBACK;
 [[SQL Aggregation]]
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 13 of 20
+> [[SQL Ordering and Pagination|← Previous]] · [[_SQL|Topic map]] · [[SQL Subqueries and CTEs|Next → Subqueries and CTEs]]

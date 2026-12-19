@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Overview]] · [[JavaScript What Is New]] · [[JavaScript Modules]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 1 of 17
+> [[_JavaScript Interview|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Values and Coercion|Next → Values and Coercion]]

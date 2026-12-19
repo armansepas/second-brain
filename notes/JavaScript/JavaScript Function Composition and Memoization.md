@@ -83,3 +83,6 @@ Change the available jobs without changing the query.
 [[_JavaScript|JavaScript]] · [[JavaScript Implementing Array Methods]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN functions, closures, Map and rest arguments. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 18 of 62
+> [[JavaScript Implementing Array Methods|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Strings and Unicode|Next → Strings and Unicode]]

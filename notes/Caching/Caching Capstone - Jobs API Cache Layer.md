@@ -1384,3 +1384,6 @@ Tools here with no topic yet: Redis/Valkey and node-redis *(no topic yet)*, `lru
 [^13]: [[src 2026-11-29 caching capstone docs]]: Hono Context, Request (`queries()`), Routing (Regexp), Testing guide (`app.request`), Node.js guide (`serve()`)
 [^14]: [[src 2026-11-29 caching docs]]: RFC 9111 §4.4
 [^15]: [[src 2026-11-29 caching capstone docs]]: node-redis README and `@redis/client` 6.4.0 types (`close()` waits, `destroy()` rejects)
+
+> [!lesson-nav] Caching · 11 of 11
+> [[Caching Scenario - Salary Insights Under a Staleness Budget|← Previous]] · [[_Caching|Topic map]] · [[_Elasticsearch|Next → Elasticsearch]]

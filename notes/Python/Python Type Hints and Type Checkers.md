@@ -221,3 +221,6 @@ def salary_label():                      # no annotations at all
 [^10]: [[src 2026-11-30 python docs]]: pyright docs (1.1.414) mypy-comparison.md, "Design Goals", "Type Checking Unannotated Code", "Inferred Return Types"
 [^11]: [[src 2026-11-30 python docs]]: mypy docs (v2.4.1) command_line.rst, `--strict`
 [^12]: [[src 2026-11-30 python docs]]: pyright docs (1.1.414) configuration.md, `typeCheckingMode`
+
+> [!lesson-nav] Python · 23 of 54
+> [[Python Modules Packages and Imports|← Previous]] · [[_Python|Topic map]] · [[Python Async with asyncio|Next → Async with asyncio]]

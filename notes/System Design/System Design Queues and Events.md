@@ -159,3 +159,6 @@ Event notification "implies a low level of coupling", but the flow "is not expli
 [^5]: [[src 2026-11-29 system-design docs]]: PostgreSQL docs, SELECT (The Locking Clause)
 [^6]: [[src 2026-11-29 system-design docs]]: Outbox pattern (Solution, Result context)
 [^7]: [[src 2026-11-29 system-design docs]]: Fowler, "What do you mean by Event-Driven?" and "CQRS"
+
+> [!lesson-nav] System Design · 7 of 13
+> [[System Design Consistency and CAP|← Previous]] · [[_System Design|Topic map]] · [[System Design Idempotency and Rate Limiting|Next → Idempotency and Rate Limiting]]

@@ -218,3 +218,6 @@ The leftmost entry is whatever the client typed. **Trust only entries added by p
 [^5]: [[src 2026-11-29 networking docs]]: nginx proxy module, `$proxy_add_x_forwarded_for`
 [^6]: [[src 2026-11-29 networking docs]]: MDN `X-Forwarded-For` (syntax, security and privacy concerns)
 [^7]: [[src 2026-11-29 networking docs]]: RFC 7239 (Forwarded HTTP extension)
+
+> [!lesson-nav] Networking · 5 of 9
+> [[Networking DNS Resolution|← Previous]] · [[_Networking|Topic map]] · [[Networking TLS and Certificates|Next → TLS and Certificates]]

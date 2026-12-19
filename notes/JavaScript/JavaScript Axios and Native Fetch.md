@@ -92,3 +92,6 @@ Treat a missing job as a normal result but keep 500 exceptional.
 [[_JavaScript|JavaScript]] · [[JavaScript Date Fns and Native Dates]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript libraries]] — package · Axios 1.22.0 request config and MDN Fetch. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 49 of 62
+> [[JavaScript Date Fns and Native Dates|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript P Limit and Task Queues|Next → P Limit and Task Queues]]

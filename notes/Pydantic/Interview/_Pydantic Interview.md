@@ -26,3 +26,6 @@ tags: [enriched, pydantic-interview]
 ## Return to the lessons
 
 [[_Pydantic|Pydantic]]
+
+> [!lesson-nav] Pydantic Interview
+> [[Pydantic What Is New|← Previous]] · [[index|All topics]] · [[Pydantic Interview - Validation and Settings|Next → Validation and Settings]]

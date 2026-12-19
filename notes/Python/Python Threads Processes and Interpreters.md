@@ -60,3 +60,6 @@ Threads suit blocking I/O. For CPU-bound Python under the ordinary GIL, evaluate
 [[Python Async with asyncio]] · [[Python Queues and Dependency Graphs]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — concurrent.futures executors, pickle and threading.
+
+> [!lesson-nav] Python · 39 of 54
+> [[Python Subprocesses and Exit Codes|← Previous]] · [[_Python|Topic map]] · [[Python Async Queues and Backpressure|Next → Async Queues and Backpressure]]

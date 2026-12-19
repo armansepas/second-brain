@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_SQLAlchemy Interview]] · [[_SQLAlchemy]]
+
+> [!lesson-nav] SQLAlchemy Interview · 2 of 2
+> [[SQLAlchemy Interview - Mapping and Transactions|← Previous]] · [[_SQLAlchemy Interview|Interview map]] · [[_FastAPI|Next → FastAPI]]

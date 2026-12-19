@@ -61,3 +61,6 @@ For a small top k on a stream keep a min-heap of k winners. Replace its root onl
 [[Python Sorting and Ranking]] · [[Python Iterators and Generators]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — heapq and bisect performance notes.
+
+> [!lesson-nav] Python · 30 of 54
+> [[Python Sorting and Ranking|← Previous]] · [[_Python|Topic map]] · [[Python Queues and Dependency Graphs|Next → Queues and Dependency Graphs]]

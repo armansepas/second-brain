@@ -59,3 +59,6 @@ Store a currency alongside every amount. Validate finiteness with `is_finite()` 
 [[Python Regular Expressions]] · [[Python Built-in Types and Comprehensions]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — decimal, floating-point tutorial and quantize.
+
+> [!lesson-nav] Python · 16 of 54
+> [[Python Regular Expressions|← Previous]] · [[_Python|Topic map]] · [[Python Functions Closures and Decorators|Next → Functions Closures and Decorators]]

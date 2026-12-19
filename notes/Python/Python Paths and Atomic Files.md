@@ -63,3 +63,6 @@ Successful same-filesystem rename on POSIX gives atomic visibility. Crash durabi
 [[Python CSV and JSON Lines]] · [[Python Exceptions and Context Managers]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — pathlib, tempfile and os.replace.
+
+> [!lesson-nav] Python · 34 of 54
+> [[Python Dispatch and Class Hooks|← Previous]] · [[_Python|Topic map]] · [[Python CSV and JSON Lines|Next → CSV and JSON Lines]]

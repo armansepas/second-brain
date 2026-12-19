@@ -68,3 +68,6 @@ Compare test_flow and test_outage. Write down the status of the HTTP response an
 [[LangChain Evidence and Structured Output]] · [[FastAPI RAG Service Calls]] · [[FastAPI RAG Local Lab]] · [[_LangGraph]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — graph updates, structured output and application outcome policy.
+
+> [!lesson-nav] LangGraph · 3 of 5
+> [[LangGraph Parallel Specialists|← Previous]] · [[_LangGraph|Topic map]] · [[LangGraph Persistence and Recovery|Next → Persistence and Recovery]]

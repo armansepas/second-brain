@@ -212,3 +212,6 @@ The wrapper the job board uses. It sets `Accept`, encodes JSON, sends cookies, a
 [^3]: [[src 2026-11-29 web-platform docs]]: Using the Fetch API (Canceling a request), AbortSignal.timeout()
 [^4]: [[src 2026-11-29 web-platform docs]]: Window: fetch() method (Exceptions)
 [^5]: [[src 2026-11-29 web-platform docs]]: CORS guide (Functional overview)
+
+> [!lesson-nav] Web Platform · 5 of 10
+> [[Web Platform HTTP Headers|← Previous]] · [[_Web Platform|Topic map]] · [[Web Platform Cookies|Next → Cookies]]

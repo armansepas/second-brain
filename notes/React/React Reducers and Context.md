@@ -173,3 +173,6 @@ export function useSavedJobsDispatch() {
 [^4]: [[src 2026-11-29 react docs]]: reference/createContext
 [^5]: [[src 2026-11-29 react docs]]: reference/useContext (Returns, Caveats)
 [^6]: [[src 2026-11-29 react docs]]: reference/use
+
+> [!lesson-nav] React · 4 of 12
+> [[React State and Rendering|← Previous]] · [[_React|Topic map]] · [[React Effects|Next → Effects]]

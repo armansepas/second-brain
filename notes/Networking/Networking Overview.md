@@ -139,3 +139,6 @@ sequenceDiagram
 [^1]: [[src 2026-11-29 networking docs]]: RFC 1122 §1.1.3 (Internet Protocol Suite)
 [^2]: [[src 2026-11-29 networking docs]]: RFC 9110 §3.7 (Intermediaries); nginx "How nginx processes a request"
 [^3]: [[src 2026-11-29 networking docs]]: RFC 9293 §3.5, RFC 9846 §2, RFC 9114 §3.1.1
+
+> [!lesson-nav] Networking · 1 of 9
+> [[_Networking|← Previous]] · [[_Networking|Topic map]] · [[Networking IP Addresses and Ports|Next → IP Addresses and Ports]]

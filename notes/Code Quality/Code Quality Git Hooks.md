@@ -177,3 +177,6 @@ Real run: the staged part of `jobs.ts` got formatted and committed; an unstaged 
 [^3]: [[src 2026-11-29 code-quality docs]]: Husky index, get-started, how-to
 [^4]: [[src 2026-11-29 code-quality docs]]: Biome recipes/git-hooks (Husky, lint-staged)
 [^5]: [[src 2026-11-29 code-quality docs]]: Oxlint CI (Git hooks) and Oxfmt CI (Pre-commit hook)
+
+> [!lesson-nav] Code Quality · 8 of 10
+> [[Code Quality Editor Setup|← Previous]] · [[_Code Quality|Topic map]] · [[Code Quality Commit Messages|Next → Commit Messages]]

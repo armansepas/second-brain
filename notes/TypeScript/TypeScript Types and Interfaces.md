@@ -163,3 +163,6 @@ Continue with [[TypeScript Inference and Literal Types]].
 [^5]: [[src 2026-11-29 typescript docs]]: handbook Object Types (Interface Extension vs. Intersection)
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 2 of 30
+> [[TypeScript Overview|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Inference and Literal Types|Next → Inference and Literal Types]]

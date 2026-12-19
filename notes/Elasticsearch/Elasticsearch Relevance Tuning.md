@@ -235,3 +235,6 @@ What the numbers taught:
 [^6]: [[src 2026-12-01 elasticsearch docs]]: es reference `query-languages/query-dsl/query-dsl-function-score-query.md` (`score_mode`, `boost_mode`, decay functions, `min_score`)
 [^7]: [[src 2026-12-01 elasticsearch docs]]: docs-content `solutions/search/full-text/search-relevance/static-scoring-signals.md`
 [^8]: [[src 2026-12-01 elasticsearch docs]]: es reference `elasticsearch/rest-apis/search-rank-eval.md`
+
+> [!lesson-nav] Elasticsearch · 7 of 15
+> [[Elasticsearch Query DSL|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Pagination Sorting and Highlighting|Next → Pagination Sorting and Highlighting]]

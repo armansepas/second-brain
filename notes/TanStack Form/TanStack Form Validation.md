@@ -296,3 +296,6 @@ onSubmitAsync: async ({ value }) => {
 [^1]: [[src 2026-11-29 tanstack form docs]]: validation, basic-concepts
 [^2]: [[src 2026-11-29 tanstack form docs]]: dynamic-validation
 [^3]: [[src 2026-11-29 tanstack form docs]]: submission-handling, focus-management
+
+> [!lesson-nav] TanStack Form · 4 of 11
+> [[TanStack Form Core Concepts|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Reactivity|Next → Reactivity]]

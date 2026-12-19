@@ -154,3 +154,6 @@ const Skills = z.record(z.string(), z.int().min(0))   // { react: 4, sql: 2 }
 [^2]: [[src 2026-11-29 zod docs]]: api (Arrays)
 [^3]: [[src 2026-11-29 zod docs]]: api (Unions, Discriminated unions)
 [^4]: [[src 2026-11-29 zod docs]]: api (Records)
+
+> [!lesson-nav] Zod · 4 of 8
+> [[Zod Primitives and Strings|← Previous]] · [[_Zod|Topic map]] · [[Zod Refinements and Transforms|Next → Refinements and Transforms]]

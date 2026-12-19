@@ -670,3 +670,6 @@ Zod leaves input values out of issues by default, so the log doesn't leak the po
 [^9]: [[src 2026-11-29 tanstack form docs]]: basic-concepts (Standard Schema: Zod, Valibot, ArkType, Yup)
 [^10]: Hono docs, fetched 2026-11-29 for hono 4.13.23 (no source note yet): api/request (`c.req.json()`), api/context (`c.json()`), guides/testing (`app.request`), guides/validation ("With Zod", `@hono/zod-validator`, Standard Schema validator). https://hono.dev/docs
 [^11]: [[src 2026-11-29 zod docs]]: api (Codecs: "Introduced in `zod@4.1`"). The codecs and json-schema pages were fetched 2026-11-29 but aren't in that source note yet: codecs (`isoDatetimeToDate`), json-schema ("By default, the result of `z.toJSONSchema` represents the *output type*; use `"io": "input"`"). https://zod.dev/codecs · https://zod.dev/json-schema
+
+> [!lesson-nav] Zod · 7 of 8
+> [[Zod Error Messages|← Previous]] · [[_Zod|Topic map]] · [[Zod Capstone - Job Board Shared Validators|Next → Capstone - Job Board Shared Validators]]

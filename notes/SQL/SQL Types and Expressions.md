@@ -52,3 +52,6 @@ FROM (VALUES (1,3),(0,2),(0,0)) a(n,d);
 [[SQL Aggregation]]
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 6 of 20
+> [[SQL Nulls and Predicates|← Previous]] · [[_SQL|Topic map]] · [[SQL Relationships|Next → Relationships]]

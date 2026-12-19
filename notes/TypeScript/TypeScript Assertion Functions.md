@@ -57,3 +57,6 @@ try { path(" "); } catch { console.log("rejected"); }
 [[TypeScript Unknown Input and Validation]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 6 of 30
+> [[TypeScript Unknown Input and Validation|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Functions and Overloads|Next → Functions and Overloads]]

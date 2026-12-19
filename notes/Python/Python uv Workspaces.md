@@ -53,3 +53,6 @@ One lock coordinates upgrades but requires compatible constraints. A service tha
 [[Python Wheels and Publishing]] · [[Python Projects with uv]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — uv workspaces, sources and project dependencies.
+
+> [!lesson-nav] Python · 45 of 54
+> [[Python Wheels and Publishing|← Previous]] · [[_Python|Topic map]] · [[Python Requests and HTTP Status|Next → Requests and HTTP Status]]

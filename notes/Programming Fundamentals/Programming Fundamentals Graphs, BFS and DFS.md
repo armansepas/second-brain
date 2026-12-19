@@ -157,3 +157,6 @@ When edges have **weights** (minutes of travel, salary gaps), BFS isn't enough. 
 
 [^1]: [[src 2026-11-30 programming-fundamentals docs]]: MIT 6.006 L9 (graph definitions, adjacency lists, BFS, shortest paths tree)
 [^2]: [[src 2026-11-30 programming-fundamentals docs]]: MIT 6.006 L10 (DFS, Full-DFS, topological sort, cycle detection)
+
+> [!lesson-nav] Programming Fundamentals · 7 of 14
+> [[Programming Fundamentals Trees, Heaps and Tries|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Searching and Sorting|Next → Searching and Sorting]]

@@ -173,3 +173,6 @@ An unrelated untracked `NOTES.md` stayed unstaged, which is the point: `git add 
 [^3]: [[src 2026-11-30 git docs]]: git-merge(1), How to resolve conflicts
 [^4]: [[src 2026-11-30 git docs]]: git-add(1), `--resolved`
 [^5]: [[src 2026-11-30 git docs]]: release notes 2.98.0 (in development)
+
+> [!lesson-nav] Git · 7 of 13
+> [[Git Branching and Merging|← Previous]] · [[_Git|Topic map]] · [[Git Rebase|Next → Rebase]]

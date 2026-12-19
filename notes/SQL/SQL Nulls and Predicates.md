@@ -52,3 +52,6 @@ FROM (VALUES (40),(60),(NULL)) j(x) ORDER BY x NULLS LAST;
 [[SQL Subqueries and CTEs]]
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 5 of 20
+> [[SQL Constraints|← Previous]] · [[_SQL|Topic map]] · [[SQL Types and Expressions|Next → Types and Expressions]]

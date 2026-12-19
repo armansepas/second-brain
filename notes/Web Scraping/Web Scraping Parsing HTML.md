@@ -173,3 +173,6 @@ The docs themselves say: if CSS selectors are all you need, a faster parser beat
 [^3]: [[src 2026-11-29 web-scraping docs]]: Beautiful Soup get_text()
 [^4]: [[src 2026-11-29 web-scraping docs]]: Beautiful Soup Multi-valued attributes
 [^5]: [[src 2026-11-29 web-scraping docs]]: httpx quickstart (Response Content, encoding)
+
+> [!lesson-nav] Web Scraping · 3 of 10
+> [[Web Scraping Fetching with httpx|← Previous]] · [[_Web Scraping|Topic map]] · [[Web Scraping CSS Selectors|Next → CSS Selectors]]

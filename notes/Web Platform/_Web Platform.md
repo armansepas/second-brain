@@ -81,3 +81,6 @@ flowchart LR
 HTTP caching in depth (owned by [[_Caching|Caching]]) · conditional requests and ETags · content negotiation · HTTP/2 and HTTP/3 · Content Security Policy · Fetch metadata (`Sec-Fetch-*`) · Service Workers and the Cache API · Cookie Store API · Storage Access API · streaming bodies in depth · `fetchLater()`
 
 Source: [[src 2026-11-29 web-platform docs]]
+
+> [!lesson-nav] Web Platform
+> [[Networking NGINX in Production|← Previous]] · [[index|All topics]] · [[Web Platform Overview|Next → Overview]]

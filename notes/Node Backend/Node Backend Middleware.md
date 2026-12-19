@@ -204,3 +204,6 @@ Hono goes one step further: it catches errors itself and routes them to `app.onE
 [^3]: [[src 2026-11-29 node-backend docs]]: Express 5 "Writing middleware" and "Using middleware"
 [^4]: [[src 2026-11-29 node-backend docs]]: Express 5 "Error handling"
 [^5]: [[src 2026-11-29 node-backend docs]]: Hono middleware guide (note on errors and `app.onError()`)
+
+> [!lesson-nav] Node Backend · 6 of 12
+> [[Node Backend HTTP Server|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Error Handling|Next → Error Handling]]

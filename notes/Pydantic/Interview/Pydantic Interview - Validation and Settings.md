@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Pydantic Interview]] · [[_Pydantic]]
+
+> [!lesson-nav] Pydantic Interview · 1 of 1
+> [[_Pydantic Interview|← Previous]] · [[_Pydantic Interview|Interview map]] · [[_SQLAlchemy|Next → SQLAlchemy]]

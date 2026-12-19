@@ -141,3 +141,6 @@ tags: [interview, front-end-interview, security-and-auth]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Security and Auth Basics]] · [[Front-end Interview - Security and Auth Intermediate]] · [[Front-end Interview - Security and Auth Expert]]
+
+> [!lesson-nav] Front-end Interview · 43 of 63
+> [[Front-end Interview - Security and Auth Intermediate|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Security and Auth Expert|Next → Security and Auth Expert]]

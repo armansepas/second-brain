@@ -47,3 +47,6 @@ Explain why whitespace is rejected, why explicit null clears a value and where t
 ## Coverage
 
 2026-12-16 · 2.14.4 and pydantic-settings 2.16.4 · [[Pydantic What Is New]]. Scope is the Job Board application path. Source versions and evidence are in [[src 2026-12-16 fastapi and pydantic]].
+
+> [!lesson-nav] Pydantic
+> [[pandas Analytics Workflow|← Previous]] · [[index|All topics]] · [[Pydantic Models and Constraints|Next → Models and Constraints]]

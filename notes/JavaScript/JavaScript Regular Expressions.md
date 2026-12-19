@@ -80,3 +80,6 @@ Accept a tag only before a colon without consuming it.
 [[_JavaScript|JavaScript]] · [[JavaScript Numbers BigInt and JSON]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN regular expression guide and RegExp.escape. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 21 of 62
+> [[JavaScript Numbers BigInt and JSON|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Property Descriptors and Symbols|Next → Property Descriptors and Symbols]]

@@ -196,3 +196,6 @@ tags: [interview, front-end-interview, git-and-ci-cd]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Git and CI-CD Basics]] · [[Front-end Interview - Git and CI-CD Senior]] · [[Front-end Interview - Git and CI-CD Expert]]
+
+> [!lesson-nav] Front-end Interview · 46 of 63
+> [[Front-end Interview - Git and CI-CD Basics|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Git and CI-CD Senior|Next → Git and CI-CD Senior]]

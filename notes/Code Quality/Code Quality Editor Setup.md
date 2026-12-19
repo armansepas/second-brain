@@ -129,3 +129,6 @@ Put it in your *user* settings, not the committed workspace file, or you switch 
 [^2]: [[src 2026-11-29 code-quality docs]]: Oxlint editors and Oxfmt editors
 [^3]: [[src 2026-11-29 code-quality docs]]: Biome reference/vscode (Fix on save, Import sorting, `biome.requireConfiguration`, `biome.inlineConfig`)
 [^4]: [[src 2026-11-29 code-quality docs]]: Biome linter (Unsafe fixes)
+
+> [!lesson-nav] Code Quality · 7 of 10
+> [[Code Quality Oxfmt|← Previous]] · [[_Code Quality|Topic map]] · [[Code Quality Git Hooks|Next → Git Hooks]]

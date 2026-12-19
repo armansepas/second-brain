@@ -120,3 +120,6 @@ questions: 12
 ## Related
 
 [[_TypeScript Interview|All TypeScript interviews]] · [[_TypeScript|Study path]]
+
+> [!lesson-nav] TypeScript Interview · 7 of 12
+> [[TypeScript Interview - Type Level Algorithms|← Previous]] · [[_TypeScript Interview|Interview map]] · [[TypeScript Interview - Classes and Decorators|Next → Classes and Decorators]]

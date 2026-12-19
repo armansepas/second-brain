@@ -263,3 +263,6 @@ OWASP: "Do not automatically link accounts solely because their `email` … matc
 [^11]: [[src 2026-11-29 auth-concepts docs]]: RFC 6749 §4.1.2 (Authorization Response)
 [^12]: [[src 2026-11-29 auth-concepts docs]]: OIDC Core §3.1.3.7 (ID Token Validation)
 [^13]: [[src 2026-11-29 auth-concepts docs]]: RFC 9700 §2.1.2, §2.4; OWASP OAuth2 (Implicit Grant: deprecated)
+
+> [!lesson-nav] Auth Concepts · 8 of 11
+> [[Auth Concepts Token Storage and XSS|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts RBAC|Next → RBAC]]

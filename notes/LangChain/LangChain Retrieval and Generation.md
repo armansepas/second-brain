@@ -72,3 +72,6 @@ Run demo.py. Compare the citations arrays. Then ask about seahorses with include
 [[LangChain Splitting and Embeddings]] · [[LangGraph Parallel Specialists]] · [[FastAPI RAG Local Lab]] · [[_LangChain]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — retrieval guide, custom workflows and the local research node.
+
+> [!lesson-nav] LangChain · 1 of 7
+> [[_LangChain|← Previous]] · [[_LangChain|Topic map]] · [[LangChain Splitting and Embeddings|Next → Splitting and Embeddings]]

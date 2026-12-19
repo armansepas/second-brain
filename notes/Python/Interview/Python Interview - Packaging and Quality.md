@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Python Interview]] · [[_Python]]
+
+> [!lesson-nav] Python Interview · 8 of 10
+> [[Python Interview - Concurrency|← Previous]] · [[_Python Interview|Interview map]] · [[Python Interview - HTTP and Automation|Next → HTTP and Automation]]

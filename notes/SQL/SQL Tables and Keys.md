@@ -198,3 +198,6 @@ See [[SQL Constraints]].
 [^7]: [[src 2026-11-29 sql docs]]: postgres `mvcc` (Transaction Isolation, note on sequences)
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 2 of 20
+> [[SQL Overview|← Previous]] · [[_SQL|Topic map]] · [[SQL Normalization|Next → Normalization]]

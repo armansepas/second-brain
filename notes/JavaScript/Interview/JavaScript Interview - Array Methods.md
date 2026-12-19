@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Array Method Selection]] · [[JavaScript Implementing Map Filter and Find]] · [[JavaScript Implementing Array Methods]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 5 of 17
+> [[JavaScript Interview - Objects and Prototypes|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Collections and Iteration|Next → Collections and Iteration]]

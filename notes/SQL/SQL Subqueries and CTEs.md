@@ -236,3 +236,6 @@ See [[SQL Set Operations]].
 [^7]: [[src 2026-11-29 sql docs]]: drizzle `pg/select` (WITH clause, Select from subquery)
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 14 of 20
+> [[SQL Views and Materialized Views|← Previous]] · [[_SQL|Topic map]] · [[SQL Indexes|Next → Indexes]]

@@ -171,3 +171,6 @@ Inspect ScriptedChat._generate in the complete file. Predict the message sequenc
 [[Python Functions Closures and Decorators]] · [[LangChain Evidence and Structured Output]] · [[FastAPI RAG Local Lab]] · [[_LangChain]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — agents, create_agent, tools, message types and graph recursion limit.
+
+> [!lesson-nav] LangChain · 4 of 7
+> [[LangChain pgvector Retrieval|← Previous]] · [[_LangChain|Topic map]] · [[LangChain Evidence and Structured Output|Next → Evidence and Structured Output]]

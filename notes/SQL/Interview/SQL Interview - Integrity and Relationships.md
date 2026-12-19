@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_SQL Interview]]
+
+> [!lesson-nav] SQL Interview · 2 of 6
+> [[SQL Interview - Modeling|← Previous]] · [[_SQL Interview|Interview map]] · [[SQL Interview - Expressions and Sets|Next → Expressions and Sets]]

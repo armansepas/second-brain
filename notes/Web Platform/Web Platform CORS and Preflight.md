@@ -208,3 +208,6 @@ The job board sends `7200`: Chromium caps anything higher at that value anyway, 
 [^2]: [[src 2026-11-29 web-platform docs]]: Fetch spec (CORS-safelisted request-header: 128-byte limit), glossary/cors-safelisted_request_header
 [^3]: [[src 2026-11-29 web-platform docs]]: Access-Control-Max-Age, Access-Control-Expose-Headers
 [^4]: [[src 2026-11-29 web-platform docs]]: Fetch spec (CORS protocol and credentials, Basic safe CORS protocol setup, CORS protocol and HTTP caches)
+
+> [!lesson-nav] Web Platform · 7 of 10
+> [[Web Platform Cookies|← Previous]] · [[_Web Platform|Topic map]] · [[Web Platform Web Storage|Next → Web Storage]]

@@ -193,3 +193,6 @@ tags: [interview, front-end-interview, architecture]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Architecture Basics]] · [[Front-end Interview - Architecture Senior]] · [[Front-end Interview - Architecture Expert]]
+
+> [!lesson-nav] Front-end Interview · 50 of 63
+> [[Front-end Interview - Architecture Basics|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Architecture Senior|Next → Architecture Senior]]

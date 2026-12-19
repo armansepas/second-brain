@@ -168,3 +168,6 @@ pnpm exec biome explain noFloatingPromises            # docs, group, default sev
 [^2]: [[src 2026-11-29 code-quality docs]]: Biome reference/configuration (`linter.rules.preset`, `[group].[rule]`)
 [^3]: [[src 2026-11-29 code-quality docs]]: Biome analyzer/suppressions
 [^4]: [[src 2026-11-29 code-quality docs]]: Biome rule page `noFloatingPromises`
+
+> [!lesson-nav] Code Quality · 4 of 10
+> [[Code Quality Biome Setup|← Previous]] · [[_Code Quality|Topic map]] · [[Code Quality Oxlint|Next → Oxlint]]

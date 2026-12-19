@@ -152,3 +152,6 @@ export function openDb(): Promise<IDBDatabase> {
 [^2]: [[src 2026-11-29 web-platform docs]]: IndexedDB key characteristics and basic terminology (transaction)
 [^3]: [[src 2026-11-29 web-platform docs]]: Using IndexedDB (Basic pattern, Opening a database, Adding data, library list)
 [^4]: [[src 2026-11-29 web-platform docs]]: Storage quotas and eviction criteria (Does browser-stored data persist?)
+
+> [!lesson-nav] Web Platform · 9 of 10
+> [[Web Platform Web Storage|← Previous]] · [[_Web Platform|Topic map]] · [[Web Platform Scenario - Sign-In Works in Postman but Not in the Browser|Next → Scenario - Sign-In Works in Postman but Not in the Browser]]

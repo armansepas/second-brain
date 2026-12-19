@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_LangChain Interview]] · [[_LangChain]]
+
+> [!lesson-nav] LangChain Interview · 1 of 1
+> [[_LangChain Interview|← Previous]] · [[_LangChain Interview|Interview map]] · [[_LangGraph|Next → LangGraph]]

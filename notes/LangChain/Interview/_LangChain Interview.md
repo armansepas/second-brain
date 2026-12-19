@@ -22,3 +22,6 @@ tags: [enriched, langchain-interview]
 | **Total** | 3 | 3 | 3 | 3 | **12** |
 
 Return to [[_LangChain|LangChain]].
+
+> [!lesson-nav] LangChain Interview
+> [[LangChain What Is New|← Previous]] · [[index|All topics]] · [[LangChain Interview - Retrieval and Evidence|Next → Retrieval and Evidence]]

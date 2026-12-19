@@ -170,3 +170,6 @@ When something fails: `GIT_SSH_COMMAND="ssh -v" git fetch` shows which keys were
 [^4]: [[src 2026-11-30 git docs]]: GitHub docs, Generating a new SSH key; Testing your SSH connection
 [^5]: [[src 2026-11-30 git docs]]: git URLs (scp-like syntax)
 [^6]: [[src 2026-11-30 git docs]]: git-config(1), `includeIf` `gitdir`, and `core.sshCommand`
+
+> [!lesson-nav] Git · 13 of 13
+> [[Git Workflows and Commit Messages|← Previous]] · [[_Git|Topic map]] · [[_Code Quality|Next → Code Quality]]

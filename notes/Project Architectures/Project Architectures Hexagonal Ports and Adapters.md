@@ -212,3 +212,6 @@ The hiring module has three driven ports (`JobDirectory`, `ApplicationRepository
 [[Project Architectures Dependency Direction and Boundaries]] · [[Project Architectures Clean Architecture]] · [[Project Architectures Layered Architecture]] · [[TypeScript Unions and Narrowing]] · [[_Hono|Hono]] · [[_PostgreSQL|PostgreSQL]] · [[_Zod|Zod]]
 
 [^1]: [[src 2026-11-29 project-architectures docs]]: Cockburn, "Intent", "Nature of the Solution", "Structure", "Sample Code", "Application Notes".
+
+> [!lesson-nav] Project Architectures · 4 of 12
+> [[Project Architectures Layered Architecture|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Clean Architecture|Next → Clean Architecture]]

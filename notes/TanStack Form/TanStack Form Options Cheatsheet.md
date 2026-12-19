@@ -153,3 +153,6 @@ Array fields add `pushValue` · `removeValue` · `insertValue` · `replaceValue`
 [^1]: [[src 2026-11-29 tanstack form docs]]: basic-concepts, reactivity, form-composition, form-groups, custom-errors
 [^2]: [[src 2026-11-29 tanstack form docs]]: validation, dynamic-validation, submission-handling, focus-management
 [^3]: [[src 2026-11-29 tanstack form docs]]: listeners, linked-fields
+
+> [!lesson-nav] TanStack Form · 11 of 11
+> [[TanStack Form Capstone - Multi-Step Job Application|← Previous]] · [[_TanStack Form|Topic map]] · [[_Front-end Interview|Next → Front-end Interview]]

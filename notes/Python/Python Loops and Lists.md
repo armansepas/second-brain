@@ -64,3 +64,6 @@ For an unknown stopping point use `while`. Start with `remaining = 3`, then writ
 [[Python Decisions and Indentation]] · [[Python Tracebacks and Debugging]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — tutorial introduction, control flow, data structures and built-in enumerate.
+
+> [!lesson-nav] Python · 5 of 54
+> [[Python Decisions and Indentation|← Previous]] · [[_Python|Topic map]] · [[Python Slicing and Unpacking|Next → Slicing and Unpacking]]

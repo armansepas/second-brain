@@ -180,3 +180,6 @@ Bind the increment twice and compare identities.
 [^1]: [[src 2026-11-29 javascript docs]]: MDN, this (function context, callbacks, arrow functions, class context, global context, bind, DOM event handlers)
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Function bind, call, apply and arrow functions. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 4 of 62
+> [[JavaScript Scope and Closures|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Prototypes and Classes|Next → Prototypes and Classes]]

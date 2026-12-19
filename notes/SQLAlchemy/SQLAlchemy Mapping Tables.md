@@ -110,3 +110,6 @@ Open the generated revision and locate each constraint. Add a second event type 
 [[SQLAlchemy Alembic Migrations]] · [[_SQL]] · [[FastAPI Local Lab]] · [[_SQLAlchemy]]
 
 [^1]: [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 fastapi and pydantic]] — declarative tables, basic relationships and metadata.
+
+> [!lesson-nav] SQLAlchemy · 1 of 9
+> [[_SQLAlchemy|← Previous]] · [[_SQLAlchemy|Topic map]] · [[SQLAlchemy Alembic Migrations|Next → Alembic Migrations]]

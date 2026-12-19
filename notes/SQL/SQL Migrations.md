@@ -213,3 +213,6 @@ See [[SQL Constraints]].
 [^13]: [[src 2026-11-29 sql docs]]: drizzle `pg/upgrade-v1` (drop removed, folder names, `check`)
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 19 of 20
+> [[SQL Merge and Upserts|← Previous]] · [[_SQL|Topic map]] · [[SQL What Is New|Next → What Is New]]

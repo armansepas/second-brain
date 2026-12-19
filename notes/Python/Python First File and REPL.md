@@ -66,3 +66,6 @@ Replace the third line with `title = title.upper()`, save and rerun. You should 
 [[Python Setup with uv]] · [[Python Values and Input]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — tutorial, interpreter, introduction and input/output.
+
+> [!lesson-nav] Python · 2 of 54
+> [[Python Setup with uv|← Previous]] · [[_Python|Topic map]] · [[Python Values and Input|Next → Values and Input]]

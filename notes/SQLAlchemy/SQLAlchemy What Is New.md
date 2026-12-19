@@ -39,3 +39,6 @@ With autoflush enabled, 2.1 flushes pending state before Session executions incl
 [[SQLAlchemy Transactions and Flush]] · [[_SQLAlchemy]]
 
 [^1]: [[src 2026-12-16 sqlalchemy and alembic]] — linked release history and migration notes.
+
+> [!lesson-nav] SQLAlchemy · 9 of 9
+> [[SQLAlchemy Row Locks and Workers|← Previous]] · [[_SQLAlchemy|Topic map]] · [[_SQLAlchemy Interview|Next → SQLAlchemy Interview]]

@@ -85,3 +85,6 @@ Run `tsc --build --builders 2 --force && node app/dist/main.js` from the scratch
 [[TypeScript Modules]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 27 of 30
+> [[TypeScript Package Exports|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Scenario - Type-Safe Analytics Events|Next → Scenario - Type-Safe Analytics Events]]

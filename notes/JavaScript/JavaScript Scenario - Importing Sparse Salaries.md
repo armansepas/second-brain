@@ -73,3 +73,6 @@ Exclude unknown rows and include an actual zero. Visit only finite numeric value
 [[JavaScript Implementing Array Methods]] · [[JavaScript Values and Types]] · [[_JavaScript|JavaScript]]
 
 [^1]: [[JavaScript Implementing Array Methods]] and [[JavaScript Values and Types]] for the underlying behavior. [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] · [[src 2026-12-15 javascript libraries]].
+
+> [!lesson-nav] JavaScript · 53 of 62
+> [[JavaScript Scenario - Stale Search Results|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Scenario - Duplicate Jobs Across Pages|Next → Scenario - Duplicate Jobs Across Pages]]

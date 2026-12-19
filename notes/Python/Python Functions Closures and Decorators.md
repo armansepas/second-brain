@@ -261,3 +261,6 @@ Other built-in decorators you'll meet: `@property`, `@classmethod`, `@staticmeth
 [^9]: [[src 2026-11-30 python docs]]: library/functools.rst, `update_wrapper` and `wraps`
 [^10]: [[src 2026-11-30 python docs]]: library/typing.rst, "Annotating callable objects" (`ParamSpec`)
 [^11]: [[src 2026-11-30 python docs]]: library/functools.rst, `cache`
+
+> [!lesson-nav] Python · 17 of 54
+> [[Python Decimal Money|← Previous]] · [[_Python|Topic map]] · [[Python Classes and Dunder Methods|Next → Classes and Dunder Methods]]

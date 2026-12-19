@@ -171,3 +171,6 @@ Why `sessionStorage` and not `localStorage`: two tabs applying to two jobs keep 
 [^7]: [[src 2026-11-29 web-platform docs]]: Window: storage event
 [^8]: [[src 2026-11-29 web-platform docs]]: HTML spec, Web storage (clear() steps, 12.3.2 Sensitivity of data, 12.4.2 Cross-directory attacks)
 [^9]: [[src 2026-11-29 web-platform docs]]: OWASP HTML5 Security Cheat Sheet (Local Storage)
+
+> [!lesson-nav] Web Platform · 8 of 10
+> [[Web Platform CORS and Preflight|← Previous]] · [[_Web Platform|Topic map]] · [[Web Platform IndexedDB|Next → IndexedDB]]

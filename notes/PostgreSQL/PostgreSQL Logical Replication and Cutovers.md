@@ -55,3 +55,6 @@ FROM pg_replication_slots WHERE slot_type='logical';
 [[SQL Tables and Keys]] · [[PostgreSQL Physical Replication and Failover]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 20 of 21
+> [[PostgreSQL Standby Reads and WAIT|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL What Is New|Next → What Is New]]

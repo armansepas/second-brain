@@ -145,3 +145,6 @@ It's faster, but Biome "only processes the files that have diffs — it won't au
 [^8]: [[src 2026-11-29 code-quality docs]]: Oxlint type-aware (Type checking diagnostics)
 [^9]: [[src 2026-11-29 code-quality docs]]: Oxlint quickstart (Fail CI reliably)
 [^10]: [[src 2026-11-29 code-quality docs]]: Biome integrate-with-vcs (Process only changed files)
+
+> [!lesson-nav] Code Quality · 10 of 10
+> [[Code Quality Commit Messages|← Previous]] · [[_Code Quality|Topic map]] · [[_Networking|Next → Networking]]

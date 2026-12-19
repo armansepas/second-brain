@@ -132,3 +132,6 @@ Use TestClient as a context manager and add a temporary log before and after eac
 [[SQLAlchemy Engines and Sessions]] · [[Pydantic Settings and Environment]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — advanced lifespan dependencies, dependencies with yield and SQLAlchemy asyncio.
+
+> [!lesson-nav] FastAPI · 11 of 25
+> [[FastAPI Routers and Project Layout|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Authentication and Roles|Next → Authentication and Roles]]

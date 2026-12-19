@@ -190,3 +190,6 @@ tags: [interview, front-end-interview, accessibility]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Accessibility Basics]] · [[Front-end Interview - Accessibility Senior]] · [[Front-end Interview - Accessibility Expert]]
+
+> [!lesson-nav] Front-end Interview · 38 of 63
+> [[Front-end Interview - Accessibility Basics|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Accessibility Senior|Next → Accessibility Senior]]

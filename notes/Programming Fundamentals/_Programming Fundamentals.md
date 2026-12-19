@@ -89,3 +89,6 @@ Coming next: scenarios (interview-style problems worked end to end) and a capsto
 - Memory-unsafe languages: manual `malloc`/`free` in C, ownership in Rust (*no topic yet* for either)
 - Concurrency primitives in depth: mutexes, semaphores, deadlock, lock-free structures
 - Property-based testing libraries (fast-check, Hypothesis) and mutation testing
+
+> [!lesson-nav] Programming Fundamentals
+> [[index|All topics]] · [[Programming Fundamentals How Programs Run|Next → How Programs Run]]

@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Designing Testable Modules]] · [[JavaScript Zod and Runtime Validation]] · [[JavaScript Vitest and Native Testing]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 13 of 17
+> [[JavaScript Interview - Performance and Workers|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Complexity and Searching|Next → Complexity and Searching]]

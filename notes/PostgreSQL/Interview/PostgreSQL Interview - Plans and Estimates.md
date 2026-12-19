@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 3 of 11
+> [[PostgreSQL Interview - Contention and Maintenance|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[PostgreSQL Interview - Access Paths|Next → Access Paths]]

@@ -77,3 +77,6 @@ Use hypothetical B=12, S=4, L=1 milliseconds.
 [[_JavaScript|JavaScript]] · [[JavaScript Workers and Shared Memory]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — Node perf_hooks and MDN Performance API. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 31 of 62
+> [[JavaScript Workers and Shared Memory|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Designing Testable Modules|Next → Designing Testable Modules]]

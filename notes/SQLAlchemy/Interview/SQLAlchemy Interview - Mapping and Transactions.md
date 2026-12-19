@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_SQLAlchemy Interview]] · [[_SQLAlchemy]]
+
+> [!lesson-nav] SQLAlchemy Interview · 1 of 2
+> [[_SQLAlchemy Interview|← Previous]] · [[_SQLAlchemy Interview|Interview map]] · [[SQLAlchemy Interview - Queries and Concurrency|Next → Queries and Concurrency]]

@@ -179,3 +179,6 @@ tags: [interview, front-end-interview, testing]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Testing Basics]] · [[Front-end Interview - Testing Senior]] · [[Front-end Interview - Testing Expert]]
+
+> [!lesson-nav] Front-end Interview · 34 of 63
+> [[Front-end Interview - Testing Basics|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Testing Senior|Next → Testing Senior]]

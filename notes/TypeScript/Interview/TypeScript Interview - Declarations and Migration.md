@@ -120,3 +120,6 @@ questions: 12
 ## Related
 
 [[_TypeScript Interview|All TypeScript interviews]] · [[_TypeScript|Study path]]
+
+> [!lesson-nav] TypeScript Interview · 11 of 12
+> [[TypeScript Interview - Modules and Packages|← Previous]] · [[_TypeScript Interview|Interview map]] · [[TypeScript Interview - Compiler and Builds|Next → Compiler and Builds]]

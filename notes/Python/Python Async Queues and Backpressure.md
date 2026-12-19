@@ -69,3 +69,6 @@ The queue bounds waiting items, plus each worker can hold an item. task_done is 
 [[Python Async with asyncio]] · [[Python Threads Processes and Interpreters]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — asyncio queues, tasks and cancellation.
+
+> [!lesson-nav] Python · 40 of 54
+> [[Python Threads Processes and Interpreters|← Previous]] · [[_Python|Topic map]] · [[Python Logging and Diagnostics|Next → Logging and Diagnostics]]

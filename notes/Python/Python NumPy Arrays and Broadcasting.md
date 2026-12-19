@@ -62,3 +62,6 @@ Broadcasting can avoid copying the smaller operand while still allocating a larg
 [[Python pandas Join Checks]] · [[_pandas]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — NumPy broadcasting, indexing, copies and views.
+
+> [!lesson-nav] Python · 51 of 54
+> [[Python Rich Terminal Reports|← Previous]] · [[_Python|Topic map]] · [[Python pandas Join Checks|Next → pandas Join Checks]]

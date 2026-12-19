@@ -68,3 +68,6 @@ console.log(new Jobs().link("j1"));
 [[TypeScript Classes and Mixins]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 18 of 30
+> [[TypeScript Classes and Mixins|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Enums and Namespaces|Next → Enums and Namespaces]]

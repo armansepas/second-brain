@@ -64,3 +64,6 @@ FROM (VALUES (1,10),(2,10),(3,20)) j(id,pay) ORDER BY pay,id;
 [[SQL Ordering and Pagination]]
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 11 of 20
+> [[SQL Aggregation|← Previous]] · [[_SQL|Topic map]] · [[SQL Ordering and Pagination|Next → Ordering and Pagination]]

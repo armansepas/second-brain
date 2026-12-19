@@ -473,3 +473,6 @@ export function ProfilePage({ onSaved }: { onSaved?: () => void }) {
 [^6]: [[src 2026-11-29 tanstack form docs]]: dynamic-validation (`revalidateLogic` defaults)
 [^7]: [[src 2026-11-29 tanstack form docs]]: validation (`onSubmitAsync` returning `{ fields }`)
 [^8]: [[src 2026-11-29 tanstack form docs]]: form-composition ("A note on performance")
+
+> [!lesson-nav] TanStack Form · 9 of 11
+> [[TanStack Form Project Structure|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Capstone - Multi-Step Job Application|Next → Capstone - Multi-Step Job Application]]

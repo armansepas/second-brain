@@ -214,3 +214,6 @@ Real test result: 1 job, plus `feed globex: partner down` and `context deadline 
 [^2]: [[src 2026-11-29 go docs]]: spec (Go statements, Select statements, Send statements)
 [^3]: [[src 2026-11-29 go docs]]: spec (Channel types)
 [^4]: [[src 2026-11-29 go docs]]: doc/go1.27 (Goroutine leak profile)
+
+> [!lesson-nav] Go · 8 of 12
+> [[Go Generics|← Previous]] · [[_Go|Topic map]] · [[Go Sync and Context|Next → Sync and Context]]

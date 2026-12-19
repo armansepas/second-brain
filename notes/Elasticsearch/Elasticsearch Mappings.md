@@ -293,3 +293,6 @@ The docs: "In most cases, you can't change mappings for fields that are already 
 [^12]: [[src 2026-12-01 elasticsearch docs]]: reference `elasticsearch/mapping-reference/doc-values.md`
 [^13]: [[src 2026-12-01 elasticsearch docs]]: docs-content `manage-data/data-store/mapping/explicit-mapping.md` and `update-mappings-examples.md`
 [^14]: [[src 2026-12-01 elasticsearch docs]]: docs-content `manage-data/data-store/mapping.md` (Prevent mapping explosions)
+
+> [!lesson-nav] Elasticsearch · 4 of 15
+> [[Elasticsearch Documents and Indexing|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Text Analysis|Next → Text Analysis]]

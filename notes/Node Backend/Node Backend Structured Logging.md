@@ -160,3 +160,6 @@ Whether a write to stdout is sync or async depends on where it goes:[^2]
 [^1]: [[src 2026-11-29 node-backend docs]]: async_context (`AsyncLocalStorage`, logger example)
 [^2]: [[src 2026-11-29 node-backend docs]]: process (A note on process I/O)
 [^3]: [[src 2026-11-29 node-backend docs]]: process (`process.exit`)
+
+> [!lesson-nav] Node Backend · 8 of 12
+> [[Node Backend Error Handling|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Graceful Shutdown|Next → Graceful Shutdown]]

@@ -151,3 +151,6 @@ The "tidy" refactor had changed `>= min` to `> min`.
 [^2]: [[src 2026-11-30 git docs]]: git-worktree(1), Description
 [^3]: [[src 2026-11-30 git docs]]: git-bisect(1), Description, bisect run, `--reset-when-found`
 [^4]: [[src 2026-11-30 git docs]]: release notes 2.56.0
+
+> [!lesson-nav] Git · 11 of 13
+> [[Git Undoing Things|← Previous]] · [[_Git|Topic map]] · [[Git Workflows and Commit Messages|Next → Workflows and Commit Messages]]

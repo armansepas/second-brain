@@ -183,3 +183,6 @@ srv.Shutdown(shutdownCtx)          // stop accepting, finish in-flight requests
 [^2]: [[src 2026-11-29 go docs]]: sync.WaitGroup.Go package doc
 [^3]: [[src 2026-11-29 go docs]]: effective_go (Concurrency, Share by communicating)
 [^4]: [[src 2026-11-29 go docs]]: net/http Request.Context package doc
+
+> [!lesson-nav] Go · 9 of 12
+> [[Go Goroutines and Channels|← Previous]] · [[_Go|Topic map]] · [[Go JSON|Next → JSON]]

@@ -205,3 +205,6 @@ Run `uv run pytest -q` and then `uv run python demo.py` against both live local 
 [[Python pytest Isolation]] · [[LangChain Evidence and Structured Output]] · [[FastAPI RAG Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — LangGraph testing, HTTPX transports, pytest and verified local runs.
+
+> [!lesson-nav] FastAPI · 7 of 25
+> [[FastAPI RAG Quotas and Deadlines|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Local Lab|Next → Local Lab]]

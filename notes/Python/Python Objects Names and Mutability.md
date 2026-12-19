@@ -227,3 +227,6 @@ The tool for "always close it" is `with`: see [[Python Exceptions and Context Ma
 [^6]: [[src 2026-11-30 python docs]]: tutorial/controlflow.rst, "Defining Functions"
 [^7]: [[src 2026-11-30 python docs]]: reference/compound_stmts.rst, "Function definitions"
 [^8]: [[src 2026-11-30 python docs]]: builtins/stdtypes.rst, "Common Sequence Operations" (note on `s * n`)
+
+> [!lesson-nav] Python · 12 of 54
+> [[Python Overview|← Previous]] · [[_Python|Topic map]] · [[Python Built-in Types and Comprehensions|Next → Built-in Types and Comprehensions]]

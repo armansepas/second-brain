@@ -200,3 +200,6 @@ Mount twice, close one, fire once.
 [^2]: [[src 2026-11-29 javascript docs]]: MDN, let (block scope, temporal dead zone)
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN closures and EventTarget. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 3 of 62
+> [[JavaScript Values and Types|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript this Keyword|Next → this Keyword]]

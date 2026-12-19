@@ -121,3 +121,6 @@ src/                          src/
 
 [^1]: [[src 2026-11-29 project-architectures docs]]: Fowler, "Presentation Domain Data Layering".
 [^2]: [[src 2026-11-29 project-architectures docs]]: Cockburn, "Nature of the Solution".
+
+> [!lesson-nav] Project Architectures · 3 of 12
+> [[Project Architectures Dependency Direction and Boundaries|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Hexagonal Ports and Adapters|Next → Hexagonal Ports and Adapters]]

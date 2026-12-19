@@ -86,3 +86,6 @@ tags: [interview, front-end-interview, architecture]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Architecture Intermediate]] · [[Front-end Interview - Architecture Senior]] · [[Front-end Interview - Architecture Expert]]
+
+> [!lesson-nav] Front-end Interview · 49 of 63
+> [[Front-end Interview - Git and CI-CD Expert|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Architecture Intermediate|Next → Architecture Intermediate]]

@@ -141,3 +141,6 @@ Continue with [[TypeScript satisfies and as const]].
 [^4]: [[src 2026-11-29 typescript docs]]: handbook Everyday Types (`noImplicitAny`)
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 3 of 30
+> [[TypeScript Types and Interfaces|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Unions and Narrowing|Next → Unions and Narrowing]]

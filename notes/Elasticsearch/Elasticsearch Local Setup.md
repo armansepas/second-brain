@@ -267,3 +267,6 @@ The library's own `es.ping()` threw `ResponseError 403` with the limited key, wh
 [^6]: [[src 2026-12-01 elasticsearch docs]]: docs-content `explore-analyze/query-filter/tools/console.md`
 [^7]: [[src 2026-12-01 elasticsearch docs]]: elasticsearch-js `docs/reference/api-reference.md` (cluster health)
 [^8]: [[src 2026-12-01 elasticsearch docs]]: docs-content `deploy-manage/api-keys.md`
+
+> [!lesson-nav] Elasticsearch · 2 of 15
+> [[Elasticsearch Overview|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Documents and Indexing|Next → Documents and Indexing]]

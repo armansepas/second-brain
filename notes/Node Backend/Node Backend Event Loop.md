@@ -141,3 +141,6 @@ console.log('2 sync')
 [^1]: [[src 2026-11-29 node-backend docs]]: learn "The Node.js Event Loop" (phases, setImmediate vs setTimeout, nextTick)
 [^2]: [[src 2026-11-29 node-backend docs]]: process (`process.nextTick`, queueMicrotask vs nextTick)
 [^3]: [[src 2026-11-29 node-backend docs]]: learn "Don't Block the Event Loop"
+
+> [!lesson-nav] Node Backend · 2 of 12
+> [[Node Backend Overview|← Previous]] · [[_Node Backend|Topic map]] · [[Node Backend Modules and TypeScript|Next → Modules and TypeScript]]

@@ -155,3 +155,6 @@ export async function applyAndExplain(jobId: string, email: string): Promise<str
 [^3]: [[src 2026-11-29 web-platform docs]]: status/401, status/403, status/409, status/422, status/429
 [^4]: [[src 2026-11-29 web-platform docs]]: Window: fetch() method
 [^5]: [[src 2026-11-29 web-platform docs]]: methods/query (Redirection: "Historically, clients following a 301 or 302 redirect have been allowed to change a POST request into a GET request.")
+
+> [!lesson-nav] Web Platform · 3 of 10
+> [[Web Platform HTTP Methods|← Previous]] · [[_Web Platform|Topic map]] · [[Web Platform HTTP Headers|Next → HTTP Headers]]

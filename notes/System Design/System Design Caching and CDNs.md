@@ -165,3 +165,6 @@ Step 2 is **request coalescing**: "only one pending request is out for uncached 
 [^2]: [[src 2026-11-29 system-design docs]]: MDN glossary, CDN
 [^3]: [[src 2026-11-29 system-design docs]]: MDN HTTP caching (Avoiding revalidation, Deleting stored responses, More about managed caches)
 [^4]: [[src 2026-11-29 system-design docs]]: AWS Builders' Library, "Caching challenges and strategies"
+
+> [!lesson-nav] System Design · 4 of 13
+> [[System Design Scaling and Load Balancing|← Previous]] · [[_System Design|Topic map]] · [[System Design Databases and Sharding|Next → Databases and Sharding]]

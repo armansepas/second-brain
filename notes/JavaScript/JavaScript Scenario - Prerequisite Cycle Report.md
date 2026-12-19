@@ -78,3 +78,6 @@ One closed path is enough. A shared prerequisite alone is valid. Record each ent
 [[JavaScript Dependency Ordering and Cycles]] · [[JavaScript Graph Traversal and Shortest Paths]] · [[_JavaScript|JavaScript]]
 
 [^1]: [[JavaScript Dependency Ordering and Cycles]] and [[JavaScript Graph Traversal and Shortest Paths]] for the underlying behavior. [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] · [[src 2026-12-15 javascript libraries]].
+
+> [!lesson-nav] JavaScript · 58 of 62
+> [[JavaScript Scenario - Unstable Ranked Pages|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Scenario - Unicode Search Highlights|Next → Scenario - Unicode Search Highlights]]

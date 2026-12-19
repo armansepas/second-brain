@@ -118,3 +118,6 @@ Study the RedisFailure block in test_board.py. A failed SET leaves the row pendi
 [[SQLAlchemy Row Locks and Workers]] · [[Python Redis Cache Expiry]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI background task caveat, PostgreSQL locking and redis-py SET.
+
+> [!lesson-nav] FastAPI · 21 of 25
+> [[FastAPI Integration Tests|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Middleware and CORS|Next → Middleware and CORS]]

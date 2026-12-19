@@ -120,3 +120,6 @@ questions: 12
 ## Related
 
 [[_TypeScript Interview|All TypeScript interviews]] · [[_TypeScript|Study path]]
+
+> [!lesson-nav] TypeScript Interview · 6 of 12
+> [[TypeScript Interview - Deriving Types|← Previous]] · [[_TypeScript Interview|Interview map]] · [[TypeScript Interview - Inference Contracts|Next → Inference Contracts]]

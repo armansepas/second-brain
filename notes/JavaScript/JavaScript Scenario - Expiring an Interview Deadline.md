@@ -69,3 +69,6 @@ Ask the employer to choose an offset when the local time is ambiguous. Reject am
 [[JavaScript Temporal]] · [[JavaScript Date Fns and Native Dates]] · [[_JavaScript|JavaScript]]
 
 [^1]: [[JavaScript Temporal]] and [[JavaScript Date Fns and Native Dates]] for the underlying behavior. [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] · [[src 2026-12-15 javascript libraries]].
+
+> [!lesson-nav] JavaScript · 60 of 62
+> [[JavaScript Scenario - Unicode Search Highlights|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Scenario - Disposing a Live Feed|Next → Scenario - Disposing a Live Feed]]

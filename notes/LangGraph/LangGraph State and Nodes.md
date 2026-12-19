@@ -163,3 +163,6 @@ Trace each key from assignment to read in the complete file below. Remove the em
 [[Python Type Hints and Type Checkers]] · [[LangGraph Parallel Specialists]] · [[FastAPI RAG Local Lab]] · [[_LangGraph]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — LangGraph Graph API, state, nodes, compilation and partial updates.
+
+> [!lesson-nav] LangGraph · 1 of 5
+> [[_LangGraph|← Previous]] · [[_LangGraph|Topic map]] · [[LangGraph Parallel Specialists|Next → Parallel Specialists]]

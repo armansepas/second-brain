@@ -241,3 +241,6 @@ Replace fixture authentication, separate writer permissions, set document retent
 [[_LangChain]] · [[_LangGraph]] · [[_SQLAlchemy]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — official guides, pinned project configuration and tested lab.
+
+> [!lesson-nav] FastAPI · 2 of 25
+> [[FastAPI First Route|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI RAG Request Contracts|Next → RAG Request Contracts]]

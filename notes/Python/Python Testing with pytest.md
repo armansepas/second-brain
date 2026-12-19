@@ -237,3 +237,6 @@ def test_sandbox_lists_jobs() -> None:
 [^8]: [[src 2026-11-30 python docs]]: pytest doc/en/how-to/tmp_path.rst, "The tmp_path fixture"
 [^9]: [[src 2026-11-30 python docs]]: pytest doc/en/how-to/monkeypatch.rst (intro)
 [^10]: [[src 2026-11-30 python docs]]: pytest doc/en/how-to/mark.rst, "Registering marks"
+
+> [!lesson-nav] Python · 27 of 54
+> [[Python Projects with uv|← Previous]] · [[_Python|Topic map]] · [[Python 3.14 and 3.15 Changes|Next → 3.14 and 3.15 Changes]]

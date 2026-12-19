@@ -27,3 +27,6 @@ tags: [enriched, sqlalchemy-interview]
 ## Return to the lessons
 
 [[_SQLAlchemy|SQLAlchemy]]
+
+> [!lesson-nav] SQLAlchemy Interview
+> [[SQLAlchemy What Is New|← Previous]] · [[index|All topics]] · [[SQLAlchemy Interview - Mapping and Transactions|Next → Mapping and Transactions]]

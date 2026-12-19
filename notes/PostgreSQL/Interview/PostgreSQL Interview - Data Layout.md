@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 5 of 11
+> [[PostgreSQL Interview - Access Paths|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[PostgreSQL Interview - Documents and Search|Next → Documents and Search]]

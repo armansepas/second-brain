@@ -149,3 +149,6 @@ For ordered queries, see [[Programming Fundamentals Trees, Heaps and Tries]] and
 [^3]: [[src 2026-11-30 programming-fundamentals docs]]: Python glossary (hashable) and built-in types (dict ordering)
 [^4]: [[src 2026-11-30 programming-fundamentals docs]]: ECMA-262 Map objects and MDN `Map`
 [^5]: [[src 2026-11-30 programming-fundamentals docs]]: Go spec (For statements with range clause)
+
+> [!lesson-nav] Programming Fundamentals · 5 of 14
+> [[Programming Fundamentals Arrays, Lists, Stacks and Queues|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Trees, Heaps and Tries|Next → Trees, Heaps and Tries]]

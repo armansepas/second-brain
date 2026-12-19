@@ -163,3 +163,6 @@ tags: [interview, front-end-interview, typescript]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - TypeScript Basics]] · [[Front-end Interview - TypeScript Intermediate]] · [[Front-end Interview - TypeScript Senior]]
+
+> [!lesson-nav] Front-end Interview · 8 of 63
+> [[Front-end Interview - TypeScript Senior|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - HTML and CSS Basics|Next → HTML and CSS Basics]]

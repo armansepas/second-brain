@@ -142,3 +142,6 @@ tags: [interview, front-end-interview, pwa]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - PWA Intermediate]] · [[Front-end Interview - PWA Senior]] · [[Front-end Interview - PWA Expert]]
+
+> [!lesson-nav] Front-end Interview · 29 of 63
+> [[Front-end Interview - Performance Expert|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - PWA Intermediate|Next → PWA Intermediate]]

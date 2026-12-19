@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_LangGraph Interview]] · [[_LangGraph]]
+
+> [!lesson-nav] LangGraph Interview · 1 of 1
+> [[_LangGraph Interview|← Previous]] · [[_LangGraph Interview|Interview map]] · [[_Project Architectures|Next → Project Architectures]]

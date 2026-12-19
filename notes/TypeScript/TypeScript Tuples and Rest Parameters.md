@@ -54,3 +54,6 @@ console.log(search(...input), search("ts"), prefix(input).join("/"));
 [[TypeScript Functions and Overloads]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 8 of 30
+> [[TypeScript Functions and Overloads|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Generics|Next → Generics]]

@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_PostgreSQL Interview]]
+
+> [!lesson-nav] PostgreSQL Interview · 2 of 11
+> [[PostgreSQL Interview - Concurrent Decisions|← Previous]] · [[_PostgreSQL Interview|Interview map]] · [[PostgreSQL Interview - Plans and Estimates|Next → Plans and Estimates]]

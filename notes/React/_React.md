@@ -91,3 +91,6 @@ Coming next: scenarios and a capstone (the `practice` skill).
 - [[_TypeScript|TypeScript]] patterns for React beyond typing props
 
 Source: [[src 2026-11-29 react docs]]
+
+> [!lesson-nav] React
+> [[TypeScript Interview - Compiler and Builds|← Previous]] · [[index|All topics]] · [[React Overview|Next → Overview]]

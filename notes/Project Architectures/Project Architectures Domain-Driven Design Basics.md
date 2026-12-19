@@ -156,3 +156,6 @@ export function sameSalary(a: SalaryRange, b: SalaryRange): boolean {
 [^4]: [[src 2026-11-29 project-architectures docs]]: Fowler, "Evans Classification".
 [^5]: [[src 2026-11-29 project-architectures docs]]: Fowler, "Value Object".
 [^6]: [[src 2026-11-29 project-architectures docs]]: Fowler, "DDD Aggregate".
+
+> [!lesson-nav] Project Architectures · 6 of 12
+> [[Project Architectures Clean Architecture|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Feature Folders and Vertical Slices|Next → Feature Folders and Vertical Slices]]

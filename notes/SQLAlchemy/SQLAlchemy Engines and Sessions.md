@@ -74,3 +74,6 @@ Run `uv run python explorer.py`. After flush, db.get for the same primary key re
 [[SQLAlchemy Transactions and Flush]] · [[FastAPI Lifespan and Dependencies]] · [[FastAPI Local Lab]] · [[_SQLAlchemy]]
 
 [^1]: [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 fastapi and pydantic]] — ORM session basics, identity map, asyncio and Psycopg connections.
+
+> [!lesson-nav] SQLAlchemy · 3 of 9
+> [[SQLAlchemy Alembic Migrations|← Previous]] · [[_SQLAlchemy|Topic map]] · [[SQLAlchemy Transactions and Flush|Next → Transactions and Flush]]

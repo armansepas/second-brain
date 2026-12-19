@@ -231,3 +231,6 @@ Real output of `salaryStats('EUR')`: `[{ jobs: 4, avg_min: 62500, max_max: 90000
 [^7]: [[src 2026-12-01 elasticsearch docs]]: docs-content `solutions/search/esql-for-search.md`
 [^8]: [[src 2026-12-01 elasticsearch docs]]: es reference `query-languages/esql/limitations.md` (Full-text search)
 [^9]: [[src 2026-12-01 elasticsearch docs]]: elasticsearch-js `client-helpers.md` (ES|QL helper)
+
+> [!lesson-nav] Elasticsearch · 11 of 15
+> [[Elasticsearch Node.js Client|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Vector and Hybrid Search|Next → Vector and Hybrid Search]]

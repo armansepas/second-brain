@@ -97,3 +97,6 @@ Commits, logs, diffs and branches live in your `.git/` directory, so "Nearly Eve
 [^3]: [[src 2026-11-30 git docs]]: Pro Git ch3, Branches in a Nutshell
 [^4]: [[src 2026-11-30 git docs]]: release notes 2.52.0–2.56.1 and 2.98.0
 [^5]: [[src 2026-11-30 git docs]]: BreakingChanges, Git 3.0
+
+> [!lesson-nav] Git · 1 of 13
+> [[_Git|← Previous]] · [[_Git|Topic map]] · [[Git Object Model|Next → Object Model]]

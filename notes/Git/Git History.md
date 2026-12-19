@@ -149,3 +149,6 @@ $ git last-modified feat/salary-filter           # new in 2.52, EXPERIMENTAL
 [^4]: [[src 2026-11-30 git docs]]: git-last-modified(1)
 [^5]: [[src 2026-11-30 git docs]]: release notes 2.56.0
 [^6]: [[src 2026-11-30 git docs]]: git-log(1), Description, and rev-list options (`--first-parent`)
+
+> [!lesson-nav] Git · 5 of 13
+> [[Git Three Areas|← Previous]] · [[_Git|Topic map]] · [[Git Branching and Merging|Next → Branching and Merging]]

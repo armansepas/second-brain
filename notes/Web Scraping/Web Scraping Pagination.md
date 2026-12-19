@@ -126,3 +126,6 @@ Finding endpoints like this is covered in [[Web Scraping Use an API Instead]].
 ## Related
 
 [[Web Scraping Politeness and Legality]] · [[Web Scraping Retries and Backoff]] · [[Web Scraping Use an API Instead]] · [[Web Scraping Storing Results]]
+
+> [!lesson-nav] Web Scraping · 7 of 10
+> [[Web Scraping Retries and Backoff|← Previous]] · [[_Web Scraping|Topic map]] · [[Web Scraping Dynamic Pages with Playwright|Next → Dynamic Pages with Playwright]]

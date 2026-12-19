@@ -216,3 +216,6 @@ This cluster has no snapshot repository (`GET /_snapshot` returned `{}`). The do
 [^8]: [[src 2026-12-01 elasticsearch docs]]: docs-content `deploy-manage/production-guidance/optimize-performance/indexing-speed.md`; es reference `index-settings/index-modules.md` (`index.refresh_interval`)
 [^9]: [[src 2026-12-01 elasticsearch docs]]: docs-content `deploy-manage/production-guidance/optimize-performance/search-speed.md`
 [^10]: [[src 2026-12-01 elasticsearch docs]]: docs-content `deploy-manage/deploy/self-managed/important-settings-configuration.md` ("Cluster backups")
+
+> [!lesson-nav] Elasticsearch · 15 of 15
+> [[Elasticsearch Syncing from PostgreSQL|← Previous]] · [[_Elasticsearch|Topic map]] · [[_Go|Next → Go]]

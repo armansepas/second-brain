@@ -68,3 +68,6 @@ flowchart LR
 Codecs (two-way transforms) · JSON Schema conversion · metadata and registries · `z.compile` · Zod Mini · migrating from Zod 3
 
 Source: [[src 2026-11-29 zod docs]]
+
+> [!lesson-nav] Zod
+> [[React Compiler|← Previous]] · [[index|All topics]] · [[Zod Overview|Next → Overview]]

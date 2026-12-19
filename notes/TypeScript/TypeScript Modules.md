@@ -202,3 +202,6 @@ Continue with [[TypeScript Package Exports]].
 [^7]: [[src 2026-11-29 typescript docs]]: Announcing TypeScript 7.0 (Updates Since 5.x, and New Behaviors from 6.0); release notes 6.0 (`rootDir`, `types`)
 
 [^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 21 of 30
+> [[TypeScript JSX and Component Props|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript tsconfig and Strict Options|Next → tsconfig and Strict Options]]

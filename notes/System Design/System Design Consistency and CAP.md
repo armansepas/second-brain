@@ -131,3 +131,6 @@ The 5 s window is our pick: it must exceed the replica lag you observe in monito
 [^2]: [[src 2026-11-29 system-design docs]]: Jepsen, consistency models (Linearizable, Serializable)
 [^3]: [[src 2026-11-29 system-design docs]]: Jepsen, Read Your Writes
 [^4]: [[src 2026-11-29 system-design docs]]: Kleppmann, "Please stop calling databases CP or AP" (CAP definitions, linearizability, partition example)
+
+> [!lesson-nav] System Design · 6 of 13
+> [[System Design Databases and Sharding|← Previous]] · [[_System Design|Topic map]] · [[System Design Queues and Events|Next → Queues and Events]]

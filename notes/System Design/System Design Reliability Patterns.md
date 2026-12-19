@@ -194,3 +194,6 @@ AWS frames it as **goodput** vs throughput: goodput is the part of the traffic "
 [^5]: [[src 2026-11-29 system-design docs]]: Fowler, "CircuitBreaker" (2014)
 [^6]: [[src 2026-11-29 system-design docs]]: AWS Builders' Library, "Using load shedding to avoid overload"
 [^7]: [[src 2026-11-29 system-design docs]]: Stripe blog, "Scaling your API with rate limiters" (fleet usage load shedder)
+
+> [!lesson-nav] System Design · 9 of 13
+> [[System Design Idempotency and Rate Limiting|← Previous]] · [[_System Design|Topic map]] · [[System Design Observability|Next → Observability]]

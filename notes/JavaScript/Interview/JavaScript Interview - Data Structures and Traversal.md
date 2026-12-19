@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Linked Lists Stacks and Queues]] · [[JavaScript Search Trees and Tries]] · [[JavaScript Graph Traversal and Shortest Paths]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 16 of 17
+> [[JavaScript Interview - Ordering and Selection|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Recursive Algorithms|Next → Recursive Algorithms]]

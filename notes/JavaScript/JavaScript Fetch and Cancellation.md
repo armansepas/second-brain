@@ -104,3 +104,6 @@ Simulate an empty successful JSON body and a 204.
 [[_JavaScript|JavaScript]] · [[JavaScript What Is New]] · [[JavaScript Axios and Native Fetch]] · [[JavaScript Scenario - Stale Search Results]] · [[JavaScript Retry and Cancellation Policy]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — WHATWG Fetch, MDN Using Fetch, AbortSignal and Node globals. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 26 of 62
+> [[JavaScript Binary Data and Typed Arrays|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Concurrency and Backpressure|Next → Concurrency and Backpressure]]

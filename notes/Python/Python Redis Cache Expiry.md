@@ -65,3 +65,6 @@ A reader can load the old row, wait while an edit commits and invalidates, then 
 [[_Caching]] · [[Python Async Queues and Backpressure]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — redis-py connections and Redis SET EX.
+
+> [!lesson-nav] Python · 53 of 54
+> [[Python pandas Join Checks|← Previous]] · [[_Python|Topic map]] · [[Python What Is New|Next → What Is New]]

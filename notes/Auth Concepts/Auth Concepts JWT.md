@@ -203,3 +203,6 @@ OWASP: JWTs as "stateless" user sessions are "frowned upon"; consider "a plain s
 [^5]: [[src 2026-11-29 auth-concepts docs]]: OWASP JWT (Claims table; Issuer and audience confusion → mitigations)
 [^6]: [[src 2026-11-29 auth-concepts docs]]: OWASP JWT (Unsecured JWTs; Key type confusion; Trusting key material named in the token header; Issuer and audience confusion; Cross-JWT confusion)
 [^7]: [[src 2026-11-29 auth-concepts docs]]: OWASP JWT (Introduction; Not using JWTs; JWT revocation; Replay protection → JWT denylist)
+
+> [!lesson-nav] Auth Concepts · 5 of 11
+> [[Auth Concepts CSRF and SameSite|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts Access and Refresh Tokens|Next → Access and Refresh Tokens]]

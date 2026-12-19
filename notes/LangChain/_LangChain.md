@@ -47,3 +47,6 @@ Upload one policy, retrieve it as its owner and inspect the result as another te
 ## Coverage
 
 2026-12-16 · LangChain 1.7.0 · [[LangChain What Is New]] · [[src 2026-12-16 langchain and langgraph]]. This path covers the Runbook Assistant. It leaves production identity, hosted model evaluation and durable conversation storage as design exercises.
+
+> [!lesson-nav] LangChain
+> [[FastAPI Interview - RAG Services|← Previous]] · [[index|All topics]] · [[LangChain Retrieval and Generation|Next → Retrieval and Generation]]

@@ -170,3 +170,6 @@ const remoteId = useId()   // e.g. "_r_0_" (the format is not an API)
 [^6]: [[src 2026-11-29 react docs]]: reference/hooks (Ref Hooks)
 [^7]: [[src 2026-11-29 react docs]]: reference/useId
 [^8]: [[src 2026-11-29 react docs]]: blog React 19.2 (Update the default useId prefix)
+
+> [!lesson-nav] React · 6 of 12
+> [[React Effects|← Previous]] · [[_React|Topic map]] · [[React Rules of Hooks and Custom Hooks|Next → Rules of Hooks and Custom Hooks]]

@@ -169,3 +169,6 @@ flowchart TD
 
 [^1]: [[src 2026-12-16 typescript language and compiler]]
 [^2]: [[src 2026-12-16 typescript projects and releases]]
+
+> [!lesson-nav] TypeScript
+> [[JavaScript Interview - Recursive Algorithms|← Previous]] · [[index|All topics]] · [[TypeScript Overview|Next → Overview]]

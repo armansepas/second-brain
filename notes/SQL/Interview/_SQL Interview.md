@@ -29,3 +29,6 @@ topics: ["[[_SQL]]"]
 | [[SQL Interview - Delivery and Writes]] | 3 | 3 | 3 | 3 | 12 |
 | [[SQL Interview - Serving and Change]] | 3 | 3 | 3 | 3 | 12 |
 | **Total** | 18 | 18 | 18 | 18 | 72 |
+
+> [!lesson-nav] SQL Interview
+> [[SQL What Is New|← Previous]] · [[index|All topics]] · [[SQL Interview - Modeling|Next → Modeling]]

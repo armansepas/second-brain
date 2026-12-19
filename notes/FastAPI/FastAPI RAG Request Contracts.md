@@ -128,3 +128,6 @@ Use /docs to try a blank question, a request with an extra tenant and one withou
 [[Pydantic Models and Constraints]] · [[FastAPI Authentication and Roles]] · [[FastAPI RAG Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI request bodies, bearer credentials and Pydantic settings.
+
+> [!lesson-nav] FastAPI · 3 of 25
+> [[FastAPI RAG Local Lab|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI RAG Ingestion and Migrations|Next → RAG Ingestion and Migrations]]

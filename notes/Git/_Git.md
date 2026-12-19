@@ -81,3 +81,6 @@ flowchart LR
 Submodules and subtrees · sparse-checkout and partial clone (`--filter=blob:none`) · `git replay` · rerere · cherry-pick in depth · signing commits and tags (GPG or SSH) · `git maintenance` and packfiles in depth · HTTPS credential helpers · hooks beyond [[Code Quality Git Hooks]] · large files (Git LFS, *no topic yet*) · GitHub-specific features (protected branches, merge queues; GitHub, *no topic yet*)
 
 Source: [[src 2026-11-30 git docs]]
+
+> [!lesson-nav] Git
+> [[Programming Fundamentals Testing Basics|← Previous]] · [[index|All topics]] · [[Git Overview|Next → Overview]]

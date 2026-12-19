@@ -64,3 +64,6 @@ A worker queue may report completion later than submission. Call done only after
 [[Python Iterators and Generators]] · [[Python Async with asyncio]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — graphlib.TopologicalSorter and collections.deque.
+
+> [!lesson-nav] Python · 31 of 54
+> [[Python Heaps and Binary Search|← Previous]] · [[_Python|Topic map]] · [[Python Enums and Exhaustive Matching|Next → Enums and Exhaustive Matching]]

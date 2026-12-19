@@ -149,3 +149,6 @@ Tools here with no topic yet: Redis/Valkey *(no topic yet)*, `lru-cache` *(no to
 [^6]: [[src 2026-11-29 caching docs]]: Redis Client-side caching reference (The Redis implementation of client-side caching)
 [^7]: [[src 2026-11-29 caching docs]]: Valkey README
 [^8]: [[src 2026-11-29 caching docs]]: Redis `DELEX`, Valkey `DELIFEQ` and `DELEX`
+
+> [!lesson-nav] Caching · 6 of 11
+> [[Caching Stampede Protection|← Previous]] · [[_Caching|Topic map]] · [[Caching HTTP Cache-Control|Next → HTTP Cache-Control]]

@@ -165,3 +165,6 @@ Continue with [[TypeScript Type Tests]].
 [^5]: [[src 2026-11-29 typescript docs]]: release notes 3.4 (`const` assertions → Caveats)
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 11 of 30
+> [[TypeScript Compatibility and Variance|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Utility Types|Next → Utility Types]]

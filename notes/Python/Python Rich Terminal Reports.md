@@ -63,3 +63,6 @@ Terminal layout depends on width, color and Unicode support. Emit versioned JSON
 [[Python Typer Commands]] · [[Python Logging and Diagnostics]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — Rich tables, console capture and text.
+
+> [!lesson-nav] Python · 50 of 54
+> [[Python Typer Commands|← Previous]] · [[_Python|Topic map]] · [[Python NumPy Arrays and Broadcasting|Next → NumPy Arrays and Broadcasting]]

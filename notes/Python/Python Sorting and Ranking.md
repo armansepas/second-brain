@@ -58,3 +58,6 @@ Stable sorting preserves whatever tie order arrived. A query with unspecified or
 [[Python Heaps and Binary Search]] · [[Python Built-in Types and Comprehensions]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — sorting HOWTO, operator.itemgetter.
+
+> [!lesson-nav] Python · 29 of 54
+> [[Python 3.14 and 3.15 Changes|← Previous]] · [[_Python|Topic map]] · [[Python Heaps and Binary Search|Next → Heaps and Binary Search]]

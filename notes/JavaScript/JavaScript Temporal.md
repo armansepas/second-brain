@@ -201,3 +201,6 @@ Repeat across the autumn change starting November 1, 2025.
 [^7]: [[src 2026-11-29 javascript docs]]: browser-compat-data 8.1.11 (Temporal)
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Temporal.ZonedDateTime and Duration. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 12 of 62
+> [[JavaScript Collections and Immutability|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript What Is New|Next → What Is New]]

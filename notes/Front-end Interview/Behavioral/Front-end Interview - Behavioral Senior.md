@@ -114,3 +114,6 @@ tags: [interview, front-end-interview, behavioral]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Behavioral Basics]] · [[Front-end Interview - Behavioral Intermediate]] · [[Front-end Interview - Behavioral Expert]]
+
+> [!lesson-nav] Front-end Interview · 59 of 63
+> [[Front-end Interview - Behavioral Intermediate|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Behavioral Expert|Next → Behavioral Expert]]

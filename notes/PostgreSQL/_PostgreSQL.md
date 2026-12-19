@@ -89,3 +89,6 @@ flowchart TD
 - The scope excludes extension development, server source internals and exhaustive configuration reference. See the [server manual](https://www.postgresql.org/docs/19/) for those details.
 
 [^1]: [[src 2026-12-15 postgresql server and operations]]
+
+> [!lesson-nav] PostgreSQL
+> [[SQL Interview - Serving and Change|← Previous]] · [[index|All topics]] · [[PostgreSQL MVCC and Snapshots|Next → MVCC and Snapshots]]

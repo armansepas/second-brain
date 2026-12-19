@@ -164,3 +164,6 @@ Real summary for this project: `ℹ tests 8 · ℹ pass 8 · ℹ fail 0`, covera
 [^1]: [[src 2026-11-29 node-backend docs]]: test (intro, Running tests from the command line, Test runner execution model, `describe()`/`it()`, Collecting code coverage, Test reporters)
 [^2]: [[src 2026-11-29 node-backend docs]]: test (Mocking, Timers, `MockTracker`); learn "Mocking in tests"
 [^3]: [[src 2026-11-29 node-backend docs]]: test (Watch mode)
+
+> [!lesson-nav] Node Backend · 12 of 12
+> [[Node Backend Fetch|← Previous]] · [[_Node Backend|Topic map]] · [[_Auth Concepts|Next → Auth Concepts]]

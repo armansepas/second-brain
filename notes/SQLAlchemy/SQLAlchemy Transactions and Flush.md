@@ -69,3 +69,6 @@ Inspect explorer.py. It flushes a job, queries it, updates and deletes it, then 
 [[SQLAlchemy Conflict Handling]] · [[SQLAlchemy What Is New]] · [[FastAPI Local Lab]] · [[_SQLAlchemy]]
 
 [^1]: [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 fastapi and pydantic]] — session basics, flushing and managing transactions.
+
+> [!lesson-nav] SQLAlchemy · 4 of 9
+> [[SQLAlchemy Engines and Sessions|← Previous]] · [[_SQLAlchemy|Topic map]] · [[SQLAlchemy Queries and Aggregation|Next → Queries and Aggregation]]

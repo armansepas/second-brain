@@ -14,6 +14,9 @@
 }
 .callout[data-callout="lesson-nav"] a.internal-link {
   flex: 1 0 auto;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
   padding: 0.5rem 0.8rem;
   border: 1px solid var(--background-modifier-border);
   border-radius: var(--button-radius, 6px);

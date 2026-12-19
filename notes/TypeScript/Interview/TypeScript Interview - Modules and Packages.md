@@ -120,3 +120,6 @@ questions: 12
 ## Related
 
 [[_TypeScript Interview|All TypeScript interviews]] · [[_TypeScript|Study path]]
+
+> [!lesson-nav] TypeScript Interview · 10 of 12
+> [[TypeScript Interview - Runtime Syntax|← Previous]] · [[_TypeScript Interview|Interview map]] · [[TypeScript Interview - Declarations and Migration|Next → Declarations and Migration]]

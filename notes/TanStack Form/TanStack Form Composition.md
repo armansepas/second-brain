@@ -336,3 +336,6 @@ The full tested app hook, inputs and signup page live in [[TanStack Form Project
 [^1]: [[src 2026-11-29 tanstack form docs]]: form-composition
 [^2]: [[src 2026-11-29 tanstack form docs]]: reactivity
 [^3]: [[src 2026-11-29 tanstack form docs]]: quick-start
+
+> [!lesson-nav] TanStack Form · 7 of 11
+> [[TanStack Form Listeners and Linked Fields|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Project Structure|Next → Project Structure]]

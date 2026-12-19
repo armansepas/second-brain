@@ -173,3 +173,6 @@ Make the fallback mutate the input. Which test catches it?
 [^6]: [[src 2026-11-29 javascript docs]]: nodejs.org dist index (26.13.1 LTS "Lithium", 2026-11-10)
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — TC39 finished proposals, Node globals and MDN compatibility data. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 1 of 62
+> [[_JavaScript|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Values and Types|Next → Values and Types]]

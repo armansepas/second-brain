@@ -59,3 +59,6 @@ RESET lock_timeout;
 [[SQL Migrations]] · [[PostgreSQL Monitoring and Incident Triage]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 16 of 21
+> [[PostgreSQL Monitoring and Incident Triage|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL WAL and Point in Time Recovery|Next → WAL and Point in Time Recovery]]

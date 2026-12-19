@@ -133,3 +133,6 @@ Run `uv run pytest -q -k 'forgery or fallback'`. A fabricated quote with a real 
 [[Pydantic Validators and Strictness]] · [[LangGraph Answer Assembly]] · [[FastAPI RAG Local Lab]] · [[_LangChain]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — structured output, ChatOpenAI and the lab verifier.
+
+> [!lesson-nav] LangChain · 5 of 7
+> [[LangChain Agents and Tool Messages|← Previous]] · [[_LangChain|Topic map]] · [[LangChain Model Providers|Next → Model Providers]]

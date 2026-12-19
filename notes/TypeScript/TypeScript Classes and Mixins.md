@@ -63,3 +63,6 @@ console.log(first.saved, new SavedCard("TS").saved);
 [[TypeScript Compatibility and Variance]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 17 of 30
+> [[TypeScript Type Tests|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Decorators|Next → Decorators]]

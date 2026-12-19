@@ -164,3 +164,6 @@ pd.Series([1, None], dtype="Int64")         # 1, <NA>   dtype: Int64
 [^4]: [[src 2026-11-29 pandas docs]]: whatsnew v3.1.0 (New method `DataFrame.select`); dsintro (Selecting columns in method chains)
 [^5]: [[src 2026-11-29 pandas docs]]: missing_data (Values considered "missing")
 [^6]: [[src 2026-11-29 pandas docs]]: indexing (Series Assignment and Index Alignment)
+
+> [!lesson-nav] pandas · 2 of 13
+> [[pandas Overview|← Previous]] · [[_pandas|Topic map]] · [[pandas 3 Changes and Copy-on-Write|Next → 3 Changes and Copy-on-Write]]

@@ -85,3 +85,6 @@ flowchart LR
 worker_threads and cluster (CPU work, multiple cores) · the permission model · `node:sqlite` · HTTP/2 and HTTPS setup · WebSockets and server-sent events · diagnostics (`diagnostics_channel`, inspector, heap snapshots, flame graphs) · single executable apps · `node --run` and config files · security hardening (rate limits, CORS, headers)
 
 Source: [[src 2026-11-29 node-backend docs]]
+
+> [!lesson-nav] Node Backend
+> [[_Job Board|← Previous]] · [[index|All topics]] · [[Node Backend Overview|Next → Overview]]

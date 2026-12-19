@@ -127,3 +127,6 @@ tags: [interview, front-end-interview, performance]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Performance Basics]] · [[Front-end Interview - Performance Intermediate]] · [[Front-end Interview - Performance Senior]]
+
+> [!lesson-nav] Front-end Interview · 28 of 63
+> [[Front-end Interview - Performance Senior|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - PWA Basics|Next → PWA Basics]]

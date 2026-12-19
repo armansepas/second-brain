@@ -238,3 +238,6 @@ Precedence: data descriptors beat instance variables, which beat non-data descri
 [^6]: [[src 2026-11-30 python docs]]: reference/datamodel.rst, "Basic customization" (`object.__hash__`)
 [^7]: [[src 2026-11-30 python docs]]: builtins/functions.rst, `super`
 [^8]: [[src 2026-11-30 python docs]]: tutorial/classes.rst, "Multiple Inheritance"; glossary.rst, "method resolution order"
+
+> [!lesson-nav] Python · 18 of 54
+> [[Python Functions Closures and Decorators|← Previous]] · [[_Python|Topic map]] · [[Python Dataclasses and Protocols|Next → Dataclasses and Protocols]]

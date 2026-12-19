@@ -152,3 +152,6 @@ go mod tidy                       # add what's imported, drop what isn't
 [^2]: [[src 2026-11-29 go docs]]: doc/go1.26 (go mod init) and doc/go1.27 (go mod tidy)
 [^3]: [[src 2026-11-29 go docs]]: spec (Exported identifiers), doc/code.html
 [^4]: [[src 2026-11-29 go docs]]: doc/modules/managing-dependencies
+
+> [!lesson-nav] Go · 2 of 12
+> [[Go Overview|← Previous]] · [[_Go|Topic map]] · [[Go Types and Structs|Next → Types and Structs]]

@@ -227,3 +227,6 @@ An **index template** applies settings, mappings and aliases to every new index 
 [^5]: [[src 2026-12-01 elasticsearch docs]]: elasticsearch-js `api-reference.md` (`client.reindex`, `version_type` paragraphs)
 [^6]: [[src 2026-12-01 elasticsearch docs]]: docs-content `manage-data/data-store/templates.md`
 [^7]: [[src 2026-12-01 elasticsearch docs]]: es reference `rest-apis/reindex-indices.md` ("Manage asynchronous reindex operations", "Version conflicts")
+
+> [!lesson-nav] Elasticsearch · 13 of 15
+> [[Elasticsearch Vector and Hybrid Search|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Syncing from PostgreSQL|Next → Syncing from PostgreSQL]]

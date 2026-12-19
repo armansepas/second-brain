@@ -128,3 +128,6 @@ For React apps, OWASP names the escape hatches that reintroduce XSS: `dangerousl
 [^6]: [[src 2026-11-29 auth-concepts docs]]: OWASP Session Management (HttpOnly Attribute)
 [^7]: [[src 2026-11-29 auth-concepts docs]]: RFC 10017 §6.1 (Backend for Frontend), §6.1.3.2 (Cookie Security)
 [^8]: [[src 2026-11-29 auth-concepts docs]]: OWASP HTML5 Security (Local Storage)
+
+> [!lesson-nav] Auth Concepts · 7 of 11
+> [[Auth Concepts Access and Refresh Tokens|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts OAuth and OIDC|Next → OAuth and OIDC]]

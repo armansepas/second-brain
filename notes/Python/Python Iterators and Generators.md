@@ -208,3 +208,6 @@ For real aggregations over many rows, [[pandas GroupBy and Aggregation]] is the 
 [^5]: [[src 2026-11-30 python docs]]: howto/functional.rst, "Generator expressions and list comprehensions"
 [^6]: [[src 2026-11-30 python docs]]: library/itertools.rst, `islice`, `batched`, `groupby`, `chain`
 [^7]: [[src 2026-11-30 python docs]]: reference/expressions.rst, "Yield expressions" (finalization calls `close()`); builtins/stdtypes.rst, `generator.close()`
+
+> [!lesson-nav] Python · 20 of 54
+> [[Python Dataclasses and Protocols|← Previous]] · [[_Python|Topic map]] · [[Python Exceptions and Context Managers|Next → Exceptions and Context Managers]]

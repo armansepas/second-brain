@@ -119,3 +119,6 @@ OpenTelemetry's definitions:[^1]
 
 [^1]: [[src 2026-11-29 system-design docs]]: OpenTelemetry, "Observability primer" (metrics, SLI/SLO, distributed tracing, logs)
 [^2]: [[src 2026-11-29 system-design docs]]: SRE book ch. 6 (Four Golden Signals, Worrying About Your Tail, Symptoms Versus Causes, Black-Box Versus White-Box)
+
+> [!lesson-nav] System Design · 10 of 13
+> [[System Design Reliability Patterns|← Previous]] · [[_System Design|Topic map]] · [[System Design Search|Next → Search]]

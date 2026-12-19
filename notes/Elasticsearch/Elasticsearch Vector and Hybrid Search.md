@@ -319,3 +319,6 @@ For which paid tier unlocks what, see the official subscription page (https://ww
 [^14]: [[src 2026-12-01 elasticsearch docs]]: es reference `rest-apis/retrievers/rrf-retriever.md` (`weight`, `ga 9.2`)
 [^15]: [[src 2026-12-01 elasticsearch docs]]: es reference `mapping-reference/semantic-text.md` (license warning)
 [^16]: [[src 2026-12-01 elasticsearch docs]]: docs-content `solutions/search/vector/knn/optimize-performance-accuracy.md` (`bbq_disk` and Enterprise)
+
+> [!lesson-nav] Elasticsearch · 12 of 15
+> [[Elasticsearch ESQL|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Aliases and Reindexing|Next → Aliases and Reindexing]]

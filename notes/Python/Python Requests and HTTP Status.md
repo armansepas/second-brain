@@ -66,3 +66,6 @@ Requests is synchronous. A blocking call inside an async route holds up other wo
 [[Python HTTPX Clients and Transports]] · [[Python Testing with pytest]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — Requests quickstart, sessions and unittest.mock.
+
+> [!lesson-nav] Python · 46 of 54
+> [[Python uv Workspaces|← Previous]] · [[_Python|Topic map]] · [[Python HTTPX Clients and Transports|Next → HTTPX Clients and Transports]]

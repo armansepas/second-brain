@@ -69,3 +69,6 @@ Submit the same document twice, then submit it from the other tenant. The first 
 [[SQLAlchemy Alembic Migrations]] · [[SQLAlchemy Transactions and Flush]] · [[LangChain Splitting and Embeddings]] · [[FastAPI RAG Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — pgvector extension, ORM transactions, Alembic migration setup and the index function.
+
+> [!lesson-nav] FastAPI · 4 of 25
+> [[FastAPI RAG Request Contracts|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI RAG Service Calls|Next → RAG Service Calls]]

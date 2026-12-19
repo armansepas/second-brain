@@ -63,3 +63,6 @@ Keep file names distinct from standard modules. A local file named json.py can a
 [[Python Functions from Scratch]] · [[Python Modules Packages and Imports]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — tutorial modules, executing modules as scripts and module search path.
+
+> [!lesson-nav] Python · 10 of 54
+> [[Python Tracebacks and Debugging|← Previous]] · [[_Python|Topic map]] · [[Python Overview|Next → Overview]]

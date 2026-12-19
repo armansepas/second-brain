@@ -259,3 +259,6 @@ The job board uses a Protocol: `JsonlSource` and `FakeApiSource` share no code, 
 [^6]: [[src 2026-11-30 python docs]]: glossary.rst, "duck-typing"
 [^7]: [[src 2026-11-30 python docs]]: library/typing.rst, `Protocol` and `@runtime_checkable`
 [^8]: [[src 2026-11-30 python docs]]: library/abc.rst, `ABC` and `@abstractmethod`
+
+> [!lesson-nav] Python · 19 of 54
+> [[Python Classes and Dunder Methods|← Previous]] · [[_Python|Topic map]] · [[Python Iterators and Generators|Next → Iterators and Generators]]

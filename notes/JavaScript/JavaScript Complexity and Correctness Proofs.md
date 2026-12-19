@@ -81,3 +81,6 @@ Change the contract to return the last maximum.
 [[_JavaScript|JavaScript]] · [[JavaScript Designing Testable Modules]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] — Algorithms · MIT 6.006 lectures 1–2 and [[Programming Fundamentals Big-O and Complexity]]. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 33 of 62
+> [[JavaScript Designing Testable Modules|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Hashing and Two Sum|Next → Hashing and Two Sum]]

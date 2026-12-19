@@ -61,3 +61,6 @@ Use `uv sync --locked` before running checks. Locally run `uv run ruff check --f
 [[Python Testing with pytest]] · [[Python Type Hints and Type Checkers]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — Ruff linter and formatter, mypy getting started, uv dependency groups.
+
+> [!lesson-nav] Python · 42 of 54
+> [[Python Logging and Diagnostics|← Previous]] · [[_Python|Topic map]] · [[Python pytest Isolation|Next → pytest Isolation]]

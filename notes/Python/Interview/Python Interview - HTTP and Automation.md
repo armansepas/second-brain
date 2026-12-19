@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Python Interview]] · [[_Python]]
+
+> [!lesson-nav] Python Interview · 9 of 10
+> [[Python Interview - Packaging and Quality|← Previous]] · [[_Python Interview|Interview map]] · [[Python Interview - Data Pipelines|Next → Data Pipelines]]

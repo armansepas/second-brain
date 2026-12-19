@@ -137,3 +137,6 @@ Peter Norvig's table of approximate timings: main memory fetch 100 ns, read 1 MB
 [^3]: [[src 2026-11-29 system-design docs]]: SRE book ch. 4 (Indicators in Practice, Control Measures / error budget)
 [^4]: [[src 2026-11-29 system-design docs]]: SRE workbook ch. 12 (AdWords example → Calculations)
 [^5]: [[src 2026-11-29 system-design docs]]: Norvig, "Teach Yourself Programming in Ten Years" (Answers: approximate timing table)
+
+> [!lesson-nav] System Design · 2 of 13
+> [[System Design Overview|← Previous]] · [[_System Design|Topic map]] · [[System Design Scaling and Load Balancing|Next → Scaling and Load Balancing]]

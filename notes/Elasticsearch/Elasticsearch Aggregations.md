@@ -202,3 +202,6 @@ This is the pattern the typed builder in [[Elasticsearch Node.js Client]] uses: 
 [^7]: [[src 2026-12-01 elasticsearch docs]]: es reference `aggregations/search-aggregations-metrics-percentile-aggregation.md`
 [^8]: [[src 2026-12-01 elasticsearch docs]]: es reference `elasticsearch/rest-apis/filter-search-results.md` (Post filter)
 [^9]: [[src 2026-12-01 elasticsearch docs]]: es reference `elasticsearch/index-settings/sorting.md`
+
+> [!lesson-nav] Elasticsearch · 9 of 15
+> [[Elasticsearch Pagination Sorting and Highlighting|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Node.js Client|Next → Node.js Client]]

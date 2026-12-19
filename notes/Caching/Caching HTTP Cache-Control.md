@@ -151,3 +151,6 @@ Real responses from that server:
 [^1]: [[src 2026-11-29 caching docs]]: MDN HTTP caching (Types of caches, Heuristic caching, Fresh and stale, Expires or max-age, Don't cache, Deleting stored responses, Common caching patterns)
 [^2]: [[src 2026-11-29 caching docs]]: RFC 9111 §1, §3, §4.2, §4.2.1, §4.2.2, §5.2.2.9, §5.2.2.10, §7.3
 [^3]: [[src 2026-11-29 caching docs]]: MDN Cache-Control reference (Response directives, Use cases)
+
+> [!lesson-nav] Caching · 7 of 11
+> [[Caching In-Memory LRU vs Redis|← Previous]] · [[_Caching|Topic map]] · [[Caching HTTP Validation with ETag|Next → HTTP Validation with ETag]]

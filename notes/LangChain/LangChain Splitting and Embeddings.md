@@ -65,3 +65,6 @@ Run `uv run pytest -q -k chunking`. The important refund sentence appears after 
 [[LangChain pgvector Retrieval]] · [[Python Iterators and Generators]] · [[FastAPI RAG Local Lab]] · [[_LangChain]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — recursive splitter, OpenAIEmbeddings and session transactions.
+
+> [!lesson-nav] LangChain · 2 of 7
+> [[LangChain Retrieval and Generation|← Previous]] · [[_LangChain|Topic map]] · [[LangChain pgvector Retrieval|Next → pgvector Retrieval]]

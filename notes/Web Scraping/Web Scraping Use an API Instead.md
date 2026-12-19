@@ -103,3 +103,6 @@ A sitemap lists every page URL, so you can skip crawling "next" links entirely.
 [^1]: [[src 2026-11-29 web-scraping docs]]: Playwright network (Network events, `expect_response`)
 [^2]: [[src 2026-11-29 web-scraping docs]]: RFC 9309 §2.2.4 (Other records, Sitemaps)
 [^3]: [[src 2026-11-29 web-scraping docs]]: Python 3.14 `urllib.robotparser` (`site_maps`)
+
+> [!lesson-nav] Web Scraping · 9 of 10
+> [[Web Scraping Dynamic Pages with Playwright|← Previous]] · [[_Web Scraping|Topic map]] · [[Web Scraping Storing Results|Next → Storing Results]]

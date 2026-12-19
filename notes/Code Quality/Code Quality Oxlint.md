@@ -172,3 +172,6 @@ For big repos, the docs suggest running Oxlint first and ESLint second, with `es
 [^4]: [[src 2026-11-29 code-quality docs]]: Oxlint automatic-fixes
 [^5]: [[src 2026-11-29 code-quality docs]]: Oxlint ignore-comments
 [^6]: [[src 2026-11-29 code-quality docs]]: Oxlint quickstart (machine-readable output) and CI (GitHub Actions)
+
+> [!lesson-nav] Code Quality · 5 of 10
+> [[Code Quality Biome Linting|← Previous]] · [[_Code Quality|Topic map]] · [[Code Quality Oxfmt|Next → Oxfmt]]

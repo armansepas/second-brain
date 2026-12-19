@@ -293,3 +293,6 @@ tags: [interview, front-end-interview, javascript]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - JavaScript Basics]] · [[Front-end Interview - JavaScript Senior]] · [[Front-end Interview - JavaScript Expert]]
+
+> [!lesson-nav] Front-end Interview · 2 of 63
+> [[Front-end Interview - JavaScript Basics|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - JavaScript Senior|Next → JavaScript Senior]]

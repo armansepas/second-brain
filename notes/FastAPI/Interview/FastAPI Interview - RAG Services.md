@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_FastAPI Interview]] · [[_FastAPI]]
+
+> [!lesson-nav] FastAPI Interview · 6 of 6
+> [[FastAPI Interview - Transport and Deployment|← Previous]] · [[_FastAPI Interview|Interview map]] · [[_LangChain|Next → LangChain]]

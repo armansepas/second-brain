@@ -179,3 +179,6 @@ See [[SQL Ordering and Pagination]].
 [^10]: [[src 2026-11-29 sql docs]]: postgres `indices` (Index Types: B-Tree)
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 15 of 20
+> [[SQL Subqueries and CTEs|← Previous]] · [[_SQL|Topic map]] · [[SQL Transactions and Isolation|Next → Transactions and Isolation]]

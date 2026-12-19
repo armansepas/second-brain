@@ -1210,3 +1210,6 @@ npm run dev         # http://localhost:8787/api
 [^16]: [[src 2026-11-29 auth-concepts docs]]: RFC 9700 §4.14.2 (Refresh Token Protection: Recommendations)
 [^17]: [[src 2026-11-29 auth-concepts docs]]: RFC 6749 §5.2 (Error Response: `invalid_grant`)
 [^18]: Hono docs, fetched 2026-11-29: <https://hono.dev/docs/guides/testing> (`app.request`)
+
+> [!lesson-nav] Auth Concepts · 11 of 11
+> [[Auth Concepts Scenario - Revoke Access Immediately|← Previous]] · [[_Auth Concepts|Topic map]] · [[_SQL|Next → SQL]]

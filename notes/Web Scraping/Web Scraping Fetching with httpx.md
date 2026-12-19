@@ -163,3 +163,6 @@ Sync `Client` vs `AsyncClient`: pick sync for one site at polite speed (simpler 
 [^6]: [[src 2026-11-29 web-scraping docs]]: httpx advanced/resource-limits
 [^7]: [[src 2026-11-29 web-scraping docs]]: httpx advanced/transports
 [^8]: [[src 2026-11-29 web-scraping docs]]: httpx advanced/event-hooks
+
+> [!lesson-nav] Web Scraping · 2 of 10
+> [[Web Scraping Overview|← Previous]] · [[_Web Scraping|Topic map]] · [[Web Scraping Parsing HTML|Next → Parsing HTML]]

@@ -204,3 +204,6 @@ Continue with [[TypeScript Assertion Functions]].
 [^6]: [[src 2026-11-29 typescript docs]]: release notes 5.5 (Inferred Type Predicates)
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 4 of 30
+> [[TypeScript Inference and Literal Types|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Unknown Input and Validation|Next → Unknown Input and Validation]]

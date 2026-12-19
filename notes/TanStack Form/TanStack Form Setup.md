@@ -144,3 +144,6 @@ npm i -D @tanstack/react-devtools @tanstack/react-form-devtools  # -D: dev depen
 [^2]: [[src 2026-11-29 tanstack form docs]]: basic-concepts
 [^3]: [[src 2026-11-29 tanstack form docs]]: validation (Standard Schema Libraries)
 [^4]: [[src 2026-11-29 tanstack form docs]]: devtools
+
+> [!lesson-nav] TanStack Form · 2 of 11
+> [[TanStack Form Overview|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Core Concepts|Next → Core Concepts]]

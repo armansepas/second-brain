@@ -241,3 +241,6 @@ For N rows and U unique ids the reconciliation pass is expected O(N) under ordin
 
 [^1]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript libraries]]. The project policies and fixtures are original exercises.
 [^2]: [[src 2026-12-15 javascript algorithms]] · [[JavaScript Complexity and Correctness Proofs]].
+
+> [!lesson-nav] JavaScript · 62 of 62
+> [[JavaScript Scenario - Disposing a Live Feed|← Previous]] · [[_JavaScript|Topic map]] · [[_JavaScript Interview|Next → JavaScript Interview]]

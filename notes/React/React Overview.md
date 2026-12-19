@@ -134,3 +134,6 @@ timeline
 [^3]: [[src 2026-11-29 react docs]]: reference/hooks, reference/rules/rules-of-hooks, react-dom/hooks
 [^4]: [[src 2026-11-29 react docs]]: reference/use
 [^5]: [[src 2026-11-29 react docs]]: blog React 19, React 19.2, React Compiler v1.0, React 19.3
+
+> [!lesson-nav] React · 1 of 12
+> [[_React|← Previous]] · [[_React|Topic map]] · [[React Components and Props|Next → Components and Props]]

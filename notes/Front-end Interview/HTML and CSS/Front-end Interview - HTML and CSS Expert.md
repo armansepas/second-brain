@@ -125,3 +125,6 @@ tags: [interview, front-end-interview, html-and-css]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - HTML and CSS Basics]] · [[Front-end Interview - HTML and CSS Intermediate]] · [[Front-end Interview - HTML and CSS Senior]]
+
+> [!lesson-nav] Front-end Interview · 12 of 63
+> [[Front-end Interview - HTML and CSS Senior|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - React Basics|Next → React Basics]]

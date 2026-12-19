@@ -39,3 +39,6 @@ An older [V1 to V2 migration](https://docs.pydantic.dev/latest/migration/) matte
 [[Pydantic Partial Updates and Serialization]] · [[_Pydantic]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] — linked release history and migration notes.
+
+> [!lesson-nav] Pydantic · 5 of 5
+> [[Pydantic Settings and Environment|← Previous]] · [[_Pydantic|Topic map]] · [[_Pydantic Interview|Next → Pydantic Interview]]

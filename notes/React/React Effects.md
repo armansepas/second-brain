@@ -190,3 +190,6 @@ The lint rule `set-state-in-effect` flags the first case: "Calling setState sync
 [^4]: [[src 2026-11-29 react docs]]: learn/you-might-not-need-an-effect
 [^5]: [[src 2026-11-29 react docs]]: reference/hooks (Effect Hooks), reference/useLayoutEffect, reference/useInsertionEffect
 [^6]: [[src 2026-11-29 react docs]]: reference/eslint-plugin-react-hooks (set-state-in-effect)
+
+> [!lesson-nav] React · 5 of 12
+> [[React Reducers and Context|← Previous]] · [[_React|Topic map]] · [[React Refs and the DOM|Next → Refs and the DOM]]

@@ -98,3 +98,6 @@ Which rows block a deployment supporting Safari 26.2?
 [[_JavaScript|JavaScript]] · [[JavaScript Temporal]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — ECMA-262 introduction, TC39 finished list and MDN BCD 8.1.13. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 13 of 62
+> [[JavaScript Temporal|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Operators and Destructuring|Next → Operators and Destructuring]]

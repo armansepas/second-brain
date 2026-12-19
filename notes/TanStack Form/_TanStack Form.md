@@ -75,3 +75,6 @@ flowchart LR
 SSR adapters · UI libraries (shadcn, MUI…) · form groups (used in the capstone, no lesson yet) · custom errors · focus management · React Native
 
 Source: [[src 2026-11-29 tanstack form docs]]
+
+> [!lesson-nav] TanStack Form
+> [[Zod Capstone - Job Board Shared Validators|← Previous]] · [[index|All topics]] · [[TanStack Form Overview|Next → Overview]]

@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Prototypes and Classes]] · [[JavaScript Property Descriptors and Symbols]] · [[JavaScript Proxy and Reflect]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 4 of 17
+> [[JavaScript Interview - Functions and Closures|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Array Methods|Next → Array Methods]]

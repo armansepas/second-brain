@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Binary Data and Typed Arrays]] · [[JavaScript Workers and Shared Memory]] · [[JavaScript Measuring Performance]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 12 of 17
+> [[JavaScript Interview - Concurrency Control|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Testing and Design|Next → Testing and Design]]

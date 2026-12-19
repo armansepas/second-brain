@@ -180,3 +180,6 @@ Binary files a/pnpm-lock.yaml and b/pnpm-lock.yaml differ   # -diff in action
 [^5]: [[src 2026-11-30 git docs]]: git-restore(1)
 [^6]: [[src 2026-11-30 git docs]]: gitignore(5), Description, Pattern format and Notes
 [^7]: [[src 2026-11-30 git docs]]: gitattributes(5)
+
+> [!lesson-nav] Git · 4 of 13
+> [[Git Refs and HEAD|← Previous]] · [[_Git|Topic map]] · [[Git History|Next → History]]

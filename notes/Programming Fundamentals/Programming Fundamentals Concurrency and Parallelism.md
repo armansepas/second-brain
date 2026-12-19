@@ -158,3 +158,6 @@ For CPU work on the standard build, `ProcessPoolExecutor` uses processes to "sid
 [^5]: [[src 2026-11-30 programming-fundamentals docs]]: *Python support for free threading* and What's New in Python 3.14
 [^6]: [[src 2026-11-30 programming-fundamentals docs]]: *Effective Go*, Goroutines
 [^7]: [[src 2026-11-30 programming-fundamentals docs]]: Python `concurrent.futures` docs (ProcessPoolExecutor, InterpreterPoolExecutor)
+
+> [!lesson-nav] Programming Fundamentals · 13 of 14
+> [[Programming Fundamentals Error Handling|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Testing Basics|Next → Testing Basics]]

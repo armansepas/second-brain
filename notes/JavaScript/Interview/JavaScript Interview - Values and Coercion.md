@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Values and Types]] · [[JavaScript Operators and Destructuring]] · [[JavaScript Numbers BigInt and JSON]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 2 of 17
+> [[JavaScript Interview - Standards and Modules|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Functions and Closures|Next → Functions and Closures]]

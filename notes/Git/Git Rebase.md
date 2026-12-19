@@ -174,3 +174,6 @@ On your own pushed PR branch it's normal to rebase, then push with `--force-with
 [^4]: [[src 2026-11-30 git docs]]: Pro Git ch3, Rebasing (The Perils of Rebasing, Rebase vs. Merge)
 [^5]: [[src 2026-11-30 git docs]]: release notes 2.54.0, 2.55.0, 2.56.0, 2.98.0
 [^6]: [[src 2026-11-30 git docs]]: git-history(1)
+
+> [!lesson-nav] Git · 8 of 13
+> [[Git Merge Conflicts|← Previous]] · [[_Git|Topic map]] · [[Git Remotes|Next → Remotes]]

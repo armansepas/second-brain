@@ -80,3 +80,6 @@ Run `tsc -p . && node dist/main.js` from the scratch folder.
 [[TypeScript Functions and Overloads]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript projects and releases]] · [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 20 of 30
+> [[TypeScript Enums and Namespaces|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Modules|Next → Modules]]

@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Python Interview]] · [[_Python]]
+
+> [!lesson-nav] Python Interview · 2 of 10
+> [[Python Interview - First Programs|← Previous]] · [[_Python Interview|Interview map]] · [[Python Interview - Classes and Types|Next → Classes and Types]]

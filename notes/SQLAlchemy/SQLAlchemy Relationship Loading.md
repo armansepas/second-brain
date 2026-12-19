@@ -65,3 +65,6 @@ Remove the loader option temporarily. Accessing applications now raises. Restore
 [[SQLAlchemy Queries and Aggregation]] · [[FastAPI Review Endpoint]] · [[FastAPI Local Lab]] · [[_SQLAlchemy]]
 
 [^1]: [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 fastapi and pydantic]] — asyncio preventing implicit I/O, relationship loading guide.
+
+> [!lesson-nav] SQLAlchemy · 6 of 9
+> [[SQLAlchemy Queries and Aggregation|← Previous]] · [[_SQLAlchemy|Topic map]] · [[SQLAlchemy Conflict Handling|Next → Conflict Handling]]

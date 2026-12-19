@@ -106,3 +106,6 @@ The names (`Job`, `Application`, `status`, `salaryMin`…) come from the [[_Job 
 [^2]: [[src 2026-11-29 project-architectures docs]]: Cockburn "Motivation"; Martin "The Clean Architecture"; Fowler "Presentation Domain Data Layering".
 [^3]: [[src 2026-11-29 project-architectures docs]]: authors and dates from sources 1, 2, 4, 11, 17, 19.
 [^4]: [[src 2026-11-29 project-architectures docs]]: Shopify, "Deconstructing the Monolith", conclusion.
+
+> [!lesson-nav] Project Architectures · 1 of 12
+> [[_Project Architectures|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Dependency Direction and Boundaries|Next → Dependency Direction and Boundaries]]

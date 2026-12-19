@@ -107,3 +107,6 @@ Stop the server with Ctrl+C. Run `uv run python -m app.worker` twice. The first 
 [[FastAPI First Route]] · [[SQLAlchemy Alembic Migrations]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] · [[src 2026-12-16 python and uv]] — official versions in the source notes and the tested lab.
+
+> [!lesson-nav] FastAPI · 8 of 25
+> [[FastAPI RAG Evaluation|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Request Parameters|Next → Request Parameters]]

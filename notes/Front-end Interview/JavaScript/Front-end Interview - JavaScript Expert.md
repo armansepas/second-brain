@@ -242,3 +242,6 @@ tags: [interview, front-end-interview, javascript]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - JavaScript Basics]] · [[Front-end Interview - JavaScript Intermediate]] · [[Front-end Interview - JavaScript Senior]]
+
+> [!lesson-nav] Front-end Interview · 4 of 63
+> [[Front-end Interview - JavaScript Senior|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - TypeScript Basics|Next → TypeScript Basics]]

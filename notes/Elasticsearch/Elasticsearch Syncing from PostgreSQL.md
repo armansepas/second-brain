@@ -399,3 +399,6 @@ Alert when `oldestSeconds` stays above, say, 60 and the `pending` count keeps gr
 [^3]: [[src 2026-12-01 elasticsearch docs]]: elasticsearch-js `api-reference.md` (`client.index`, "Versioning")
 [^4]: [[src 2026-12-01 elasticsearch docs]]: es reference `index-settings/index-modules.md` (`index.gc_deletes`)
 [^5]: [[src 2026-12-01 elasticsearch docs]]: elasticsearch-js `reference/client-helpers.md` (bulk helper)
+
+> [!lesson-nav] Elasticsearch · 14 of 15
+> [[Elasticsearch Aliases and Reindexing|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Shards Replicas and Scaling|Next → Shards Replicas and Scaling]]

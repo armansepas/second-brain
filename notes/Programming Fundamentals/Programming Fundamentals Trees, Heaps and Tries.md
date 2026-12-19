@@ -185,3 +185,6 @@ insert(word: string): void {
 [^3]: [[src 2026-11-30 programming-fundamentals docs]]: MIT 6.006 L7 (height balance, AVL)
 [^4]: [[src 2026-11-30 programming-fundamentals docs]]: NIST DADS, *trie*
 [^5]: [[src 2026-11-30 programming-fundamentals docs]]: Python `heapq` docs and Go `container/heap` docs
+
+> [!lesson-nav] Programming Fundamentals · 6 of 14
+> [[Programming Fundamentals Hash Maps and Sets|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Graphs, BFS and DFS|Next → Graphs, BFS and DFS]]

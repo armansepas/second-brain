@@ -229,3 +229,6 @@ _, err = u.Write([]byte("anyone?"))
 [^4]: [[src 2026-11-29 networking docs]]: RFC 9293 §3.3.2 (state diagram), §3.6 (TIME-WAIT, 2 × MSL)
 [^5]: [[src 2026-11-29 networking docs]]: RFC 9293 §3.4.2 ("MSL is taken to be 2 minutes")
 [^6]: [[src 2026-11-29 networking docs]]: RFC 768 (UDP), MDN glossary UDP
+
+> [!lesson-nav] Networking · 3 of 9
+> [[Networking IP Addresses and Ports|← Previous]] · [[_Networking|Topic map]] · [[Networking DNS Resolution|Next → DNS Resolution]]

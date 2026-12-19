@@ -153,3 +153,6 @@ tags: [interview, front-end-interview, state-and-data-fetching]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - State and Data Fetching Basics]] · [[Front-end Interview - State and Data Fetching Intermediate]] · [[Front-end Interview - State and Data Fetching Expert]]
+
+> [!lesson-nav] Front-end Interview · 19 of 63
+> [[Front-end Interview - State and Data Fetching Intermediate|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - State and Data Fetching Expert|Next → State and Data Fetching Expert]]

@@ -156,3 +156,6 @@ The `<string>` on `z.coerce.number<string>()` sets its input type. Without it, t
 [^2]: [[src 2026-11-29 zod docs]]: api (superRefine, check)
 [^3]: [[src 2026-11-29 zod docs]]: api (Pipes, Transforms)
 [^4]: [[src 2026-11-29 zod docs]]: api (Coercion → Customizing the input type)
+
+> [!lesson-nav] Zod · 5 of 8
+> [[Zod Objects and Arrays|← Previous]] · [[_Zod|Topic map]] · [[Zod Error Messages|Next → Error Messages]]

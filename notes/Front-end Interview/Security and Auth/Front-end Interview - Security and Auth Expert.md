@@ -143,3 +143,6 @@ tags: [interview, front-end-interview, security-and-auth]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Security and Auth Basics]] · [[Front-end Interview - Security and Auth Intermediate]] · [[Front-end Interview - Security and Auth Senior]]
+
+> [!lesson-nav] Front-end Interview · 44 of 63
+> [[Front-end Interview - Security and Auth Senior|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Git and CI-CD Basics|Next → Git and CI-CD Basics]]

@@ -166,3 +166,6 @@ Fowler notes that rule 4 pushes back against adding layers "to increase flexibil
 [^1]: [[src 2026-11-30 programming-fundamentals docs]]: Robert C. Martin, *Solid Relevance* (2020-10-18)
 [^2]: [[src 2026-11-30 programming-fundamentals docs]]: Robert C. Martin, *The Single Responsibility Principle* (2014-05-08)
 [^3]: [[src 2026-11-30 programming-fundamentals docs]]: Martin Fowler, *BeckDesignRules* (2015-03-02)
+
+> [!lesson-nav] Programming Fundamentals · 11 of 14
+> [[Programming Fundamentals Paradigms|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Error Handling|Next → Error Handling]]

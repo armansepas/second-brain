@@ -117,3 +117,6 @@ Oxc's own docs say: "Stay on ESLint only if you still depend on unsupported edge
 [^4]: [[src 2026-11-29 code-quality docs]]: Prettier integrating-with-linters
 [^5]: [[src 2026-11-29 code-quality docs]]: Biome v2.6 release post (2026-10-15)
 [^6]: [[src 2026-11-29 code-quality docs]]: Biome rule `noFloatingPromises`; Biome install (version pinning)
+
+> [!lesson-nav] Code Quality · 2 of 10
+> [[Code Quality Overview|← Previous]] · [[_Code Quality|Topic map]] · [[Code Quality Biome Setup|Next → Biome Setup]]

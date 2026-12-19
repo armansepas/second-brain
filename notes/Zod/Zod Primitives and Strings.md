@@ -158,3 +158,6 @@ Pass the array inline, or declare it `as const`. Otherwise TypeScript widens it 
 [^5]: [[src 2026-11-29 zod docs]]: api (Coercion, Stringbools)
 [^6]: [[src 2026-11-29 zod docs]]: api (Enums)
 [^7]: [[src 2026-11-29 zod docs]]: api (Optionals, Nullables, Nullish)
+
+> [!lesson-nav] Zod · 3 of 8
+> [[Zod Basics|← Previous]] · [[_Zod|Topic map]] · [[Zod Objects and Arrays|Next → Objects and Arrays]]

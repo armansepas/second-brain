@@ -60,3 +60,6 @@ pandas can match null join keys to other null keys. Quarantine missing IDs befor
 [[_pandas]] · [[Python NumPy Arrays and Broadcasting]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — pandas merging guide, validation and indicator.
+
+> [!lesson-nav] Python · 52 of 54
+> [[Python NumPy Arrays and Broadcasting|← Previous]] · [[_Python|Topic map]] · [[Python Redis Cache Expiry|Next → Redis Cache Expiry]]

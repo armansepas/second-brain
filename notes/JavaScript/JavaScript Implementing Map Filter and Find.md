@@ -102,3 +102,6 @@ Make select robust to a predicate that changes xs[i] during the callback.
 [[_JavaScript|JavaScript]] · [[JavaScript Vitest and Native Testing]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Array.prototype.map, filter, find and indexed collection semantics. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 16 of 62
+> [[JavaScript Array Method Selection|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Implementing Array Methods|Next → Implementing Array Methods]]

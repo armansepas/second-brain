@@ -188,3 +188,6 @@ Run `uv run pytest -q -k quota`. The fixture uses a fresh tenant. Check that req
 [[Python Redis Cache Expiry]] · [[Python Async with asyncio]] · [[LangChain Agents and Tool Messages]] · [[FastAPI RAG Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 langchain and langgraph]] · [[src 2026-12-16 pgvector and rag services]] · [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — Redis EVAL, INCR and EXPIRE, asyncio timeout and graph recursion limits.
+
+> [!lesson-nav] FastAPI · 6 of 25
+> [[FastAPI RAG Service Calls|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI RAG Evaluation|Next → RAG Evaluation]]

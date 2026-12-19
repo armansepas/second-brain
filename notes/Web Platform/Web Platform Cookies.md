@@ -156,3 +156,6 @@ On `acme.example` it reads its own copy. Embedded on `beta.example`, it gets a d
 [^3]: [[src 2026-11-29 web-platform docs]]: glossary/site
 [^4]: [[src 2026-11-29 web-platform docs]]: Security implementation guide: cookies
 [^5]: [[src 2026-11-29 web-platform docs]]: Partitioned cookies (CHIPS)
+
+> [!lesson-nav] Web Platform · 6 of 10
+> [[Web Platform Fetch API|← Previous]] · [[_Web Platform|Topic map]] · [[Web Platform CORS and Preflight|Next → CORS and Preflight]]

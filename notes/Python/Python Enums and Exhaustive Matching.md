@@ -66,3 +66,6 @@ An old consumer receiving a new producer state fails during construction before 
 [[Python Type Hints and Type Checkers]] · [[Python Dataclasses and Protocols]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — enum.StrEnum, typing.assert_never and reference match.
+
+> [!lesson-nav] Python · 32 of 54
+> [[Python Queues and Dependency Graphs|← Previous]] · [[_Python|Topic map]] · [[Python Dispatch and Class Hooks|Next → Dispatch and Class Hooks]]

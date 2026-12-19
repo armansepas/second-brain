@@ -232,3 +232,6 @@ Use `uvx` for tools you don't need pinned; use `uv add --dev` for tools the proj
 [^7]: [[src 2026-11-30 python docs]]: uv docs/concepts/projects/sync.md, "Editable installation"
 [^8]: [[src 2026-11-30 python docs]]: uv docs/guides/scripts.md, "Running a script with dependencies", "Creating a Python script", "Declaring script dependencies", "Locking dependencies"
 [^9]: [[src 2026-11-30 python docs]]: uv docs/concepts/tools.md, "The `uv tool` interface"
+
+> [!lesson-nav] Python · 26 of 54
+> [[Python Standard Library Highlights|← Previous]] · [[_Python|Topic map]] · [[Python Testing with pytest|Next → Testing with pytest]]

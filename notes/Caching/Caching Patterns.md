@@ -190,3 +190,6 @@ Tools here with no topic yet: Redis/Valkey and the `redis` (node-redis) client *
 [^3]: [[src 2026-11-29 caching docs]]: lru-cache 11.5.4 README and `fetch()` type docs
 [^4]: [[src 2026-11-29 caching docs]]: Redis prefetch cache use case
 [^5]: [[src 2026-11-29 caching docs]]: Redis write-behind architecture (preview)
+
+> [!lesson-nav] Caching · 2 of 11
+> [[Caching Overview|← Previous]] · [[_Caching|Topic map]] · [[Caching Keys|Next → Keys]]

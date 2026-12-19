@@ -187,3 +187,6 @@ It replaces the old `useState(false)` + `useEffect(() => setMounted(true))` tric
 [^3]: [[src 2026-11-29 react docs]]: reference/use (use(promise), Caveats, Caching Promises for Client Components)
 [^4]: [[src 2026-11-29 react docs]]: reference/lazy
 [^5]: [[src 2026-11-29 react docs]]: reference/use (use(browser())); blog React 19.3 (browser)
+
+> [!lesson-nav] React · 11 of 12
+> [[React Actions and Forms|← Previous]] · [[_React|Topic map]] · [[React Compiler|Next → Compiler]]

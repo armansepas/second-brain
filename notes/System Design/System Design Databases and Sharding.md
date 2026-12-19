@@ -200,3 +200,6 @@ Growing 4 → 5 shards over 100,000 company IDs moved **20.3 %** of keys on the 
 [^6]: [[src 2026-11-29 system-design docs]]: PostgreSQL docs 26.1 (Data Partitioning)
 [^7]: [[src 2026-11-29 system-design docs]]: DynamoDB docs, "Designing partition keys to distribute your workload"
 [^8]: [[src 2026-11-29 system-design docs]]: Dynamo paper §4.2 (Partitioning)
+
+> [!lesson-nav] System Design · 5 of 13
+> [[System Design Caching and CDNs|← Previous]] · [[_System Design|Topic map]] · [[System Design Consistency and CAP|Next → Consistency and CAP]]

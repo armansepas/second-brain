@@ -142,3 +142,6 @@ See [[SQL Tables and Keys]].
 [^9]: [[src 2026-11-29 sql docs]]: postgres `ddl` (Table Basics)
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 1 of 20
+> [[_SQL|← Previous]] · [[_SQL|Topic map]] · [[SQL Tables and Keys|Next → Tables and Keys]]

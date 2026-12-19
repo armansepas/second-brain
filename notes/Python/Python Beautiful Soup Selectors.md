@@ -62,3 +62,6 @@ Separate global lists of titles and links can pair different cards when a field 
 [[_Web Scraping]] · [[Python HTTPX Clients and Transports]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] · [[src 2026-12-16 python libraries]] — Beautiful Soup CSS selectors, get_text and parser choices.
+
+> [!lesson-nav] Python · 48 of 54
+> [[Python HTTPX Clients and Transports|← Previous]] · [[_Python|Topic map]] · [[Python Typer Commands|Next → Typer Commands]]

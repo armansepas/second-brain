@@ -122,3 +122,6 @@ When a schema *transforms* data, its input and output types differ: `z.input<typ
 
 [^1]: [[src 2026-11-29 zod docs]]: basics (Parsing data, Handling errors, Inferring types)
 [^2]: [[src 2026-11-29 zod docs]]: error-customization (intro)
+
+> [!lesson-nav] Zod · 2 of 8
+> [[Zod Overview|← Previous]] · [[_Zod|Topic map]] · [[Zod Primitives and Strings|Next → Primitives and Strings]]

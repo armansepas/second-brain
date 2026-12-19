@@ -123,3 +123,6 @@ So `Vary: Accept-Language` stores one copy per language.[^3] In practice many ca
 [^2]: [[src 2026-11-29 caching docs]]: Redis cache-aside node-redis guide (Namespace cache keys in shared Redis deployments)
 [^3]: [[src 2026-11-29 caching docs]]: MDN Cache-Control (`private`) and MDN HTTP caching (Vary)
 [^4]: [[src 2026-11-29 caching docs]]: RFC 9111 §2 and §4.1
+
+> [!lesson-nav] Caching · 3 of 11
+> [[Caching Patterns|← Previous]] · [[_Caching|Topic map]] · [[Caching TTL and Invalidation|Next → TTL and Invalidation]]

@@ -267,3 +267,6 @@ That first rule is how we forced `job_text` in the table above: `{"match": {"des
 [^10]: [[src 2026-12-01 elasticsearch docs]]: reference `text-analysis/analysis-synonym-graph-tokenfilter.md`
 [^11]: [[src 2026-12-01 elasticsearch docs]]: docs-content `manage-data/data-store/text-analysis/token-graphs.md`
 [^12]: [[src 2026-12-01 elasticsearch docs]]: docs-content `manage-data/data-store/text-analysis/specify-an-analyzer.md`
+
+> [!lesson-nav] Elasticsearch · 5 of 15
+> [[Elasticsearch Mappings|← Previous]] · [[_Elasticsearch|Topic map]] · [[Elasticsearch Query DSL|Next → Query DSL]]

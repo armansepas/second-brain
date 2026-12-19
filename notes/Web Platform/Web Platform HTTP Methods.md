@@ -139,3 +139,6 @@ MDN still says that when a query fits in the URL, `GET` remains a good choice, b
 [^3]: [[src 2026-11-29 web-platform docs]]: glossary/idempotent
 [^4]: [[src 2026-11-29 web-platform docs]]: Using the Fetch API (Sending data in a GET request)
 [^5]: [[src 2026-11-29 web-platform docs]]: methods/query
+
+> [!lesson-nav] Web Platform · 2 of 10
+> [[Web Platform Overview|← Previous]] · [[_Web Platform|Topic map]] · [[Web Platform HTTP Status Codes|Next → HTTP Status Codes]]

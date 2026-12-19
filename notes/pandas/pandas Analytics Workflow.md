@@ -254,3 +254,6 @@ And the top of `apps_per_job`: Frontend Developer (Globex UI) 3, Data Analyst (A
 [^1]: [[src 2026-11-29 pandas docs]]: dsintro (Assigning new columns in method chains)
 [^2]: [[src 2026-11-29 pandas docs]]: indexing (The `where` method and masking, Mask)
 [^3]: [[src 2026-11-29 pandas docs]]: basics (Tablewise function application: `pipe`)
+
+> [!lesson-nav] pandas · 13 of 13
+> [[pandas Plotting|← Previous]] · [[_pandas|Topic map]] · [[_Pydantic|Next → Pydantic]]

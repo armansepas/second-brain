@@ -102,3 +102,6 @@ Keep the highest scores with earliest arrival winning ties.
 [[_JavaScript|JavaScript]] · [[JavaScript Linked Lists Stacks and Queues]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] — Algorithms · MIT 6.006 lecture 8 and [[Programming Fundamentals Trees, Heaps and Tries]]. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 39 of 62
+> [[JavaScript Linked Lists Stacks and Queues|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Search Trees and Tries|Next → Search Trees and Tries]]

@@ -54,3 +54,6 @@ ORDER BY xid_age DESC LIMIT 10;
 [[SQL Indexes]] · [[PostgreSQL Index Methods and Visibility]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 4 of 21
+> [[PostgreSQL Locks and Deadlocks|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Explain Analyze and Buffers|Next → Explain Analyze and Buffers]]

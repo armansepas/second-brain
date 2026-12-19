@@ -76,3 +76,6 @@ Each panel owns its own subscriptions, including callbacks registered during set
 [[JavaScript Scope and Closures]] · [[JavaScript Memory and Resource Lifetimes]] · [[_JavaScript|JavaScript]]
 
 [^1]: [[JavaScript Scope and Closures]] and [[JavaScript Memory and Resource Lifetimes]] for the underlying behavior. [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] · [[src 2026-12-15 javascript libraries]].
+
+> [!lesson-nav] JavaScript · 61 of 62
+> [[JavaScript Scenario - Expiring an Interview Deadline|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Capstone - Searchable Job Feed|Next → Capstone - Searchable Job Feed]]

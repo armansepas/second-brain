@@ -35,3 +35,6 @@ tags: [enriched, python-interview]
 ## Return to the lessons
 
 [[_Python|Python]]
+
+> [!lesson-nav] Python Interview
+> [[Python What Is New|← Previous]] · [[index|All topics]] · [[Python Interview - First Programs|Next → First Programs]]

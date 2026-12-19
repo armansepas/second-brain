@@ -185,3 +185,6 @@ Without the table, the same recursion explores three branches per step, which is
 [^1]: [[src 2026-11-30 programming-fundamentals docs]]: MIT 6.006 L15 (recursive algorithms, SRT BOT, Fibonacci, memoization, dynamic programming)
 [^2]: [[src 2026-11-30 programming-fundamentals docs]]: MIT 6.006 R16 (edit distance)
 [^3]: [[src 2026-11-30 programming-fundamentals docs]]: MDN, *JavaScript execution model* (tail calls)
+
+> [!lesson-nav] Programming Fundamentals · 9 of 14
+> [[Programming Fundamentals Searching and Sorting|← Previous]] · [[_Programming Fundamentals|Topic map]] · [[Programming Fundamentals Paradigms|Next → Paradigms]]

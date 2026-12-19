@@ -115,3 +115,6 @@ This is Fowler's **event-carried state transfer** if the event carries the full 
 [^2]: [[src 2026-11-29 system-design docs]]: PostgreSQL docs 12.9 (Preferred Index Types for Text Search)
 [^3]: [[src 2026-11-29 system-design docs]]: Elasticsearch, "Index basics" (shards, replicas, settings)
 [^4]: [[src 2026-11-29 system-design docs]]: Fowler, "What do you mean by Event-Driven?" and "CQRS"
+
+> [!lesson-nav] System Design · 11 of 13
+> [[System Design Observability|← Previous]] · [[_System Design|Topic map]] · [[System Design Interview Playbook|Next → Interview Playbook]]

@@ -62,3 +62,6 @@ Replace the conditional with unconditional assignment and run the workflow test.
 [[Pydantic Partial Updates and Serialization]] · [[FastAPI Tenant Isolation]] · [[FastAPI Local Lab]] · [[_FastAPI]]
 
 [^1]: [[src 2026-12-16 fastapi and pydantic]] · [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 python libraries]] — FastAPI body updates and Pydantic model_fields_set.
+
+> [!lesson-nav] FastAPI · 16 of 25
+> [[FastAPI Cursor Pagination|← Previous]] · [[_FastAPI|Topic map]] · [[FastAPI Application Workflow|Next → Application Workflow]]

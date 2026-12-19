@@ -138,3 +138,6 @@ The simplest global balancing returns several `A`/`AAAA` records. But resolvers 
 [^4]: [[src 2026-11-29 system-design docs]]: nginx, "Using nginx as HTTP load balancer" (methods, Health checks)
 [^5]: [[src 2026-11-29 system-design docs]]: nginx `ngx_http_upstream_module` (`least_conn`, `zone`)
 [^6]: [[src 2026-11-29 system-design docs]]: SRE book ch. 19 (Load Balancing Using DNS)
+
+> [!lesson-nav] System Design · 3 of 13
+> [[System Design Requirements and Estimates|← Previous]] · [[_System Design|Topic map]] · [[System Design Caching and CDNs|Next → Caching and CDNs]]

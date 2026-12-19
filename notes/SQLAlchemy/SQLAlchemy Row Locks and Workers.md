@@ -67,3 +67,6 @@ Create two applications in the local lab and start two worker commands. Check th
 [[FastAPI Outbox Worker]] · [[_PostgreSQL]] · [[FastAPI Local Lab]] · [[_SQLAlchemy]]
 
 [^1]: [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 fastapi and pydantic]] — SQLAlchemy with_for_update and PostgreSQL SELECT locking clause.
+
+> [!lesson-nav] SQLAlchemy · 8 of 9
+> [[SQLAlchemy Conflict Handling|← Previous]] · [[_SQLAlchemy|Topic map]] · [[SQLAlchemy What Is New|Next → What Is New]]

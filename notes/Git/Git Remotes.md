@@ -177,3 +177,6 @@ Would delete branch fix/typo (was 43659e1).
 [^6]: [[src 2026-11-30 git docs]]: git-push(1), `--force-with-lease` and `--force-if-includes`
 [^7]: [[src 2026-11-30 git docs]]: git-branch(1), `--delete-merged`
 [^8]: [[src 2026-11-30 git docs]]: config `push.useForceIfIncludes`
+
+> [!lesson-nav] Git · 9 of 13
+> [[Git Rebase|← Previous]] · [[_Git|Topic map]] · [[Git Undoing Things|Next → Undoing Things]]

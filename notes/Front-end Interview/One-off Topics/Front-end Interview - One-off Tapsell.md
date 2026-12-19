@@ -352,3 +352,6 @@ tags: [interview, front-end-interview, flashcards, tapsell]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - One-off SnappBox]] · [[Front-end Interview - One-off Azki]]
+
+> [!lesson-nav] Front-end Interview · 61 of 63
+> [[Front-end Interview - Behavioral Expert|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - One-off SnappBox|Next → One-off SnappBox]]

@@ -51,3 +51,6 @@ SELECT id FROM a EXCEPT ALL SELECT id FROM b ORDER BY id;
 [[SQL Joins]]
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 9 of 20
+> [[SQL Joins|← Previous]] · [[_SQL|Topic map]] · [[SQL Aggregation|Next → Aggregation]]

@@ -60,3 +60,6 @@ Validate column names and row lengths. Missing fields can produce None and surpl
 [[Python Paths and Atomic Files]] · [[Python Iterators and Generators]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — csv.DictReader, json and io.StringIO.
+
+> [!lesson-nav] Python · 35 of 54
+> [[Python Paths and Atomic Files|← Previous]] · [[_Python|Topic map]] · [[Python Dates and Time Zones|Next → Dates and Time Zones]]

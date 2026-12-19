@@ -199,3 +199,6 @@ Allow surrounding spaces without allowing blank input.
 [^3]: [[src 2026-11-29 javascript docs]]: MDN, Nullish coalescing operator
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN Number, equality and operators. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 2 of 62
+> [[JavaScript Overview|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Scope and Closures|Next → Scope and Closures]]

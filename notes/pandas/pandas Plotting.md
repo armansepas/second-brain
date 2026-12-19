@@ -84,3 +84,6 @@ With a date index, pandas formats the x-axis as dates for you.[^1]
 [[pandas GroupBy and Aggregation]] · [[pandas Time Series Basics]] · [[pandas Analytics Workflow]]
 
 [^1]: [[src 2026-11-29 pandas docs]]: visualization (Basic plotting: `plot`, other plot kinds)
+
+> [!lesson-nav] pandas · 12 of 13
+> [[pandas Time Series Basics|← Previous]] · [[_pandas|Topic map]] · [[pandas Analytics Workflow|Next → Analytics Workflow]]

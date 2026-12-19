@@ -133,3 +133,6 @@ tags: [interview, front-end-interview, architecture]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Architecture Basics]] · [[Front-end Interview - Architecture Intermediate]] · [[Front-end Interview - Architecture Senior]]
+
+> [!lesson-nav] Front-end Interview · 52 of 63
+> [[Front-end Interview - Architecture Senior|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Live Coding Basics|Next → Live Coding Basics]]

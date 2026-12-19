@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_SQL Interview]]
+
+> [!lesson-nav] SQL Interview · 4 of 6
+> [[SQL Interview - Expressions and Sets|← Previous]] · [[_SQL Interview|Interview map]] · [[SQL Interview - Delivery and Writes|Next → Delivery and Writes]]

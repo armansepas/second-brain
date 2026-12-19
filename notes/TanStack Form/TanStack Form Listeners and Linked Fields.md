@@ -194,3 +194,6 @@ The snippets in steps 1 and 2 are taken from the tested files. You can read them
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: listeners
 [^2]: [[src 2026-11-29 tanstack form docs]]: linked-fields
+
+> [!lesson-nav] TanStack Form · 6 of 11
+> [[TanStack Form Reactivity|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Composition|Next → Composition]]

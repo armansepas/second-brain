@@ -187,3 +187,6 @@ tags: [interview, front-end-interview, architecture]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Architecture Basics]] · [[Front-end Interview - Architecture Intermediate]] · [[Front-end Interview - Architecture Expert]]
+
+> [!lesson-nav] Front-end Interview · 51 of 63
+> [[Front-end Interview - Architecture Intermediate|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Architecture Expert|Next → Architecture Expert]]

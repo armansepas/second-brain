@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Event Loop]] · [[JavaScript Promises and Async Await]] · [[JavaScript Error Handling]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 9 of 17
+> [[JavaScript Interview - Time and Scheduling|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Network Requests|Next → Network Requests]]

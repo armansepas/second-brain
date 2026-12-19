@@ -265,3 +265,6 @@ tags: [interview, front-end-interview, performance]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - Performance Basics]] · [[Front-end Interview - Performance Intermediate]] · [[Front-end Interview - Performance Expert]]
+
+> [!lesson-nav] Front-end Interview · 27 of 63
+> [[Front-end Interview - Performance Intermediate|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - Performance Expert|Next → Performance Expert]]

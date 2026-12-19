@@ -197,3 +197,6 @@ See [[SQL Window Functions]].
 [^6]: [[src 2026-11-29 sql docs]]: drizzle `pg/select` (Aggregations, Aggregations helpers)
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 10 of 20
+> [[SQL Set Operations|← Previous]] · [[_SQL|Topic map]] · [[SQL Window Functions|Next → Window Functions]]

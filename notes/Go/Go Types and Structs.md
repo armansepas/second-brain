@@ -164,3 +164,6 @@ founded := new(yearsAgo(10))   // *int pointing at the result; before 1.26 you n
 [^3]: [[src 2026-11-29 go docs]]: doc/go1.27 (struct literal keys, issue 9859)
 [^4]: [[src 2026-11-29 go docs]]: doc/go1.26 (new with an expression)
 [^5]: [[src 2026-11-29 go docs]]: cmd/vet (composites: check for unkeyed composite literals)
+
+> [!lesson-nav] Go · 3 of 12
+> [[Go Packages and Modules|← Previous]] · [[_Go|Topic map]] · [[Go Slices and Maps|Next → Slices and Maps]]

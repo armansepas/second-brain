@@ -76,3 +76,6 @@ A hit refreshes recency even if the cached value is zero. Every hit moves to the
 [[JavaScript Function Composition and Memoization]] · [[JavaScript Collections and Immutability]] · [[_JavaScript|JavaScript]]
 
 [^1]: [[JavaScript Function Composition and Memoization]] and [[JavaScript Collections and Immutability]] for the underlying behavior. [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] · [[src 2026-12-15 javascript libraries]].
+
+> [!lesson-nav] JavaScript · 56 of 62
+> [[JavaScript Scenario - A Failing Company Batch|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Scenario - Unstable Ranked Pages|Next → Scenario - Unstable Ranked Pages]]

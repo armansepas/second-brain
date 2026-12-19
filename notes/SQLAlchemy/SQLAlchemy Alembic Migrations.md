@@ -61,3 +61,6 @@ In a disposable checkout add a nullable location column, run `uv run alembic rev
 [[SQLAlchemy Mapping Tables]] · [[FastAPI Deployment and Rollouts]] · [[FastAPI Local Lab]] · [[_SQLAlchemy]]
 
 [^1]: [[src 2026-12-16 sqlalchemy and alembic]] · [[src 2026-12-16 fastapi and pydantic]] — Alembic tutorial, autogenerate limitations and check.
+
+> [!lesson-nav] SQLAlchemy · 2 of 9
+> [[SQLAlchemy Mapping Tables|← Previous]] · [[_SQLAlchemy|Topic map]] · [[SQLAlchemy Engines and Sessions|Next → Engines and Sessions]]

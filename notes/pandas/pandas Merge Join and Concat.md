@@ -137,3 +137,6 @@ Use it for "the same table in several files" (one CSV per scrape day). To add on
 [^5]: [[src 2026-11-29 pandas docs]]: merging (Overlapping value columns)
 [^6]: [[src 2026-11-29 pandas docs]]: merging (`DataFrame.join`)
 [^7]: [[src 2026-11-29 pandas docs]]: merging (`concat`, Appending rows to a DataFrame)
+
+> [!lesson-nav] pandas · 9 of 13
+> [[pandas GroupBy and Aggregation|← Previous]] · [[_pandas|Topic map]] · [[pandas Pivot and Melt|Next → Pivot and Melt]]

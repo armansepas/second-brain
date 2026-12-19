@@ -197,3 +197,6 @@ See [[SQL Ordering and Pagination]].
 [^4]: [[src 2026-11-29 sql docs]]: drizzle `pg/joins`
 
 [^lab19]: [[src 2026-12-15 sql language and queries]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] SQL · 8 of 20
+> [[SQL Relationships|← Previous]] · [[_SQL|Topic map]] · [[SQL Set Operations|Next → Set Operations]]

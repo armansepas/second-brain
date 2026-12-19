@@ -85,3 +85,6 @@ Make worker one reject while another is pending.
 [[_JavaScript|JavaScript]] · [[JavaScript Measuring Performance]]
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN async functions, promise composition and iterators. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 27 of 62
+> [[JavaScript Fetch and Cancellation|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Retry and Cancellation Policy|Next → Retry and Cancellation Policy]]

@@ -22,3 +22,6 @@ tags: [enriched, langgraph-interview]
 | **Total** | 3 | 3 | 3 | 3 | **12** |
 
 Return to [[_LangGraph|LangGraph]].
+
+> [!lesson-nav] LangGraph Interview
+> [[LangGraph What Is New|← Previous]] · [[index|All topics]] · [[LangGraph Interview - Parallel Agent Workflows|Next → Parallel Agent Workflows]]

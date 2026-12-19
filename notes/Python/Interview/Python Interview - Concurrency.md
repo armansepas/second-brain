@@ -142,3 +142,6 @@ questions: 12
 ## Related
 
 [[_Python Interview]] · [[_Python]]
+
+> [!lesson-nav] Python Interview · 7 of 10
+> [[Python Interview - Files and Failures|← Previous]] · [[_Python Interview|Interview map]] · [[Python Interview - Packaging and Quality|Next → Packaging and Quality]]

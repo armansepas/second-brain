@@ -138,3 +138,6 @@ For apps where "most interactions are coarse (like replacing a page or an entire
 [^3]: [[src 2026-11-29 react docs]]: reference/useCallback
 [^4]: [[src 2026-11-29 react docs]]: reference/useMemo (Caveats; How to tell if a calculation is expensive; Should you add useMemo everywhere?)
 [^5]: [[src 2026-11-29 react docs]]: learn/react-compiler/introduction; reference/memo (Do I still need React.memo if I use React Compiler?)
+
+> [!lesson-nav] React · 8 of 12
+> [[React Rules of Hooks and Custom Hooks|← Previous]] · [[_React|Topic map]] · [[React Transitions and Deferred Values|Next → Transitions and Deferred Values]]

@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_SQL Interview]]
+
+> [!lesson-nav] SQL Interview · 5 of 6
+> [[SQL Interview - Reporting|← Previous]] · [[_SQL Interview|Interview map]] · [[SQL Interview - Serving and Change|Next → Serving and Change]]

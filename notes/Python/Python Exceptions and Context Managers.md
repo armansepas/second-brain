@@ -268,3 +268,6 @@ with ExitStack() as stack:          # however many seniorities the data has
 [^11]: [[src 2026-11-30 python docs]]: reference/compound_stmts.rst, "The with statement"
 [^12]: [[src 2026-11-30 python docs]]: library/contextlib.rst, `contextmanager`, `suppress`, `ExitStack`, `closing`
 [^13]: [[src 2026-11-30 python docs]]: reference/datamodel.rst, "Objects, values and types"; tutorial/errors.rst, "Predefined Clean-up Actions"
+
+> [!lesson-nav] Python · 21 of 54
+> [[Python Iterators and Generators|← Previous]] · [[_Python|Topic map]] · [[Python Modules Packages and Imports|Next → Modules Packages and Imports]]

@@ -92,3 +92,6 @@ Tools with no topic yet: *dependency-cruiser*, *Steiger* (the FSD linter), *node
 - Nx, and FSD's widgets and `@x` cross-imports in a real codebase
 
 Source: [[src 2026-11-29 project-architectures docs]]
+
+> [!lesson-nav] Project Architectures
+> [[LangGraph Interview - Parallel Agent Workflows|← Previous]] · [[index|All topics]] · [[Project Architectures Overview|Next → Overview]]

@@ -118,3 +118,6 @@ questions: 12
 ## Related
 
 [[_SQL Interview]]
+
+> [!lesson-nav] SQL Interview · 3 of 6
+> [[SQL Interview - Integrity and Relationships|← Previous]] · [[_SQL Interview|Interview map]] · [[SQL Interview - Reporting|Next → Reporting]]

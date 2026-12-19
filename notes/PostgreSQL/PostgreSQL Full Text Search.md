@@ -59,3 +59,6 @@ WHERE doc @@ term ORDER BY score DESC,id;
 [[SQL Ordering and Pagination]] · [[PostgreSQL JSONB and GIN]]
 
 [^lab19]: [[src 2026-12-15 postgresql server and operations]] · PostgreSQL 19.0, checked 2026-12-15.
+
+> [!lesson-nav] PostgreSQL · 12 of 21
+> [[PostgreSQL JSONB and GIN|← Previous]] · [[_PostgreSQL|Topic map]] · [[PostgreSQL Roles and Row Security|Next → Roles and Row Security]]

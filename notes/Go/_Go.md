@@ -84,3 +84,6 @@ flowchart LR
 `database/sql` and Postgres drivers · `log/slog` in depth · writing your own iterators (`iter.Seq`) · fuzzing · profiling with `pprof` and the goroutine leak profile · the memory model · workspaces (`go work`) · `embed` · cgo · the new `uuid` and `simd` packages · `encoding/json/v2` options and `jsontext` in depth · deploying (Docker images, cross-compiling)
 
 Source: [[src 2026-11-29 go docs]]
+
+> [!lesson-nav] Go
+> [[Elasticsearch Shards Replicas and Scaling|← Previous]] · [[index|All topics]] · [[Go Overview|Next → Overview]]

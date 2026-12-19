@@ -122,3 +122,6 @@ Oxfmt "is compatible with Prettier v3.9.9 for many configurations". Prettier **p
 [^2]: [[src 2026-11-29 code-quality docs]]: Oxfmt overview and quickstart
 [^3]: [[src 2026-11-29 code-quality docs]]: Oxfmt config and sorting
 [^4]: [[src 2026-11-29 code-quality docs]]: Oxfmt migrate-from-prettier and unsupported-features
+
+> [!lesson-nav] Code Quality · 6 of 10
+> [[Code Quality Oxlint|← Previous]] · [[_Code Quality|Topic map]] · [[Code Quality Editor Setup|Next → Editor Setup]]

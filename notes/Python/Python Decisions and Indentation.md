@@ -70,3 +70,6 @@ Two independent `if` statements can both run. Use independent checks for two dif
 [[Python Values and Input]] · [[Python Loops and Lists]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — tutorial control flow and language reference, Boolean operations.
+
+> [!lesson-nav] Python · 4 of 54
+> [[Python Values and Input|← Previous]] · [[_Python|Topic map]] · [[Python Loops and Lists|Next → Loops and Lists]]

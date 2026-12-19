@@ -241,3 +241,6 @@ nsamples   sample%  ...  filename:lineno(function)
 [^9]: [[src 2026-11-30 python docs]]: library/zoneinfo.rst (intro)
 [^10]: [[src 2026-11-30 python docs]]: library/logging.rst, `Logger.setLevel` and the module intro example (`myapp.py` / `mylib.py`)
 [^11]: [[src 2026-11-30 python docs]]: library/itertools.rst, `groupby`
+
+> [!lesson-nav] Python · 25 of 54
+> [[Python Async with asyncio|← Previous]] · [[_Python|Topic map]] · [[Python Projects with uv|Next → Projects with uv]]

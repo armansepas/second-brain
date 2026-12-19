@@ -91,3 +91,6 @@ flowchart LR
 ## Not covered yet
 
 MultiIndex and advanced indexing · window functions beyond `rolling` (expanding, ewm) · categorical dtype · `read_sql` / `to_sql`, Excel, HDF5, Iceberg · Styler (formatted tables) · performance and scaling (chunks, `enhancingperf`, Arrow backend) · `apply` and user-defined functions in depth · testing with `pandas.testing` · the unreleased 3.2 changes
+
+> [!lesson-nav] pandas
+> [[Web Scraping Storing Results|← Previous]] · [[index|All topics]] · [[pandas Overview|Next → Overview]]

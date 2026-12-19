@@ -59,3 +59,6 @@ console.log(label(pages[0][0]));
 [[TypeScript Template Literal Types]] · [[_TypeScript|TypeScript learning path]]
 
 [^dec16]: [[src 2026-12-16 typescript language and compiler]] · Microsoft TypeScript documentation, checked 2026-12-16.
+
+> [!lesson-nav] TypeScript · 15 of 30
+> [[TypeScript Template Literal Types|← Previous]] · [[_TypeScript|Topic map]] · [[TypeScript Type Tests|Next → Type Tests]]

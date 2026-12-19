@@ -243,3 +243,6 @@ Helpers: `pushValue`, `removeValue`, `insertValue`, `replaceValue`, `swapValues`
 
 [^1]: [[src 2026-11-29 tanstack form docs]]: basic-concepts, quick-start
 [^2]: [[src 2026-11-29 tanstack form docs]]: validation
+
+> [!lesson-nav] TanStack Form · 3 of 11
+> [[TanStack Form Setup|← Previous]] · [[_TanStack Form|Topic map]] · [[TanStack Form Validation|Next → Validation]]

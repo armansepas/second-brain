@@ -150,3 +150,6 @@ for i, t := range slices.Backward(keys) { // 1 sql, then 0 go
 [^1]: [[src 2026-11-29 go docs]]: blog slices-intro ("A slice is a descriptor of an array segment")
 [^2]: [[src 2026-11-29 go docs]]: blog range-functions; slices and maps package docs (Sorted, Keys, Backward)
 [^3]: [[src 2026-11-29 go docs]]: blog maps ("A nil map behaves like an empty map when reading")
+
+> [!lesson-nav] Go · 4 of 12
+> [[Go Types and Structs|← Previous]] · [[_Go|Topic map]] · [[Go Methods and Interfaces|Next → Methods and Interfaces]]

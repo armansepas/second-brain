@@ -175,3 +175,6 @@ Never-referenced commits (an old stash, a detached-HEAD commit you didn't log) c
 [^6]: [[src 2026-11-30 git docs]]: git-reflog(1)
 [^7]: [[src 2026-11-30 git docs]]: config `gc.reflogExpire`, `gc.reflogExpireUnreachable`, `gc.pruneExpire`
 [^8]: [[src 2026-11-30 git docs]]: howto revert-a-faulty-merge
+
+> [!lesson-nav] Git · 10 of 13
+> [[Git Remotes|← Previous]] · [[_Git|Topic map]] · [[Git Stash Worktrees and Bisect|Next → Stash Worktrees and Bisect]]

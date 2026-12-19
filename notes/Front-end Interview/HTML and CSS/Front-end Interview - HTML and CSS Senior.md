@@ -163,3 +163,6 @@ tags: [interview, front-end-interview, html-and-css]
 ## Related
 
 [[_Front-end Interview|Front-end Interview]] · [[Front-end Interview - HTML and CSS Basics]] · [[Front-end Interview - HTML and CSS Intermediate]] · [[Front-end Interview - HTML and CSS Expert]]
+
+> [!lesson-nav] Front-end Interview · 11 of 63
+> [[Front-end Interview - HTML and CSS Intermediate|← Previous]] · [[_Front-end Interview|Topic map]] · [[Front-end Interview - HTML and CSS Expert|Next → HTML and CSS Expert]]

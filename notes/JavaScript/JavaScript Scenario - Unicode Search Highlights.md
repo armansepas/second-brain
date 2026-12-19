@@ -69,3 +69,6 @@ Here it must preserve the original spelling and highlight an entire grapheme. Se
 [[JavaScript Strings and Unicode]] · [[JavaScript Regular Expressions]] · [[_JavaScript|JavaScript]]
 
 [^1]: [[JavaScript Strings and Unicode]] and [[JavaScript Regular Expressions]] for the underlying behavior. [[src 2026-12-15 javascript language and runtimes]] · [[src 2026-12-15 javascript algorithms]] · [[src 2026-12-15 javascript libraries]].
+
+> [!lesson-nav] JavaScript · 59 of 62
+> [[JavaScript Scenario - Prerequisite Cycle Report|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Scenario - Expiring an Interview Deadline|Next → Scenario - Expiring an Interview Deadline]]

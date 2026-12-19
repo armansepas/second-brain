@@ -168,3 +168,6 @@ references.format=reftable
 [^4]: [[src 2026-11-30 git docs]]: gitrevisions(7), Specifying revisions
 [^5]: [[src 2026-11-30 git docs]]: BreakingChanges, Git 3.0 (reftable)
 [^6]: [[src 2026-11-30 git docs]]: release notes 2.52.0
+
+> [!lesson-nav] Git · 3 of 13
+> [[Git Object Model|← Previous]] · [[_Git|Topic map]] · [[Git Three Areas|Next → Three Areas]]

@@ -133,3 +133,6 @@ Test it live in the DevTools console with `document.querySelectorAll('h2.title')
 [^1]: [[src 2026-11-29 web-scraping docs]]: Beautiful Soup CSS selectors (select, select_one, .css)
 [^2]: [[src 2026-11-29 web-scraping docs]]: Fake Python sandbox (saved listing page)
 [^3]: [[src 2026-11-29 web-scraping docs]]: selectolax README (`lexbor-contains`)
+
+> [!lesson-nav] Web Scraping · 4 of 10
+> [[Web Scraping Parsing HTML|← Previous]] · [[_Web Scraping|Topic map]] · [[Web Scraping Politeness and Legality|Next → Politeness and Legality]]

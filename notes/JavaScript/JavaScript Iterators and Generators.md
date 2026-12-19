@@ -225,3 +225,6 @@ Replace break with a manual next call and abandon the iterator.
 [^4]: [[src 2026-11-29 javascript docs]]: browser-compat-data 8.1.11; tc39 finished-proposals.md
 
 [^lab]: [[src 2026-12-15 javascript language and runtimes]] — MDN iteration protocols and async generators. The job-feed constraints and exercises are teaching examples.
+
+> [!lesson-nav] JavaScript · 9 of 62
+> [[JavaScript Promises and Async Await|← Previous]] · [[_JavaScript|Topic map]] · [[JavaScript Error Handling|Next → Error Handling]]

@@ -63,3 +63,6 @@ A default such as Untitled is a product decision. A preview may display a placeh
 [[Python Dictionaries and Missing Values]] · [[Python Functions Closures and Decorators]] · [[_Python]]
 
 [^1]: [[src 2026-12-16 python and uv]] — tutorial defining functions, keyword arguments and return.
+
+> [!lesson-nav] Python · 8 of 54
+> [[Python Dictionaries and Missing Values|← Previous]] · [[_Python|Topic map]] · [[Python Tracebacks and Debugging|Next → Tracebacks and Debugging]]

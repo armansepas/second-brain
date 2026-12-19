@@ -116,3 +116,6 @@ tags: [javascript, enriched, interview]
 ## Related
 
 [[JavaScript Complexity and Correctness Proofs]] · [[JavaScript Hashing and Two Sum]] · [[JavaScript Binary Search and Boundaries]] · [[_JavaScript Interview|Interview bank]]
+
+> [!lesson-nav] JavaScript Interview · 14 of 17
+> [[JavaScript Interview - Testing and Design|← Previous]] · [[_JavaScript Interview|Interview map]] · [[JavaScript Interview - Ordering and Selection|Next → Ordering and Selection]]

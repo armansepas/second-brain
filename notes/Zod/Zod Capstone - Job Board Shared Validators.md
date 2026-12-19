@@ -1484,3 +1484,6 @@ All 14 files this slice adds or changes, exactly as verified. The TypeScript sli
 [^13]: [[src 2026-11-29 zod docs]]: api (Discriminated unions)
 [^14]: Zod docs, codecs page (<https://zod.dev/codecs>, raw `packages/docs/content/codecs.mdx` at `43f0ef43ff`, fetched 2026-11-29): "If any `.transform()` exists anywhere in your schema, attempting a `z.encode()` operation will throw a *runtime error*"; stringbool "has since been internally re-implemented as a codec". Not in the source note yet.
 [^15]: [[src 2026-11-29 zod docs]]: error-customization (Internationalization, Error precedence)
+
+> [!lesson-nav] Zod · 8 of 8
+> [[Zod Scenario - Validate Job Postings from an ATS Webhook|← Previous]] · [[_Zod|Topic map]] · [[_TanStack Form|Next → TanStack Form]]

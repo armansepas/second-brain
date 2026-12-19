@@ -133,3 +133,6 @@ Inherent drawbacks named by Roberts: vendor control, multitenancy problems, vend
 [^5]: [[src 2026-11-29 project-architectures docs]]: Fowler, "Microservice Premium".
 [^6]: [[src 2026-11-29 project-architectures docs]]: Fowler, "Microservice Prerequisites".
 [^7]: [[src 2026-11-29 project-architectures docs]]: Roberts, "Serverless Architectures" (definition, Drawbacks, Conclusion).
+
+> [!lesson-nav] Project Architectures · 9 of 12
+> [[Project Architectures Feature-Sliced Design|← Previous]] · [[_Project Architectures|Topic map]] · [[Project Architectures Monorepo vs Polyrepo|Next → Monorepo vs Polyrepo]]

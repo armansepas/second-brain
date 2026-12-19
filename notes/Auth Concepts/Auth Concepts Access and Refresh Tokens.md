@@ -216,3 +216,6 @@ Like session IDs, refresh tokens are random 256-bit strings, so the table stores
 [^3]: [[src 2026-11-29 auth-concepts docs]]: RFC 10017 §6.3.2.3 (Refresh Tokens)
 [^4]: [[src 2026-11-29 auth-concepts docs]]: RFC 9700 §2.2.2 (Refresh Tokens)
 [^5]: [[src 2026-11-29 auth-concepts docs]]: RFC 6749 §2.1 (Client Types)
+
+> [!lesson-nav] Auth Concepts · 6 of 11
+> [[Auth Concepts JWT|← Previous]] · [[_Auth Concepts|Topic map]] · [[Auth Concepts Token Storage and XSS|Next → Token Storage and XSS]]
