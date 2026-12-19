@@ -27,7 +27,7 @@ A hash map makes each one a single jump, the way a direct index into an array wo
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   K["key<br/>'job-73519'"] --> H["hash(key)<br/>→ 160035222"] --> M["mod m (262144)<br/>→ bucket 127382"]
   M --> B["bucket 127382 (a chain)"]
   B --> E1["another key → Job"]

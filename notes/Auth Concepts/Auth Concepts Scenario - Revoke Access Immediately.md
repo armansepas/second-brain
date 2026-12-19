@@ -92,7 +92,7 @@ flowchart TD
 ## The plan
 
 ```mermaid
-flowchart LR
+flowchart TB
   S1["1 · migration:<br/>auth_version columns"] --> S2["2 · mint and require ver"]
   S2 --> S3["3 · current-user.ts:<br/>one place, DB-fresh user"]
   S3 --> S4["4 · rotate() checks<br/>the version"]

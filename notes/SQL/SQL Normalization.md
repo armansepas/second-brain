@@ -26,7 +26,7 @@ Each bug is a fact stored in the wrong place. Normalization is the checklist tha
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   U["jobs_draft<br/>tags = 'react, typescript'<br/>company_name, company_website"] -->|"1NF: one value per cell"| N1["jobs + job_tags rows"]
   N1 -->|"2NF: no fact about part of a key"| N2["tag name lives in tags,<br/>not in job_tags"]
   N2 -->|"3NF: no fact about a non-key column"| N3["company name and website<br/>live in companies"]

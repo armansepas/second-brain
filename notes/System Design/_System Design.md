@@ -26,7 +26,7 @@ Each note adds one box or one rule to that system and says what it costs.
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph frame["Frame the problem"]
     A["System Design Overview"] --> B["System Design Requirements and Estimates"]
   end

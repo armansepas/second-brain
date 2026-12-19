@@ -27,7 +27,7 @@ One `GROUP BY` asks the database to do it where the data lives.
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   F["FROM + JOIN<br/>build rows"] --> W["WHERE<br/>drop rows"] --> G["GROUP BY<br/>fold into groups,<br/>compute aggregates"] --> H["HAVING<br/>drop groups"] --> S["SELECT<br/>output columns"] --> O["ORDER BY"] --> L["LIMIT / FETCH"]
 ```
 *The logical order a SELECT runs in. It explains why `WHERE` can't use `count(*)` and why `HAVING` can.*[^1]

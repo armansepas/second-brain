@@ -25,7 +25,7 @@ Hexagonal splits inside from outside; it doesn't say how to layer the inside. Cl
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   FD["Frameworks & Drivers<br/>Hono, pg, main.ts"] --> IA["Interface Adapters<br/>adapters/http.ts · adapters/postgres-*.ts"]
   IA --> UC["Use Cases<br/>use-cases/apply-to-job.ts"]
   UC --> EN["Entities<br/>domain/application.ts · domain/salary-range.ts"]

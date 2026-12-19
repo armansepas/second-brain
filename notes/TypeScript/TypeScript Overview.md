@@ -28,7 +28,7 @@ TypeScript describes the shape of a `Job` once, and the editor flags every place
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   TS["job.ts<br/>(JavaScript + types)"] --> TSC{"tsc<br/>type-check"}
   TSC -->|"errors"| ED["Red squiggles<br/>in editor and CI"]
   TSC -->|"types erased"| JS["job.js<br/>(plain JavaScript)"]

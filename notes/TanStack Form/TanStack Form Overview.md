@@ -29,7 +29,7 @@ TanStack Form exists for exactly this. The docs say most frameworks give you no 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   U(["User types"]) --> I["Your input component<br/>(any UI library)"]
   I -- "field.handleChange(v)" --> F["TanStack Form<br/>values · meta · errors"]
   F -- "runs" --> V["Validators<br/>sync / async / schema"]

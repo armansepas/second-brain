@@ -27,7 +27,7 @@ The catch: if the API accepts a token it shouldn't (unsigned, expired, meant for
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   H["header<br/>alg: ES256, typ: at+jwt"] --> E1["base64url"]
   C["claims<br/>iss, aud, sub, exp, iat, jti, role"] --> E2["base64url"]
   E1 --> J["eyJhbGci… . eyJyb2xl… . MEUCIQ…"]

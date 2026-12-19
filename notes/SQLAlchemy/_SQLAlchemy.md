@@ -19,7 +19,7 @@ tags: [enriched, sqlalchemy]
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["SQLAlchemy Mapping Tables"] --> B["SQLAlchemy Engines and Sessions"] --> C["SQLAlchemy Queries and Aggregation"] --> D["SQLAlchemy Conflict Handling"] --> E["SQLAlchemy Row Locks and Workers"]
   class A,B,C,D,E internal-link
 ```

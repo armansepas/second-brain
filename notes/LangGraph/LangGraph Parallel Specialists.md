@@ -21,7 +21,7 @@ tags: [enriched, langgraph]
 Two outgoing edges from START schedule both branches in the same graph step. A list of source nodes on the edge to combine expresses a barrier. Both branches must finish. With no explicit reducer a state key normally accepts a single update per step.[^1]
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["START"] --> B["Runbook specialist"] --> D["Join both updates"]
   A --> C["Status specialist or empty list"] --> D
   D --> E["Compose and validate"] --> F["END"]

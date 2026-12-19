@@ -19,7 +19,7 @@ tags: [enriched, pydantic]
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Pydantic Models and Constraints"] --> B["Pydantic Validators and Strictness"] --> C["Pydantic Partial Updates and Serialization"] --> D["Pydantic Settings and Environment"]
   class A,B,C,D internal-link
 ```

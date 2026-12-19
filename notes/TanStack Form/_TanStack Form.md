@@ -25,7 +25,7 @@ Every note adds one piece, and the last note puts it all together as tested code
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why"]
     A["TanStack Form Overview"]
   end

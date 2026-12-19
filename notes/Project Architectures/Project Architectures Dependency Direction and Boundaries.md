@@ -25,7 +25,7 @@ A teammate in the `jobs` module renames a column, and the hiring tests break. No
 ## The picture: control flow vs source dependency
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph outside["Outside (details)"]
     HTTP["adapters/http.ts<br/>Hono route"]
     PG["adapters/postgres-application-repository.ts"]

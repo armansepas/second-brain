@@ -26,7 +26,7 @@ These notes build that feed one concept at a time, so each trap has a home.
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   S0["Stage 0-1<br/>idea, problem"] --> S2["Stage 2<br/>draft design"] --> S27["Stage 2.7<br/>spec done, tests"] --> S3["Stage 3<br/>engines implement"] --> S4["Stage 4<br/>finished"]
   S4 --> ED["Next yearly edition<br/>ES2026, ES2027…"]
   S3 -.->|"browsers often ship here"| RUN["Chrome, Firefox,<br/>Safari, Node"]

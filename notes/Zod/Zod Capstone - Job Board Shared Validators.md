@@ -299,7 +299,7 @@ export const experienceEntrySchema = experienceFields.refine(
 - **So instead:** one schema per step, keyed by the top-level field it fills, composed with `z.object(applicationSteps)`. The API's version is the same object `.extend()`ed with `jobId`, which comes from the URL, not a field.[^5]
 
 ```mermaid
-flowchart LR
+flowchart TB
   P["personalSchema<br/>step 1"] --> FORM["applicationFormSchema<br/>z.object(applicationSteps)"]
   X["experienceSchema<br/>step 2: array of experienceEntrySchema"] --> FORM
   FORM -->|".extend({ jobId })"| CREATE["applicationCreateSchema<br/>POST /applications"]
@@ -365,7 +365,7 @@ const isoDay = (label: string) =>
 - **So instead:** `z.stringbool()` ("true"/"false"/"yes"/"no"/… → boolean, anything else an error),[^7] `z.coerce.number<string>()` (input type `string`),[^7] a `.transform()` for the comma list, `.default(1)` for the page,[^9] and a tiny `queryToObject` that drops empty values before parsing.
 
 ```mermaid
-flowchart LR
+flowchart TB
   URL["?remote=true&salaryMin=50000<br/>&tags=React,%20ts&salaryMin="] -->|"queryToObject"| IN["z.input<br/>{ remote: 'true', salaryMin: '50000', tags: 'React, ts' }"]
   IN -->|"jobFiltersSchema.safeParse"| OUT["z.output<br/>{ remote: true, salaryMin: 50000, tags: ['react','ts'], page: 1 }"]
   IN -->|"remote=maybe, page=0"| ERR["400<br/>fieldErrors.remote, fieldErrors.page"]

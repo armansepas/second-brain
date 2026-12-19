@@ -26,7 +26,7 @@ Ada (backend, owns search) decides to add Elasticsearch **next to** Postgres as 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   Web["apps/web (Next.js)"] -->|"GET /search/jobs?q="| API["apps/api (Hono)"]
   API -->|"search the alias jobs"| ES[("Elasticsearch<br/>index jobs-v1")]
   API -->|"writes (source of truth)"| PG[("PostgreSQL<br/>jobs table")]
@@ -90,7 +90,7 @@ A query for `api` reads one list and is done; it never opens the other ten jobs.
 Indexing puts a document in an in-memory buffer. A **refresh** "writes and opens a new segment", which makes everything since the last refresh searchable. By default Elasticsearch refreshes "every second, but only on indices that have received one search request or more in the last 30 seconds".[^4]
 
 ```mermaid
-flowchart LR
+flowchart TB
   W["index request"] --> B["in-memory buffer"]
   B -->|"refresh (about every 1s)"| S["new segment in the filesystem cache<br/>(searchable)"]
   S -->|"flush / commit, later"| D["segment on disk"]

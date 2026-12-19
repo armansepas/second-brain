@@ -25,7 +25,7 @@ Power users want to press **`/`** anywhere on the jobs page and land in the sear
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   Page["JobSearchPage<br/>searchRef = useRef()"] -- "ref prop" --> SI["SearchInput"]
   SI -- "useImperativeHandle" --> H{{"{ focus(), clear() }"}}
   SI -- "inputRef (private)" --> DOM["&lt;input&gt; DOM node"]

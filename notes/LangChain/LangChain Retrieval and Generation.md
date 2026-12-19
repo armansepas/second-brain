@@ -21,7 +21,7 @@ tags: [enriched, langchain]
 Retrieval-augmented generation (RAG) supplies external evidence when answering. Indexing prepares the documents ahead of time. Retrieval chooses a small relevant subset for this question. Generation uses the selected evidence to compose the reply. Each stage can fail independently.[^1]
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Upload"] --> B["Split and embed"] --> C["Tenant index"]
   D["Question"] --> E["Search"]
   C --> E --> F["Verified excerpts"] --> G["Answer"]

@@ -26,7 +26,7 @@ The strong answer asks questions first, does five lines of arithmetic, and lets 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["1. Clarify<br/>~5 min"] --> B["2. Estimate<br/>~5 min"]
   B --> C["3. API + data model<br/>~5–10 min"]
   C --> D["4. Basic design<br/>works on one box<br/>~10 min"]

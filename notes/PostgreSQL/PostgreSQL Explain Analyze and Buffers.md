@@ -44,7 +44,7 @@ GROUP BY j.id ORDER BY j.id LIMIT 10;
 ## Walk this plan upward
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["100 job ids"] --> C["Hash right join · 1000 rows"]
   B["1000 applications"] --> C
   C --> D["Aggregate · 100 groups"] --> E["Top N sort"] --> F["Limit · 10"]

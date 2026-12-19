@@ -24,7 +24,7 @@ The job board picked Biome ([[Code Quality Choosing a Toolchain]]). Now it needs
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   F["source file"] --> P["parse once"]
   P --> FMT["formatter"]
   P --> LNT["linter"]

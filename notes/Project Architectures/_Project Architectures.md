@@ -25,7 +25,7 @@ Each note reshapes the same code in one style. The tested result is the `apps/we
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why"]
     A["Project Architectures Overview"] --> B["Project Architectures Dependency Direction and Boundaries"]
   end

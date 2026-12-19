@@ -26,7 +26,7 @@ Each note adds one layer, with real code under `apps/api/src/auth/` and `package
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why"]
     A["Auth Concepts Overview"]
   end

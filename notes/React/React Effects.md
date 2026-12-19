@@ -111,7 +111,7 @@ useEffect(() => {
 ### 5. Timing: three flavors of Effect
 
 ```mermaid
-flowchart LR
+flowchart TB
   R["render"] --> I["useInsertionEffect<br/>(inject styles; DOM may<br/>not be updated yet)"]
   I --> D["DOM updated"]
   D --> L["useLayoutEffect<br/>(before paint, blocks it)"]

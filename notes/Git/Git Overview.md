@@ -26,7 +26,7 @@ With the model, each one is one sentence: *a name moved* or *an object became un
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   WT["Working tree<br/>(files you edit)"] -- "git add" --> IX["Index<br/>(the next commit, staged)"]
   IX -- "git commit" --> OBJ[("Object database<br/>blobs · trees · commits · tags")]
   OBJ -- "git switch / restore" --> WT

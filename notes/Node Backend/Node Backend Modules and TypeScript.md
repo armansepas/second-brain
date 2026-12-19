@@ -26,7 +26,7 @@ The traps are the few TypeScript features Node can't strip, and imports without 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   F["src/app.ts"] --> Q{"which module system?"}
   Q -->|".mts / .mjs"| ESM["ES module"]
   Q -->|".cts / .cjs"| CJS["CommonJS"]

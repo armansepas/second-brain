@@ -25,7 +25,7 @@ Each note solves one real piece of that pipeline, and every example is runnable 
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph run["How code runs"]
     A["Programming Fundamentals How Programs Run"] --> B["Programming Fundamentals Memory, Stack and Heap"]
   end

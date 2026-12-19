@@ -21,7 +21,7 @@ tags: [enriched, sqlalchemy]
 Alembic tracks the applied revision in the database. Autogeneration compares database inspection with target_metadata and writes candidate operations. Review both upgrade and downgrade before applying them.[^1]
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Metadata and live schema"] --> B["Candidate revision"] --> C["Review"] --> D["Upgrade"] --> E["Drift check"]
 ```
 *The application runs against an applied revision.*[^1]

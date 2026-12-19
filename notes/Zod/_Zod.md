@@ -25,7 +25,7 @@ Each note adds one piece of the schema, until it's complete with readable errors
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why"]
     A["Zod Overview"]
   end

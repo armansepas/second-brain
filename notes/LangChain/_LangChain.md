@@ -19,7 +19,7 @@ tags: [enriched, langchain]
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["LangChain Retrieval and Generation"] --> B["LangChain Splitting and Embeddings"] --> C["LangChain pgvector Retrieval"] --> D["LangChain Agents and Tool Messages"] --> E["LangChain Evidence and Structured Output"] --> F["LangChain Model Providers"]
   class A,B,C,D,E,F internal-link
 ```

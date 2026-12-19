@@ -82,7 +82,7 @@ $ git log --oneline -3
 ```
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph before["Before"]
     M1["main: 68f70fc (squash)"]
     F["feat/salary-filter: 50cf0b7, b9afd1c"] --> U["feat/salary-ui: 1eae917"]

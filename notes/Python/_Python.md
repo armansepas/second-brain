@@ -26,7 +26,7 @@ tags: [python, enriched]
 5. **Extension points** · [[Python Enums and Exhaustive Matching]] → [[Python Dispatch and Class Hooks]]. Add a state and a new feed without weakening existing checks.
 
 ```mermaid
-flowchart LR
+flowchart TB
  A["Python Setup with uv"] --> B["Python First File and REPL"] --> C["Python Values and Input"]
  C --> D["Python Decisions and Indentation"] --> E["Python Loops and Lists"]
  E --> H["Python Slicing and Unpacking"] --> I["Python Dictionaries and Missing Values"]
@@ -48,7 +48,7 @@ This topic builds its core, `scripts/scrape/src/scrape/`: the `Job` dataclass, `
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why"]
     A["Python Overview"]
   end

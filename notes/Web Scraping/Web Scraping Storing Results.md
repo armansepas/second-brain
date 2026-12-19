@@ -28,7 +28,7 @@ So the script writes both, from the same deduped list.
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   C["crawl_pages() / parse_listing()<br/>ScrapedJob stream"] --> D["dedupe by source_url"]
   D --> CSV["data/jobs.csv<br/>header + 100 rows"]
   D --> JL["data/jobs.jsonl<br/>100 lines"]

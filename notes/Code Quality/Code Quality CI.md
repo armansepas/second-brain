@@ -25,7 +25,7 @@ The team needs a check that runs no matter what happens on a laptop, and that bl
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   PR["push / pull request"] --> I["pnpm install<br/>--frozen-lockfile<br/>(HUSKY=0)"]
   I --> B["biome ci<br/>--error-on-warnings"]
   B --> T["tsc --noEmit"]

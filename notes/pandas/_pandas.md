@@ -25,7 +25,7 @@ Each note fixes or computes one piece, until [[pandas Analytics Workflow]] runs 
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why"]
     A["pandas Overview"]
   end

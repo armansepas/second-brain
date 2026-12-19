@@ -27,7 +27,7 @@ HTTP itself is stateless, so the server has to *remember* Ada between requests, 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   R["Request:<br/>PATCH /api/jobs/j1"] --> AN{"Authentication<br/>who is this?"}
   AN -->|"no valid session or token"| E401["401: sign in"]
   AN -->|"Sam, employer at Acme"| AZ{"Authorization<br/>may Sam edit j1?"}

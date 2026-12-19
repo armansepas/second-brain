@@ -94,7 +94,7 @@ flowchart TD
 ## The plan
 
 ```mermaid
-flowchart LR
+flowchart TB
   S1["1 · schema of the wire<br/>packages/validators"] --> S2["2 · unknown keys<br/>strip, don't reject"]
   S2 --> S3["3 · safeParse in the webhook<br/>apps/api slice"]
   S3 --> S4["4 · issues → 422 body<br/>apps/api/http"]

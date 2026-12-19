@@ -25,7 +25,7 @@ A candidate on café Wi-Fi opens `/jobs?tag=react`. Each note follows that reque
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph map["The map"]
     A["Networking Overview"]
   end

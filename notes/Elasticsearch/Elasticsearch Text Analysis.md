@@ -25,7 +25,7 @@ Elasticsearch has the same trap, and a better tool for it. Ada defines two analy
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   T["text: The team's Building APIs"] --> CF["character filters<br/>0 or more (none here)"]
   CF --> TK["tokenizer: standard<br/>exactly 1"]
   TK --> F1["english_possessive<br/>team's → team"]

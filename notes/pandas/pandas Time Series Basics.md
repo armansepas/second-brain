@@ -27,7 +27,7 @@ Grouping by `postedAt.dt.month` would work until the data spans two years and Ja
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["apps<br/>createdAt (UTC)"] -->|"set_index + sort_index"| B["DatetimeIndex"]
   B -->|"resample('W-MON').count()"| C["applications per week"]
   C -->|"rolling(4, min_periods=1).sum()"| D["4-week rolling total"]

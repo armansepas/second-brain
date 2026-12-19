@@ -26,7 +26,7 @@ Tags arrive as one string, `"python|spark|sql"`. And one posting date is the lit
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   R["raw text<br/>'Senior ', 'MID'"] -->|".str.strip().str.lower()"| N["'senior', 'mid'"]
   T["'python|spark|sql'"] -->|".str.split('|')"| L["['python', 'spark', 'sql']"]
   D["'2026-08-03', 'not a date'"] -->|"to_datetime(format, errors='coerce')"| TS["2026-08-03, NaT"]

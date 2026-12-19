@@ -27,7 +27,7 @@ Constraints make those rows impossible, whoever writes them.
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   W["INSERT / UPDATE<br/>(any client)"] --> NN{"NOT NULL?"}
   NN -->|ok| CK{"CHECK true or NULL?"}
   CK -->|ok| UQ{"UNIQUE / PK<br/>no duplicate?"}

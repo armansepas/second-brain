@@ -41,7 +41,7 @@ Read them naively and salaries come back as text, and the website is a dict stuc
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   CSV["jobs.csv"] -->|"read_csv(thousands, na_values, dtype)"| DF1["jobs"]
   JL["applications.jsonl"] -->|"read_json(lines=True)"| DF2["apps"]
   NJ["companies.json"] -->|"json.loads + json_normalize"| DF3["companies"]

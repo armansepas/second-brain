@@ -26,7 +26,7 @@ Ada's plan: give every job an embedding for "similar jobs", and add *meaning-bas
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   Q["query: postgres api<br/>+ query vector"] --> L["standard retriever<br/>BM25 on title and description"]
   Q --> V["knn retriever<br/>nearest embeddings"]
   L -->|"ranked list 1"| F["rrf retriever<br/>score = sum of 1 / (60 + rank)"]

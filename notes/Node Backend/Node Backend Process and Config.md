@@ -26,7 +26,7 @@ Both go away when one module turns the environment into a typed, validated `Conf
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   A[".env file<br/>(--env-file)"] --> M["process.env<br/>all strings"]
   B[".env.local<br/>(later --env-file wins)"] --> M
   C["real environment<br/>(shell, container)"] -->|"beats any file"| M

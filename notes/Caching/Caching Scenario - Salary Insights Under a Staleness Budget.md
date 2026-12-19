@@ -94,7 +94,7 @@ flowchart TD
 ## The plan
 
 ```mermaid
-flowchart LR
+flowchart TB
   S1["1 · key + budget"] --> S2["2 · the query,<br/>no caching"] --> S3["3 · getSWR:<br/>fresh / stale / cold"]
   S3 --> S4["4 · salary-insights:<br/>glue + Redis-down fallback"] --> S5["5 · HTTP headers<br/>for the CDN"]
 ```
@@ -159,7 +159,7 @@ export const SALARY_CACHE = {
 ```
 
 ```mermaid
-flowchart LR
+flowchart TB
   Q["PostgreSQL computes<br/>the band"] --> F["Redis: fresh<br/>270–330 s"] --> S["Redis: stale, refresh running<br/>≤ 300 s"] --> C["CDN: s-maxage<br/>120 s"] --> W["CDN: stale-while-revalidate<br/>60 s"] --> T["worst case 810 s<br/>budget 900 s"]
 ```
 *Ages add up across layers, because an HTTP cache counts age from when the origin generated the response.*[^5][^7]

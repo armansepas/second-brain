@@ -26,7 +26,7 @@ Knowing what TypeScript infers by itself tells you where an annotation actually 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   V["A value"] --> K{"How is it declared?"}
   K -->|"const + primitive"| L["literal type<br/>'senior'"]
   K -->|"let, or a property<br/>inside an object/array"| W["widened type<br/>string"]

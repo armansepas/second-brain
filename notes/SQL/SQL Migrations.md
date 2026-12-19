@@ -27,7 +27,7 @@ And an `ALTER TABLE` that waits for a lock can freeze every query on `jobs` whil
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   E["1 · EXPAND<br/>ADD COLUMN work_mode (nullable)<br/>CHECK … NOT VALID"] --> D1["deploy: app writes<br/>both columns"]
   D1 --> B["2 · BACKFILL<br/>UPDATE in batches"]
   B --> V["3 · ENFORCE<br/>VALIDATE CONSTRAINT<br/>SET NOT NULL"]

@@ -29,7 +29,7 @@ None of these is hard to catch. They slip through because nothing checks automat
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   E["Editor<br/>format + fix on save"] --> H["pre-commit hook<br/>staged files only"]
   H --> M["commit-msg hook<br/>message format"]
   M --> C["CI<br/>whole repo, required to merge"]

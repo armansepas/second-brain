@@ -26,7 +26,7 @@ Hand-writing both lists means updating three places for every new filter. Comput
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   JOB["Job"] --> KEYS["keyof Job<br/>'title' | 'remote' | 'salaryMin' | …"]
   KEYS --> MAP["mapped type<br/>for each key K"]
   MAP --> COND{"conditional type<br/>on Job[K]"}

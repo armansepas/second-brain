@@ -25,7 +25,7 @@ You don't want a test framework, an assertion library and a mock generator to ge
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   E["edit code"] --> F["gofmt -w .<br/>(editor does it on save)"]
   F --> V["go vet ./..."]
   V --> T["go test -race ./..."]

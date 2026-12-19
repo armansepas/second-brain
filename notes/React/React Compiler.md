@@ -25,7 +25,7 @@ The compiler does that bookkeeping for every component on the jobs page, and doe
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   SRC["Your component<br/>(no manual memo)"] --> B["Babel: react-compiler<br/>runs FIRST"]
   B --> Q{"Follows the<br/>Rules of React?"}
   Q -- "yes" --> M["Output with a memo cache<br/>(react/compiler-runtime)"]

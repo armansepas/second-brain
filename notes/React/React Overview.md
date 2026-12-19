@@ -26,7 +26,7 @@ React flips it around: you describe the page *for a given state*, and React keep
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   E["User event<br/>(click, typing)"] --> S["set state"]
   S --> R["Render:<br/>React calls your components"]
   R --> C["Commit:<br/>React patches only the changed DOM"]

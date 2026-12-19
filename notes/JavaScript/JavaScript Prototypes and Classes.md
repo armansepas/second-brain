@@ -26,7 +26,7 @@ A `Job` class gives one shared copy of each method (on the prototype) and truly 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   I["featured<br/>own: id, title, featuredUntil<br/>private: #salaryMax"] -->|"[[Prototype]]"| FP["FeaturedJob.prototype<br/>matches() override"]
   FP -->|"[[Prototype]]"| JP["Job.prototype<br/>matches(), salaryRange getter"]
   JP -->|"[[Prototype]]"| OP["Object.prototype<br/>toString(), hasOwnProperty()…"]

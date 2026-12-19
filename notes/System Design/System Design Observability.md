@@ -26,7 +26,7 @@ The average hid it; the p99 would have shown it, and a trace would have pointed 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   APP["API servers, workers"] -->|"metrics"| M["Metrics store<br/>golden signals, SLIs"]
   APP -->|"traces (spans)"| T["Tracing backend"]
   APP -->|"logs"| L["Log store"]

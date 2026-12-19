@@ -25,7 +25,7 @@ Regexes on HTML break on the first extra space or attribute. A parser understand
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   H["HTML string<br/>response.text"] --> P{"which parser?"}
   P -->|"friendly API"| BS["BeautifulSoup(html, 'lxml')"]
   P -->|"speed"| SX["LexborHTMLParser(html)"]

@@ -25,7 +25,7 @@ Each note removes one source of load or one way of serving wrong data, until the
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why"]
     A["Caching Overview"]
   end

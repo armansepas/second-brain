@@ -25,7 +25,7 @@ The logs come out in an order that looks random. Worse, sorting 50,000 scraped j
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   T["take the oldest task<br/>(script, timer, click, fetch done)"] --> R["run it until the<br/>call stack is empty"]
   R --> M{"microtask queue<br/>empty?"}
   M -->|"no"| MT["run one microtask<br/>(promise .then, await, queueMicrotask)"]

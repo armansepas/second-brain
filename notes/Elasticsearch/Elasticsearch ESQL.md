@@ -25,7 +25,7 @@ Ada writes it in ES|QL instead: four lines, a flat table back. She also checks t
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   S["FROM jobs<br/>12 rows"] --> W["WHERE status == open<br/>AND currency == EUR<br/>9 rows"]
   W --> T["STATS jobs = COUNT(*),<br/>avg_min = AVG(salaryMin)<br/>BY seniority<br/>4 rows"]
   T --> O["SORT jobs DESC<br/>4 rows"]

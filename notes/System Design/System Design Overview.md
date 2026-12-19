@@ -28,7 +28,7 @@ This topic grows that shape, one box at a time, and each note answers "what hurt
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   U["Candidates & employers"] --> CDN["CDN<br/>static files, job pages"]
   CDN --> LB["Load balancer"]
   LB --> A1["API server 1"]

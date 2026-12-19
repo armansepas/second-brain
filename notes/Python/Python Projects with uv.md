@@ -29,7 +29,7 @@ You need one file that says what the project needs, one file that records exactl
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   PY["pyproject.toml<br/>what you want<br/>httpx>=0.29.0"] -->|"uv lock"| LOCK["uv.lock<br/>exactly what resolved<br/>httpx 0.29.0 + 12 more"]
   LOCK -->|"uv sync"| VENV[".venv/<br/>installed packages"]
   VENV -->|"uv run …"| CMD["your command"]

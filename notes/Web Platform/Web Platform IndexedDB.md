@@ -25,7 +25,7 @@ That's records with fields, an index and dates, more than a JSON string in `loca
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   O["indexedDB.open('jobboard', 1)"] --> U{"New or higher version?"}
   U -->|yes| UP["upgradeneeded:<br/>create object stores + indexes"]
   U -->|no| DB["IDBDatabase"]

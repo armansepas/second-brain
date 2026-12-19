@@ -22,7 +22,7 @@ tags: [typescript, enriched, concept]
 Keep the receiver, argument tuple and return value generic. Forward the dynamic receiver with call. Decorating a method and invoking the wrapper are separate moments. Log calls inside the replacement.[^dec16]
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Class definition"] --> B["Decorator receives method"] --> C["Replacement installed"]
   C --> D["Instance call"] --> E["Trace"] --> F["Original with receiver"]
 ```

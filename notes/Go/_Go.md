@@ -25,7 +25,7 @@ Each note adds one piece: the module layout, the `Job` struct, the `Store` inter
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph start["Start"]
     A["Go Overview"] --> B["Go Packages and Modules"]
   end

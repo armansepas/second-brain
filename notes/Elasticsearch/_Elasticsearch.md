@@ -25,7 +25,7 @@ Every note uses the same 12 seed jobs, so scores and counts line up from note to
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph basics["Foundations"]
     A["Elasticsearch Overview"] --> B["Elasticsearch Local Setup"] --> C["Elasticsearch Documents and Indexing"]
     C --> D["Elasticsearch Mappings"] --> E["Elasticsearch Text Analysis"]

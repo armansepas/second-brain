@@ -25,7 +25,7 @@ Without generics you'd copy `PaginateJobs` and `PaginateCompanies` and keep them
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   G["Paginate[T any](all []T, offset, limit) Page[T]"] -->|"T = Job (inferred)"| PJ["Page[Job]"]
   G -->|"T = Company"| PC["Page[Company]"]
   PJ -->|"Map[U any] (generic method, Go 1.27)<br/>U = string"| PS["Page[string]"]

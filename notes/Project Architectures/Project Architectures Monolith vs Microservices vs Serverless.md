@@ -25,7 +25,7 @@ Before anyone applies to a job, you'll need six pipelines, service-to-service au
 ## The picture: an evolution, not a menu
 
 ```mermaid
-flowchart LR
+flowchart TB
   M["Monolith<br/>one app, no boundaries"] -->|"draw module boundaries"| MM["Modular monolith<br/>one app, enforced modules"]
   MM -->|"peel off a module that<br/>needs its own deploy or scale"| MS["Some services<br/>+ a monolith core"]
   MS -->|"only if the org needs it"| MX["Microservices"]

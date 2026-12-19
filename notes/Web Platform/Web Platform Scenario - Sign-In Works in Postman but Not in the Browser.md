@@ -101,7 +101,7 @@ flowchart TD
 ## The plan
 
 ```mermaid
-flowchart LR
+flowchart TB
   S1["1 · client sends<br/>credentials"] --> S2["2 · one origin list"] --> S3["3 · credentialed CORS"]
   S3 --> S4["4 · session cookie"] --> S5["5 · origin guard"] --> S6["6 · wire + prove in Chrome"]
 ```

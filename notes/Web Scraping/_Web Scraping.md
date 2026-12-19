@@ -25,7 +25,7 @@ A small local practice site (`fixture_site.py`) serves the same jobs paginated, 
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why"]
     A["Web Scraping Overview"]
   end

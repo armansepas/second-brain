@@ -86,7 +86,7 @@ flowchart TD
 ## The plan
 
 ```mermaid
-flowchart LR
+flowchart TB
   S1["1 · contexts file"] --> S2["2 · field components"] --> S3["3 · createFormHook<br/>(app hook)"]
   S3 --> S4["4 · schema + formOptions<br/>per feature"] --> S5["5 · migrate one form"] --> S6["6 · roll out 19 more"]
 ```

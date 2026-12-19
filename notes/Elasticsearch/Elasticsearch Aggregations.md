@@ -25,7 +25,7 @@ In Postgres that is several `GROUP BY` queries ([[SQL Aggregation]]). Here it is
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   Q["query + filters<br/>(status = open, text)"] --> M["matching documents"]
   M --> AG["aggs: counted over ALL matches"]
   M --> PF["post_filter<br/>(seniority = mid)"]

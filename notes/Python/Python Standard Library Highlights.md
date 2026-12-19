@@ -26,7 +26,7 @@ The temptation is to add pandas, click and loguru. You need none of them for thi
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   ARGS["argv<br/>stats data/raw/jobs.jsonl"] --> AP["argparse<br/>parse the command"]
   AP --> PL["pathlib<br/>open the file"]
   PL --> JS["json<br/>one dict per line"]

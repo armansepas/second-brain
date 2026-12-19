@@ -27,7 +27,7 @@ A third: for each job, **how far is it from the median of its own seniority?** T
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["jobs<br/>11 rows"] -->|"split by seniority"| B["junior: 2<br/>mid: 5<br/>senior: 3<br/>lead: 1"]
   B -->|"apply median"| C["42000<br/>67000<br/>82500<br/>135000"]
   C -->|"combine: agg"| D["4 rows<br/>one per group"]

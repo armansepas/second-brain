@@ -56,7 +56,7 @@ The original sandbox uses the [[_Job Board|Job Board]] data model. The new exerc
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Start"]
     A["JavaScript Overview"]
   end

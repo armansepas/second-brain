@@ -104,7 +104,7 @@ flowchart TD
 ## The plan
 
 ```mermaid
-flowchart LR
+flowchart TB
   S1["1 · tables<br/>runs, batches, deliveries"] --> S2["2 · planner<br/>one transaction per day"]
   S2 --> S3["3 · claim with a lease<br/>SKIP LOCKED"]
   S3 --> S4["4 · send with a stable key"]

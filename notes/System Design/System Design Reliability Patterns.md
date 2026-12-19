@@ -26,7 +26,7 @@ Every API server retries 3 times, so the parser gets 3× the traffic exactly whi
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   S["Dependency slows down"] --> W["Callers wait<br/>(no timeout)"]
   W --> R["Threads, connections,<br/>memory run out"]
   R --> F["Callers fail too"]

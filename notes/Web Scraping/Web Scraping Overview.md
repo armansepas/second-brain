@@ -29,7 +29,7 @@ That script is the **running example** for this whole topic: each note adds one 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   R{"robots.txt<br/>allows it?"} -->|"yes"| F["1 · Fetch<br/>httpx GET"]
   R -->|"no"| STOP(["Stop"])
   F --> P["2 · Parse<br/>HTML → tree"]

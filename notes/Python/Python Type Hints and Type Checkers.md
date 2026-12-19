@@ -25,7 +25,7 @@ The field was already typed `int | None`. Nobody ran a checker, so nobody was to
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   SRC["your .py files<br/>with hints"] --> TC{"type checker<br/>mypy / pyright"}
   TC -->|"errors"| FIX["fix before running"]
   TC -->|"clean"| RUN["python runs the code"]

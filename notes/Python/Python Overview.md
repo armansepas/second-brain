@@ -30,7 +30,7 @@ Each one is a gap in the model of how Python works underneath. This topic fills 
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["clean.py<br/>(source text)"] --> B["compiler<br/>parse → bytecode"]
   B --> C["__pycache__/<br/>clean.cpython-315.pyc"]
   B --> D["CPython virtual machine<br/>runs bytecode"]

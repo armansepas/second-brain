@@ -26,7 +26,7 @@ The search page is the busiest thing the company owns; it can't go down for a re
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   S1["1. create jobs-v2<br/>new settings + mapping"] --> S2["2. _reindex<br/>jobs-v1 into jobs-v2"]
   S2 --> S3["3. catch-up pass<br/>copy only newer docs"]
   S3 --> S4["4. one _aliases call<br/>jobs: v1 out, v2 in"]

@@ -27,7 +27,7 @@ Doing this by hand in a spreadsheet works once. You need a script that re-runs e
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph in["Read"]
     A["jobs.csv<br/>(scraper)"]
     B["applications.jsonl<br/>(API export)"]

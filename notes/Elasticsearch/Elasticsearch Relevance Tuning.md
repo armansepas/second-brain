@@ -27,7 +27,7 @@ The query shapes are in [[Elasticsearch Query DSL]]. Why "building" matches "bui
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   Q["user text"] --> A["1. match / multi_match<br/>boosts, operator, minimum_should_match, fuzziness"]
   A -->|"text score"| B["2. function_score<br/>recency decay, remote weight"]
   B -->|"final score"| C["ranked hits"]

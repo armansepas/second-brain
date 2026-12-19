@@ -25,7 +25,7 @@ These trees are the answer, and each one was built and run.
 ## The picture: how the two apps meet
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph web["apps/web (Next.js)"]
     ROUTES["app/ routes"] --> PAGES["src/_pages"]
     PAGES --> FE["features · entities"]

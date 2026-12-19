@@ -25,7 +25,7 @@ Each note adds one layer. The jobs are a hardcoded array; the real database belo
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph runtime["The runtime"]
     A["Node Backend Overview"] --> B["Node Backend Event Loop"] --> C["Node Backend Modules and TypeScript"] --> D["Node Backend Process and Config"]
   end

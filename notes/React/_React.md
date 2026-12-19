@@ -25,7 +25,7 @@ Each note adds one piece. The data is stubbed (a `JOBS` array and fake API calls
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph basics["Basics"]
     A["React Overview"] --> B["React Components and Props"] --> C["React State and Rendering"] --> D["React Reducers and Context"]
   end

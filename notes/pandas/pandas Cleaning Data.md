@@ -27,7 +27,7 @@ Every one of those skews the numbers. Text and date fixes come in the next note,
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["1. look<br/>info, isna, value_counts"] --> B["2. dtypes<br/>astype, to_numeric, map"]
   B --> C["3. duplicates<br/>duplicated, drop_duplicates"]
   C --> D["4. missing<br/>dropna / fillna / keep"]

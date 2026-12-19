@@ -26,7 +26,7 @@ That one line rests on three ideas: functions are objects, scopes, and closures.
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   U["name used inside a function"] --> L{"Local?<br/>(assigned in this function)"}
   L -->|yes| LV["local variable"]
   L -->|no| E{"Enclosing function<br/>defines it?"}

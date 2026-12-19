@@ -25,7 +25,7 @@ Each note adds one situation: the first commits, a merge, a conflict on `job.ts`
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph model["The model"]
     A["Git Overview"] --> B["Git Object Model"] --> C["Git Refs and HEAD"] --> D["Git Three Areas"]
   end

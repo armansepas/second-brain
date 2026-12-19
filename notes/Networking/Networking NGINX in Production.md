@@ -27,7 +27,7 @@ This note builds the config that avoids all three.
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   B["Browser"] -->|"HTTPS: h2 over TCP 443<br/>or h3 over UDP 443"| N
   B -->|"HTTP :80"| R["redirect 301 to https<br/>(except /.well-known/acme-challenge/)"]
   subgraph N["NGINX: server jobs.example.com"]

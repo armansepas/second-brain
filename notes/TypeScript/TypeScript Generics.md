@@ -26,7 +26,7 @@ A generic `groupBy<T, K>` is one function that knows `groupBy(jobs, "seniority")
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   CALL["groupBy(jobs, 'seniority')"] --> INF{"infer from<br/>the arguments"}
   INF -->|"jobs: Job[]"| T["T = Job"]
   INF -->|"'seniority'"| K["K = 'seniority'<br/>(must be keyof Job)"]

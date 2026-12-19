@@ -26,7 +26,7 @@ Caching that page in a few layers cuts database load by orders of magnitude. The
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   B["Browser cache<br/>private"] --> CDN["CDN edge<br/>shared, near the user"]
   CDN --> RP["Reverse proxy cache<br/>shared, near the servers"]
   RP --> APP["API server<br/>in-process cache"]

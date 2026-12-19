@@ -28,7 +28,7 @@ The careers API also gets years of experience as the text `" 7 "`, but your code
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   IN["input<br/>z.input"] --> T["type & format checks<br/>z.string(), z.iso.date()…"]
   T -->|"all ok"| R["refinements<br/>.refine / .superRefine"]
   T -->|"type broken"| X["stop: refinements are skipped"]

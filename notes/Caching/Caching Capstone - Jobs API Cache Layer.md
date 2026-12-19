@@ -43,7 +43,7 @@ tags: [capstone, caching, redis, valkey, http]
 ## The finished shape
 
 ```mermaid
-flowchart LR
+flowchart TB
   C["Browser / CDN<br/>Cache-Control + ETag"] --> R["app.ts<br/>Hono routes"]
   R --> S["send-entry.ts<br/>200 or 304"]
   R --> JC["job-cache.ts<br/>reads + invalidation"]

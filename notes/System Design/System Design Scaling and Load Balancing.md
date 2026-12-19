@@ -26,7 +26,7 @@ So we run the API on several smaller servers behind nginx, and any one of them c
 ## The picture
 
 ```mermaid
-flowchart LR
+flowchart TB
   U["Browser"] -->|"DNS: api.jobboard.example"| LB["nginx load balancer"]
   LB -->|"least connections"| A1["API server 1"]
   LB --> A2["API server 2"]

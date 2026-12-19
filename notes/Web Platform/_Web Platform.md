@@ -25,7 +25,7 @@ Each note adds one piece: the routes, their status codes and headers, the `api()
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why"]
     A["Web Platform Overview"]
   end

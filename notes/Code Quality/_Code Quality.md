@@ -25,7 +25,7 @@ Each note adds one layer, until a bad commit is fixed or refused locally and a b
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph why["Why and which"]
     A["Code Quality Overview"] --> B["Code Quality Choosing a Toolchain"]
   end

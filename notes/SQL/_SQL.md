@@ -34,7 +34,7 @@ Follow one question through the job board. How many applications does each job h
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph model["Model"]
     A["SQL Overview"] --> B["SQL Tables and Keys"] --> C["SQL Normalization"]
     C --> D["SQL Constraints"] --> E["SQL Relationships"]

@@ -19,7 +19,7 @@ tags: [enriched, langgraph]
 ## The journey
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["LangGraph State and Nodes"] --> B["LangGraph Parallel Specialists"] --> C["LangGraph Answer Assembly"] --> D["LangGraph Persistence and Recovery"]
   class A,B,C,D internal-link
 ```
