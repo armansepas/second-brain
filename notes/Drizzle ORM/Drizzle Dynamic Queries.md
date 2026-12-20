@@ -36,6 +36,7 @@ import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 import { eq, and, SQL } from 'drizzle-orm'
 try {
+  // Keep mandatory filters intact.
   const rules: SQL[] = [eq(jobs.teamId, 1)]
   const onlyOpen = true
   if (onlyOpen) rules.push(eq(jobs.open, true))
@@ -49,23 +50,36 @@ try {
 
 ## Builder modes
 
+**Why is a second where rejected on a conventional builder?**
+
 The static API models a single WHERE clause. Construct one expression with and or or. Use $dynamic for functions that extend an existing builder. Repeated where calls are not an automatic merge and can replace earlier conditions.[^1]
 
-## Helper types #level/mid
+## Helper types
+
+#level/mid **How can a pagination helper preserve the caller’s inferred columns?**
 
 Use a generic builder constrained to PgSelect and return the extended builder. Avoid casting to any or a fixed row shape. A helper that adds joins can change nullability and result shape. Test its inferred return type at the call site.[^1]
 
-## Scope regression #level/senior
+## Scope regression
+
+#level/senior **How do you catch a leaked team filter if all test jobs belong to Core?**
 
 Add an eligible listing in another team. Assert it stays absent for each toggle combination. Inspect toSQL and parameters as well. A green test on a single-tenant fixture cannot distinguish scoped and unscoped reads.[^1]
+
+## Exercise optional scope
+
+#level/mid Use four fixtures combining the right and wrong teams with open and closed status. Test both toggle values.
+
+> [!example]- Compare your result
+> With the flag off, only the two correct-team jobs qualify. With it on, only that team’s open job qualifies.[^1]
 
 ## Check yourself
 
 > [!question]- Should onlyOpen=false restrict results to closed jobs?
 > Here false means remove the optional test. Use a separate state to request closed-only.[^1]
 
-> [!question]- How do you catch a leaked team filter if all test jobs belong to Core?
-> Add an eligible listing in another team. Assert it stays absent for each toggle combination.[^1]
+> [!question]- Why is a second where rejected on a conventional builder?
+> The static API models a single WHERE clause. Construct one expression with and or or.[^1]
 
 ## Related
 

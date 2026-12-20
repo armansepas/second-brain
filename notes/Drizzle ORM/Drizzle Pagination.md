@@ -36,6 +36,7 @@ import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 import { eq, gt, and, asc } from 'drizzle-orm'
 try {
+  // Continue after the last row.
   const after = 1
   console.log(await db.select({ id: jobs.id }).from(jobs)
     .where(and(eq(jobs.teamId, 1), gt(jobs.id, after)))
@@ -48,23 +49,36 @@ try {
 
 ## Page numbers
 
+**When is offset a reasonable choice?**
+
 Use ordered limit and offset for shallow numbered pages or a requested jump. Large offsets may discard many rows. Concurrent inserts or deletes before the offset can repeat or skip items.[^1]
 
-## Ties #level/mid
+## Ties
+
+#level/mid **How do you paginate by descending posted time with duplicate timestamps?**
 
 Order by time then ID descending. Request earlier times or equal time with a smaller ID. Carry both values at database precision. Define null placement and encode the filter context so a cursor cannot silently change scope.[^1]
 
-## Moving keys #level/senior
+## Moving keys
+
+#level/senior **Does keyset pagination produce a frozen export?**
 
 No. Updates can move a row across a cursor between requests. Prefer immutable ordering keys. For a consistent export consider a bounded snapshot strategy. Match equality filters and ordering to the index and verify the plan rather than assuming a seek.[^1]
+
+## Watch an offset move
+
+#level/mid Take IDs 1 and 2 as the first page. Delete 1 before requesting the next page of IDs 1, 2 and 3.
+
+> [!example]- Compare your result
+> Offset two now skips 3. A cursor after 2 still reaches it. This says nothing about a row whose order key changes while paging.[^1]
 
 ## Check yourself
 
 > [!question]- What comparison follows a descending ID cursor?
 > Use less than and keep the descending order.[^1]
 
-> [!question]- Does keyset pagination produce a frozen export?
-> No. Updates can move a row across a cursor between requests.[^1]
+> [!question]- When is offset a reasonable choice?
+> Use ordered limit and offset for shallow numbered pages or a requested jump.[^1]
 
 ## Related
 

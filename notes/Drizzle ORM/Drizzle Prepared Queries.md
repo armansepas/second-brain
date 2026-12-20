@@ -30,6 +30,7 @@ import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 import { sql, eq } from 'drizzle-orm'
 try {
+  // Reuse a lookup shape.
   const lookup = db.select().from(jobs)
     .where(eq(jobs.id, sql.placeholder('id'))).prepare('job_by_id')
   console.log(await lookup.execute({ id: 3 }))
@@ -41,23 +42,36 @@ try {
 
 ## Names
 
+**How do job_by_id and id differ in the prepared example?**
+
 job_by_id identifies the statement. id is the input key for the changing parameter. Missing placeholder values prevent correct execution. Keep a statement name unique per SQL shape on a session.[^1]
 
-## Pool behavior #level/mid
+## Pool behavior
+
+#level/mid **Does one preparation warm every connection in a pool?**
 
 No. Named server-side statements are tied to backend sessions. Connection churn and transaction poolers can change reuse. Check the pooler’s prepared statement support and driver mode before depending on session state.[^1]
 
-## Measurement #level/senior
+## Measurement
+
+#level/senior **Can a prepared lookup be slower for a very common tenant?**
 
 Yes. A generic plan may be poor for skewed values compared with a value-specific plan. Compare rare and common values, pool waits, planning and execution separately. Preparing a query cannot replace a missing index or reduce a huge result.[^1]
+
+## Compare plans
+
+#level/mid Pick a rare ID and a common tenant predicate. Compare actual rows, estimated rows and buffer reads before changing preparation policy.
+
+> [!example]- Compare your result
+> A unique ID probe is often stable. A highly skewed tenant may need a different plan. Keep pool checkout time separate from plan analysis.[^1]
 
 ## Check yourself
 
 > [!question]- Can the same placeholder switch ascending to descending?
 > No. Choose separate approved query shapes for different grammar.[^1]
 
-> [!question]- Can a prepared lookup be slower for a very common tenant?
-> Yes. A generic plan may be poor for skewed values compared with a value-specific plan.[^1]
+> [!question]- How do job_by_id and id differ in the prepared example?
+> job_by_id identifies the statement. id is the input key for the changing parameter.[^1]
 
 ## Related
 
