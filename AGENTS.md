@@ -147,6 +147,7 @@ Each kind of note has its own skill, which holds its folder, template and rules.
 | Practice (scenario, capstone) | `practice` (+ `lesson`) | the topic's folder | `Scenario.md`, `Capstone.md` |
 | Complete coverage (every concept, fully explained) of a topic or subtopic I pick | `enrich` (+ `lesson`) | the topic's folder | `Note.md` |
 | Interview questions + answers, easy → expert | `interview` (+ `lesson`) | `notes/<Topic>/Interview/` | `Interview.md`, `Interview Map.md` |
+| Game (playable quiz-battle cartridge) | `game` (+ `lesson`, `interview`) | the topic's folder | `Game.md` |
 | Nerd note (internals, only when the human asks) | `nerd` | the topic's folder | `Nerd.md` |
 | Person | `person` | `notes/People/` | `Person.md` |
 | Gift | `gift` | `notes/Gifts/` | `Gift.md` |
@@ -192,6 +193,7 @@ A trivial one-line edit or a quick answer skips skills, but still pulls, commits
 | `practice` | a scenario, a worked problem or a capstone project for a topic (one interview question worked through as a full story) |
 | `enrich` | I want a topic or a part of one covered completely (every concept, none glossed over): "enrich X", "I want to know everything about X", "elaborate on X", "this glides over X". Coverage, not level |
 | `interview` | interview questions, an interview bank or interview prep for a topic or subtopic, easy → expert, with answers |
+| `game` | a game, level, quiz battle or gamified practice for a topic or subtopic; writes a playable game note for the companion arcade app |
 | `nerd` | only when the human explicitly asks for a nerd note on a named subject; never on your own |
 | `person` | details about a specific person |
 | `gift` | a gift idea, a present to buy, an occasion |
