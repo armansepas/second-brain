@@ -30,6 +30,7 @@ import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 import { asc } from 'drizzle-orm'
 try {
+  // Choose the response fields.
   console.log(await db.select({ role: jobs.title, remaining: jobs.slots })
     .from(jobs).orderBy(asc(jobs.id)).limit(2))
 } finally { await pool.end() }
@@ -40,27 +41,42 @@ try {
 
 ## Projection
 
+**Does selecting role rename the database column?**
+
 No. The property is named role in the returned object. The source remains jobs.title. Use a SQL alias when a subsequent SQL query must reference a computed field.[^1]
 
-## Conditional fields #level/mid
+## Conditional fields
+
+#level/mid **How can admins see slots without exposing them on the public path?**
 
 Build a projection with a conditional object spread controlled by trusted authorization. The TypeScript result may make that key optional. Explicit public allowlists avoid accidentally returning new fields through a whole-row spread.[^1]
 
-## Deduplication #level/senior
+## Deduplication
+
+#level/senior **Why do two rows survive selectDistinct when their titles match?**
 
 DISTINCT compares the entire selected tuple, including any differing IDs. Project only the deduplication key for unique values. For one full row per team on PostgreSQL use selectDistinctOn with the team first in the order.[^1]
 
-## Winning row #level/senior
+## Winning row
+
+#level/senior **Which job does DISTINCT ON keep when two timestamps tie?**
 
 It keeps the first under the supplied order. A tie without a final unique key leaves that choice unstable. Order by the grouping key, then descending time and a unique ID. A final display order across winners may require an outer query.[^1]
+
+## Guard a projection
+
+#level/mid Compare a public list with an internal list. Add a hypothetical salary column to the schema.
+
+> [!example]- Compare your result
+> An explicit role and remaining projection stays unchanged. A whole-row response can leak the new column through JSON serialization.[^1]
 
 ## Check yourself
 
 > [!question]- How do you show the first two open jobs?
 > Add where(eq(jobs.open, true)) before ordering. Expect Rust and Web.[^1]
 
-> [!question]- Which job does DISTINCT ON keep when two timestamps tie?
-> It keeps the first under the supplied order. A tie without a final unique key leaves that choice unstable.[^1]
+> [!question]- Does selecting role rename the database column?
+> No. The property is named role in the returned object.[^1]
 
 ## Related
 

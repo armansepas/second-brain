@@ -37,6 +37,7 @@ import { jobs, teams } from './schema.ts'
 import { eq, and } from 'drizzle-orm'
 import { alias } from 'drizzle-orm/pg-core'
 try {
+  // Keep teams that have no jobs.
   const post = alias(jobs, 'post')
   console.log(await db.select({ team: teams.name, job: post.title }).from(teams)
     .leftJoin(post, and(eq(teams.id, post.teamId), eq(post.open, true)))
@@ -49,27 +50,42 @@ try {
 
 ## Preservation
 
+**When would innerJoin be a better fit than leftJoin?**
+
 Use innerJoin when both sides must exist. It drops teams without a matching job. rightJoin preserves the right side and fullJoin preserves both. crossJoin pairs every combination, so check the product of the input counts.[^1]
 
-## Aliases #level/mid
+## Aliases
+
+#level/mid **How can one job reference another job as its replacement?**
 
 Give the second occurrence a distinct alias and join the replacement ID to that alias’s ID. Use the alias consistently in conditions and selections. A left join keeps jobs without a replacement. Nested selection can make the whole related object nullable.[^1]
 
-## Cardinality #level/senior
+## Cardinality
+
+#level/senior **Why did one team with three jobs and two contacts produce six rows?**
 
 Two independent child joins multiply matching combinations. Aggregate each child collection separately or use existence tests if only presence matters. DISTINCT cannot reconstruct missing business meaning from arbitrary projections.[^1]
 
-## Per-parent limits #level/senior
+## Per-parent limits
+
+#level/senior **How do you return the newest open job per team and keep empty teams?**
 
 Use leftJoinLateral with a correlated subquery ordered by recency and a tie-breaker, limited to one. A global limit applies to the entire result. Inner lateral drops empty parents. Compare a per-team index probe with a ranked set for many parents.[^1]
+
+## Move a predicate
+
+#level/mid Move the child status predicate from ON into WHERE and predict the row count.
+
+> [!example]- Compare your result
+> The baseline drops from three rows to two because the missing child produces a null comparison. Compare team IDs as well as row counts.[^1]
 
 ## Check yourself
 
 > [!question]- What changes if you move the open test to WHERE?
 > The Design row disappears because its missing child does not satisfy equality with true.[^1]
 
-> [!question]- How do you return the newest open job per team and keep empty teams?
-> Use leftJoinLateral with a correlated subquery ordered by recency and a tie-breaker, limited to one.[^1]
+> [!question]- When would innerJoin be a better fit than leftJoin?
+> Use innerJoin when both sides must exist. It drops teams without a matching job.[^1]
 
 ## Related
 
