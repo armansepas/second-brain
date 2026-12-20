@@ -36,6 +36,7 @@ import { db, pool } from './db.ts'
 import { sql } from 'drizzle-orm'
 import { pgTable, integer, pgRole, pgPolicy } from 'drizzle-orm/pg-core'
 try {
+  // Scope a recruiter to one team.
   const reader = pgRole('reader').existing()
   const privateJobs = pgTable('private_jobs', {
     team: integer().notNull(),
@@ -74,23 +75,36 @@ Run this independent PostgreSQL script in a fresh administrator lab session. It 
 
 ## Two tests
 
+**How do USING and WITH CHECK differ?**
+
 USING selects existing rows a command may target. WITH CHECK validates proposed new rows. An update can need both. A read policy alone does not authorize inserts. Enabled RLS with no applicable policy defaults to denying ordinary row access.[^1]
 
-## Ownership trap #level/mid
+## Ownership trap
+
+#level/mid **Why might a local administrator see every team?**
 
 Superusers and BYPASSRLS roles bypass policies. Owners normally bypass them too. Verify with the real restricted application role and test disallowed writes. FORCE ROW LEVEL SECURITY can subject an owner to policies, subject to privileged bypass.[^1]
 
-## Pooled identity #level/senior
+## Pooled identity
+
+#level/senior **Why can a session-wide tenant setting leak between requests?**
 
 A pool can lend the same session to different users. A persistent setting survives checkout boundaries. Set the verified context locally inside the transaction on tx. Test missing, empty and malformed settings. Permissive policies combine with OR and restrictive ones with AND. Audit views and owner privileges separately.[^1]
+
+## Test both sides
+
+#level/mid Run the restricted-role experiment twice in separate fresh sessions, changing the local team from 1 to 2.
+
+> [!example]- Compare your result
+> The selected row should follow the session-local setting. Do not rely on a custom setting that an untrusted SQL caller can set arbitrarily.[^1]
 
 ## Check yourself
 
 > [!question]- Should the browser decide the team setting?
 > No. Derive authorized scope on the server.[^1]
 
-> [!question]- Why can a session-wide tenant setting leak between requests?
-> A pool can lend the same session to different users. A persistent setting survives checkout boundaries.[^1]
+> [!question]- How do USING and WITH CHECK differ?
+> USING selects existing rows a command may target. WITH CHECK validates proposed new rows.[^1]
 
 ## Related
 

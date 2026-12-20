@@ -29,6 +29,7 @@ Use [[Drizzle PostgreSQL Setup]]. Save this as `src/9.ts` and run `npx tsx src/9
 import { db, pool } from './db.ts'
 import { integer, pgSchema } from 'drizzle-orm/pg-core'
 try {
+  // A namespace and a counter.
   const audit = pgSchema('audit')
   const revision = audit.sequence('revision', { startWith: 100 })
   const changes = audit.table('changes', { id: integer().primaryKey() })
@@ -41,23 +42,36 @@ try {
 
 ## Object names
 
+**What does a PostgreSQL schema add to a table name?**
+
 It identifies a namespace within one database. Explicit qualification avoids relying on the session search path. It does not grant privileges or create a separate connection.[^1]
 
-## Counter controls #level/mid
+## Counter controls
+
+#level/mid **What settings matter when a revision counter approaches its upper bound?**
 
 Review startWith, increment, minValue, maxValue, cache and cycle. Cycling can reuse numbers while older rows still exist. Raise capacity or migrate to a larger representation before exhaustion.[^1]
 
-## Ordering guarantees #level/senior
+## Ordering guarantees
+
+#level/senior **Can you infer commit order from a sequence?**
 
 No. Allocation and commit are separate events. Aborted writers can leave gaps. Use identity or a nextval default to allocate IDs. If a gapless business ledger is mandatory, coordinate finalization separately and measure its contention.[^1]
+
+## Inspect qualification
+
+#level/mid Build the same table name in a second namespace and compare the qualified names in the resulting SQL.
+
+> [!example]- Compare your result
+> The schema name must change with the declaration. A runtime schema value needs an authorized allowlist. A name is not an access-control mechanism.[^1]
 
 ## Check yourself
 
 > [!question]- Will inserting a row automatically assign revision 100?
 > No. This declaration does not set a column default.[^1]
 
-> [!question]- Can you infer commit order from a sequence?
-> No. Allocation and commit are separate events. Aborted writers can leave gaps.[^1]
+> [!question]- What does a PostgreSQL schema add to a table name?
+> It identifies a namespace within one database.[^1]
 
 ## Related
 

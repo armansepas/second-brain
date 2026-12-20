@@ -31,6 +31,7 @@ import { jobs } from './schema.ts'
 import { eq } from 'drizzle-orm'
 import { pgView } from 'drizzle-orm/pg-core'
 try {
+  // Expose the hiring feed.
   const feed = pgView('feed').as(qb => qb.select({ title: jobs.title })
     .from(jobs).where(eq(jobs.open, true)))
   console.log(db.select().from(feed).toSQL()) // The database still needs DDL.
@@ -42,23 +43,36 @@ try {
 
 ## View contract
 
+**Why give a computed view expression an alias?**
+
 Downstream queries need an addressable column name. A TypeScript object key alone may not name a SQL expression. Give raw expressions a stable SQL alias and check the generated DDL.[^1]
 
-## Refresh cost #level/mid
+## Refresh cost
+
+#level/mid **Why choose pgMaterializedView for an expensive daily report?**
 
 It stores query results so repeated reads can avoid recomputing the full report. The cost moves to refresh and storage. Decide how stale the report may become. A view created with no data needs a refresh before reading.[^1]
 
-## Concurrent refresh #level/senior
+## Concurrent refresh
+
+#level/senior **Could a dashboard refresh without blocking all readers?**
 
 Consider refreshMaterializedView(view).concurrently() for a populated view with a suitable unique index. Verify eligibility and schedule one refresh at a time. Concurrent refresh has overhead. A live vacancy count may need a direct query instead.[^1]
+
+## Test an old report
+
+#level/mid Simulate a close after the last materialized refresh and before the next request.
+
+> [!example]- Compare your result
+> A stored report can show the old job until refresh. For live vacancy checks issue a fresh guarded write even if the report advertised a slot.[^1]
 
 ## Check yourself
 
 > [!question]- Will a plain view store yesterday’s results?
 > No. It evaluates its defining query when read.[^1]
 
-> [!question]- Could a dashboard refresh without blocking all readers?
-> Consider refreshMaterializedView(view).concurrently() for a populated view with a suitable unique index.[^1]
+> [!question]- Why give a computed view expression an alias?
+> Downstream queries need an addressable column name.[^1]
 
 ## Related
 
