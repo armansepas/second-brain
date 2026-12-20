@@ -658,4 +658,4 @@ In production, give the digest less than the whole budget (say 8 of 10 requests/
 [^15]: [[src 2026-11-29 system-design docs]]: SRE book ch. 6 (Four Golden Signals)
 
 > [!lesson-nav] System Design · 13 of 13
-> [[System Design Interview Playbook|← Previous]] · [[_System Design|Topic map]]
+> [[System Design Interview Playbook|← Previous]] · [[_System Design|Topic map]] · [[_Rust|Next → Rust]]

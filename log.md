@@ -75,3 +75,9 @@ Append-only. Newest entries at the bottom.
 - [2026-12-19] skills | lesson, enrich, practice, interview and organize → maintain and verify reading order and navigation after changes
 - [2026-12-19] maintain | 103 wide Mermaid flows in 99 notes → top-to-bottom layout. Enabled horizontal scrolling for diagrams wider than the note. Checked 432 diagrams and tested both Obsidian views with Maple.
 - [2026-12-20] game | [[JavaScript Game - Foundations]] → 11 challenges in 4 encounters (boss included); added the `game` skill and template
+- [2026-12-20] ingest | Rust Book and RustJX first page → +2 sources, +4 Rust lessons, course map and reading journey
+- [2026-12-20] ingest | Rust board model → +5 lessons on slices, structs, enums, vectors and filtered search, +1 source, updated Rust map and journey
+- [2026-12-20] ingest | Rust lookup, errors and tests → +5 lessons, +1 source, updated Rust course map and navigation
+- [2026-12-20] ingest | RustJX 0.3.1 → +4 Rust lessons, +1 source, course map and navigation updated, verified /jobs HTML
+- [2026-12-20] enrich | Drizzle ORM + PostgreSQL 19 → +36 lessons, +12 sources, +2 maps, +1 release tracker (ORM 0.45.4, Kit 0.31.11, preview 1.0.0-rc.6)
+- [2026-12-20] interview | Drizzle ORM → +132 questions across 11 sets (33 easy, 33 medium, 33 hard, 33 expert), lessons added: [[_Drizzle ORM#Reading order]]

@@ -639,3 +639,75 @@ System Design Observability
 System Design Search
 System Design Interview Playbook
 System Design Scenario - Daily Job Alert Emails
+
+_Rust
+Rust Setup and Cargo
+Rust Variables and Types
+Rust Functions and Decisions
+Rust Ownership and Borrowing
+Rust String Slices
+Rust Structs and Methods
+Rust Enums and Match
+Rust Vectors and Loops
+Rust Iterators and Filters
+Rust Option and Job Lookup
+Rust Result and Parsing
+Rust Error Propagation
+Rust Modules and Visibility
+Rust Unit Tests
+RustJX First Route
+RustJX Visible Jobs
+RustJX Page Loaders
+RustJX Server Rendering
+
+_Drizzle ORM
+Drizzle The ORM Mental Model
+Drizzle PostgreSQL Setup
+Drizzle Connection Lifecycle
+Drizzle Schema Declarations
+Drizzle PostgreSQL Column Types
+Drizzle Defaults and Generated Columns
+Drizzle Custom Types
+Drizzle Constraints and Indexes
+Drizzle Schemas and Sequences
+Drizzle Views
+Drizzle Row Level Security
+Drizzle Select and Projections
+Drizzle Filters and Operators
+Drizzle Joins and Aliases
+Drizzle Grouping and Aggregates
+Drizzle Subqueries and Set Operations
+Drizzle Defining Relations
+Drizzle Nested Queries
+Drizzle Relational API Migration
+Drizzle Inserts and Upserts
+Drizzle Updates and Deletes
+Drizzle Transactions
+Drizzle Bulk Writes
+Drizzle SQL Templates
+Drizzle Dynamic Queries
+Drizzle Prepared Queries
+Drizzle Pagination
+Drizzle Kit Configuration
+Drizzle Kit Generate and Migrate
+Drizzle Kit Push and Pull
+Drizzle Team Migrations
+Drizzle Studio and Schema Checks
+Drizzle Deterministic Seeding
+Drizzle Runtime Validation
+Drizzle Caching and Replicas
+Drizzle Serverless Performance
+Drizzle What Is New
+
+_Drizzle ORM Interview
+Drizzle ORM Interview - Connections
+Drizzle ORM Interview - Schema Types
+Drizzle ORM Interview - Database Objects
+Drizzle ORM Interview - Reading Rows
+Drizzle ORM Interview - Reports
+Drizzle ORM Interview - Relations
+Drizzle ORM Interview - Writes
+Drizzle ORM Interview - Query Composition
+Drizzle ORM Interview - Kit Workflows
+Drizzle ORM Interview - Release Operations
+Drizzle ORM Interview - Production Data
