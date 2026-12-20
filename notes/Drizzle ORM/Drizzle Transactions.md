@@ -1,0 +1,102 @@
+---
+type: concept
+status: draft
+sources: ["[[src 2026-12-20 drizzle writes]]", "[[src 2026-12-20 drizzle releases and lab]]"]
+created: 2026-12-20
+updated: 2026-12-20
+verified:
+review_after: 2027-06-20
+generated_by: "gpt-6.3-astra · medium · Codex (T3 Code)"
+levels: [junior, mid, senior]
+aliases: []
+tags: [drizzle, enriched]
+---
+
+# Drizzle Transactions
+
+> [!abstract] Claim the last slot
+> Two applicants see one opening. Reading the counter in JavaScript and later writing a computed value can acknowledge both. Let the database test and decrement together.[^1]
+
+## Pattern
+
+A transaction commits related writes together or rolls back on failure. Use the callback’s tx throughout. Here the guarded update alone arbitrates inventory. Add an application insert through the same tx to couple both changes.[^1]
+
+```mermaid
+flowchart TB
+ A["Begin"] --> B["Guarded update"] --> C["Commit or rollback"]
+```
+*Claim the last slot in the job board exercise.*[^1]
+
+## Run the example
+
+Use [[Drizzle PostgreSQL Setup]]. Save this as `src/22.ts` and run `npx tsx src/22.ts` from the project root. Run lessons 20–23 once in order on the initial fixture.[^2]
+
+```ts
+import { db, pool } from './db.ts'
+import { jobs } from './schema.ts'
+import { sql, eq, gt, and } from 'drizzle-orm'
+try {
+  await db.transaction(async tx => {
+    const rows = await tx.update(jobs).set({ slots: sql`${jobs.slots} - 1` })
+      .where(and(eq(jobs.id, 1), eq(jobs.open, true), gt(jobs.slots, 0)))
+      .returning({ left: jobs.slots })
+    if (!rows.length) tx.rollback()
+    console.log(rows)
+  })
+} finally { await pool.end() }
+```
+
+## Reproduce the last-slot race
+
+Run this independent experiment with `npx tsx src/race.ts` after restoring the baseline in lesson 23. It sets one slot on the lab row, starts two guarded updates and restores two slots. Expect exactly one returned row.[^2]
+
+> [!example]- src/race.ts
+> ```ts
+> import { db, pool } from './db.ts'
+> import { jobs } from './schema.ts'
+> import { and, eq, gt, sql } from 'drizzle-orm'
+> import assert from 'node:assert/strict'
+> const row = eq(jobs.id, 1)
+> try {
+>   await db.update(jobs).set({ slots: 1 }).where(row)
+>   const claim = () => db.update(jobs)
+>     .set({ slots: sql`${jobs.slots} - 1` })
+>     .where(and(row, gt(jobs.slots, 0))).returning({ left: jobs.slots })
+>   const attempts = await Promise.all([claim(), claim()])
+>   console.log(attempts)
+>   assert.deepEqual(attempts.flat(), [{ left: 0 }])
+> } finally {
+>   await db.update(jobs).set({ slots: 2 }).where(row)
+>   await pool.end()
+> }
+> ```
+
+> [!ai] Verified
+> ORM 0.45.4, Kit 0.31.11, TypeScript 7.1.2 and PostgreSQL 19.0. After lesson 20 the decrement returned three. In a separate one-slot race only one update returned zero remaining. The other returned no row.[^2]
+
+## Rollback
+
+It throws a rollback error, causing the transaction to abort unless handled at an appropriate boundary. Returning a value normally can commit earlier writes. Separate expected domain rejection from unexpected database errors in the caller.[^1]
+
+## Savepoints #level/mid
+
+A savepoint lets an inner failure roll back part of the work if the outer code handles it. An inner success is still subject to the outer commit. Do not use a second root connection to simulate nesting.[^1]
+
+## Contention #level/senior
+
+Repeat the complete decision, including reads, in a new transaction with bounded retries. PostgreSQL options include isolationLevel, accessMode and deferrable. Choose isolation for the invariant. Under read committed a guarded update rechecks a changed row. More complex cross-row rules can require constraints or stronger isolation.[^1]
+
+## Check yourself
+
+> [!question]- Will the database protect an email sent inside the callback?
+> No. External side effects need their own delivery and retry design.[^1]
+
+> [!question]- What should a serializable transaction retry after a serialization failure?
+> Repeat the complete decision, including reads, in a new transaction with bounded retries.[^1]
+
+## Related
+
+[[SQL Transactions and Isolation]] · [[_Drizzle ORM|Course map]] · [[Drizzle What Is New]]
+
+[^1]: [[src 2026-12-20 drizzle writes#Drizzle Transactions]] · [[SQL Transactions and Isolation]] · [[src 2026-12-20 drizzle releases and lab]].
+[^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle writes]].
