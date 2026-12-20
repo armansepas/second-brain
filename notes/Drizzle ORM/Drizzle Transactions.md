@@ -100,6 +100,38 @@ Repeat the complete decision, including reads, in a new transaction with bounded
 > [!example]- Compare your result
 > With stale reads both workers could announce success. With the guard only one update returns a row. Give each application an idempotency key to handle client retries.[^1]
 
+## Recover from one rejected edit
+
+#level/senior An ignored duplicate leaves the outer transaction usable. The nested throw rolls back only the attempted rename. The catch recognizes this specific error and rethrows everything else. The outer read must still see Rust.[^1]
+
+Run this independent check on the **original three jobs** after [[Drizzle Bulk Writes#Restore the initial fixture|restoring the fixture]]. Save as `src/proof22.ts` and run `npx tsx src/proof22.ts`. A passing assertion exits silently.[^2]
+
+> [!example]- src/proof22.ts
+> ```ts
+> import assert from 'node:assert/strict'
+> import { and, asc, desc, eq, gt, or, sql } from 'drizzle-orm'
+> import { db, pool } from './db.ts'
+> import { teams, jobs } from './schema.ts'
+>
+> try {
+>   // A duplicate affects no rows. A failed inner transaction restores the title.
+>   await db.transaction(async tx => {
+>     const skipped = await tx.insert(jobs).values({ id: 7, teamId: 1, title: 'Rust' })
+>       .onConflictDoNothing().returning({ id: jobs.id })
+>     assert.deepEqual(skipped, [])
+>     const stop = new Error('skip this edit')
+>     try {
+>       await tx.transaction(async inner => {
+>         await inner.update(jobs).set({ title: 'Changed' }).where(eq(jobs.id, 1))
+>         throw stop
+>       })
+>     } catch (error) { if (error !== stop) throw error }
+>     const [row] = await tx.select().from(jobs).where(eq(jobs.id, 1))
+>     assert.equal(row.title, 'Rust')
+>   })
+> } finally { await pool.end() }
+> ```
+
 ## Check yourself
 
 > [!question]- Will the database protect an email sent inside the callback?

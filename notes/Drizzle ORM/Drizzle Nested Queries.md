@@ -77,6 +77,32 @@ An unbounded parent page times unbounded children creates large payloads and dec
 > [!example]- Compare your result
 > Core should contain one Web title. Design should contain an empty array. Verify the count before attempting to read index zero.[^1]
 
+## Assert the whole response
+
+#level/senior The console shortens nested objects. Compare the full structure to catch a title attached to the wrong team or a missing empty array.[^1]
+
+Run this independent check on the **original three jobs** after [[Drizzle Bulk Writes#Restore the initial fixture|restoring the fixture]]. Save as `src/proof18.ts` and run `npx tsx src/proof18.ts`. A passing assertion exits silently.[^2]
+
+> [!example]- src/proof18.ts
+> ```ts
+> import assert from 'node:assert/strict'
+> import { and, asc, desc, eq, gt, or, sql } from 'drizzle-orm'
+> import { db, pool } from './db.ts'
+> import { teams, jobs } from './schema.ts'
+>
+> try {
+>   // Nested eligibility keeps the empty team.
+>   const parents = await db.query.teams.findMany({
+>     columns: { name: true }, orderBy: asc(teams.id),
+>     with: { jobs: { columns: { title: true }, limit: 1,
+>       where: (j, { eq }) => eq(j.open, true),
+>       orderBy: (j, { desc }) => desc(j.id) } },
+>   })
+>   assert.deepEqual(parents, [{ name: 'Core', jobs: [{ title: 'Web' }] },
+>     { name: 'Design', jobs: [] }])
+> } finally { await pool.end() }
+> ```
+
 ## Check yourself
 
 > [!question]- Which ID wins if you remove the status filter?

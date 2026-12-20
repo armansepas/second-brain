@@ -79,6 +79,30 @@ Use leftJoinLateral with a correlated subquery ordered by recency and a tie-brea
 > [!example]- Compare your result
 > The baseline drops from three rows to two because the missing child produces a null comparison. Compare team IDs as well as row counts.[^1]
 
+## Keep one row per team
+
+#level/senior The inner lookup uses the outer team ID. Sorting inside that lookup means each team gets its own first row. The left join supplies a null title when Design has no match.[^1]
+
+Run this independent check on the **original three jobs** after [[Drizzle Bulk Writes#Restore the initial fixture|restoring the fixture]]. Save as `src/proof14.ts` and run `npx tsx src/proof14.ts`. A passing assertion exits silently.[^2]
+
+> [!example]- src/proof14.ts
+> ```ts
+> import assert from 'node:assert/strict'
+> import { and, asc, desc, eq, gt, or, sql } from 'drizzle-orm'
+> import { db, pool } from './db.ts'
+> import { teams, jobs } from './schema.ts'
+>
+> try {
+>   // Per-team lookup. An ordinary LIMIT 1 would eliminate a team.
+>   const newest = db.select({ title: jobs.title }).from(jobs)
+>     .where(and(eq(jobs.teamId, teams.id), eq(jobs.open, true)))
+>     .orderBy(desc(jobs.id)).limit(1).as('newest')
+>   const cards = await db.select({ team: teams.name, title: newest.title })
+>     .from(teams).leftJoinLateral(newest, sql`true`).orderBy(teams.id)
+>   assert.deepEqual(cards, [{ team: 'Core', title: 'Web' }, { team: 'Design', title: null }])
+> } finally { await pool.end() }
+> ```
+
 ## Check yourself
 
 > [!question]- What changes if you move the open test to WHERE?

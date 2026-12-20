@@ -72,6 +72,30 @@ No. Updates can move a row across a cursor between requests. Prefer immutable or
 > [!example]- Compare your result
 > Offset two now skips 3. A cursor after 2 still reaches it. This says nothing about a row whose order key changes while paging.[^1]
 
+## Advance through a tie
+
+#level/senior Ascending order puts QA (1, 2) before Web (1, 3), then Rust (2, 1). A slots-only boundary skips Web. The second condition preserves it. Slots can change during a real search, so use this example to test ties and choose a more stable key for long scans.[^1]
+
+Run this independent check on the **original three jobs** after [[Drizzle Bulk Writes#Restore the initial fixture|restoring the fixture]]. Save as `src/proof27.ts` and run `npx tsx src/proof27.ts`. A passing assertion exits silently.[^2]
+
+> [!example]- src/proof27.ts
+> ```ts
+> import assert from 'node:assert/strict'
+> import { and, asc, desc, eq, gt, or, sql } from 'drizzle-orm'
+> import { db, pool } from './db.ts'
+> import { teams, jobs } from './schema.ts'
+>
+> try {
+>   // Two jobs have one slot. Start just after QA in ascending (slots, id) order.
+>   const cursor = { slots: 1, id: 2 }
+>   const page = await db.select({ id: jobs.id }).from(jobs)
+>     .where(or(gt(jobs.slots, cursor.slots),
+>       and(eq(jobs.slots, cursor.slots), gt(jobs.id, cursor.id))))
+>     .orderBy(jobs.slots, jobs.id).limit(2)
+>   assert.deepEqual(page, [{ id: 3 }, { id: 1 }])
+> } finally { await pool.end() }
+> ```
+
 ## Check yourself
 
 > [!question]- What comparison follows a descending ID cursor?
