@@ -53,13 +53,13 @@ Replace `job_board/src/main.rs` with the complete file. The new helper `listing`
 >     Paused,
 >     Closed,
 > }
-> 
+>
 > struct Job {
 >     title: String,
 >     status: Status,
 >     count: u32,
 > }
-> 
+>
 > impl Job {
 >     fn visible(&self) -> bool {
 >         match self.status {
@@ -69,11 +69,11 @@ Replace `job_board/src/main.rs` with the complete file. The new helper `listing`
 >         }
 >     }
 > }
-> 
+>
 > fn card(text: &str) {
 >     println!("{text}"); // Read whatever text the caller lends us.
 > }
-> 
+>
 > fn listing(title: &str, status: Status, count: u32) -> Job {
 >     Job {
 >         title: String::from(title), // Give each listing its own text.
@@ -81,7 +81,7 @@ Replace `job_board/src/main.rs` with the complete file. The new helper `listing`
 >         count,
 >     }
 > }
-> 
+>
 > fn main() {
 >     let jobs = vec![
 >         listing("Rust developer", Status::Open, 2),
@@ -90,7 +90,7 @@ Replace `job_board/src/main.rs` with the complete file. The new helper `listing`
 >         listing("Rust writer", Status::Closed, 1),
 >         listing("Designer", Status::Open, 0),
 >     ];
-> 
+>
 >     for job in &jobs {
 >         if job.visible() {
 >             card(&job.title); // Print only jobs accepting applications.

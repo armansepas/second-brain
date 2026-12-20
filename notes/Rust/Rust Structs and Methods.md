@@ -43,7 +43,7 @@ Replace `job_board/src/main.rs` with the full program below. It keeps the printe
 >     open: bool,
 >     count: u32,
 > }
-> 
+>
 > impl Job {
 >     fn visible(&self) -> bool {
 >         if self.open {
@@ -53,12 +53,12 @@ Replace `job_board/src/main.rs` with the full program below. It keeps the printe
 >         }
 >     }
 > }
-> 
+>
 > fn card(text: &str) {
 >     println!("{text}"); // Read whatever text the caller lends us.
 > }
-> 
-> 
+>
+>
 > fn main() {
 >     let job = Job {
 >         title: String::from("Rust developer"),

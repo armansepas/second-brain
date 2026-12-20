@@ -58,13 +58,13 @@ The chain is **lazy**. Creating `results` sets up the work. The loop requests it
 >     Paused,
 >     Closed,
 > }
-> 
+>
 > struct Job {
 >     title: String,
 >     status: Status,
 >     count: u32,
 > }
-> 
+>
 > impl Job {
 >     fn visible(&self) -> bool {
 >         match self.status {
@@ -74,11 +74,11 @@ The chain is **lazy**. Creating `results` sets up the work. The loop requests it
 >         }
 >     }
 > }
-> 
+>
 > fn card(text: &str) {
 >     println!("{text}"); // Read whatever text the caller lends us.
 > }
-> 
+>
 > fn listing(title: &str, status: Status, count: u32) -> Job {
 >     Job {
 >         title: String::from(title), // Give each listing its own text.
@@ -86,7 +86,7 @@ The chain is **lazy**. Creating `results` sets up the work. The loop requests it
 >         count,
 >     }
 > }
-> 
+>
 > fn main() {
 >     let jobs = vec![
 >         listing("Rust developer", Status::Open, 2),
@@ -95,12 +95,12 @@ The chain is **lazy**. Creating `results` sets up the work. The loop requests it
 >         listing("Rust writer", Status::Closed, 1),
 >         listing("Designer", Status::Open, 0),
 >     ];
-> 
+>
 >     let query = "Rust";
 >     let results = jobs.iter()
 >         .filter(|job| job.visible())             // Keep eligible jobs.
 >         .filter(|job| job.title.contains(query)); // Keep matching titles.
-> 
+>
 >     for job in results {
 >         card(&job.title); // Pull results one at a time.
 >     }

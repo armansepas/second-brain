@@ -44,13 +44,13 @@ Replace `job_board/src/main.rs` with this version to change one listing over tim
 >     Paused,
 >     Closed,
 > }
-> 
+>
 > struct Job {
 >     title: String,
 >     status: Status,
 >     count: u32,
 > }
-> 
+>
 > impl Job {
 >     fn visible(&self) -> bool {
 >         match self.status {
@@ -60,12 +60,12 @@ Replace `job_board/src/main.rs` with this version to change one listing over tim
 >         }
 >     }
 > }
-> 
+>
 > fn card(text: &str) {
 >     println!("{text}"); // Read whatever text the caller lends us.
 > }
-> 
-> 
+>
+>
 > fn main() {
 >     let mut job = Job {
 >         title: String::from("Rust developer"),
