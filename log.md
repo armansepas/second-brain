@@ -74,6 +74,7 @@ Append-only. Newest entries at the bottom.
 - [2026-12-19] organize | [[index]] → one reading journey through 603 notes across 29 topics, with Previous, map and Next links
 - [2026-12-19] skills | lesson, enrich, practice, interview and organize → maintain and verify reading order and navigation after changes
 - [2026-12-19] maintain | 103 wide Mermaid flows in 99 notes → top-to-bottom layout. Enabled horizontal scrolling for diagrams wider than the note. Checked 432 diagrams and tested both Obsidian views with Maple.
+- [2026-12-20] game | [[JavaScript Game - Foundations]] → 11 challenges in 4 encounters (boss included); added the `game` skill and template
 - [2026-12-20] ingest | Rust Book and RustJX first page → +2 sources, +4 Rust lessons, course map and reading journey
 - [2026-12-20] ingest | Rust board model → +5 lessons on slices, structs, enums, vectors and filtered search, +1 source, updated Rust map and journey
 - [2026-12-20] ingest | Rust lookup, errors and tests → +5 lessons, +1 source, updated Rust course map and navigation

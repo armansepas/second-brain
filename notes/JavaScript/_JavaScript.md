@@ -15,7 +15,7 @@ tags: [enriched, javascript, language]
 # JavaScript
 
 > [!abstract] Build a job feed you can explain
-> Begin with language behavior, then implement the algorithms behind search and ranking. Finish by debugging overlapping requests, measuring costs and defending your decisions. Alongside 51 lessons, you have ten worked scenarios, a capstone and 204 interview questions.
+> Begin with language behavior, then implement the algorithms behind search and ranking. Finish by debugging overlapping requests, measuring costs and defending your decisions. Alongside 51 lessons, you have ten worked scenarios, a capstone, 204 interview questions and a game.
 
 ## What’s new · 2026-12-15
 
@@ -178,6 +178,7 @@ flowchart TB
 | Scenario | [[JavaScript Scenario - Disposing a Live Feed]] | Why does event cleanup fail to prove a panel is collectible? |
 | Capstone | [[JavaScript Capstone - Searchable Job Feed]] | Search, bounded I/O, revision handling, cache and error tests |
 | Interview | [[_JavaScript Interview]] | 204 questions across 17 sets, easy through expert |
+| Game | [[JavaScript Game - Foundations]] | 4 encounters, 11 challenges and a boss: coercion, closures, event loop, prototypes |
 
 ## Reference
 
