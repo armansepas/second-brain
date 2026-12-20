@@ -655,3 +655,7 @@ Rust Result and Parsing
 Rust Error Propagation
 Rust Modules and Visibility
 Rust Unit Tests
+RustJX First Route
+RustJX Visible Jobs
+RustJX Page Loaders
+RustJX Server Rendering

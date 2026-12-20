@@ -136,3 +136,6 @@ Run `cargo test` from `job-site`. The two tests check the entire sequence of tit
 
 [^1]: [[src 2026-12-20 rustjx jobs route]] Iterator, routes and application macro.
 [^2]: [[src 2026-12-20 rust lookup errors and tests]] board module and test cases.
+
+> [!lesson-nav] Rust · 16 of 18
+> [[RustJX First Route|← Previous]] · [[_Rust|Topic map]] · [[RustJX Page Loaders|Next → RustJX Page Loaders]]

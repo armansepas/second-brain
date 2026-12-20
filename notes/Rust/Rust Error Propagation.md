@@ -75,5 +75,5 @@ Trace `"0"` first. The parser returns `Ok(0)`, so `?` yields zero and execution 
 
 [^1]: [[src 2026-12-20 rust lookup errors and tests]] §9.2 and Result::map_err. See [[src 2026-12-20 rust board model]] for the job types and iterator basics.
 
-> [!lesson-nav] Rust · 12 of 14
+> [!lesson-nav] Rust · 12 of 18
 > [[Rust Result and Parsing|← Previous]] · [[_Rust|Topic map]] · [[Rust Modules and Visibility|Next → Modules and Visibility]]

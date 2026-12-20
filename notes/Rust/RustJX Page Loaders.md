@@ -108,3 +108,6 @@ Run `cargo rustjx dev` from `job-site` and revisit [the local page](http://127.0
 
 [^1]: [[src 2026-12-20 rustjx jobs route]] routes, rendering, Cargo, Axum, serde_json, Rust Book §17.1 and React props and lists.
 [^2]: [[src 2026-12-20 rust lookup errors and tests]] board module and test cases.
+
+> [!lesson-nav] Rust · 17 of 18
+> [[RustJX Visible Jobs|← Previous]] · [[_Rust|Topic map]] · [[RustJX Server Rendering|Next → RustJX Server Rendering]]

@@ -70,5 +70,5 @@ Avoid `unwrap()` here. On an error it panics, which would stop this example befo
 
 [^1]: [[src 2026-12-20 rust lookup errors and tests]] §9.2 and str::parse. See [[src 2026-12-20 rust board model]] for the job types and iterator basics.
 
-> [!lesson-nav] Rust · 11 of 14
+> [!lesson-nav] Rust · 11 of 18
 > [[Rust Option and Job Lookup|← Previous]] · [[_Rust|Topic map]] · [[Rust Error Propagation|Next → Error Propagation]]

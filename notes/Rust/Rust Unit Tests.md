@@ -106,5 +106,5 @@ Read the failure from the first assertion. The left side now contains `Ok(Some("
 
 [^1]: [[src 2026-12-20 rust lookup errors and tests]] §§11.1 and 11.3, assertions and test modules. See [[src 2026-12-20 rust board model]] for the job types and iterator basics.
 
-> [!lesson-nav] Rust · 14 of 14
-> [[Rust Modules and Visibility|← Previous]] · [[_Rust|Topic map]]
+> [!lesson-nav] Rust · 14 of 18
+> [[Rust Modules and Visibility|← Previous]] · [[_Rust|Topic map]] · [[RustJX First Route|Next → RustJX First Route]]

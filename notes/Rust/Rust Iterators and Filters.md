@@ -127,5 +127,5 @@ Run `cargo run` from `job_board`. Expect `Rust developer` and `Stored: 5`. Try `
 
 [^1]: [[src 2026-12-20 rust board model]] §§8.1, 12.4 and 13.2.
 
-> [!lesson-nav] Rust · 9 of 14
+> [!lesson-nav] Rust · 9 of 18
 > [[Rust Vectors and Loops|← Previous]] · [[_Rust|Topic map]] · [[Rust Option and Job Lookup|Next → Option and Job Lookup]]

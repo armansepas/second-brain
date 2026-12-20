@@ -101,5 +101,5 @@ Remove just the `Status::Paused => false,` arm. Run `cargo check`. Rust reports 
 
 [^1]: [[src 2026-12-20 rust board model]] §§5.1, 5.3, 6.1 and 6.2.
 
-> [!lesson-nav] Rust · 7 of 14
+> [!lesson-nav] Rust · 7 of 18
 > [[Rust Structs and Methods|← Previous]] · [[_Rust|Topic map]] · [[Rust Vectors and Loops|Next → Vectors and Loops]]

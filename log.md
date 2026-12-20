@@ -77,3 +77,4 @@ Append-only. Newest entries at the bottom.
 - [2026-12-20] ingest | Rust Book and RustJX first page → +2 sources, +4 Rust lessons, course map and reading journey
 - [2026-12-20] ingest | Rust board model → +5 lessons on slices, structs, enums, vectors and filtered search, +1 source, updated Rust map and journey
 - [2026-12-20] ingest | Rust lookup, errors and tests → +5 lessons, +1 source, updated Rust course map and navigation
+- [2026-12-20] ingest | RustJX 0.3.1 → +4 Rust lessons, +1 source, course map and navigation updated, verified /jobs HTML

@@ -75,3 +75,6 @@ Stop the command with Ctrl+C before the next lesson. Restart it after changing p
 
 [^1]: [[src 2026-12-20 rustjx jobs route]] first page, routes, application macro and JSX handbook.
 [^2]: [[src 2026-12-20 rust lookup errors and tests]] board module and test cases.
+
+> [!lesson-nav] Rust · 15 of 18
+> [[Rust Unit Tests|← Previous]] · [[_Rust|Topic map]] · [[RustJX Visible Jobs|Next → RustJX Visible Jobs]]

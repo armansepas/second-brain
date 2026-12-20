@@ -1,7 +1,7 @@
 ---
 type: map
 status: draft
-sources: ["[[src 2026-12-20 rust book and releases]]", "[[src 2026-12-20 rustjx first page]]", "[[src 2026-12-20 rust board model]]", "[[src 2026-12-20 rust lookup errors and tests]]"]
+sources: ["[[src 2026-12-20 rust book and releases]]", "[[src 2026-12-20 rustjx first page]]", "[[src 2026-12-20 rust board model]]", "[[src 2026-12-20 rust lookup errors and tests]]", "[[src 2026-12-20 rustjx jobs route]]"]
 created: 2026-12-20
 updated: 2026-12-20
 verified:
@@ -15,7 +15,7 @@ tags: [rust]
 # Rust
 
 > [!abstract] From a blank terminal to a jobs page
-> Start with no Rust experience. In 14 lessons you’ll build a terminal job board, validate its application limit and test which jobs appear. The eventual goal is a RustJX page at `/jobs`.[^1][^3][^4][^2]
+> Start with no Rust experience. Build and test a terminal job board, then reuse its visibility rule to serve a React page at `/jobs` with RustJX. By lesson 18 you’ll be able to check exactly which jobs reached the browser.[^1][^3][^4][^5]
 
 ## The journey
 
@@ -31,7 +31,7 @@ flowchart TB
  H --> I["Rust Iterators and Filters"]
  class A,B,C,D,E,F,G,H,I internal-link
 ```
-*Open a node to continue. Keep the same job_board project throughout all three units.*[^1][^3]
+*Open a node to continue. Keep the same job_board project throughout the first three units.*[^1][^3]
 
 ### Unit 3 · Handle missing and invalid data
 
@@ -44,6 +44,17 @@ flowchart TB
  class J,K,L,M,N internal-link
 ```
 *Start with the search from lesson 9. Finish with six tests that exercise the board independently of the terminal.*[^4]
+
+### Unit 4 · Serve the board with RustJX
+
+```mermaid
+flowchart TB
+ O["RustJX First Route"] --> P["RustJX Visible Jobs"]
+ P --> Q["RustJX Page Loaders"]
+ Q --> R["RustJX Server Rendering"]
+ class O,P,Q,R internal-link
+```
+*Create a separate job-site project. Follow a request from the page file through the Rust loader to the HTML response.*[^2][^5]
 
 ## Reading order
 
@@ -63,6 +74,10 @@ flowchart TB
 | 12 | [[Rust Error Propagation]] | Give zero and invalid text different messages |
 | 13 | [[Rust Modules and Visibility]] | Move the lookup into a reusable board module |
 | 14 | [[Rust Unit Tests]] | Catch a full job appearing by mistake |
+| 15 | [[RustJX First Route]] | Serve a heading at `/jobs` |
+| 16 | [[RustJX Visible Jobs]] | Collect and test every eligible title |
+| 17 | [[RustJX Page Loaders]] | Pass the titles from Rust to React |
+| 18 | [[RustJX Server Rendering]] | Check the HTML with and without hydration |
 
 ## Practice
 
@@ -75,22 +90,27 @@ flowchart TB
 | Lesson 9 | Search for lead | Only the footer prints because the role is full |
 | Lesson 13 | Search for lead at limits 3 and 4 | Only 4 shows Rust lead |
 | Lesson 14 | Allow equality in the capacity check | One test fails until you restore the strict comparison |
+| Lesson 17 | Compare the JSON key with the component input | Both use `titles` |
+| Lesson 18 | Raise the capacity to four | Rust lead appears, Rust writer stays hidden |
 
-## Road to RustJX
+## Finished example
 
-> [!ai] Next after lesson 14
-> **Serve the board.** Start with one static page, then supply the open jobs from Rust. Check the initial HTML for an open title and the absence of a closed one.
+The page uses five in-memory listings. At capacity three, only Rust developer and Designer appear. Rebuild it from the files below.[^4][^5]
 
-The RustJX guide pairs `app/blog/page.tsx` with `/blog` and starts its server in `src/main.rs`. Our target is the same pattern for `app/jobs/page.tsx` and `/jobs`. Return to [[_React|React]] and [[_TypeScript|TypeScript]] for the UI before that unit. RustJX has no topic yet.[^2]
+- [[RustJX First Route]] creates the project.
+- [[RustJX Visible Jobs]] supplies `src/main.rs` and `src/board.rs`.
+- [[RustJX Page Loaders]] adds the dependencies and `app/jobs/page.tsx`.
+- [[RustJX Server Rendering]] supplies the final read-only `app/jobs/page.rs`. Run `cargo rustjx dev` from `job-site` and open [the jobs page](http://127.0.0.1:3000/jobs).
 
 ## Reference
 
-[[_Job Board|Job Board]] · [[_Programming Fundamentals|Programming Fundamentals]]
+[[_React|React]] · [[_TypeScript|TypeScript]] · [[_Job Board|Job Board]] · [[_Programming Fundamentals|Programming Fundamentals]]
 
 [^1]: [[src 2026-12-20 rust book and releases]] chapters 1, 3 and 4.
 [^2]: [[src 2026-12-20 rustjx first page]] v0.3.1, December 2026.
 [^3]: [[src 2026-12-20 rust board model]] chapters 4–6, 8, 12 and 13.
 [^4]: [[src 2026-12-20 rust lookup errors and tests]] lookup, parsing, modules and tests.
+[^5]: [[src 2026-12-20 rustjx jobs route]] RustJX 0.3.1, December 2026.
 
 > [!lesson-nav] Rust
 > [[System Design Scenario - Daily Job Alert Emails|← Previous]] · [[index|All topics]] · [[Rust Setup and Cargo|Next → Setup and Cargo]]

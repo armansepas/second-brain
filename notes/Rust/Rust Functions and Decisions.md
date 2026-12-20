@@ -76,5 +76,5 @@ Put a semicolon after `count < 3` and run `cargo check`. That branch now discard
 
 [^1]: [[src 2026-12-20 rust book and releases]] §§3.3 and 3.5, parameters, expressions and control flow.
 
-> [!lesson-nav] Rust · 3 of 14
+> [!lesson-nav] Rust · 3 of 18
 > [[Rust Variables and Types|← Previous]] · [[_Rust|Topic map]] · [[Rust Ownership and Borrowing|Next → Ownership and Borrowing]]
