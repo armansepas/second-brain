@@ -89,5 +89,5 @@ Bring back `visible` from [[Rust Functions and Decisions]] above `card`. Replace
 
 [^1]: [[src 2026-12-20 rust book and releases]] §§4.1–4.2, scope, moves, Copy and shared references.
 
-> [!lesson-nav] Rust · 4 of 9
+> [!lesson-nav] Rust · 4 of 14
 > [[Rust Functions and Decisions|← Previous]] · [[_Rust|Topic map]] · [[Rust String Slices|Next → String Slices]]

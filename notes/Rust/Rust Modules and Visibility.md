@@ -135,3 +135,6 @@ Try removing `pub` from `first_title` and run `cargo check`. The parent can no l
 [[_Rust|Rust course]] · [[Rust Error Propagation]]
 
 [^1]: [[src 2026-12-20 rust lookup errors and tests]] §§7.3, 7.5 and 9.2, Iterator::find. See also [[src 2026-12-20 rust book and releases]] §4.1 on moves. See [[src 2026-12-20 rust board model]] for the job types and iterator basics.
+
+> [!lesson-nav] Rust · 13 of 14
+> [[Rust Error Propagation|← Previous]] · [[_Rust|Topic map]] · [[Rust Unit Tests|Next → Unit Tests]]

@@ -127,3 +127,6 @@ Try `"lead"` and then `"Python"`. Both print `No visible job` followed by `Store
 [[_Rust|Rust course]] · [[Rust Iterators and Filters]]
 
 [^1]: [[src 2026-12-20 rust lookup errors and tests]] §6.1 and Iterator::find. See [[src 2026-12-20 rust board model]] for the job types and iterator basics.
+
+> [!lesson-nav] Rust · 10 of 14
+> [[Rust Iterators and Filters|← Previous]] · [[_Rust|Topic map]] · [[Rust Result and Parsing|Next → Result and Parsing]]
