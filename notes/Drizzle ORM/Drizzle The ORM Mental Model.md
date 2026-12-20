@@ -36,6 +36,7 @@ import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 import { eq, and, SQL } from 'drizzle-orm'
 try {
+  // From a job card to SQL.
   const query = db.select({ role: jobs.title }).from(jobs).where(eq(jobs.id, 1))
   console.log(query.toSQL()) // Inspect SQL and values before executing.
   console.log(await query)
@@ -47,27 +48,42 @@ try {
 
 ## Boundaries
 
+**What does headless mean here?**
+
 Drizzle supplies a library you call from your own modules. The driver transports requests, ORM builds and maps them, Kit manages schema changes. You can use the SQL builder with an independently managed database.[^1]
 
-## Inspection #level/mid
+## Inspection
+
+#level/mid **Does calling `toSQL()` insert or fetch anything?**
 
 It compiles the builder into SQL text and bound values. Awaiting the query executes it. Compare the placeholder positions with the parameters before blaming PostgreSQL for a wrong filter.[^1]
 
-## Result shape #level/senior
+## Result shape
+
+#level/senior **Should a team dashboard use a join or a relation?**
 
 Choose the result shape first. A join returns flat combinations. Relational queries can return one team with a jobs array. Use explicit joins for grouped reporting. For a nested response inspect the generated query and bound the child list before accepting its cost.[^1]
 
-## Contract drift #level/senior
+## Contract drift
+
+#level/senior **How can a typed query fail after deployment?**
 
 Its types came from the imported declaration. A database can still be missing the selected column. Compare the migration journal and catalog on the targeted database. Roll out an additive change before code that needs it. A clean build only checked the application.[^1]
+
+## Inspect a change
+
+#level/mid Change the selected key from role to label and compare the plan before and after.
+
+> [!example]- Compare your result
+> The SQL column stays title while the object key changes. Adding a second column changes the SELECT list.[^1]
 
 ## Check yourself
 
 > [!question]- Request id 99 instead. What does the UI receive?
 > An empty array. Check its length before reading the first row.[^1]
 
-> [!question]- How can a typed query fail after deployment?
-> Its types came from the imported declaration. A database can still be missing the selected column.[^1]
+> [!question]- What does headless mean here?
+> Drizzle supplies a library you call from your own modules.[^1]
 
 ## Related
 

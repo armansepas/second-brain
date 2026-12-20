@@ -40,33 +40,7 @@ Create these files at the indicated paths. The compiler settings enable strict c
 > {"compilerOptions":{"target":"ES2022","module":"NodeNext","strict":true,"noEmit":true,"skipLibCheck":true,"types":["node"],"allowImportingTsExtensions":true},"include":["src","drizzle.config.ts"]}
 > ```
 
-> [!example]- src/schema.ts
-> ```ts
-> import { relations } from 'drizzle-orm'
-> import { pgTable, integer, text, boolean, index, unique } from 'drizzle-orm/pg-core'
->
-> export const teams = pgTable('teams', {
->   id: integer().primaryKey(),
->   name: text().notNull(),
-> })
->
-> export const jobs = pgTable('jobs', {
->   id: integer().primaryKey(),
->   teamId: integer('team_id').notNull().references(() => teams.id),
->   title: text().notNull(),
->   open: boolean().notNull().default(true),
->   slots: integer().notNull().default(1),
-> }, t => [
->   unique('one_title').on(t.teamId, t.title),
->   index('team_feed').on(t.teamId, t.id),
-> ])
->
-> // Describe both directions for the stable relational API.
-> export const teamLinks = relations(teams, ({ many }) => ({ jobs: many(jobs) }))
-> export const jobLinks = relations(jobs, ({ one }) => ({
->   team: one(teams, { fields: [jobs.teamId], references: [teams.id] }),
-> }))
-> ```
+Copy the complete `src/schema.ts` from [[Drizzle Schema Declarations#The shared schema]] before running Kit.
 
 > [!example]- src/db.ts
 > ```ts
@@ -126,6 +100,7 @@ After the setup above. Save this as `src/2.ts` and run `npx tsx src/2.ts` from t
 import { db, pool } from './db.ts'
 import { sql } from 'drizzle-orm'
 try {
+  // Connect a disposable board.
   console.log(await db.execute(sql`select current_database() as name`).then(r => r.rows))
 } finally { await pool.end() }
 ```
@@ -135,27 +110,42 @@ try {
 
 ## Four files
 
+**Which file controls application connections?**
+
 The application imports src/db.ts to create a pool and a Drizzle client. Kit reads drizzle.config.ts in its own process. Both processes need the intended database URL. A successful migration on one database cannot populate a different one.[^1]
 
-## First probe #level/mid
+## First probe
+
+#level/mid **Why check current_database before loading jobs?**
 
 It reveals which database answered the request. Check the host and role as well when environments reuse database names. A missing environment variable should fail at startup before any schema operation.[^1]
 
-## Adapter choice #level/senior
+## Adapter choice
+
+#level/senior **Can you replace a network driver just by changing the URL?**
 
 Only when the existing adapter and transport support the target. Node TCP, an HTTP endpoint, a WebSocket session and local PGlite have different setup and transaction capabilities. Verify the actual operations and runtime before switching.[^1]
 
-## Existing systems #level/senior
+## Existing systems
+
+#level/senior **A service already owns the database schema. How do you adopt Drizzle?**
 
 Pull a representation into a separate directory and compare it with the live objects. Decide which system owns future migrations. Replaying a fresh CREATE baseline against an existing database can collide with every existing table.[^1]
+
+## Prove the target
+
+#level/mid Compare current_database() with the final path segment of the lab URL, then check the migrated tables before running the fixture.
+
+> [!example]- Compare your result
+> The URL should identify the same database. If the names differ, stop and inspect the shell environment used by each command.[^1]
 
 ## Check yourself
 
 > [!question]- What happens if you run the fixture again?
 > The explicit primary keys collide. Both inserts share a transaction.[^1]
 
-> [!question]- A service already owns the database schema. How do you adopt Drizzle?
-> Pull a representation into a separate directory and compare it with the live objects.[^1]
+> [!question]- Which file controls application connections?
+> The application imports src/db.ts to create a pool and a Drizzle client.[^1]
 
 ## Related
 
