@@ -223,6 +223,13 @@
         "a": 1,
         "rgb": 5521835
       }
+    },
+    {
+      "query": "path:\"notes/Rust\"",
+      "color": {
+        "a": 1,
+        "rgb": 14376512
+      }
     }
   ],
   "collapse-display": true,

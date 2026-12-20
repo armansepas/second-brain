@@ -57,3 +57,6 @@ Try adding another increment before the print. Predict the count before running 
 [[_Rust|Rust course]] · [[_Job Board|Job Board]]
 
 [^1]: [[src 2026-12-20 rust book and releases]] §§3.1–3.2 and 3.5, variables, integers, booleans and printing.
+
+> [!lesson-nav] Rust · 2 of 4
+> [[Rust Setup and Cargo|← Previous]] · [[_Rust|Topic map]] · [[Rust Functions and Decisions|Next → Functions and Decisions]]

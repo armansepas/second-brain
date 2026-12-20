@@ -639,3 +639,9 @@ System Design Observability
 System Design Search
 System Design Interview Playbook
 System Design Scenario - Daily Job Alert Emails
+
+_Rust
+Rust Setup and Cargo
+Rust Variables and Types
+Rust Functions and Decisions
+Rust Ownership and Borrowing
