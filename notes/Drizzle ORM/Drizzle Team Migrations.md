@@ -43,35 +43,54 @@ npx drizzle-kit up
 
 ## Custom change
 
+**When do you need a custom migration?**
+
 When a data change, special expression or operational transition cannot be inferred from the declaration diff. Generate an empty migration with --custom and a descriptive --name. Keep it ordered with the schema changes that make it possible.[^1]
 
-## Snapshot upgrade #level/mid
+## Snapshot upgrade
+
+#level/mid **Does drizzle-kit up run pending application SQL?**
 
 It upgrades Kit’s snapshot format for supported version changes. Check the required version transition, back up history and inspect the metadata diff. Use migrate for database application.[^1]
 
-## Shared base #level/mid
+## Shared base
+
+#level/mid **Two files have distinct names. Can they still conflict?**
 
 Yes. Both may descend from one snapshot and independently change the same column. Review history and semantic dependencies in addition to filenames. Check the merged declaration against the intended final schema.[^1]
 
-## Unpublished work #level/senior
+## Unpublished work
+
+#level/senior **How would you repair an unapplied branch after another migration merges?**
 
 Preserve any handwritten intent, update the base, then regenerate only unpublished work against the accepted history. Review rename decisions again and replay from both empty and populated states. Never discard a migration that another environment has already applied.[^1]
 
-## Diverged environments #level/senior
+## Diverged environments
+
+#level/senior **What changes if both branches have already shipped?**
 
 Inventory what actually ran in each environment before planning a forward reconciliation. Avoid rewriting shared files or deleting journal entries to silence divergence. Test a recovery path for each observed starting state.[^1]
 
-## Long backfill #level/senior
+## Long backfill
+
+#level/senior **Should a large rewrite run in one migration transaction?**
 
 Measure locks, WAL growth and rollback cost first. A separate resumable job may fit better. Use a stable progress key, small idempotent batches and a final verification query. Keep old and new readers compatible until enforcement is safe.[^1]
+
+## Design a recovery rehearsal
+
+#level/mid One branch adds a required team key and another imports unassigned jobs. Decide which change can safely happen first.
+
+> [!example]- Compare your result
+> Introduce a compatible nullable key, make the importer provide it, backfill and verify, then enforce. Rehearse both empty and populated starts.[^1]
 
 ## Check yourself
 
 > [!question]- Does a custom filename tell Kit how to fill rows?
 > No. You must author, review and test the SQL.[^1]
 
-> [!question]- Should a large rewrite run in one migration transaction?
-> Measure locks, WAL growth and rollback cost first. A separate resumable job may fit better.[^1]
+> [!question]- When do you need a custom migration?
+> When a data change, special expression or operational transition cannot be inferred from the declaration diff.[^1]
 
 ## Related
 

@@ -36,35 +36,54 @@ npx drizzle-kit studio --help
 
 ## History check
 
+**What is drizzle-kit check for?**
+
 It examines generated migration history for consistency. Run it after merging migration changes. A passing result cannot prove that a backfill is correct.[^1]
 
-## Schema export #level/mid
+## Schema export
+
+#level/mid **How does export differ from generate?**
 
 Export prints SQL representing the declared schema. Generate creates a transition using prior snapshots. Use export for a review of the intended shape. Do not run a full CREATE script as a substitute for an upgrade.[^1]
 
-## Studio access #level/mid
+## Studio access
+
+#level/mid **How should a developer inspect a shared database in Studio?**
 
 Use an authorized development target, narrow privileges and a local binding. Studio can modify data if its database role permits it. Avoid sharing credentials, exposing the connection service or enabling unnecessary query logging.[^1]
 
-## False assurance #level/senior
+## False assurance
+
+#level/senior **History passes but a request reports a missing column. What is the first comparison?**
 
 Check the actual database, role and namespace used by the process against the migration target. Then inspect the journal and catalog. A successful deployment to another schema cannot fix the caller’s search path.[^1]
 
-## Rollback rehearsal #level/senior
+## Rollback rehearsal
+
+#level/senior **What does testing only a fresh database fail to exercise?**
 
 Existing data, upgrade ordering, incompatible old writers and production lock behavior. Replay migrations from a populated prior version. Assert counts, required values and application reads with realistic roles before deciding that rollout is safe.[^1]
 
-## Review evidence #level/senior
+## Review evidence
+
+#level/senior **Which evidence would justify approving a risky unique index?**
 
 Inspect duplicate groups and null behavior, generated DDL and measured lock impact on a representative copy. Check whether the chosen migration runner can perform the index build in its required transaction context. Define remediation for a failed build before rollout.[^1]
+
+## Find the missing check
+
+#level/mid A check passes and export includes slots, but requests fail under the application role.
+
+> [!example]- Compare your result
+> Inspect the live namespace, journal, privileges and the actual column. A schema declaration and a clean local history are not a runtime probe.[^1]
 
 ## Check yourself
 
 > [!question]- Can a successful export prove that production has the table?
 > No. It renders the model without verifying the target.[^1]
 
-> [!question]- Which evidence would justify approving a risky unique index?
-> Inspect duplicate groups and null behavior, generated DDL and measured lock impact on a representative copy.[^1]
+> [!question]- What is drizzle-kit check for?
+> It examines generated migration history for consistency.[^1]
 
 ## Related
 
