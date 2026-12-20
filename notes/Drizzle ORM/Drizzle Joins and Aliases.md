@@ -1,0 +1,79 @@
+---
+type: concept
+status: draft
+sources: ["[[src 2026-12-20 drizzle reading rows]]", "[[src 2026-12-20 drizzle releases and lab]]"]
+created: 2026-12-20
+updated: 2026-12-20
+verified:
+review_after: 2027-06-20
+generated_by: "gpt-6.3-astra · medium · Codex (T3 Code)"
+levels: [junior, mid, senior]
+aliases: []
+tags: [drizzle, enriched]
+---
+
+# Drizzle Joins and Aliases
+
+> [!abstract] Keep teams that have no jobs
+> The dashboard lost Design when the open-jobs filter was added. Decide whether an empty team should still appear before choosing the join.[^1]
+
+## Pattern
+
+A left join preserves each left row. Put the open test in ON to restrict which right rows match. A subsequent WHERE on the right can remove the null-extended row that represents an empty team.[^1]
+
+```mermaid
+flowchart TB
+ A["Two teams"] --> B["Match open jobs"] --> C["Keep empty Design"]
+```
+*Keep teams that have no jobs in the job board exercise.*[^1]
+
+## Run the example
+
+Use [[Drizzle PostgreSQL Setup]]. Save this as `src/14.ts` and run `npx tsx src/14.ts` from the project root. Start with the original three jobs.[^2]
+
+```ts
+import { db, pool } from './db.ts'
+import { jobs, teams } from './schema.ts'
+import { eq, and } from 'drizzle-orm'
+import { alias } from 'drizzle-orm/pg-core'
+try {
+  const post = alias(jobs, 'post')
+  console.log(await db.select({ team: teams.name, job: post.title }).from(teams)
+    .leftJoin(post, and(eq(teams.id, post.teamId), eq(post.open, true)))
+    .orderBy(teams.id, post.id))
+} finally { await pool.end() }
+```
+
+> [!ai] Verified
+> ORM 0.45.4, Kit 0.31.11, TypeScript 7.1.2 and PostgreSQL 19.0. Core matched Rust and Web. Design had a null job field.[^2]
+
+## Preservation
+
+Use innerJoin when both sides must exist. It drops teams without a matching job. rightJoin preserves the right side and fullJoin preserves both. crossJoin pairs every combination, so check the product of the input counts.[^1]
+
+## Aliases #level/mid
+
+Give the second occurrence a distinct alias and join the replacement ID to that alias’s ID. Use the alias consistently in conditions and selections. A left join keeps jobs without a replacement. Nested selection can make the whole related object nullable.[^1]
+
+## Cardinality #level/senior
+
+Two independent child joins multiply matching combinations. Aggregate each child collection separately or use existence tests if only presence matters. DISTINCT cannot reconstruct missing business meaning from arbitrary projections.[^1]
+
+## Per-parent limits #level/senior
+
+Use leftJoinLateral with a correlated subquery ordered by recency and a tie-breaker, limited to one. A global limit applies to the entire result. Inner lateral drops empty parents. Compare a per-team index probe with a ranked set for many parents.[^1]
+
+## Check yourself
+
+> [!question]- What changes if you move the open test to WHERE?
+> The Design row disappears because its missing child does not satisfy equality with true.[^1]
+
+> [!question]- How do you return the newest open job per team and keep empty teams?
+> Use leftJoinLateral with a correlated subquery ordered by recency and a tie-breaker, limited to one.[^1]
+
+## Related
+
+[[SQL Joins]] · [[_Drizzle ORM|Course map]] · [[Drizzle What Is New]]
+
+[^1]: [[src 2026-12-20 drizzle reading rows#Drizzle Joins and Aliases]] · [[SQL Joins]] · [[src 2026-12-20 drizzle releases and lab]].
+[^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle reading rows]].
