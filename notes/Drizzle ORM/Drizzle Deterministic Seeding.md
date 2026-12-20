@@ -37,6 +37,7 @@ import { sql, count } from 'drizzle-orm'
 import { pgTable, integer, text } from 'drizzle-orm/pg-core'
 import { seed } from 'drizzle-seed'
 try {
+  // Reproduce a failing dataset.
   const samples = pgTable('samples', { id: integer().primaryKey(), label: text() })
   await db.transaction(async tx => {
     await tx.execute(sql`create temporary table samples(id int primary key, label text) on commit drop`)
@@ -51,23 +52,36 @@ try {
 
 ## Refinements
 
+**How would you generate many jobs for a few teams?**
+
 Use refine to override counts and columns and with to set child multiplicity along known references. Pick generators for constrained IDs, title vocabulary and realistic date ranges. Weighted choices can model skew. Use explicit examples for rare edge cases instead of relying on chance.[^1]
 
-## Missing parents #level/mid
+## Missing parents
+
+#level/mid **Why might seeding a subset of tables fail?**
 
 A required reference may point to a parent omitted from the supplied schema. Include the parent or supply known valid keys. Check unique value capacity and composite uniqueness separately. Verify the generated graph with queries.[^1]
 
-## Reset scope #level/senior
+## Reset scope
+
+#level/senior **Can a test reset safely target one table in a shared database?**
 
 Do not assume that. PostgreSQL reset operations can cascade through references. Use an isolated database, inspect dependencies and separate destructive setup from normal app execution. Record generator version and options with the failing fixture.[^1]
+
+## Compare seeds
+
+#level/mid Run the temporary-table exercise twice. Save ordered output and compare, then change only the seed.
+
+> [!example]- Compare your result
+> The original seed and environment should reproduce the fixture. A different seed may change generated labels but must still satisfy the declared keys.[^1]
 
 ## Check yourself
 
 > [!question]- Is seed 42 alone enough to reproduce a test after an upgrade?
 > No. Preserve generator version, schema, configuration and package versions too.[^1]
 
-> [!question]- Can a test reset safely target one table in a shared database?
-> Do not assume that. PostgreSQL reset operations can cascade through references.[^1]
+> [!question]- How would you generate many jobs for a few teams?
+> Use refine to override counts and columns and with to set child multiplicity along known references.[^1]
 
 ## Related
 

@@ -31,6 +31,7 @@ import { jobs } from './schema.ts'
 import { createInsertSchema } from 'drizzle-zod'
 import { z } from 'zod'
 try {
+  // Validate a request at runtime.
   const input = createInsertSchema(jobs, { title: z.string().trim().min(1) })
     .pick({ title: true })
   console.log(input.safeParse({ title: '  ' }).success)
@@ -43,23 +44,36 @@ try {
 
 ## Three schemas
 
+**Which generator suits a partial edit?**
+
 Use createUpdateSchema for mutable fields, then restrict editable keys. createInsertSchema describes creation and createSelectSchema describes reads. An API response with fewer fields than a full select needs its own projection. Generated and defaulted columns have different write requirements.[^1]
 
-## Override policy #level/mid
+## Override policy
+
+#level/mid **How does replacing a field differ from refining its generated schema?**
 
 A direct replacement supplies the entire validator. A callback starts from the derived field schema. Retest nullability, optionality, coercion and transformations. A schema factory can centralize coercion policy. Never infer permission from a field being valid.[^1]
 
-## Time of check #level/senior
+## Time of check
+
+#level/senior **Two requests pass validation for the same title. Can both succeed?**
 
 The unique constraint must decide the race. Parsing checks the submitted shape before either transaction commits. Translate the violated business key into a deliberate response. A preflight existence check can improve feedback but cannot enforce uniqueness.[^1]
+
+## Check hostile fields
+
+#level/mid Submit a blank title, then a trimmed title plus unexpected ownership and status fields.
+
+> [!example]- Compare your result
+> Reject the blank value. Keep only the trimmed title for this schema. Explicitly choose whether a real endpoint should strip or reject unknown keys.[^1]
 
 ## Check yourself
 
 > [!question]- Will a valid parsed title prove that it is unique?
 > No. The database decides uniqueness at write time.[^1]
 
-> [!question]- Two requests pass validation for the same title. Can both succeed?
-> The unique constraint must decide the race. Parsing checks the submitted shape before either transaction commits.[^1]
+> [!question]- Which generator suits a partial edit?
+> Use createUpdateSchema for mutable fields, then restrict editable keys. createInsertSchema describes creation and createSelectSchema describes reads.[^1]
 
 ## Related
 

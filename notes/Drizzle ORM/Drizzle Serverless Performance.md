@@ -36,6 +36,7 @@ import { db, pool } from './db.ts'
 import { jobs, teams } from './schema.ts'
 import { eq, count } from 'drizzle-orm'
 try {
+  // Fit the board into a connection budget.
   const summaries = await db.select({ team: teams.id, n: count(jobs.id) })
     .from(teams).leftJoin(jobs, eq(teams.id, jobs.teamId))
     .groupBy(teams.id).orderBy(teams.id)
@@ -48,23 +49,36 @@ try {
 
 ## Transport
 
+**Why might an HTTP driver fit a short read-only function?**
+
 A request-oriented transport can avoid maintaining a long-lived session for one query. Check transaction support, connection reuse and runtime constraints. A multi-step interactive transaction needs an adapter that preserves its required semantics.[^1]
 
-## Query count #level/mid
+## Query count
+
+#level/mid **Does Promise.all eliminate N plus one?**
 
 No. It overlaps calls but keeps the same number of statements and can exhaust a small pool. Compare one aggregate, a batched ID lookup and bounded nested queries. Inspect row multiplication and payload size alongside query count.[^1]
 
-## Capacity test #level/senior
+## Capacity test
+
+#level/senior **How would you separate cold start from database latency?**
 
 Measure startup, connection acquisition, execution, transfer and decoding independently across cold and warm runs. Track tail latency and database sessions as concurrency rises. A per-instance pool cap multiplies across workers. Reserve capacity and consider a compatible pooler before increasing concurrency.[^1]
+
+## Budget a deployment
+
+#level/mid Plan for twelve workers with four sessions each and a rolling overlap that doubles workers. Reserve ten sessions for administration.
+
+> [!example]- Compare your result
+> The peak estimate is 106 sessions. Compare with the actual server limit, other workloads and any pooler. Limit concurrency if the total cannot fit.[^1]
 
 ## Check yourself
 
 > [!question]- Why does this count include QA?
 > The join counts every listing. Add the open test to ON to count only eligible listings.[^1]
 
-> [!question]- How would you separate cold start from database latency?
-> Measure startup, connection acquisition, execution, transfer and decoding independently across cold and warm runs.[^1]
+> [!question]- Why might an HTTP driver fit a short read-only function?
+> A request-oriented transport can avoid maintaining a long-lived session for one query.[^1]
 
 ## Related
 
