@@ -141,3 +141,6 @@ questions: 12
 > **Why** — Check whether the chosen migration runner can perform the index build in its required transaction context. Define remediation for a failed build before rollout.
 >
 > **Learn it** — [[Drizzle Studio and Schema Checks#Review evidence]]
+
+> [!lesson-nav] Drizzle ORM Interview · 10 of 11
+> [[Drizzle ORM Interview - Kit Workflows|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Production Data|Next → Production Data]]

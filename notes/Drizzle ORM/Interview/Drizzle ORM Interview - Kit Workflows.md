@@ -141,3 +141,6 @@ questions: 12
 > **Why** — Test initialization on an empty database and adoption on a populated copy separately. Avoid blindly marking pending migrations applied.
 >
 > **Learn it** — [[Drizzle Kit Push and Pull#Adoption]]
+
+> [!lesson-nav] Drizzle ORM Interview · 9 of 11
+> [[Drizzle ORM Interview - Query Composition|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Release Operations|Next → Release Operations]]

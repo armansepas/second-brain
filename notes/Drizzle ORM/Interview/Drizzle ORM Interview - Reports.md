@@ -141,3 +141,6 @@ questions: 12
 > **Why** — Inspect EXPLAIN with realistic filters. A named query can improve readability while blocking useful restriction pushdown in a materialized plan.
 >
 > **Learn it** — [[Drizzle Subqueries and Set Operations#Repeated work]]
+
+> [!lesson-nav] Drizzle ORM Interview · 5 of 11
+> [[Drizzle ORM Interview - Reading Rows|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Relations|Next → Relations]]

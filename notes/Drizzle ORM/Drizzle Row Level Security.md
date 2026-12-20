@@ -112,3 +112,6 @@ A pool can lend the same session to different users. A persistent setting surviv
 
 [^1]: [[src 2026-12-20 drizzle database objects#Drizzle Row Level Security]] · [[PostgreSQL Roles and Row Security]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle database objects]].
+
+> [!lesson-nav] Drizzle ORM · 11 of 37
+> [[Drizzle Views|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Select and Projections|Next → Drizzle Select and Projections]]

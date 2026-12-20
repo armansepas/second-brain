@@ -78,3 +78,6 @@ No. Replaying an increment applies it again. Replacing slots with the same value
 
 [^1]: [[src 2026-12-20 drizzle writes#Drizzle Inserts and Upserts]] · [[SQL Merge and Upserts]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle writes]].
+
+> [!lesson-nav] Drizzle ORM · 20 of 37
+> [[Drizzle Relational API Migration|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Updates and Deletes|Next → Drizzle Updates and Deletes]]

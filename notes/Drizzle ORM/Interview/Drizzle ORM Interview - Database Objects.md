@@ -141,3 +141,6 @@ questions: 12
 > **Why** — Set the verified context locally inside the transaction on tx. Test missing, empty and malformed settings. Permissive policies combine with OR and restrictive ones with AND. Audit views and owner privileges separately.
 >
 > **Learn it** — [[Drizzle Row Level Security#Pooled identity]]
+
+> [!lesson-nav] Drizzle ORM Interview · 3 of 11
+> [[Drizzle ORM Interview - Schema Types|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Reading Rows|Next → Reading Rows]]

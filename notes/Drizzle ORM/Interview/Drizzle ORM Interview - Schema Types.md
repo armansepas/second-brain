@@ -141,3 +141,6 @@ questions: 12
 > **Why** — Compare prepared, ordinary and raw queries. RC codecs introduce cast and normalization stages. Audit driver overrides before retaining an older workaround.
 >
 > **Learn it** — [[Drizzle Custom Types#Driver changes]]
+
+> [!lesson-nav] Drizzle ORM Interview · 2 of 11
+> [[Drizzle ORM Interview - Connections|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Database Objects|Next → Database Objects]]

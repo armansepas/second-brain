@@ -115,3 +115,6 @@ No. An empty relation object is skipped. Use true for existence and false for ab
 
 [^1]: [[src 2026-12-20 drizzle relations#Drizzle Relational API Migration]] · [[SQL Relationships]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle relations]].
+
+> [!lesson-nav] Drizzle ORM · 19 of 37
+> [[Drizzle Nested Queries|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Inserts and Upserts|Next → Drizzle Inserts and Upserts]]

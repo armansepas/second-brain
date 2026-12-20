@@ -97,3 +97,6 @@ PostgreSQL count returns a large integer. Convenience number mapping has a finit
 
 [^1]: [[src 2026-12-20 drizzle reports#Drizzle Grouping and Aggregates]] · [[SQL Aggregation]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle reports]].
+
+> [!lesson-nav] Drizzle ORM · 15 of 37
+> [[Drizzle Joins and Aliases|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Subqueries and Set Operations|Next → Drizzle Subqueries and Set Operations]]

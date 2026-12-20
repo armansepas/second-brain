@@ -82,3 +82,6 @@ Test actual driver results and ORM reads separately. A decoder expecting text ca
 
 [^1]: [[src 2026-12-20 drizzle schema types#Drizzle Custom Types]] · [[PostgreSQL JSONB and GIN]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle schema types]].
+
+> [!lesson-nav] Drizzle ORM · 7 of 37
+> [[Drizzle Defaults and Generated Columns|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Constraints and Indexes|Next → Drizzle Constraints and Indexes]]

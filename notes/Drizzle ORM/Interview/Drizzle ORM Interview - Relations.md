@@ -141,3 +141,6 @@ questions: 12
 > **Why** — Version 2 also supports filtering through related rows and nested offsets. Compare a team with no jobs and one with closed jobs only before relying on equivalence.
 >
 > **Learn it** — [[Drizzle Relational API Migration#Existence]]
+
+> [!lesson-nav] Drizzle ORM Interview · 6 of 11
+> [[Drizzle ORM Interview - Reports|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Writes|Next → Writes]]

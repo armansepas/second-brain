@@ -87,3 +87,6 @@ Add an eligible listing in another team. Assert it stays absent for each toggle 
 
 [^1]: [[src 2026-12-20 drizzle query composition#Drizzle Dynamic Queries]] · [[SQL Nulls and Predicates]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle query composition]].
+
+> [!lesson-nav] Drizzle ORM · 25 of 37
+> [[Drizzle SQL Templates|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Prepared Queries|Next → Drizzle Prepared Queries]]

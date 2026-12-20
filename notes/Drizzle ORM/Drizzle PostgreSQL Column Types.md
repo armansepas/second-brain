@@ -82,3 +82,6 @@ No. $type narrows TypeScript usage, while runtime validation and database checks
 
 [^1]: [[src 2026-12-20 drizzle schema types#Drizzle PostgreSQL Column Types]] · [[SQL Types and Expressions]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle schema types]].
+
+> [!lesson-nav] Drizzle ORM · 5 of 37
+> [[Drizzle Schema Declarations|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Defaults and Generated Columns|Next → Drizzle Defaults and Generated Columns]]

@@ -91,3 +91,6 @@ Inspect duplicate groups and null behavior, generated DDL and measured lock impa
 
 [^1]: [[src 2026-12-20 drizzle release operations#Drizzle Studio and Schema Checks]] · [[SQL Migrations]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle release operations]].
+
+> [!lesson-nav] Drizzle ORM · 32 of 37
+> [[Drizzle Team Migrations|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Deterministic Seeding|Next → Drizzle Deterministic Seeding]]

@@ -86,3 +86,6 @@ Measure startup, connection acquisition, execution, transfer and decoding indepe
 
 [^1]: [[src 2026-12-20 drizzle production data#Drizzle Serverless Performance]] · [[PostgreSQL Explain Analyze and Buffers]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle production data]].
+
+> [!lesson-nav] Drizzle ORM · 36 of 37
+> [[Drizzle Caching and Replicas|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle What Is New|Next → Drizzle What Is New]]

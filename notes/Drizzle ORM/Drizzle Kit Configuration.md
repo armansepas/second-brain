@@ -95,3 +95,6 @@ The RC can manage more schemas by default than the stable workflow expected. Exp
 
 [^1]: [[src 2026-12-20 drizzle kit workflows#Drizzle Kit Configuration]] · [[SQL Migrations]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle kit workflows]].
+
+> [!lesson-nav] Drizzle ORM · 28 of 37
+> [[Drizzle Pagination|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Kit Generate and Migrate|Next → Drizzle Kit Generate and Migrate]]

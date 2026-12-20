@@ -95,3 +95,6 @@ Keep generated baseline artifacts for review and decide how the existing deploym
 
 [^1]: [[src 2026-12-20 drizzle kit workflows#Drizzle Kit Push and Pull]] · [[SQL Migrations]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle kit workflows]].
+
+> [!lesson-nav] Drizzle ORM · 30 of 37
+> [[Drizzle Kit Generate and Migrate|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Team Migrations|Next → Drizzle Team Migrations]]

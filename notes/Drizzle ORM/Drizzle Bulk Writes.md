@@ -95,3 +95,6 @@ Only with durable proof that eight committed. The response can be lost after com
 
 [^1]: [[src 2026-12-20 drizzle writes#Drizzle Bulk Writes]] · [[SQL Data Modification]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle writes]].
+
+> [!lesson-nav] Drizzle ORM · 23 of 37
+> [[Drizzle Transactions|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle SQL Templates|Next → Drizzle SQL Templates]]

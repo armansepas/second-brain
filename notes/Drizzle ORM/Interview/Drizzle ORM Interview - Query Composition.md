@@ -141,3 +141,6 @@ questions: 12
 > **Why** — Prefer immutable ordering keys. For a consistent export consider a bounded snapshot strategy. Match equality filters and ordering to the index and verify the plan rather than assuming a seek.
 >
 > **Learn it** — [[Drizzle Pagination#Moving keys]]
+
+> [!lesson-nav] Drizzle ORM Interview · 8 of 11
+> [[Drizzle ORM Interview - Writes|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Kit Workflows|Next → Kit Workflows]]

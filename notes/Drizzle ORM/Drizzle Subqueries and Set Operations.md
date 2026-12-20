@@ -105,3 +105,6 @@ No. The planner can inline or materialize eligible CTEs depending on usage and c
 
 [^1]: [[src 2026-12-20 drizzle reports#Drizzle Subqueries and Set Operations]] · [[SQL Set Operations]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle reports]].
+
+> [!lesson-nav] Drizzle ORM · 16 of 37
+> [[Drizzle Grouping and Aggregates|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Defining Relations|Next → Drizzle Defining Relations]]

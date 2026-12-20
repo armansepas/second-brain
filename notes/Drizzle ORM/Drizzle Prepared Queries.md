@@ -79,3 +79,6 @@ Yes. A generic plan may be poor for skewed values compared with a value-specific
 
 [^1]: [[src 2026-12-20 drizzle query composition#Drizzle Prepared Queries]] · [[PostgreSQL Prepared Plans]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle query composition]].
+
+> [!lesson-nav] Drizzle ORM · 26 of 37
+> [[Drizzle Dynamic Queries|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Pagination|Next → Drizzle Pagination]]

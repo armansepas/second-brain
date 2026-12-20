@@ -80,3 +80,6 @@ Compose tagged fragments using sql.join with a trusted separator or append to sq
 
 [^1]: [[src 2026-12-20 drizzle query composition#Drizzle SQL Templates]] · [[SQL Types and Expressions]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle query composition]].
+
+> [!lesson-nav] Drizzle ORM · 24 of 37
+> [[Drizzle Bulk Writes|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Dynamic Queries|Next → Drizzle Dynamic Queries]]

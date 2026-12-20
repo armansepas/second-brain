@@ -101,3 +101,6 @@ Model job_skills with two references and a composite primary or unique key. Stab
 
 [^1]: [[src 2026-12-20 drizzle relations#Drizzle Defining Relations]] · [[SQL Relationships]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle relations]].
+
+> [!lesson-nav] Drizzle ORM · 17 of 37
+> [[Drizzle Subqueries and Set Operations|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Nested Queries|Next → Drizzle Nested Queries]]

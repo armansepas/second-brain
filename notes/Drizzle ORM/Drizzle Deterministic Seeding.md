@@ -89,3 +89,6 @@ Do not assume that. PostgreSQL reset operations can cascade through references. 
 
 [^1]: [[src 2026-12-20 drizzle production data#Drizzle Deterministic Seeding]] · [[SQL Constraints]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle production data]].
+
+> [!lesson-nav] Drizzle ORM · 33 of 37
+> [[Drizzle Studio and Schema Checks|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Runtime Validation|Next → Drizzle Runtime Validation]]

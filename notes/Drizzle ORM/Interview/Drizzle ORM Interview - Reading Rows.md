@@ -141,3 +141,6 @@ questions: 12
 > **Why** — A global limit applies to the entire result. Inner lateral drops empty parents. Compare a per-team index probe with a ranked set for many parents.
 >
 > **Learn it** — [[Drizzle Joins and Aliases#Per-parent limits]]
+
+> [!lesson-nav] Drizzle ORM Interview · 4 of 11
+> [[Drizzle ORM Interview - Database Objects|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Reports|Next → Reports]]

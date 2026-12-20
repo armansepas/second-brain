@@ -141,3 +141,6 @@ questions: 12
 > **Why** — Reserve room for other services, deployment overlap and administration. Bound concurrency and measure queueing before growing a fleet-wide budget.
 >
 > **Learn it** — [[Drizzle Connection Lifecycle#Fleet budget]]
+
+> [!lesson-nav] Drizzle ORM Interview · 1 of 11
+> [[_Drizzle ORM Interview|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Schema Types|Next → Schema Types]]

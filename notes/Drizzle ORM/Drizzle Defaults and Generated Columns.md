@@ -88,3 +88,6 @@ A stored generation expression needs permitted immutable operations on the curre
 
 [^1]: [[src 2026-12-20 drizzle schema types#Drizzle Defaults and Generated Columns]] · [[SQL Types and Expressions]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle schema types]].
+
+> [!lesson-nav] Drizzle ORM · 6 of 37
+> [[Drizzle PostgreSQL Column Types|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Custom Types|Next → Drizzle Custom Types]]

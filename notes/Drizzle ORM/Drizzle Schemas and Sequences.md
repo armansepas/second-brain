@@ -79,3 +79,6 @@ No. Allocation and commit are separate events. Aborted writers can leave gaps. U
 
 [^1]: [[src 2026-12-20 drizzle database objects#Drizzle Schemas and Sequences]] · [[SQL Tables and Keys]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle database objects]].
+
+> [!lesson-nav] Drizzle ORM · 9 of 37
+> [[Drizzle Constraints and Indexes|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Views|Next → Drizzle Views]]

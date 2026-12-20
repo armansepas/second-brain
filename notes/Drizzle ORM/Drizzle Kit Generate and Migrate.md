@@ -86,3 +86,6 @@ Inspect transaction boundaries, actual catalog state and recorded history before
 
 [^1]: [[src 2026-12-20 drizzle kit workflows#Drizzle Kit Generate and Migrate]] · [[SQL Migrations]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle kit workflows]].
+
+> [!lesson-nav] Drizzle ORM · 29 of 37
+> [[Drizzle Kit Configuration|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Kit Push and Pull|Next → Drizzle Kit Push and Pull]]

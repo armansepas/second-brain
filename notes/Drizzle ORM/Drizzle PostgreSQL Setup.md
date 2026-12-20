@@ -153,3 +153,6 @@ Pull a representation into a separate directory and compare it with the live obj
 
 [^1]: [[src 2026-12-20 drizzle connections#Drizzle PostgreSQL Setup]] · [[SQL Tables and Keys]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle connections]].
+
+> [!lesson-nav] Drizzle ORM · 2 of 37
+> [[Drizzle The ORM Mental Model|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Connection Lifecycle|Next → Drizzle Connection Lifecycle]]

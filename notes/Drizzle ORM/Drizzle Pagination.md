@@ -86,3 +86,6 @@ No. Updates can move a row across a cursor between requests. Prefer immutable or
 
 [^1]: [[src 2026-12-20 drizzle query composition#Drizzle Pagination]] · [[SQL Ordering and Pagination]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle query composition]].
+
+> [!lesson-nav] Drizzle ORM · 27 of 37
+> [[Drizzle Prepared Queries|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Kit Configuration|Next → Drizzle Kit Configuration]]

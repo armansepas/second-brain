@@ -93,3 +93,6 @@ Use leftJoinLateral with a correlated subquery ordered by recency and a tie-brea
 
 [^1]: [[src 2026-12-20 drizzle reading rows#Drizzle Joins and Aliases]] · [[SQL Joins]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle reading rows]].
+
+> [!lesson-nav] Drizzle ORM · 14 of 37
+> [[Drizzle Filters and Operators|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Grouping and Aggregates|Next → Drizzle Grouping and Aggregates]]

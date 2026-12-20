@@ -81,3 +81,6 @@ The unique constraint must decide the race. Parsing checks the submitted shape b
 
 [^1]: [[src 2026-12-20 drizzle production data#Drizzle Runtime Validation]] · [[SQL Constraints]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle production data]].
+
+> [!lesson-nav] Drizzle ORM · 34 of 37
+> [[Drizzle Deterministic Seeding|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Caching and Replicas|Next → Drizzle Caching and Replicas]]

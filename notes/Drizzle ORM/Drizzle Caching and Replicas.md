@@ -87,3 +87,6 @@ A cache miss can read a lagging replica and store its old result again. Use a pr
 
 [^1]: [[src 2026-12-20 drizzle production data#Drizzle Caching and Replicas]] · [[PostgreSQL Standby Reads and WAIT]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle production data]].
+
+> [!lesson-nav] Drizzle ORM · 35 of 37
+> [[Drizzle Runtime Validation|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Serverless Performance|Next → Drizzle Serverless Performance]]

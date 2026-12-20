@@ -91,3 +91,6 @@ Its types came from the imported declaration. A database can still be missing th
 
 [^1]: [[src 2026-12-20 drizzle connections#Drizzle The ORM Mental Model]] · [[SQL Overview]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle connections]].
+
+> [!lesson-nav] Drizzle ORM · 1 of 37
+> [[_Drizzle ORM|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle PostgreSQL Setup|Next → Drizzle PostgreSQL Setup]]

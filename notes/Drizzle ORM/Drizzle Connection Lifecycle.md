@@ -90,3 +90,6 @@ Four sessions per worker already allow 160 connections. Doubling permits 320. Re
 
 [^1]: [[src 2026-12-20 drizzle connections#Drizzle Connection Lifecycle]] · [[PostgreSQL Connection Pools and Session State]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle connections]].
+
+> [!lesson-nav] Drizzle ORM · 3 of 37
+> [[Drizzle PostgreSQL Setup|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Schema Declarations|Next → Drizzle Schema Declarations]]

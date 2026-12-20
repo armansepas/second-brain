@@ -114,3 +114,6 @@ Repeat the complete decision, including reads, in a new transaction with bounded
 
 [^1]: [[src 2026-12-20 drizzle writes#Drizzle Transactions]] · [[SQL Transactions and Isolation]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle writes]].
+
+> [!lesson-nav] Drizzle ORM · 22 of 37
+> [[Drizzle Updates and Deletes|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Bulk Writes|Next → Drizzle Bulk Writes]]

@@ -141,3 +141,6 @@ questions: 12
 > **Why** — Record a chunk marker atomically with its writes or reconcile unique keys. The preview bulkInsert and bulkUpdate helpers have their own chunk and transaction policies. Verify cancellation and rollback before relying on them.
 >
 > **Learn it** — [[Drizzle Bulk Writes#Partial completion]]
+
+> [!lesson-nav] Drizzle ORM Interview · 7 of 11
+> [[Drizzle ORM Interview - Relations|← Previous]] · [[_Drizzle ORM Interview|Interview map]] · [[Drizzle ORM Interview - Query Composition|Next → Query Composition]]

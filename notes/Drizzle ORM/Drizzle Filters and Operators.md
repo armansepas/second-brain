@@ -85,3 +85,6 @@ Binding separates values from syntax. Percent and underscore still have wildcard
 
 [^1]: [[src 2026-12-20 drizzle reading rows#Drizzle Filters and Operators]] · [[SQL Nulls and Predicates]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle reading rows]].
+
+> [!lesson-nav] Drizzle ORM · 13 of 37
+> [[Drizzle Select and Projections|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Joins and Aliases|Next → Drizzle Joins and Aliases]]

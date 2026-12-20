@@ -90,4 +90,4 @@ The same visibility rule now drives a terminal exercise and a web page. The Rust
 [^2]: [[src 2026-12-20 rust lookup errors and tests]] board module and test cases.
 
 > [!lesson-nav] Rust · 18 of 18
-> [[RustJX Page Loaders|← Previous]] · [[_Rust|Topic map]]
+> [[RustJX Page Loaders|← Previous]] · [[_Rust|Topic map]] · [[_Drizzle ORM|Next → Drizzle ORM]]

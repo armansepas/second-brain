@@ -79,3 +79,6 @@ Require a trusted team scope and reject missing selection criteria. Use a bounde
 
 [^1]: [[src 2026-12-20 drizzle writes#Drizzle Updates and Deletes]] · [[SQL Data Modification]] · [[src 2026-12-20 drizzle releases and lab]].
 [^2]: [[src 2026-12-20 drizzle releases and lab]] · [[src 2026-12-20 drizzle writes]].
+
+> [!lesson-nav] Drizzle ORM · 21 of 37
+> [[Drizzle Inserts and Upserts|← Previous]] · [[_Drizzle ORM|Topic map]] · [[Drizzle Transactions|Next → Drizzle Transactions]]
