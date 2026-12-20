@@ -7,7 +7,7 @@ The human-facing live dashboard is [[Home]].
 
 ## Dev
 
-- [[_Rust|Rust]] — 4 beginner lessons from Cargo to ownership and borrowing, building toward a RustJX jobs page
+- [[_Rust|Rust]] — 9 beginner lessons from Cargo to searching a vector of jobs, building toward a RustJX jobs page
 - [[_TanStack Form|TanStack Form]]: headless, type-inferred React form library; 9 lessons + a scenario and a capstone (v1.33.6)
 - [[_Zod|Zod]]: TypeScript-first schema validation; parse, infer, objects, refinements, error messages (6 notes, v4.6.7)
 - [[_TypeScript|TypeScript]] — 27 lessons from job cards to typed API clients and packages, [[TypeScript What Is New|updates]], an analytics scenario, a capstone and [[_TypeScript Interview|144 interview questions]]

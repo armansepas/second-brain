@@ -645,3 +645,8 @@ Rust Setup and Cargo
 Rust Variables and Types
 Rust Functions and Decisions
 Rust Ownership and Borrowing
+Rust String Slices
+Rust Structs and Methods
+Rust Enums and Match
+Rust Vectors and Loops
+Rust Iterators and Filters

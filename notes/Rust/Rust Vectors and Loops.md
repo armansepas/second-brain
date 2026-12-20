@@ -118,3 +118,6 @@ Run `cargo run` from `job_board`. Expect `Rust developer`, `Designer` and `Store
 [[_Rust|Rust course]] · [[Rust Enums and Match]]
 
 [^1]: [[src 2026-12-20 rust board model]] §§5.1, 8.1 and 13.2.
+
+> [!lesson-nav] Rust · 8 of 9
+> [[Rust Enums and Match|← Previous]] · [[_Rust|Topic map]] · [[Rust Iterators and Filters|Next → Iterators and Filters]]

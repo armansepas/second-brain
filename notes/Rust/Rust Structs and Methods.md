@@ -89,3 +89,6 @@ You should see `Rust developer`. Change only `count: 2` to `count: 3`. Expect no
 [[_Rust|Rust course]] · [[Rust String Slices]]
 
 [^1]: [[src 2026-12-20 rust board model]] §§4.3, 5.1 and 5.3.
+
+> [!lesson-nav] Rust · 6 of 9
+> [[Rust String Slices|← Previous]] · [[_Rust|Topic map]] · [[Rust Enums and Match|Next → Enums and Match]]

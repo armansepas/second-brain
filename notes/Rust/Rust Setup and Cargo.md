@@ -73,5 +73,5 @@ Save, then run `cargo run` again. Change the title to your own and repeat. Try `
 
 [^1]: [[src 2026-12-20 rust book and releases]] §§1.1–1.3, installation, main and Cargo.
 
-> [!lesson-nav] Rust · 1 of 4
+> [!lesson-nav] Rust · 1 of 9
 > [[_Rust|← Previous]] · [[_Rust|Topic map]] · [[Rust Variables and Types|Next → Variables and Types]]

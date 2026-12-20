@@ -61,3 +61,6 @@ fn main() {
 [[_Rust|Rust course]] · [[Rust Ownership and Borrowing]]
 
 [^1]: [[src 2026-12-20 rust board model]] §4.3, string literals, ranges and parameters.
+
+> [!lesson-nav] Rust · 5 of 9
+> [[Rust Ownership and Borrowing|← Previous]] · [[_Rust|Topic map]] · [[Rust Structs and Methods|Next → Structs and Methods]]
