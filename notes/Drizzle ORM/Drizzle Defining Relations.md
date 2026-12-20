@@ -46,6 +46,7 @@ import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 import { eq } from 'drizzle-orm'
 try {
+  // Connect jobs to their owners.
   console.log(await db.query.jobs.findFirst({
     where: eq(jobs.id, 1), with: { team: true },
   })) // A single object includes its parent.
@@ -57,27 +58,42 @@ try {
 
 ## Enforcement
 
+**Does declaring a relation stop an invalid team ID?**
+
 No. It describes traversal for the query API. A database foreign key enforces the reference. Migrations should contain the actual reference if orphan rows are forbidden, including for writers outside Drizzle.[^1]
 
-## Cardinality #level/mid
+## Cardinality
+
+#level/mid **What turns a many-to-one link into a true one-to-one constraint?**
 
 Enforce uniqueness on the referencing key as well as its foreign key. A one helper describes the requested shape. Without uniqueness, multiple referencing rows can still target one parent.[^1]
 
-## Ambiguity #level/senior
+## Ambiguity
+
+#level/senior **How would you distinguish hiring team and billing team on the same job?**
 
 Use separate keys and pair each stable relation with a matching relationName on its reverse edge. Names alone cannot fix the wrong field mapping. Use a fixture where the teams differ and assert both traversals.[^1]
 
-## Many-to-many #level/senior
+## Many-to-many
+
+#level/senior **How do you keep the same skill from being assigned twice?**
 
 Model job_skills with two references and a composite primary or unique key. Stable nested reads traverse the junction explicitly. Store relationship attributes there, such as required experience. A polymorphic ID with no single target loses ordinary foreign-key protection.[^1]
+
+## Break the mapping
+
+#level/mid Imagine linking jobs.id to teams.id instead of using teamId. Check job 3 as well as job 1.
+
+> [!example]- Compare your result
+> Job 1 could appear correct by coincidence. Job 3 belongs to Core but no team 3 exists. A nonmatching fixture exposes the bug.[^1]
 
 ## Check yourself
 
 > [!question]- What happens when you request ID 999 with findFirst?
 > There is no object. Handle undefined before accessing team.[^1]
 
-> [!question]- How do you keep the same skill from being assigned twice?
-> Model job_skills with two references and a composite primary or unique key.[^1]
+> [!question]- Does declaring a relation stop an invalid team ID?
+> No. It describes traversal for the query API. A database foreign key enforces the reference.[^1]
 
 ## Related
 

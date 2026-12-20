@@ -36,6 +36,7 @@ import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 import { eq, asc } from 'drizzle-orm'
 try {
+  // Migrate one query at a time.
   console.log(await db.query.jobs.findMany({
     where: (j, { eq }) => eq(j.open, true),
     columns: { title: true }, orderBy: asc(jobs.id),
@@ -71,27 +72,42 @@ Create a sibling folder with its own package.json, set type to module, install d
 
 ## Registration
 
+**What changes at initialization in the preview?**
+
 Build a central defineRelations map and pass it as relations to the driver. Stable examples register tables and separate relations declarations through schema. Keep each project on one API family.[^1]
 
-## Sorting #level/mid
+## Sorting
+
+#level/mid **How does the preview express ascending ID order?**
 
 Use an orderBy object mapping id to asc, or a supported callback. Stable uses SQL order expressions. For callbacks use the scoped table. Verify ties and null ordering against baseline results.[^1]
 
-## Absent input #level/senior
+## Absent input
+
+#level/senior **Why does an optional field explicitly set to undefined break an RC filter?**
 
 The preview rejects explicit undefined. Omit the key or use the documented EmptyFilter sentinel. Test a missing parameter separately from false and zero. Truthiness-based object construction can discard valid values.[^1]
 
-## Existence #level/senior
+## Existence
+
+#level/senior **Is a preview relation filter with an empty object an existence check?**
 
 No. An empty relation object is skipped. Use true for existence and false for absence. Version 2 also supports filtering through related rows and nested offsets. Compare a team with no jobs and one with closed jobs only before relying on equivalence.[^1]
+
+## Compare semantics
+
+#level/mid Run both versions on the same three jobs. Then try the closed-only case and a query with no matching records.
+
+> [!example]- Compare your result
+> The open list is Rust and Web. Closed-only should be QA. No matches should be an empty list. Never compare the two projects after only one fixture was changed.[^1]
 
 ## Check yourself
 
 > [!question]- Should an early beta’s _relations import be the migration target?
 > No. The current preview drivers use relational queries v2.[^1]
 
-> [!question]- Is a preview relation filter with an empty object an existence check?
-> No. An empty relation object is skipped. Use true for existence and false for absence.[^1]
+> [!question]- What changes at initialization in the preview?
+> Build a central defineRelations map and pass it as relations to the driver.[^1]
 
 ## Related
 

@@ -30,6 +30,7 @@ import { db, pool } from './db.ts'
 import { jobs, teams } from './schema.ts'
 import { eq, asc, desc } from 'drizzle-orm'
 try {
+  // One child per team.
   console.log(await db.query.teams.findMany({
     orderBy: asc(teams.id),
     columns: { name: true },
@@ -47,27 +48,42 @@ try {
 
 ## Optional results
 
+**How do findMany and findFirst represent misses?**
+
 findMany returns an empty array. findFirst returns undefined. A parent can exist even if its child array is empty. Handle both levels of absence independently.[^1]
 
-## Field selection #level/mid
+## Field selection
+
+#level/mid **How can you return names and job titles without returning IDs?**
 
 Project columns at each level. Use true for included keys or an exclusion-only map using false. An empty columns object can leave only requested relations. Avoid mixing modes. Include keys needed by the UI for identity.[^1]
 
-## Filter location #level/senior
+## Filter location
+
+#level/senior **Does filtering nested jobs to open remove empty teams?**
 
 No. It restricts children under each parent. To require an eligible child on stable, filter parents with a correlated exists in the SQL builder. Verify parent count separately from child count.[^1]
 
-## Deep pages #level/senior
+## Deep pages
+
+#level/senior **How can a single nested query still overload a service?**
 
 An unbounded parent page times unbounded children creates large payloads and decoding work. Bound both levels, order each deterministically and inspect generated SQL. Stable relational offset is top-level. Use a separate child query for deeper pages. Use aliased extras for computed fields and explicit SQL for grouped aggregates.[^1]
+
+## Inspect the nested result
+
+#level/mid Replace the outer log with JSON serialization of the awaited result. Check both children arrays.
+
+> [!example]- Compare your result
+> Core should contain one Web title. Design should contain an empty array. Verify the count before attempting to read index zero.[^1]
 
 ## Check yourself
 
 > [!question]- Which ID wins if you remove the status filter?
 > Web still wins with these rows. Add a higher closed ID to expose the difference.[^1]
 
-> [!question]- How can a single nested query still overload a service?
-> An unbounded parent page times unbounded children creates large payloads and decoding work.[^1]
+> [!question]- How do findMany and findFirst represent misses?
+> findMany returns an empty array. findFirst returns undefined.[^1]
 
 ## Related
 
