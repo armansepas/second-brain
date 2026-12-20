@@ -29,6 +29,7 @@ Use [[Drizzle PostgreSQL Setup]]. Save this as `src/23.ts` and run `npx tsx src/
 import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 try {
+  // Import a batch without losing track.
   const rows = ['Ops', 'DB'].map((title, i) => ({ id: 8 + i, title, teamId: 2 }))
   console.log(await db.insert(jobs).values(rows).returning({ id: jobs.id }))
 } finally { await pool.end() }
@@ -57,23 +58,36 @@ After lessons 20–23, run `npx tsx src/restore.ts` only on this lab. It removes
 
 ## Many rows
 
+**Does inserting two rows require two network requests?**
+
 A single values array builds one multirow INSERT. Do not confuse a multirow statement with a driver batch of independent statements. Check adapter support before using a batch interface.[^1]
 
-## Chunk policy #level/mid
+## Chunk policy
+
+#level/mid **What determines the number of rows per chunk?**
 
 Count bound fields per row and measure payload size, latency, memory and lock duration. Wrapping chunks in one transaction gives all-or-nothing behavior but holds resources longer. Separate commits need checkpoints and repeatable keys.[^1]
 
-## Partial completion #level/senior
+## Partial completion
+
+#level/senior **An import disconnected after chunk eight. Is it safe to resume at nine?**
 
 Only with durable proof that eight committed. The response can be lost after commit. Record a chunk marker atomically with its writes or reconcile unique keys. The preview bulkInsert and bulkUpdate helpers have their own chunk and transaction policies. Verify cancellation and rollback before relying on them.[^1]
+
+## Estimate batch size
+
+#level/mid Estimate parameters for 500 rows with three supplied fields each. Then add a fourth supplied field.
+
+> [!example]- Compare your result
+> Roughly 1500 becomes 2000. Inspect the actual statement because defaults and SQL expressions may contribute different parameter counts.[^1]
 
 ## Check yourself
 
 > [!question]- Will empty input produce a useful insert?
 > Short-circuit it. There are no VALUES tuples to send.[^1]
 
-> [!question]- An import disconnected after chunk eight. Is it safe to resume at nine?
-> Only with durable proof that eight committed. The response can be lost after commit.[^1]
+> [!question]- Does inserting two rows require two network requests?
+> A single values array builds one multirow INSERT.[^1]
 
 ## Related
 

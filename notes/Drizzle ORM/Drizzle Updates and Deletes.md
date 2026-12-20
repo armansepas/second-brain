@@ -30,6 +30,7 @@ import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 import { eq, and } from 'drizzle-orm'
 try {
+  // Close once and report what changed.
   console.log(await db.update(jobs).set({ open: false })
     .where(and(eq(jobs.id, 3), eq(jobs.open, true))).returning({ id: jobs.id }))
   console.log(await db.delete(jobs).where(eq(jobs.id, 999)).returning())
@@ -41,23 +42,36 @@ try {
 
 ## Patch semantics
 
+**Does an undefined field erase the stored value?**
+
 Drizzle ignores undefined in a set object. An explicit null asks SQL to store null. Check column nullability and reject an empty patch before sending it. The open column cannot store null.[^1]
 
-## Lost edits #level/mid
+## Lost edits
+
+#level/mid **How do you stop an outdated edit overwriting a newer version?**
 
 Add the expected version to the update predicate and advance it in the same statement. An empty returning result signals that the full predicate failed. Missing, unauthorized and stale rows can all yield zero matches. Choose a disclosure policy before diagnosing further.[^1]
 
-## Destructive scope #level/senior
+## Destructive scope
+
+#level/senior **How can a bulk delete avoid removing every job if filters vanish?**
 
 Require a trusted team scope and reject missing selection criteria. Use a bounded primary-key selection for chunks. A count preview is useful but can change before deletion. Keep the final scope in the mutation. Review cascades and record returned keys when reconciliation matters.[^1]
+
+## Guard the close
+
+#level/mid Run the same close a second time. Then try a missing ID. Compare the two empty results.
+
+> [!example]- Compare your result
+> The mutation cannot tell already-closed and missing apart. Only add a second read if authorization and the API contract allow revealing that distinction.[^1]
 
 ## Check yourself
 
 > [!question]- What does a second close return?
 > No rows because open is already false.[^1]
 
-> [!question]- How can a bulk delete avoid removing every job if filters vanish?
-> Require a trusted team scope and reject missing selection criteria. Use a bounded primary-key selection for chunks.[^1]
+> [!question]- Does an undefined field erase the stored value?
+> Drizzle ignores undefined in a set object. An explicit null asks SQL to store null.[^1]
 
 ## Related
 

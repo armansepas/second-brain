@@ -36,6 +36,7 @@ import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 import { sql, eq, gt, and } from 'drizzle-orm'
 try {
+  // Claim the last slot.
   await db.transaction(async tx => {
     const rows = await tx.update(jobs).set({ slots: sql`${jobs.slots} - 1` })
       .where(and(eq(jobs.id, 1), eq(jobs.open, true), gt(jobs.slots, 0)))
@@ -76,23 +77,36 @@ Run this independent experiment with `npx tsx src/race.ts` after restoring the b
 
 ## Rollback
 
+**Does tx.rollback return a normal empty result?**
+
 It throws a rollback error, causing the transaction to abort unless handled at an appropriate boundary. Returning a value normally can commit earlier writes. Separate expected domain rejection from unexpected database errors in the caller.[^1]
 
-## Savepoints #level/mid
+## Savepoints
+
+#level/mid **What does a nested tx.transaction buy you?**
 
 A savepoint lets an inner failure roll back part of the work if the outer code handles it. An inner success is still subject to the outer commit. Do not use a second root connection to simulate nesting.[^1]
 
-## Contention #level/senior
+## Contention
+
+#level/senior **What should a serializable transaction retry after a serialization failure?**
 
 Repeat the complete decision, including reads, in a new transaction with bounded retries. PostgreSQL options include isolationLevel, accessMode and deferrable. Choose isolation for the invariant. Under read committed a guarded update rechecks a changed row. More complex cross-row rules can require constraints or stronger isolation.[^1]
+
+## Reason about the race
+
+#level/mid Draw both workers testing slots at one. Contrast a separate read and write with the guarded arithmetic update.
+
+> [!example]- Compare your result
+> With stale reads both workers could announce success. With the guard only one update returns a row. Give each application an idempotency key to handle client retries.[^1]
 
 ## Check yourself
 
 > [!question]- Will the database protect an email sent inside the callback?
 > No. External side effects need their own delivery and retry design.[^1]
 
-> [!question]- What should a serializable transaction retry after a serialization failure?
-> Repeat the complete decision, including reads, in a new transaction with bounded retries.[^1]
+> [!question]- Does tx.rollback return a normal empty result?
+> It throws a rollback error, causing the transaction to abort unless handled at an appropriate boundary.[^1]
 
 ## Related
 
