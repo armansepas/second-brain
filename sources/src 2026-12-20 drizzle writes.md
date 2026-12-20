@@ -37,15 +37,15 @@ Used in [[Drizzle Updates and Deletes]].
 
 - [update](https://orm.drizzle.team/docs/update) — “The object that you pass to `update` should have keys that match column names in your database schema.”
 - [delete](https://orm.drizzle.team/docs/delete) — “You can delete all rows in the table:”
-- [guides_toggling-a-boolean-field](https://orm.drizzle.team/docs/guides/toggling-a-boolean-field) — “Please note that there is no boolean type in MySQL and SQLite.”
+- [guides_toggling-a-boolean-field](https://orm.drizzle.team/docs/guides/toggling-a-boolean-field) — “To toggle a column value you can use `update().set()` method like below:”
 
 ### Drizzle Transactions
 
 Used in [[Drizzle Transactions]].
 
 - [transactions](https://orm.drizzle.team/docs/transactions) — “SQL transaction is a grouping of one or more SQL statements that interact with a database.”
-- [guides_decrementing-a-value](https://orm.drizzle.team/docs/guides/decrementing-a-value) — “Drizzle has simple and flexible API, which lets you easily create custom solutions.”
-- [guides_incrementing-a-value](https://orm.drizzle.team/docs/guides/incrementing-a-value) — “Drizzle has simple and flexible API, which lets you easily create custom solutions.”
+- [guides_decrementing-a-value](https://orm.drizzle.team/docs/guides/decrementing-a-value) — “counter: sql`${table.counter} - 1`,”
+- [guides_incrementing-a-value](https://orm.drizzle.team/docs/guides/incrementing-a-value) — “counter: sql`${table.counter} + 1`,”
 
 ### Drizzle Bulk Writes
 

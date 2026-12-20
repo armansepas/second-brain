@@ -28,7 +28,7 @@ Drizzle Team, [documentation](https://orm.drizzle.team/docs/overview), fetched 2
 
 Used in [[Drizzle Defining Relations]].
 
-- [relations-schema-declaration](https://orm.drizzle.team/docs/relations-schema-declaration) — “In the world of databases, especially relational databases, the concept of relations is absolutely fundamental.”
+- [relations-schema-declaration](https://orm.drizzle.team/docs/relations-schema-declaration) — “Many-to-many relationships are not directly implemented with foreign keys between the two main tables.”
 - [relations-v1-v2](https://orm.drizzle.team/docs/relations-v1-v2) — “This guide migrates Relational Queries v1 from `drizzle-orm@0.x` or early v1 betas to Relational Queries v2 in `drizzle-orm@rc`.”
 
 ### Drizzle Nested Queries

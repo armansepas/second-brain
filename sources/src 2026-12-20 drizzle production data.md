@@ -45,8 +45,8 @@ Used in [[Drizzle Runtime Validation]].
 
 Used in [[Drizzle Caching and Replicas]].
 
-- [cache](https://orm.drizzle.team/docs/cache) — “Drizzle sends every query straight to your database by default.”
-- [read-replicas](https://orm.drizzle.team/docs/read-replicas) — “If your project has read replica instances, use the `withReplicas()` function.”
+- [cache](https://orm.drizzle.team/docs/cache) — “If you want caching, you must opt in.”
+- [read-replicas](https://orm.drizzle.team/docs/read-replicas) — “The `db` instance sends every query to the primary instance, reads included.” (preview 1.0.0-rc.6, see [[Drizzle What Is New]] for stable routing)
 - [v0-v1-changes](https://orm.drizzle.team/docs/v0-v1-changes) — “In Relational Queries v2, omit an optional filter field or use `EmptyFilter` from `drizzle-orm/relations`.”
 
 ### Drizzle Serverless Performance

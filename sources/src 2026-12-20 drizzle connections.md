@@ -28,7 +28,7 @@ Drizzle Team, [documentation](https://orm.drizzle.team/docs/overview), fetched 2
 
 Used in [[Drizzle The ORM Mental Model]].
 
-- [overview](https://orm.drizzle.team/docs/overview) — “Drizzle ORM is a headless TypeScript ORM with a head.”
+- [overview](https://orm.drizzle.team/docs/overview) — “First and foremost, Drizzle is a library and a collection of complementary opt-in tools.”
 - [data-querying](https://orm.drizzle.team/docs/data-querying) — “Drizzle gives you a few ways for querying your database and it’s up to you to decide which one you’ll need in your next project.”
 
 ### Drizzle PostgreSQL Setup
@@ -37,8 +37,8 @@ Used in [[Drizzle PostgreSQL Setup]].
 
 - [connect-overview](https://orm.drizzle.team/docs/connect-overview) — “Use these PostgreSQL drivers and providers with Drizzle ORM.”
 - [get-started-postgresql](https://orm.drizzle.team/docs/get-started-postgresql) — “Drizzle has its own PostgreSQL driver, Drizzle Postgres.”
-- [get-started_postgresql-new](https://orm.drizzle.team/docs/get-started/postgresql-new) — “This is the basic file structure of the project.”
-- [get-started_postgresql-existing](https://orm.drizzle.team/docs/get-started/postgresql-existing) — “This is the basic file structure of the project.”
+- [get-started_postgresql-new](https://orm.drizzle.team/docs/get-started/postgresql-new) — “You can directly apply changes to your database using the `drizzle-kit push` command.”
+- [get-started_postgresql-existing](https://orm.drizzle.team/docs/get-started/postgresql-existing) — “Drizzle Kit provides a CLI command to introspect your database and generate a schema file with migrations.”
 
 ### Drizzle Connection Lifecycle
 

@@ -36,7 +36,7 @@ Used in [[Drizzle Schema Declarations]].
 Used in [[Drizzle PostgreSQL Column Types]].
 
 - [column-types](https://orm.drizzle.team/docs/column-types) — “If you’re expecting values above 2^31 but below 2^53, you can utilise `mode: 'number'` and deal with javascript number as opposed to bigint.”
-- [guides_empty-array-default-value](https://orm.drizzle.team/docs/guides/empty-array-default-value) — “MySQL doesn’t have an array data type, but you can use `json` data type for the same purpose.”
+- [guides_empty-array-default-value](https://orm.drizzle.team/docs/guides/empty-array-default-value) — “To set an empty array as a default value in PostgreSQL, you can use `sql` operator with `'{}'` or `ARRAY[]` syntax:”
 - [guides_point-datatype-psql](https://orm.drizzle.team/docs/guides/point-datatype-psql) — “PostgreSQL has a special datatype to store geometric data called `point`.”
 - [extensions](https://orm.drizzle.team/docs/extensions) — “Store your vectors with the rest of your data.”
 

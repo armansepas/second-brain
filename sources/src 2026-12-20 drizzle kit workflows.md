@@ -35,8 +35,8 @@ Used in [[Drizzle Kit Configuration]].
 
 Used in [[Drizzle Kit Generate and Migrate]].
 
-- [migrations](https://orm.drizzle.team/docs/migrations) — “There’re multiple production grade ways of managing database migrations.”
-- [drizzle-kit-generate](https://orm.drizzle.team/docs/drizzle-kit-generate) — “In case you need `generate` command to skip commutativity checks and bypass it, you can use `--ignore-conflicts`.”
+- [migrations](https://orm.drizzle.team/docs/migrations) — “**Database first** is when your database schema is a source of truth.”
+- [drizzle-kit-generate](https://orm.drizzle.team/docs/drizzle-kit-generate) — “`drizzle-kit generate` lets you generate SQL migrations based on your Drizzle schema upon declaration or on subsequent schema changes.”
 - [drizzle-kit-migrate](https://orm.drizzle.team/docs/drizzle-kit-migrate) — “Upon running migrations Drizzle Kit will persist records about successfully applied migrations in your database.”
 
 ### Drizzle Kit Push and Pull

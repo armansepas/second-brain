@@ -42,7 +42,7 @@ Used in [[Drizzle Schemas and Sequences]].
 
 Used in [[Drizzle Views]].
 
-- [views](https://orm.drizzle.team/docs/views) — “There’re several ways you can declare views with Drizzle ORM.”
+- [views](https://orm.drizzle.team/docs/views) — “You can declare views statements with an inline `query builder` syntax, with `standalone query builder` and with raw `sql` operators.”
 
 ### Drizzle Row Level Security
 
