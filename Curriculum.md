@@ -3,7 +3,7 @@ type: list
 status: verified
 sources: [me]
 created: 2026-11-29
-updated: 2026-12-01
+updated: 2026-12-20
 verified: 2026-11-29
 review_after:
 generated_by: "claude-opus-5-5 · high · Claude Code (T3 Code)"
@@ -34,6 +34,7 @@ tags: [plan]
 | React | ✅ | ⬜ | ⬜ |
 | Node Backend | ✅ | ⬜ | ⬜ |
 | SQL | ✅ | ⬜ | ⬜ |
+| [[_Drizzle ORM\|Drizzle ORM]] | ✅ | ⬜ | ⬜ |
 | pandas | ✅ | ⬜ | ⬜ |
 | Web Scraping | ✅ | ⬜ | ⬜ |
 | Code Quality | ✅ | ⬜ | ⬜ |
@@ -53,7 +54,7 @@ tags: [plan]
 | 1 (foundations) | Turborepo | none |
 | 2 | Next.js · TanStack Query · nuqs · Tailwind CSS · shadcn ui · Zustand · Sentry | React, TypeScript, Web Platform |
 | 2 | Hono · Better Auth · OpenTelemetry | Node Backend, Auth Concepts, Caching |
-| 2 | Drizzle ORM · PostgreSQL (19) | SQL |
+| 2 | PostgreSQL (19) | SQL |
 | 2 | AI SDK (v7, Anthropic provider) | Next.js, Zod |
 
 Folder names are exact: `notes/<Topic>/`, entry note `_<Topic>.md`. Each topic's scope and its job-board capstone slice are in the `TOPICS` / `WAVE1` / `WAVE2` arrays of `.agents/tools/curriculum/run1.workflow.js` (Turborepo and wave 2) and `run2.workflow.js` (Python, Programming Fundamentals).

@@ -78,3 +78,5 @@ Append-only. Newest entries at the bottom.
 - [2026-12-20] ingest | Rust board model → +5 lessons on slices, structs, enums, vectors and filtered search, +1 source, updated Rust map and journey
 - [2026-12-20] ingest | Rust lookup, errors and tests → +5 lessons, +1 source, updated Rust course map and navigation
 - [2026-12-20] ingest | RustJX 0.3.1 → +4 Rust lessons, +1 source, course map and navigation updated, verified /jobs HTML
+- [2026-12-20] enrich | Drizzle ORM + PostgreSQL 19 → +36 lessons, +12 sources, +2 maps, +1 release tracker (ORM 0.45.4, Kit 0.31.11, preview 1.0.0-rc.6)
+- [2026-12-20] interview | Drizzle ORM → +132 questions across 11 sets (33 easy, 33 medium, 33 hard, 33 expert), lessons added: [[_Drizzle ORM#Reading order]]

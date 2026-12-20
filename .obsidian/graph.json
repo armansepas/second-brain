@@ -230,6 +230,13 @@
         "a": 1,
         "rgb": 14376512
       }
+    },
+    {
+      "query": "path:\"notes/Drizzle ORM\"",
+      "color": {
+        "a": 1,
+        "rgb": 11849804
+      }
     }
   ],
   "collapse-display": true,
