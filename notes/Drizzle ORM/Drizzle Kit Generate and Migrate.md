@@ -43,27 +43,42 @@ npx drizzle-kit migrate
 
 ## Three records
 
+**Why commit SQL and snapshots together?**
+
 SQL describes the transition. Snapshots provide the next comparison base. The application declaration describes the desired end state. The database migration journal separately records what ran. Losing a local snapshot and deleting a database journal have different failure modes.[^1]
 
-## Rename or replace #level/mid
+## Rename or replace
+
+#level/mid **Kit asks whether a column was renamed. What evidence decides?**
 
 Check the intended business meaning and whether old values must survive. A drop and add can lose data. A rename preserves values but can break old clients. Inspect generated SQL and test an upgrade on populated rows.[^1]
 
-## Rolling deploy #level/senior
+## Rolling deploy
+
+#level/senior **How do you introduce a required column without breaking old instances?**
 
 Expand with a compatible field or default, deploy compatible writers, backfill in bounded batches, verify, then enforce the constraint. Contract only after old code is gone. Keep one deployment owner for migration execution. A journal does not guarantee low lock time or reversible data changes.[^1]
 
-## Failed deployment #level/senior
+## Failed deployment
+
+#level/senior **A migration stopped after an error. Is it safe to run again immediately?**
 
 Inspect transaction boundaries, actual catalog state and recorded history before deciding. Operations outside a transaction may already have changed state. Rehearse a forward repair on a copy and ensure the next run cannot duplicate a data change.[^1]
+
+## Review historical rows
+
+#level/mid Plan a transition from nullable slots to required slots on a populated table.
+
+> [!example]- Compare your result
+> Count nulls, choose a business default, batch the repair and verify zero nulls before enforcing. A default alone affects later inserts.[^1]
 
 ## Check yourself
 
 > [!question]- Does generate discover a manual change in production?
 > No. Its comparison uses the previous local snapshot.[^1]
 
-> [!question]- A migration stopped after an error. Is it safe to run again immediately?
-> Inspect transaction boundaries, actual catalog state and recorded history before deciding.[^1]
+> [!question]- Why commit SQL and snapshots together?
+> SQL describes the transition. Snapshots provide the next comparison base. The application declaration describes the desired end state.[^1]
 
 ## Related
 

@@ -52,27 +52,42 @@ npx drizzle-kit export
 
 ## Two inputs
 
+**Can you generate SQL with no production URL?**
+
 Generation needs the model, dialect and previous snapshots. It does not need to contact production. Configuration code can itself demand a URL. Keep pure generation independent of runtime connection initialization. Check scripts before running them in CI.[^1]
 
-## Scope filters #level/mid
+## Scope filters
+
+#level/mid **How do you avoid managing unrelated tables?**
 
 Specify schemaFilter and tablesFilter where supported. Inspect extension-owned objects and use extensionsFilters for supported exclusions. The declaration path, database namespaces and live object filters serve different purposes. Verify defaults again when upgrading to the preview, especially expanded schema scope.[^1]
 
-## Environments #level/senior
+## Environments
+
+#level/senior **What should vary between staging and production?**
 
 Usually credentials and deployment controls. Promote the same reviewed SQL history to both. Use --config for separate files. Review migrations.table and migrations.schema before changing the journal. Casing, breakpoints, introspection options, role management and driver overrides can alter generated output or deployment behavior.[^1]
 
-## Namespace changes #level/senior
+## Namespace changes
+
+#level/senior **Why review schemaFilter before upgrading Kit?**
 
 The RC can manage more schemas by default than the stable workflow expected. Explicitly scope the intended namespaces and compare the diff against a disposable clone. A larger discovery set can introduce changes outside the job board.[^1]
+
+## Read configuration aloud
+
+#level/mid Identify the files, target database, migration history and excluded objects before running a command.
+
+> [!example]- Compare your result
+> For the lab these are src/schema.ts, the URL in this shell, ./drizzle and the selected PostgreSQL scope. Never infer the environment from a filename alone.[^1]
 
 ## Check yourself
 
 > [!question]- Which setting points at the TypeScript model?
 > schema. The database namespace filter is called schemaFilter.[^1]
 
-> [!question]- Why review schemaFilter before upgrading Kit?
-> The RC can manage more schemas by default than the stable workflow expected.[^1]
+> [!question]- Can you generate SQL with no production URL?
+> Generation needs the model, dialect and previous snapshots. It does not need to contact production.[^1]
 
 ## Related
 

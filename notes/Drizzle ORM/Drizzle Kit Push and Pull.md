@@ -52,27 +52,42 @@ from pg_constraint where conrelid = 'jobs'::regclass;
 
 ## Direction
 
+**What does push leave out of a normal generated workflow?**
+
 It can change the live schema without producing a reviewed, replayable migration chain. Use a disposable branch database for iteration. Reconcile the final model with versioned history before promoting anything.[^1]
 
-## Catalog review #level/mid
+## Catalog review
+
+#level/mid **What would you compare after pulling a legacy schema?**
 
 Compare columns, defaults, constraint ordering, foreign keys, indexes, views and policies with the original catalog. Check identifier casing and unsupported expressions manually. Review reconstructed relations and avoid assuming they encode application authorization.[^1]
 
-## Suspicious diff #level/senior
+## Suspicious diff
+
+#level/senior **A push wants to truncate a table for a constraint you believe exists. What now?**
 
 Stop before confirmation. Inspect pg_get_constraintdef and index definitions against both the pulled and original declarations. Reproduce on a copy. Check the actual data for violations. A different column order can change index utility even when uniqueness covers the same pairs. Never assume a destructive prompt is harmless.[^1]
 
-## Adoption #level/senior
+## Adoption
+
+#level/senior **How should the first pull be treated when onboarding an existing service?**
 
 Keep generated baseline artifacts for review and decide how the existing deployment will be recognized. Test initialization on an empty database and adoption on a populated copy separately. Avoid blindly marking pending migrations applied.[^1]
+
+## Diff three representations
+
+#level/mid Compare catalog columns, the declared unique pair and the output of pull in a separate folder.
+
+> [!example]- Compare your result
+> Record both order and membership. Check whether another index depends on that order. Decline any truncation until the difference has a verified explanation.[^1]
 
 ## Check yourself
 
 > [!question]- Does pulling a schema copy the job rows?
 > No. It describes database objects.[^1]
 
-> [!question]- How should the first pull be treated when onboarding an existing service?
-> Keep generated baseline artifacts for review and decide how the existing deployment will be recognized.[^1]
+> [!question]- What does push leave out of a normal generated workflow?
+> It can change the live schema without producing a reviewed, replayable migration chain.[^1]
 
 ## Related
 
