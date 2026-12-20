@@ -30,6 +30,7 @@ import { db, pool } from './db.ts'
 import { jobs, teams } from './schema.ts'
 import { eq, count } from 'drizzle-orm'
 try {
+  // Count zero correctly.
   console.log(await db.select({ team: teams.name, n: count(jobs.id) })
     .from(teams).leftJoin(jobs, eq(teams.id, jobs.teamId))
     .groupBy(teams.id).having(eq(count(jobs.id), 0)))
@@ -41,35 +42,54 @@ try {
 
 ## Counting
 
+**What does count(*) measure after a left join?**
+
 It counts output rows, including a placeholder for an unmatched parent. count(jobs.id) skips the null child. Use the latter for actual matches.[^1]
 
-## Filtering #level/mid
+## Filtering
+
+#level/mid **Where does a minimum listing count belong?**
 
 Use HAVING after grouping because the count is a group result. WHERE eliminates individual rows first. Put eligibility in the join condition when groups with zero eligible children must remain.[^1]
 
-## Aggregate choice #level/mid
+## Aggregate choice
+
+#level/mid **How would you report total slots and the largest listing?**
 
 Use sum for the total and max for the largest. min and avg answer the corresponding lower bound and mean. Decide whether an empty sum should remain null or be displayed as zero. Inspect numeric result types before calculating in JavaScript.[^1]
 
-## Separate count #level/senior
+## Separate count
+
+#level/senior **When does db.$count simplify a report?**
 
 It gives a scalar count of a table with an optional filter and can be used as a subquery. For many teams avoid awaiting one count per team. Compare a correlated count in one statement with grouped aggregation.[^1]
 
-## Fan-out #level/senior
+## Fan-out
+
+#level/senior **How can another join inflate slot totals even if countDistinct fixes the job count?**
 
 Each job’s slots repeat for every matching secondary row. Sum before joining the extra dimension. sumDistinct on the slot value loses legitimate equal values from different jobs.[^1]
 
-## Precision #level/senior
+## Precision
+
+#level/senior **Why can a huge count look plausible yet be wrong in JavaScript?**
 
 PostgreSQL count returns a large integer. Convenience number mapping has a finite safe range. Preserve a text or bigint representation when exact large values matter. sql<number> only declares a type. It cannot perform decoding.[^1]
+
+## Change the metric
+
+#level/mid Count open jobs for every team, including teams with zero, and compare with counting all jobs.
+
+> [!example]- Compare your result
+> Keep eligibility in ON and remove HAVING. Core drops from three to two. Design stays zero. A WHERE filter would lose Design.[^1]
 
 ## Check yourself
 
 > [!question]- What happens if you remove HAVING?
 > Both groups survive. Expect Core 3 and Design 0 in unspecified order.[^1]
 
-> [!question]- Why can a huge count look plausible yet be wrong in JavaScript?
-> PostgreSQL count returns a large integer. Convenience number mapping has a finite safe range.[^1]
+> [!question]- What does count(*) measure after a left join?
+> It counts output rows, including a placeholder for an unmatched parent.[^1]
 
 ## Related
 
