@@ -23,6 +23,8 @@ Use pgTable with the physical table name and an object of column builders. Expor
 
 ## The shared schema
 
+Save this file for [[Drizzle PostgreSQL Setup]]. It defines both tables. The final two declarations make the navigation paths available to the relational query API.[^1]
+
 > [!example]- src/schema.ts
 > ```ts
 > import { relations } from 'drizzle-orm'
@@ -59,6 +61,7 @@ Use [[Drizzle PostgreSQL Setup]]. Save this as `src/4.ts` and run `npx tsx src/4
 import { db, pool } from './db.ts'
 import { jobs } from './schema.ts'
 try {
+  // A field has two names.
   type NewJob = typeof jobs.$inferInsert
   const draft: NewJob = { id: 8, teamId: 1, title: 'Writer' }
   const plan = db.insert(jobs).values(draft).returning().toSQL()
@@ -71,23 +74,36 @@ try {
 
 ## Two models
 
+**Why can an insert omit open while a selected job has a Boolean?**
+
 Use typeof jobs.$inferInsert for the write shape and typeof jobs.$inferSelect for a complete read. A non-null column with a database default can be omitted when inserting. A partial projection still has its own narrower result type.[^1]
 
-## Naming policy #level/mid
+## Naming policy
+
+#level/mid **Which name belongs in values, teamId or team_id?**
 
 Use the TypeScript key teamId. The builder resolves it to team_id. With an inferred snake_case policy align Kit and the runtime. Inspect a diff before changing casing on an existing table because physical names may change.[^1]
 
-## Discovery #level/senior
+## Discovery
+
+#level/senior **Kit generated a drop for a table still used by the app. What should you inspect?**
 
 Check schema globs, named exports and the selected config before applying anything. A table reachable by runtime imports can be absent from Kit’s model. For multi-file schemas verify the complete export set against the previous snapshot.[^1]
+
+## Inspect the write type
+
+#level/mid Remove teamId from the draft and run the compiler. Then restore it and omit open.
+
+> [!example]- Compare your result
+> The first edit loses a required key. The second still compiles because open has a default. Keep explicit IDs in this fixture.[^1]
 
 ## Check yourself
 
 > [!question]- Could you omit title from the draft?
 > No. It is required and has no default.[^1]
 
-> [!question]- Kit generated a drop for a table still used by the app. What should you inspect?
-> Check schema globs, named exports and the selected config before applying anything.[^1]
+> [!question]- Why can an insert omit open while a selected job has a Boolean?
+> Use typeof jobs.$inferInsert for the write shape and typeof jobs.$inferSelect for a complete read.[^1]
 
 ## Related
 

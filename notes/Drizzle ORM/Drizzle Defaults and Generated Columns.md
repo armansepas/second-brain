@@ -36,6 +36,7 @@ import { db, pool } from './db.ts'
 import { sql } from 'drizzle-orm'
 import { pgTable, timestamp, text } from 'drizzle-orm/pg-core'
 try {
+  // Decide who computes the value.
   const search = pgTable('search', {
     title: text().notNull(),
     slug: text().generatedAlwaysAs(sql`lower(title)`),
@@ -50,23 +51,36 @@ try {
 
 ## Three clocks
 
+**When should you use a database default instead of $defaultFn?**
+
 Use a database default when every writer must receive the same behavior. $defaultFn and $onUpdateFn are ORM runtime hooks. They do not install database triggers. A direct SQL writer bypasses them.[^1]
 
-## Identity policy #level/mid
+## Identity policy
+
+#level/mid **How do always and by-default identity differ when importing old IDs?**
 
 A by-default identity accepts an explicit value. An always identity normally rejects it unless explicitly overridden. Use generatedAlwaysAsIdentity or generatedByDefaultAsIdentity on supported integer builders. Check the underlying sequence after an explicit-ID import to avoid later collisions.[^1]
 
-## Derived search #level/senior
+## Derived search
+
+#level/senior **Why might a generated search expression be rejected?**
 
 A stored generation expression needs permitted immutable operations on the current row. Inspect generated SQL and function volatility. A same-row normalization may fit. A changing lookup from another table needs a query, maintained projection or separate refresh strategy.[^1]
+
+## Trace an update
+
+#level/mid Change a row’s title from QA to Test. Compare the generated value, creation timestamp and an ORM-only update hook under a direct SQL edit.
+
+> [!example]- Compare your result
+> The generated expression sees the new title. Creation time stays fixed. An ORM-only hook cannot run on a direct database edit.[^1]
 
 ## Check yourself
 
 > [!question]- Does the sample turn spaces into hyphens?
 > No. The expression only lowercases title.[^1]
 
-> [!question]- Why might a generated search expression be rejected?
-> A stored generation expression needs permitted immutable operations on the current row.[^1]
+> [!question]- When should you use a database default instead of $defaultFn?
+> Use a database default when every writer must receive the same behavior.[^1]
 
 ## Related
 

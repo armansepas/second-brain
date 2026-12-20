@@ -29,6 +29,7 @@ Use [[Drizzle PostgreSQL Setup]]. Save this as `src/5.ts` and run `npx tsx src/5
 import { db, pool } from './db.ts'
 import { pgTable, numeric, bigint, timestamp, text } from 'drizzle-orm/pg-core'
 try {
+  // Pay without rounding surprises.
   const pay = pgTable('pay', {
     amount: numeric({ precision: 12, scale: 2 }).notNull(),
     cents: bigint({ mode: 'bigint' }),
@@ -44,23 +45,36 @@ try {
 
 ## Time and arrays
 
+**Which type fits a posted instant and which fits an application deadline date?**
+
 Use timestamp with time zone for an instant and date for a calendar day. Date mode yields JavaScript Date where supported. String mode leaves parsing to you. Time and interval model clock values and durations. A PostgreSQL array groups same-type values. An empty array and SQL NULL carry different meanings.[^1]
 
-## Range and representation #level/mid
+## Range and representation
+
+#level/mid **Why does the identifier 9007199254740993 break a number-based client?**
 
 It exceeds JavaScript’s safe integer range. Use bigint mode or transport decimal strings. Test round trips at the boundary, including JSON serialization. BigInt needs an explicit JSON representation. Decimal money also needs a deliberate scale and rounding policy.[^1]
 
-## Specialized fields #level/senior
+## Specialized fields
+
+#level/senior **Does a typed JSONB preferences object enforce the shape of every stored document?**
 
 No. $type narrows TypeScript usage, while runtime validation and database checks protect other writers. Choose jsonb for queryable documents, normalized tables for keys and joins, pgEnum for a database vocabulary and text enum hints for inference only. UUID, inet/cidr, MAC addresses, point and line carry specialized semantics. Check installed exports before copying newer binary or extension types.[^1]
+
+## Choose a representation
+
+#level/mid Compare titles, integer cents, fractional salaries and a tag list. Decide which operations belong in SQL and which in the client.
+
+> [!example]- Compare your result
+> Use integer comparisons for small exact counts. Keep decimal strings until conversion is deliberate. For an empty text array default use an explicitly typed empty array such as ARRAY[]::text[].[^1]
 
 ## Check yourself
 
 > [!question]- Can a numeric column alone prevent JavaScript rounding?
 > No. Keep exact decimal strings or an exact arithmetic representation across the application boundary.[^1]
 
-> [!question]- Does a typed JSONB preferences object enforce the shape of every stored document?
-> No. $type narrows TypeScript usage, while runtime validation and database checks protect other writers.[^1]
+> [!question]- Which type fits a posted instant and which fits an application deadline date?
+> Use timestamp with time zone for an instant and date for a calendar day.[^1]
 
 ## Related
 

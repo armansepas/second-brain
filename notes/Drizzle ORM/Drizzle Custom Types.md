@@ -29,6 +29,7 @@ Use [[Drizzle PostgreSQL Setup]]. Save this as `src/7.ts` and run `npx tsx src/7
 import { db, pool } from './db.ts'
 import { pgTable, numeric, bigint, customType } from 'drizzle-orm/pg-core'
 try {
+  // Own the conversion boundary.
   const price = customType<{ data: bigint, driverData: string }>({
     dataType: () => 'numeric(20,0)',
     toDriver: v => v.toString(),
@@ -44,23 +45,36 @@ try {
 
 ## One conversion
 
+**Which function runs when sending a custom value to the driver?**
+
 toDriver converts the application value to the agreed wire representation. fromDriver handles the opposite direction. A type assertion alone performs neither conversion.[^1]
 
-## Configurable types #level/mid
+## Configurable types
+
+#level/mid **How do you vary a custom type’s length across columns?**
 
 Declare a config type and read it in dataType(config). Use configRequired when omission is invalid. Validate the configured length before constructing type SQL. The declared notNull and default flags must agree with the actual builder behavior.[^1]
 
-## Driver changes #level/senior
+## Driver changes
+
+#level/senior **A driver upgrade now returns a parsed value. What must you retest?**
 
 Test actual driver results and ORM reads separately. A decoder expecting text can fail on an already parsed value. Compare prepared, ordinary and raw queries. RC codecs introduce cast and normalization stages. Audit driver overrides before retaining an older workaround.[^1]
+
+## Prove a round trip
+
+#level/mid Encode a value just above the safe integer range. Compare the bound value with the original decimal spelling before decoding it.
+
+> [!example]- Compare your result
+> The string should match digit for digit. The printed insert proves only one direction. Test a real read back for each supported driver before shipping.[^1]
 
 ## Check yourself
 
 > [!question]- What if toDriver uses Number first?
 > Precision can already be lost before serialization.[^1]
 
-> [!question]- A driver upgrade now returns a parsed value. What must you retest?
-> Test actual driver results and ORM reads separately. A decoder expecting text can fail on an already parsed value.[^1]
+> [!question]- Which function runs when sending a custom value to the driver?
+> toDriver converts the application value to the agreed wire representation.[^1]
 
 ## Related
 
