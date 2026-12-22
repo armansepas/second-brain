@@ -49,7 +49,9 @@ If there are no alerts, precision has denominator zero. If there are no actual p
 
 ## Move the threshold
 
-#level/mid > [!ai] Experiment
+#level/mid Compare alerts at two cutoffs on the same listings.[^1]
+
+> [!ai] Experiment
 > Save `ai_evaluation_and_bias.py` to compare two queues on a six-listing validation sample. Each pair contains a score and an observed label.
 
 ```python
