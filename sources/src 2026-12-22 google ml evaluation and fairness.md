@@ -14,13 +14,15 @@ tags: [ai-fundamentals, source]
 
 # src 2026-12-22 google ml evaluation and fairness
 
-Choose metrics that count the errors that matter. ROC compares thresholds while precision describes a particular queue.  
-Averages can obscure uneven error rates across populations.  
+Choose metrics that count the errors that matter. ROC compares thresholds while precision describes a particular queue.
+
+Averages can obscure uneven error rates across populations.
+
 Selection, reporting and historical patterns can bias observed labels before any model is trained.
 
 ## Origin and key quotes
 
-Retrieved 2026-12-22. Each link names its publisher and page revision where available. Google’s courses and the NIST handbook page have no numbered release here. The scikit-learn references identify their documentation version.
+Retrieved 2026-12-22. Google’s course pages have no numbered release. Dates below identify the revisions when available.
 
 - [Classification: Accuracy, recall, precision, and related metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall) · Google Developers · 2026-01-12
   - “All of the metrics in this section are calculated at a single fixed threshold, and change when the threshold changes.”

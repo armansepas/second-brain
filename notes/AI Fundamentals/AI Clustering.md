@@ -38,9 +38,9 @@ flowchart TB
 ```
 *Repeat until the grouping stabilizes or a stopping limit is reached. Different starts can lead to different results.*[^1]
 
-## Measure what improved #level/mid
+## Measure what improved
 
-**Inertia** is the sum of squared distances to assigned centers. For one feature, write it as $J=\sum_i(x_i-c_{a_i})^2$, where $a_i$ is the group of listing $i$ and $c_{a_i}$ its center. The first assignment costs $0+4+0+4=8$. Moving the centers lowers it to $1+1+1+1=4$.[^1]
+#level/mid **Inertia** is the sum of squared distances to assigned centers. For one feature, write it as $J=\sum_i(x_i-c_{a_i})^2$, where $a_i$ is the group of listing $i$ and $c_{a_i}$ its center. The first assignment costs $0+4+0+4=8$. Moving the centers lowers it to $1+1+1+1=4$.[^1]
 
 With centers fixed, choosing the nearest minimizes each term separately. With an assignment fixed, its mean minimizes the sum of squares. For the pair 1 and 3, $(1-c)^2+(3-c)^2=2(c-2)^2+2$. No choice beats $c=2$.[^1]
 
@@ -64,15 +64,15 @@ print(centers, groups)
 
 Expect `[2.0, 10.0] [[1, 3], [9, 11]]`. Change 11 to 99. The first centers now assign 9 and 99 together. Their mean moves to 54, so 9 switches groups. One extreme observation changes the grouping of another point.[^1]
 
-## Challenge the distance #level/senior
+## Challenge the distance
 
-For two coordinates the squared distance is $(x_1-c_1)^2+(x_2-c_2)^2$. A difference of 100 page views contributes 10,000 while two additional requirements contribute 4. Raw units silently choose which difference dominates.[^1]
+#level/senior For two coordinates the squared distance is $(x_1-c_1)^2+(x_2-c_2)^2$. A difference of 100 page views contributes 10,000 while two additional requirements contribute 4. Raw units silently choose which difference dominates.[^1]
 
 Standardizing each feature as $(x-\mu)/s$ subtracts its training mean and divides by its standard deviation, a measure of spread. Drop constant coordinates to avoid division by zero. Reuse the fitted statistics for new inputs. Equalizing scales still leaves the question of which dimensions are useful.[^1][^2]
 
-## Pick a useful grouping #level/senior
+## Pick a useful grouping
 
-At $k=4$ each count can be its own center. Inertia becomes zero and the recruiter gets no compression. Compare more than one start for each $k$, inspect group sizes and examples, and check whether the groups support a real browsing decision. A stable assignment can still be a local solution.[^1]
+#level/senior At $k=4$ each count can be its own center. Inertia becomes zero and the recruiter gets no compression. Compare more than one start for each $k$, inspect group sizes and examples, and check whether the groups support a real browsing decision. A stable assignment can still be a local solution.[^1]
 
 K-means favors compact groups. A ring around a dense central group illustrates the problem. With two distinct centers, “closer to A than B” cuts the plane along a straight boundary. It cannot place an entire ring on one side while isolating the middle on the other.[^1]
 

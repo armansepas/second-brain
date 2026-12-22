@@ -43,9 +43,9 @@ flowchart TB
 ```
 *The threshold belongs to the alert rule. A different threshold leaves the model score unchanged.*[^1]
 
-## Price a confident mistake #level/mid
+## Price a confident mistake
 
-**Odds** compare the chance of an event to the chance of its opposite. Rearranging the sigmoid gives $p/(1-p)=e^z$. Taking the natural logarithm, the inverse of exponentiation by $e$, recovers $z=\ln(p/(1-p))$. One extra requirement here multiplies the odds by $e$.[^1]
+#level/mid **Odds** compare the chance of an event to the chance of its opposite. Rearranging the sigmoid gives $p/(1-p)=e^z$. Taking the natural logarithm, the inverse of exponentiation by $e$, recovers $z=\ln(p/(1-p))$. One extra requirement here multiplies the odds by $e$.[^1]
 
 Training commonly minimizes average **log loss**. For one row, $\ell=-[y\ln p+(1-y)\ln(1-p)]$. A positive row leaves only $-\ln p$. A negative one leaves $-\ln(1-p)$. Both penalize assigning very little probability to the answer that happened.[^1]
 
@@ -62,14 +62,14 @@ print(alerts, losses)
 
 Expect `[True, False] [0.313, 1.313]`. Raising the threshold to 0.8 suppresses the alert. The two losses describe alternative true outcomes for that same listing. If the event occurred, a model that assigned it 0.01 would incur about 4.605 loss.[^1]
 
-## Choose an alert policy #level/senior
+## Choose an alert policy
 
-An **alert threshold** is a cutoff on $p$. Here equality triggers an alert. Explicitly test 0.5 at a cutoff of 0.5, since a strict greater-than comparison would route it differently. Raising the cutoff on fixed scores can remove both useful alerts and false alarms.[^1][^2]
+#level/senior An **alert threshold** is a cutoff on $p$. Here equality triggers an alert. Explicitly test 0.5 at a cutoff of 0.5, since a strict greater-than comparison would route it differently. Raising the cutoff on fixed scores can remove both useful alerts and false alarms.[^1][^2]
 
 > [!ai] Make the cost assumption visible
 > In a toy policy, a false alarm costs one unit, a missed event costs four, and correct actions cost zero. If $p$ represents the actual event chance, alerting costs $1-p$ in expectation and silence costs $4p$. Alert when $1-p\le4p$, or $p\ge0.2$.
 >
-> Inspect outcomes among listings near 0.2. If two in ten rarely experience the event there, the cost calculation rests on a weak probability estimate. Check actual workload and errors on validation data before committing to a cutoff.
+> Inspect outcomes among listings near 0.2. If the observed share is far from two in ten, the cost calculation rests on a weak probability estimate. Check actual workload and errors on validation data before committing to a cutoff.
 
 **Separation** can make fitting deceptive. With these labels, a score $z=c(x-2.5)$ classifies every training row correctly for any $c>0$. Raising $c$ pushes the probabilities closer to 0 and 1 and keeps reducing log loss. Penalizing large weights or stopping early can limit this effect.[^1]
 

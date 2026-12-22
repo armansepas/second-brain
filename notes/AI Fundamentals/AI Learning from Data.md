@@ -70,15 +70,15 @@ print(sum(flat) / len(later), sum(line) / len(later))
 
 The output is `1.5 0.5` applications per listing. The constant misses by 1 and 2. The rule misses by 1 and 0. Two outcomes illustrate the calculation. They give little evidence about next month’s traffic.[^2]
 
-## Check the target #level/mid
+## Check the target
 
-A **proxy** is an observable stand-in for something harder to measure. Clicks can arrive sooner than applications. A misleading title might raise clicks while completions fall. Measuring clicks perfectly could still give the recruiter a poor staffing estimate.[^1]
+#level/mid A **proxy** is an observable stand-in for something harder to measure. Clicks can arrive sooner than applications. A misleading title might raise clicks while completions fall. Measuring clicks perfectly could still give the recruiter a poor staffing estimate.[^1]
 
 **Label leakage** occurs when features expose information unavailable at prediction time. First-week page views might predict applications well in a historical table. A newly published listing has no such history. To use those views legitimately, change the decision time and define the remaining forecast window.[^2]
 
-## Audit who appears #level/senior
+## Audit who appears
 
-Suppose every training row comes from promoted engineering listings. More rows from that channel reduce neither the missing coverage of unpromoted jobs nor the missing coverage of other roles. Separate performance by promotion status and role before extending the forecast to them.[^1][^2]
+#level/senior Suppose every training row comes from promoted engineering listings. More rows from that channel still leave unpromoted jobs and other roles unrepresented. Separate performance by promotion status and role before extending the forecast to them.[^1][^2]
 
 > [!ai] Try breaking it
 > Replace the later outcomes with 6 and 6. The constant now wins. Keep this result separate from evidence collected on real future listings.

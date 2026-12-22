@@ -14,13 +14,15 @@ tags: [ai-fundamentals, source]
 
 # src 2026-12-22 google ml framing and regression
 
-A supervised example pairs known inputs with a target. A measurable proxy may miss the outcome people actually care about.  
-Least squares fits a numeric prediction by minimizing squared residuals. NIST gives the closed form for one predictor.  
+A supervised example pairs known inputs with a target. A measurable proxy may miss the outcome people actually care about.
+
+Least squares fits a numeric prediction by minimizing squared residuals. NIST gives the closed form for one predictor.
+
 Logistic regression maps a linear score into a probability. A threshold determines the resulting action.
 
 ## Origin and key quotes
 
-Retrieved 2026-12-22. Each link names its publisher and page revision where available. Google’s courses and the NIST handbook page have no numbered release here. The scikit-learn references identify their documentation version.
+Retrieved 2026-12-22. Google’s course pages have no numbered release. Dates below identify the revisions when available.
 
 - [What is Machine Learning?](https://developers.google.com/machine-learning/intro-to-ml/what-is-ml) · Google Developers · 2026-01-27
   - “Two of the most common use cases for supervised learning are regression and classification.”

@@ -67,7 +67,7 @@ questions: 12
 >
 > **Why** — The exponential at zero is one. A strict greater-than check would reverse the action at exactly that score.
 >
-> **Learn it** — [[AI Logistic Classification#Turn a count into an event]]
+> **Learn it** — [[AI Logistic Classification#Turn a count into an event]] · [[AI Logistic Classification#Choose an alert policy]]
 
 ### Q6 · medium · The counts are 1, 3, 9 and 11. Start centers at 1 and 9. Where are they after one update? #level/mid
 
@@ -87,7 +87,7 @@ questions: 12
 >
 > **Why** — A title can attract more clicks while discouraging completions. An easier label can change the objective.
 >
-> **Learn it** — [[AI Learning from Data#Check the target #level/mid]]
+> **Learn it** — [[AI Learning from Data#Check the target]]
 
 ### Q8 · hard · Why does fitting fail if all listings have two requirements, even with thousands of rows? #level/senior
 
@@ -96,7 +96,7 @@ questions: 12
 >
 > **Why** — All centered inputs equal zero, so the slope formula divides by zero. Collect variation in requirements or use a constant prediction.
 >
-> **Learn it** — [[AI Linear Regression#Find the line from scratch #level/mid]]
+> **Learn it** — [[AI Linear Regression#Find the line from scratch]]
 
 ### Q9 · hard · Adding page views overwhelms requirement counts in a clustering model. What would you test first? #level/senior
 
@@ -105,7 +105,7 @@ questions: 12
 >
 > **Why** — A difference of 100 contributes 10,000 versus 4 for a difference of two. Standardization changes that weighting, so inspect actual group members after the change.
 >
-> **Learn it** — [[AI Clustering#Challenge the distance #level/senior]]
+> **Learn it** — [[AI Clustering#Challenge the distance]]
 
 ## Expert
 
@@ -116,7 +116,7 @@ questions: 12
 >
 > **Why** — For the labels 0, 0, 1 at inputs 1, 2, 3, any positive multiplier of $x-2.5$ separates the rows. Compare regularization or earlier stopping on validation.
 >
-> **Learn it** — [[AI Logistic Classification#Choose an alert policy #level/senior]]
+> **Learn it** — [[AI Logistic Classification#Choose an alert policy]]
 
 ### Q11 · expert · When would a cutoff of 0.2 be justified for a low-response alert? #level/senior
 
@@ -125,7 +125,7 @@ questions: 12
 >
 > **Why** — Compare $4p$ for silence to $1-p$ for an alert. They tie at 0.2. If observed event rates disagree with the scores, reevaluate actual costs before deploying.
 >
-> **Learn it** — [[AI Logistic Classification#Choose an alert policy #level/senior]]
+> **Learn it** — [[AI Logistic Classification#Choose an alert policy]]
 
 ### Q12 · expert · A proposal gives each listing its own cluster and achieves zero inertia. How do you judge it? #level/senior
 
@@ -134,7 +134,7 @@ questions: 12
 >
 > **Why** — More centers can reduce inertia without improving navigation. Compare representative members, group sizes and consistency across starts at useful group counts.
 >
-> **Learn it** — [[AI Clustering#Pick a useful grouping #level/senior]]
+> **Learn it** — [[AI Clustering#Pick a useful grouping]]
 
 ## Related
 

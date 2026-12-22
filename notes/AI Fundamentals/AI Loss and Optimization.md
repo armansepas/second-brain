@@ -66,18 +66,18 @@ print([trace(rate) for rate in (0.25, 1.0, 1.5)])
 
 Expect `[[0.0, 3.0, 4.5, 5.25], [0.0, 12.0, 0.0, 12.0], [0.0, 18.0, -18.0, 54.0]]`. The first run closes half the gap per update. The second bounces between 0 and 12. The third doubles its distance from the optimum every step. Even a bowl-shaped loss needs a sensible learning rate.[^1]
 
-## Give each parameter a slope #level/mid
+## Give each parameter a slope
 
-For $\hat y_i=b+wx_i$, a change $h$ to $w$ changes prediction $i$ by $hx_i$. Expanding $(r_i+hx_i)^2$ as above gives the weight slope. For $b$, every prediction moves by $h$. The **gradient** collects the two slopes at one parameter setting.[^1][^2]
+#level/mid For $\hat y_i=b+wx_i$, a change $h$ to $w$ changes prediction $i$ by $hx_i$. Expanding $(r_i+hx_i)^2$ as above gives the weight slope. For $b$, every prediction moves by $h$. The **gradient** collects the two slopes at one parameter setting.[^1][^2]
 
 $$\frac{\partial L}{\partial b}=\frac2n\sum_i r_i,\qquad
 \frac{\partial L}{\partial w}=\frac2n\sum_i r_i x_i.$$
 
 With inputs 1, 2, 3 and both parameters zero, the slopes are $-12$ and $-2(8+14+9)/3=-62/3$. Compute both before changing either parameter. Rescaling a feature changes its slope, so a rate that worked in one unit can become unstable in another.[^1]
 
-## Budget updates #level/senior
+## Budget updates
 
-A **batch** is the group used for one update. Full-batch descent uses all rows. Stochastic descent can use one. Mini-batches compromise between frequent, noisy estimates and more expensive averages. An **epoch** is a full pass through the data.[^1]
+#level/senior A **batch** is the group used for one update. Full-batch descent uses all rows. Stochastic descent can use one. Mini-batches compromise between frequent, noisy estimates and more expensive averages. An **epoch** is a full pass through the data.[^1]
 
 For 100 rows divided into batches of 10, five epochs give 50 updates. With batches of 100 the same five passes give five updates. Log both counts when comparing runs. The rate, batch size and epoch budget are **hyperparameters** chosen outside the fitted weights.[^1]
 

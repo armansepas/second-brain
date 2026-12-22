@@ -67,7 +67,7 @@ questions: 12
 >
 > **Why** — Each pass has ten batches. Increasing the batch size to 100 gives only five updates over the same number of passes.
 >
-> **Learn it** — [[AI Loss and Optimization#Budget updates #level/senior]]
+> **Learn it** — [[AI Loss and Optimization#Budget updates]]
 
 ### Q6 · medium · A classifier scores 90% accuracy on 100 listings with ten positives. Can it miss every positive? #level/mid
 
@@ -87,7 +87,7 @@ questions: 12
 >
 > **Why** — Fit the scaler on training examples only and apply it unchanged to later splits. Unlabeled inputs can leak distribution information.
 >
-> **Learn it** — [[AI Generalization and Overfitting#Prevent leakage #level/mid]]
+> **Learn it** — [[AI Generalization and Overfitting#Prevent leakage]]
 
 ### Q8 · hard · Candidate A has loss 1 and weight 4. B has loss 2 and weight 2. Which wins with L2 rate 0.1? #level/senior
 
@@ -96,7 +96,7 @@ questions: 12
 >
 > **Why** — The penalties are 0.4 and 1.6 respectively. Compare predictive loss on validation before deciding whether that penalty rate is useful.
 >
-> **Learn it** — [[AI Generalization and Overfitting#Limit flexibility #level/mid]]
+> **Learn it** — [[AI Generalization and Overfitting#Limit flexibility]]
 
 ### Q9 · hard · Can lowering a threshold improve both precision and recall? #level/senior
 
@@ -105,7 +105,7 @@ questions: 12
 >
 > **Why** — Lowering 0.8 to 0.7 changes precision from 1/2 to 2/3 and recall from 1/3 to 2/3. The next admission at 0.6 is a false positive.
 >
-> **Learn it** — [[AI Evaluation and Bias#Move the threshold #level/mid]]
+> **Learn it** — [[AI Evaluation and Bias#Move the threshold]]
 
 ## Expert
 
@@ -125,7 +125,7 @@ questions: 12
 >
 > **Why** — Earlier examples cannot use outcomes still incomplete at the cutoff. Reusing an employer across splits would also weaken the cold-start test.
 >
-> **Learn it** — [[AI Generalization and Overfitting#Prevent leakage #level/mid]]
+> **Learn it** — [[AI Generalization and Overfitting#Prevent leakage]]
 
 ### Q12 · expert · Two groups each receive six alerts per fifty listings. Could opportunity still differ sharply? #level/senior
 
@@ -134,7 +134,7 @@ questions: 12
 >
 > **Why** — With five struggling listings in each group, the alerts could reach five in one and one in the other. Inspect counts and label reliability because a single hit moves each rate by 20 percentage points.
 >
-> **Learn it** — [[AI Evaluation and Bias#Break down the average #level/senior]]
+> **Learn it** — [[AI Evaluation and Bias#Break down the average]]
 
 ## Related
 

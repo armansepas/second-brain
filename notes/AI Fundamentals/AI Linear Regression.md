@@ -41,11 +41,11 @@ A **residual** $y-\hat y$ is positive when the forecast is too low. Adding signe
 | 2 | 7 | 6 | 1 | 1 |
 | 3 | 3 | 3.5 | −0.5 | 0.25 |
 
-The residuals sum to zero, yet the squared errors total 1.5. The constant forecast of 6 has squared errors $4+1+9=14$. These are training scores. Reserve other listings to compare future performance.[^1][[AI Generalization and Overfitting]]
+The residuals sum to zero, yet the squared errors total 1.5. The constant forecast of 6 has squared errors $4+1+9=14$. These are training scores. Reserve other listings to compare future performance, as in [[AI Generalization and Overfitting]].[^1]
 
-## Find the line from scratch #level/mid
+## Find the line from scratch
 
-A bar means an average. Here $\bar x=2$ and $\bar y=6$. Subtracting these means gives centered inputs $(-1,0,1)$ and centered counts $(2,1,-3)$. The symbol $\sum$ means add the term once per row.[^1]
+#level/mid A bar means an average. Here $\bar x=2$ and $\bar y=6$. Subtracting these means gives centered inputs $(-1,0,1)$ and centered counts $(2,1,-3)$. The symbol $\sum$ means add the term once per row.[^1]
 
 $$
 w=\frac{\sum_i(x_i-\bar x)(y_i-\bar y)}{\sum_i(x_i-\bar x)^2}
@@ -73,9 +73,9 @@ print(w, b, b + w * 2)
 
 Expect `-2.5 11.0 6.0`. Set every input to 2. Only the combination $b+2w$ can be learned. Infinitely many pairs give the same fitted value, so the denominator vanishes.[^1]
 
-## Know where the line fails #level/senior
+## Know where the line fails
 
-For several features use $\hat y=b+w_1x_1+w_2x_2$. With promotion coded as 0 or 1, $w_2$ shifts the prediction at the same requirement count. Changing an input in this formula describes the model’s response. The table alone never tested editing the same listing under controlled conditions.[^1]
+#level/senior For several features use $\hat y=b+w_1x_1+w_2x_2$. With promotion coded as 0 or 1, $w_2$ shifts the prediction at the same requirement count. Changing an input in this formula describes the model’s response. The table alone never tested editing the same listing under controlled conditions.[^1]
 
 > [!ai] Boundary test
 > At five requirements the line predicts −1.5. Five lies outside the observed range of 1–3. Flag such forecasts, collect examples there and compare against a nonnegative rule on held-out listings. Clipping to zero changes the prediction rule and needs its own evaluation.

@@ -58,26 +58,26 @@ print(mae(reposts), mae(new))
 
 Expect `0.0 4.0` applications of average error. Both sets contain exactly the same outcomes. The change is whether the keys were seen before. A test made entirely of reposts answers a different question from a test of cold starts, cases with no history.[^1]
 
-## Prevent leakage #level/mid
+## Prevent leakage
 
-**Leakage** lets information cross a boundary it would never cross in use. Compute normalization means and spreads from training only. Transform validation and test with those fixed numbers. Even a preprocessing step that never reads labels can reveal the future input distribution.[^1]
+#level/mid **Leakage** lets information cross a boundary it would never cross in use. Compute normalization means and spreads from training only. Transform validation and test with those fixed numbers. Even a preprocessing step that never reads labels can reveal the future input distribution.[^1]
 
 > [!ai] Match the deployment question
 > For new employers, keep every listing from an employer in one split. For next month’s traffic, train on earlier listings and evaluate later ones. At each cutoff, exclude training examples whose seven-day labels have yet to mature. For future unseen employers, satisfy both constraints.
 >
 > A repeated employer can be legitimate when the service actually has that history. Report separate scores for returning and new employers if both matter.
 
-## Limit flexibility #level/mid
+## Limit flexibility
 
-**L2 regularization** changes the training objective to $J=L+\lambda\sum_j w_j^2$. The nonnegative penalty rate $\lambda$ determines how much fit you are willing to sacrifice for smaller weights. For equal losses, a weight of 4 adds $16\lambda$ while a weight of 2 adds $4\lambda$.[^1]
+#level/mid **L2 regularization** changes the training objective to $J=L+\lambda\sum_j w_j^2$. The nonnegative penalty rate $\lambda$ determines how much fit you are willing to sacrifice for smaller weights. For equal losses, a weight of 4 adds $16\lambda$ while a weight of 2 adds $4\lambda$.[^1]
 
 Consider two candidates with losses 1 and 2, and weights 4 and 2. At $\lambda=0.1$ their objectives are 2.6 and 2.4. The second wins. Compare actual prediction loss on validation when selecting the rate. An excessive penalty can erase useful signal.[^1]
 
 **Early stopping** uses a validation checkpoint. If validation loss across epochs is 5, 3, 2, 2.5 while training loss keeps falling, keep the third checkpoint among these four. Looking at test loss every epoch would spend the independence needed for the final estimate.[^1]
 
-## Distinguish change from memorization #level/senior
+## Distinguish change from memorization
 
-An error gap alone cannot identify a cause. Check overlap and feature availability first. Compare training and serving data for differences in units, missingness and population. A feed that switches from days to hours can break the forecast without any additional training.[^1]
+#level/senior An error gap alone cannot identify a cause. Check overlap and feature availability first. Compare training and serving data for differences in units, missingness and population. A feed that switches from days to hours can break the forecast without any additional training.[^1]
 
 If developers have repeatedly chosen models using test results, collect a fresh, representative holdout. More regularization might change the next fit. It cannot erase what previous model decisions learned from an old test.[^1]
 

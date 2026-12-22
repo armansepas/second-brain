@@ -14,13 +14,15 @@ tags: [ai-fundamentals, source]
 
 # src 2026-12-22 google and sklearn clustering
 
-A clustering task needs a definition of similarity. Feature scaling changes that definition.  
-K-means alternates assigning points and recomputing means to reduce within-group squared distances.  
+A clustering task needs a definition of similarity. Feature scaling changes that definition.
+
+K-means alternates assigning points and recomputing means to reduce within-group squared distances.
+
 Check the result across starts and inspect actual group members before interpreting a group.
 
 ## Origin and key quotes
 
-Retrieved 2026-12-22. Each link names its publisher and page revision where available. Google’s courses and the NIST handbook page have no numbered release here. The scikit-learn references identify their documentation version.
+Retrieved 2026-12-22. Google’s course pages have no numbered release. Dates below identify the revisions when available.
 
 - [What is clustering?](https://developers.google.com/machine-learning/clustering/overview) · Google Developers · 2025-08-25
   - “Clustering is an unsupervised machine learning technique”

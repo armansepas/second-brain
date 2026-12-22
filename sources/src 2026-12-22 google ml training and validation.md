@@ -14,13 +14,15 @@ tags: [ai-fundamentals, source]
 
 # src 2026-12-22 google ml training and validation
 
-Gradient descent updates parameters using loss slopes. Step size and batch size affect the path.  
-Validation guides development. Independent data tests the resulting choice.  
+Gradient descent updates parameters using loss slopes. Step size and batch size affect the path.
+
+Validation guides development. Independent data tests the resulting choice.
+
 Control model complexity and monitor whether the same features are available at prediction time.
 
 ## Origin and key quotes
 
-Retrieved 2026-12-22. Each link names its publisher and page revision where available. Google’s courses and the NIST handbook page have no numbered release here. The scikit-learn references identify their documentation version.
+Retrieved 2026-12-22. Google’s course pages have no numbered release. Dates below identify the revisions when available.
 
 - [Linear regression: Gradient descent](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent) · Google Developers · 2026-02-03
   - “The process involves repeatedly calculating the loss”

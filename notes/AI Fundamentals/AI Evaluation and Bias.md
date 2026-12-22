@@ -47,9 +47,9 @@ flowchart TB
 
 If there are no alerts, precision has denominator zero. If there are no actual positives, recall has denominator zero. Report the counts and mark the metric undefined. A displayed zero can conceal the absence of evidence.[^1]
 
-## Move the threshold #level/mid
+## Move the threshold
 
-> [!ai] Experiment
+#level/mid > [!ai] Experiment
 > Save `ai_evaluation_and_bias.py` to compare two queues on a six-listing validation sample. Each pair contains a score and an observed label.
 
 ```python
@@ -69,16 +69,16 @@ The **ROC curve** plots recall against false positive rate as the threshold vari
 
 A good ranking can still overload the review team. Check the number of alerts and the errors at a cutoff the team can support. Choose on validation, then evaluate the frozen rule on untouched data.[^1][^2]
 
-## Audit the labels #level/senior
+## Audit the labels
 
-**Selection bias** can enter if the only outcomes we observe come from employers who report back. **Reporting bias** can enter if disappointed employers report more often. **Historical bias** can enter if earlier unequal exposure affected the counts used as labels.[^1]
+#level/senior **Selection bias** can enter if the only outcomes we observe come from employers who report back. **Reporting bias** can enter if disappointed employers report more often. **Historical bias** can enter if earlier unequal exposure affected the counts used as labels.[^1]
 
 > [!ai] Investigate before changing the threshold
 > Compare coverage of the reporting sample to all published listings. Check whether “zero applications” includes broken tracking. Inspect outcomes for listings with similar exposure. A new cutoff cannot repair an incorrectly recorded outcome.
 
-## Break down the average #level/senior
+## Break down the average
 
-Suppose five of the ten struggling listings are in each of two language groups. Catch all five in one and one in the other. The overall 60% recall hides 100% versus 20%. Each group contains only five positives, so one additional hit changes its recall by 20 percentage points.[^1][^2]
+#level/senior Suppose five of the ten struggling listings are in each of two language groups. Catch all five in one and one in the other. The overall 60% recall hides 100% versus 20%. Each group contains only five positives, so one additional hit changes its recall by 20 percentage points.[^1][^2]
 
 **Equality of opportunity** compares true positive rates across groups when receiving the positive decision is beneficial. **Demographic parity** compares overall positive decision rates. A beneficial alert can reach equal shares of each group while missing different shares of the listings that need help.[^1]
 
