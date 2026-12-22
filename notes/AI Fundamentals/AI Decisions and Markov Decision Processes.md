@@ -71,8 +71,7 @@ for gamma in (0.9, 0.45):
 ```
 
 > [!ai] Verified
-> Ran the illustrative experiment with Python 3.14.10. It printed `check 5.12
-manual 2.06`.
+> Ran the illustrative experiment with Python 3.14.10. It printed `check 5.12` followed by `manual 2.06`.
 
 ## What the state must remember #level/senior
 
