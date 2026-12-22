@@ -53,7 +53,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — The two matching rows both end in engineer. The narrower sample makes the estimate fragile.
 >
-> **Learn it** — [[AI Tokens and Language Models#Count before training #level/mid]]
+> **Learn it** — [[AI Tokens and Language Models#Count before training]]
 
 ### Q5 · medium · Two allowed keys tie and their values are 2 and 6. What is the head output? #level/mid
 
@@ -62,7 +62,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — Softmax assigns equal mass to equal scores. The weighted sum is half of each value.
 >
-> **Learn it** — [[AI Attention and Transformers#One attention head #level/mid]]
+> **Learn it** — [[AI Attention and Transformers#One attention head]]
 
 ### Q6 · medium · What happens if a reward model adds 100 to both answers in a pair? #level/mid
 
@@ -71,7 +71,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — Both depend on the difference, so the common offset cancels.
 >
-> **Learn it** — [[AI Post-Training and Preferences#From comparison to reward #level/mid]]
+> **Learn it** — [[AI Post-Training and Preferences#From comparison to reward]]
 
 ### Q7 · hard · A top-three result contains the only relevant passage and two distractors. How good is retrieval? #level/senior
 
@@ -80,7 +80,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — The ranking finds all relevant material but spends two slots on distractions. Neither metric establishes answer accuracy.
 >
-> **Learn it** — [[AI Retrieval and Failure Analysis#Measure the evidence #level/mid]]
+> **Learn it** — [[AI Retrieval and Failure Analysis#Measure the evidence]]
 
 ### Q8 · hard · A future word changes earlier logits during deterministic evaluation. What would you check? #level/senior
 
@@ -89,7 +89,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — A valid earlier position depends only on the visible prefix. A leak could artificially lower the reported loss.
 >
-> **Learn it** — [[AI Attention and Transformers#Generate and diagnose #level/senior]]
+> **Learn it** — [[AI Attention and Transformers#Generate and diagnose]]
 
 ### Q9 · hard · Which preference approach avoids fitting a separate reward model, and what data does it still need? #level/senior
 
@@ -98,7 +98,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — It compares their log probabilities relative to a reference. It still inherits gaps in the comparison data.
 >
-> **Learn it** — [[AI Post-Training and Preferences#Two training routes #level/senior]]
+> **Learn it** — [[AI Post-Training and Preferences#Two training routes]]
 
 ### Q10 · expert · Two tokenizers split the same text differently. Does lower perplexity establish a better model? #level/senior
 
@@ -107,7 +107,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — Per-token loss averages over different units. Even the number of terms in the denominator can change.
 >
-> **Learn it** — [[AI Tokens and Language Models#Fair comparisons #level/senior]]
+> **Learn it** — [[AI Tokens and Language Models#Fair comparisons]]
 
 ### Q11 · expert · Why can the token mixture score a response 0.25 when the sequence mixture gives 0.09? #level/senior
 
@@ -116,7 +116,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — With complementary documents each full sequence scores 0.09. Mixing each step first gives two probabilities of 0.5, allowing different evidence to dominate each step.
 >
-> **Learn it** — [[AI Retrieval and Failure Analysis#What the original paper did #level/senior]]
+> **Learn it** — [[AI Retrieval and Failure Analysis#What the original paper did]]
 
 ### Q12 · expert · The correct passage is in the search logs. How do you isolate a wrong answer without retraining? #level/senior
 
@@ -125,4 +125,4 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — This separates truncation, distraction and unsupported guessing. Keep the question and decoding settings fixed so changes are interpretable.
 >
-> **Learn it** — [[AI Retrieval and Failure Analysis#Localize the failure #level/senior]]
+> **Learn it** — [[AI Retrieval and Failure Analysis#Localize the failure]]

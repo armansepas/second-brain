@@ -53,7 +53,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — For this input the first gives zero and the second gives one. Reversing the inputs swaps the active unit.
 >
-> **Learn it** — [[AI Neural Networks#Why one boundary fails #level/mid]]
+> **Learn it** — [[AI Neural Networks#Why one boundary fails]]
 
 ### Q5 · medium · A prediction of six should have been four. The hidden output was two. What is the outgoing weight gradient under half squared error? #level/mid
 
@@ -62,7 +62,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — Multiply the error of two by the hidden output of two. The incoming weight has a different path to the loss.
 >
-> **Learn it** — [[AI Backpropagation#Walk backward #level/mid]]
+> **Learn it** — [[AI Backpropagation#Walk backward]]
 
 ### Q6 · medium · A listing has twice as many copies of every term. Which similarity stays constant for raw counts? #level/mid
 
@@ -71,7 +71,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — Doubling the document doubles both numerator and denominator. The raw dot product doubles.
 >
-> **Learn it** — [[AI Embeddings and Similarity#Measure direction #level/mid]]
+> **Learn it** — [[AI Embeddings and Similarity#Measure direction]]
 
 ### Q7 · hard · A team inserts five fully connected layers and still fails XOR. What would you inspect first? #level/senior
 
@@ -80,7 +80,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — Affine layers compose into one affine map. Extra parameters cannot separate the opposite corners without a nonlinear operation.
 >
-> **Learn it** — [[AI Neural Networks#Depth and cost #level/senior]]
+> **Learn it** — [[AI Neural Networks#Depth and cost]]
 
 ### Q8 · hard · The calculated slope is zero despite a missed target. Is the backward pass broken? #level/senior
 
@@ -98,7 +98,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — A positive-only objective rewards raising observed scores without asking the model to distinguish them from unrelated pairs.
 >
-> **Learn it** — [[AI Embeddings and Similarity#How coordinates are learned #level/mid]]
+> **Learn it** — [[AI Embeddings and Similarity#How coordinates are learned]]
 
 ### Q10 · expert · Two objectives share an activation. Their local gradients are 7 and −7. What reaches the shared input for their sum? #level/senior
 
@@ -107,7 +107,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — Contributions add before propagation. Keeping only the final contribution would update shared weights even though the effects cancel here.
 >
-> **Learn it** — [[AI Backpropagation#Shared paths #level/senior]]
+> **Learn it** — [[AI Backpropagation#Shared paths]]
 
 ### Q11 · expert · A new query encoder preserves all query-to-query angles. Why might retrieval collapse? #level/senior
 
@@ -116,7 +116,7 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — Rotating only queries preserves their internal geometry while changing cross-scores. Test paired encoders and rebuild compatible document vectors.
 >
-> **Learn it** — [[AI Embeddings and Similarity#When similarity misleads #level/senior]]
+> **Learn it** — [[AI Embeddings and Similarity#When similarity misleads]]
 
 ### Q12 · expert · A training run runs out of activation memory. Why can discarding selected intermediate values still yield the same gradients? #level/senior
 
@@ -125,4 +125,4 @@ tags: ["ai", "interview", "enriched"]
 >
 > **Why** — Local derivatives need the forward values. Reproducing them exactly saves storage at the cost of additional computation.
 >
-> **Learn it** — [[AI Backpropagation#Shared paths #level/senior]]
+> **Learn it** — [[AI Backpropagation#Shared paths]]
