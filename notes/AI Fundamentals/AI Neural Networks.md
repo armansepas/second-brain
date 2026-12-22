@@ -88,3 +88,6 @@ A fully connected layer connects every input to every output. With two inputs, t
 [[AI Logistic Classification]] · [[AI Backpropagation]]
 
 [^1]: [[src 2026-12-22 d2l mlp]]
+
+> [!lesson-nav] AI Fundamentals · 14 of 20
+> [[AI Evaluation and Bias|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Backpropagation|Next → AI Backpropagation]]

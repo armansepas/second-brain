@@ -24,7 +24,7 @@ The recruiter needs a forecast for a listing with two requirements. Start with $
 For $b=11$ and $w=-2.5$, the forecast at $x=2$ is $11-5=6$. A fractional forecast like 8.5 describes a central estimate across similar listings. The observed number of applications is still an integer.[^1]
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["2 requirements"] --> B["Multiply by −2.5"]
   B --> C["Add 11"]
   C --> D["6 applications"]
@@ -96,3 +96,6 @@ Expect `-2.5 11.0 6.0`. Set every input to 2. Only the combination $b+2w$ can be
 [[AI Learning from Data]] · [[AI Loss and Optimization]] · [[AI Generalization and Overfitting]]
 
 [^1]: [[src 2026-12-22 google ml framing and regression]] — linear regression equation, multiple features, NIST least squares and loss.
+
+> [!lesson-nav] AI Fundamentals · 8 of 20
+> [[AI Learning from Data|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Logistic Classification|Next → AI Logistic Classification]]

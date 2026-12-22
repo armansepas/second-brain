@@ -126,3 +126,6 @@ tags: ["ai", "interview", "enriched"]
 > **Why** — This separates truncation, distraction and unsupported guessing. Keep the question and decoding settings fixed so changes are interpretable.
 >
 > **Learn it** — [[AI Retrieval and Failure Analysis#Localize the failure]]
+
+> [!lesson-nav] AI Fundamentals Interview · 6 of 6
+> [[AI Fundamentals Interview - Neural Networks and Embeddings|← Previous]] · [[_AI Fundamentals Interview|Interview map]] · [[_FastAPI|Next → FastAPI]]

@@ -81,3 +81,10 @@ Append-only. Newest entries at the bottom.
 - [2026-12-20] ingest | RustJX 0.3.1 → +4 Rust lessons, +1 source, course map and navigation updated, verified /jobs HTML
 - [2026-12-20] enrich | Drizzle ORM + PostgreSQL 19 → +36 lessons, +12 sources, +2 maps, +1 release tracker (ORM 0.45.4, Kit 0.31.11, preview 1.0.0-rc.6)
 - [2026-12-20] interview | Drizzle ORM → +132 questions across 11 sets (33 easy, 33 medium, 33 hard, 33 expert), lessons added: [[_Drizzle ORM#Reading order]]
+- [2026-12-22] enrich | [[_AI Fundamentals]] → +20 lessons, 20 Python experiments, 16 source notes and a dated coverage checkpoint (CS 188, Google ML, D2L 2026.12.02, SLP 2026-08-19 and original papers)
+- [2026-12-22] interview | [[AI Fundamentals Interview - Search and Reasoning]] → +12 questions (3/3/3/3), lessons added: [[AI Agents and Environments]], [[AI Search and Heuristics]], [[AI Logic and Constraints]]
+- [2026-12-22] interview | [[AI Fundamentals Interview - Decisions under Uncertainty]] → +12 questions (3/3/3/3), lessons added: [[AI Probability and Bayes]], [[AI Decisions and Markov Decision Processes]], [[AI Reinforcement Learning]]
+- [2026-12-22] interview | [[AI Fundamentals Interview - Learning from Data]] → +12 questions (3/3/3/3), lessons added: [[AI Learning from Data]], [[AI Linear Regression]], [[AI Logistic Classification]], [[AI Clustering]]
+- [2026-12-22] interview | [[AI Fundamentals Interview - Training and Evaluation]] → +12 questions (3/3/3/3), lessons added: [[AI Loss and Optimization]], [[AI Generalization and Overfitting]], [[AI Evaluation and Bias]]
+- [2026-12-22] interview | [[AI Fundamentals Interview - Neural Networks and Embeddings]] → +12 questions (3/3/3/3), lessons added: [[AI Neural Networks]], [[AI Backpropagation]], [[AI Embeddings and Similarity]]
+- [2026-12-22] interview | [[AI Fundamentals Interview - Language Models and Retrieval]] → +12 questions (3/3/3/3), lessons added: [[AI Tokens and Language Models]], [[AI Attention and Transformers]], [[AI Post-Training and Preferences]], [[AI Retrieval and Failure Analysis]]

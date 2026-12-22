@@ -96,3 +96,6 @@ Compare perplexities on the same held-out text, tokenization and scoring convent
 [^1]: [[src 2026-12-22 slp chapter 2]]
 [^2]: [[src 2026-12-22 slp chapter 3]]
 [^3]: [[src 2026-12-22 slp chapter 7]]
+
+> [!lesson-nav] AI Fundamentals · 17 of 20
+> [[AI Embeddings and Similarity|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Attention and Transformers|Next → AI Attention and Transformers]]

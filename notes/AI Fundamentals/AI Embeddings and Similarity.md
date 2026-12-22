@@ -94,3 +94,6 @@ A static embedding gives “Go” one vector. A contextual model can represent i
 [^1]: [[src 2026-12-22 slp chapter 5]]
 [^2]: [[src 2026-12-22 slp chapter 7]]
 [^3]: [[src 2026-12-22 slp chapter 11]]
+
+> [!lesson-nav] AI Fundamentals · 16 of 20
+> [[AI Backpropagation|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Tokens and Language Models|Next → AI Tokens and Language Models]]

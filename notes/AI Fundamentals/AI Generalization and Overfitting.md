@@ -97,3 +97,6 @@ If developers have repeatedly chosen models using test results, collect a fresh,
 [[AI Learning from Data]] · [[AI Loss and Optimization]] · [[AI Evaluation and Bias]]
 
 [^1]: [[src 2026-12-22 google ml training and validation]] — dataset splits, overfitting, L2 regularization, leakage and monitoring.
+
+> [!lesson-nav] AI Fundamentals · 12 of 20
+> [[AI Loss and Optimization|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Evaluation and Bias|Next → AI Evaluation and Bias]]

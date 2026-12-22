@@ -139,3 +139,6 @@ questions: 12
 ## Related
 
 [[_AI Fundamentals Interview|AI Fundamentals interview bank]] · [[_AI Fundamentals|AI Fundamentals]]
+
+> [!lesson-nav] AI Fundamentals Interview · 4 of 6
+> [[AI Fundamentals Interview - Learning from Data|← Previous]] · [[_AI Fundamentals Interview|Interview map]] · [[AI Fundamentals Interview - Neural Networks and Embeddings|Next → Neural Networks and Embeddings]]

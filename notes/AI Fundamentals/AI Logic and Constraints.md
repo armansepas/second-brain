@@ -42,7 +42,7 @@ A **constraint satisfaction problem** (CSP) has variables to fill in, a domain o
 > Interviews A, B and C can start at 9, 10 or 11, except A cannot attend at 11 and B must start at 9. All are one hour long. No pair may share the room at the same time.
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["A · 9 or 10"] ---|Different| B["B · 9"]
   A ---|Different| C["C · 9, 10 or 11"]
   B ---|Different| C
@@ -96,3 +96,6 @@ For a directed arc $A\to B$, keep each value of A only if at least one value of 
 [^1]: [[src 2026-12-22 berkeley cs188 reasoning]] · 10.1, 10.3–10.4 Knowledge, propositions and inference
 [^2]: [[src 2026-12-22 berkeley cs188 reasoning]] · 2.1 Constraint satisfaction problems
 [^3]: [[src 2026-12-22 berkeley cs188 reasoning]] · 2.2–2.3 Backtracking and filtering
+
+> [!lesson-nav] AI Fundamentals · 3 of 20
+> [[AI Search and Heuristics|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Probability and Bayes|Next → AI Probability and Bayes]]

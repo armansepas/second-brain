@@ -14,7 +14,7 @@ tags: ["ai", "enriched"]
 
 # AI Backpropagation
 
-> [!abstract] A tiny predictor estimates six applications when the listing gets four. Backpropagation tells us how much each weight contributed to the current loss and which direction would reduce it locally.
+> [!abstract] A tiny predictor estimates six applications when the listing gets four. Backpropagation tells us how sensitive the loss is to each weight and which direction would reduce it locally.
 
 ```mermaid
 flowchart TB
@@ -92,3 +92,6 @@ The reverse pass needs intermediate values such as $h$. Retaining activations co
 
 [^1]: [[src 2026-12-22 d2l backprop]]
 [^2]: [[src 2026-12-22 d2l mlp]]
+
+> [!lesson-nav] AI Fundamentals · 15 of 20
+> [[AI Neural Networks|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Embeddings and Similarity|Next → AI Embeddings and Similarity]]

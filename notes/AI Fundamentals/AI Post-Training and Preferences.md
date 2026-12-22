@@ -89,3 +89,6 @@ The InstructGPT authors evaluated preferences and truthfulness separately. A rev
 [^1]: [[src 2026-12-22 slp chapter 8]]
 [^2]: [[src 2026-12-22 ai instructgpt paper]]
 [^3]: [[src 2026-12-22 slp chapter 7]]
+
+> [!lesson-nav] AI Fundamentals · 19 of 20
+> [[AI Attention and Transformers|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Retrieval and Failure Analysis|Next → AI Retrieval and Failure Analysis]]

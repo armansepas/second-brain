@@ -98,3 +98,6 @@ Three independent distinctions affect the design.[^1]
 
 [^1]: [[src 2026-12-22 berkeley cs188 reasoning]] · §1.1 Agents, PEAS and environment types
 [^2]: [[src 2026-12-22 berkeley cs188 reasoning]] · §1.2 State spaces and search problems
+
+> [!lesson-nav] AI Fundamentals · 1 of 20
+> [[_AI Fundamentals|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Search and Heuristics|Next → AI Search and Heuristics]]

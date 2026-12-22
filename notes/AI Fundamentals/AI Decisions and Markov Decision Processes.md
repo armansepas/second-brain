@@ -97,3 +97,6 @@ The **Markov property** requires the current state and action to capture what ma
 [^1]: [[src 2026-12-22 berkeley cs188 reasoning]] · 7.1 Utilities and maximum expected utility
 [^2]: [[src 2026-12-22 berkeley cs188 reasoning]] · 4.1–4.2 Markov decision processes, time and policy
 [^3]: [[src 2026-12-22 berkeley cs188 reasoning]] · 4.2–4.3 Bellman equation, value iteration and policy extraction
+
+> [!lesson-nav] AI Fundamentals · 5 of 20
+> [[AI Probability and Bayes|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Reinforcement Learning|Next → AI Reinforcement Learning]]

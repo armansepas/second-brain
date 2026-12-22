@@ -237,6 +237,13 @@
         "a": 1,
         "rgb": 11849804
       }
+    },
+    {
+      "query": "path:\"notes/AI Fundamentals\"",
+      "color": {
+        "a": 1,
+        "rgb": 2868670
+      }
     }
   ],
   "collapse-display": true,

@@ -100,3 +100,6 @@ The output is `1.5 0.5` applications per listing. The constant misses by 1 and 2
 
 [^1]: [[src 2026-12-22 google ml framing and regression]] — supervised examples, proxies and prediction tasks.
 [^2]: [[src 2026-12-22 google ml training and validation]] — monitoring, leakage and data splits.
+
+> [!lesson-nav] AI Fundamentals · 7 of 20
+> [[AI Reinforcement Learning|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Linear Regression|Next → AI Linear Regression]]

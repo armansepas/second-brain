@@ -97,3 +97,6 @@ Append the chosen token and predict again until an end token or a length limit. 
 
 [^1]: [[src 2026-12-22 slp chapter 7]]
 [^2]: [[src 2026-12-22 ai transformer paper]]
+
+> [!lesson-nav] AI Fundamentals · 18 of 20
+> [[AI Tokens and Language Models|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Post-Training and Preferences|Next → AI Post-Training and Preferences]]

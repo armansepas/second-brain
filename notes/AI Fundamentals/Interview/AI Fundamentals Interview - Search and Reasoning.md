@@ -137,3 +137,6 @@ tags: [ai-fundamentals, interview]
 > **Why** — For any pair, 9 can be matched with 10 and vice versa. Those pairwise witnesses cannot be combined into three distinct starts. Stronger global reasoning or search is needed.
 >
 > **Learn it** — [[AI Logic and Constraints#Local support can mislead]]
+
+> [!lesson-nav] AI Fundamentals Interview · 1 of 6
+> [[_AI Fundamentals Interview|← Previous]] · [[_AI Fundamentals Interview|Interview map]] · [[AI Fundamentals Interview - Decisions under Uncertainty|Next → Decisions under Uncertainty]]

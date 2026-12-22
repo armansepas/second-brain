@@ -104,3 +104,6 @@ A good ranking can still overload the review team. Check the number of alerts an
 
 [^1]: [[src 2026-12-22 google ml evaluation and fairness]] — confusion-matrix metrics, ROC, selection bias and equality of opportunity.
 [^2]: [[src 2026-12-22 google ml training and validation]] — monitoring individual slices and validation practice.
+
+> [!lesson-nav] AI Fundamentals · 13 of 20
+> [[AI Generalization and Overfitting|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Neural Networks|Next → AI Neural Networks]]

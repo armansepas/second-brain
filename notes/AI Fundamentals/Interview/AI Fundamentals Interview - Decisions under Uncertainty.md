@@ -137,3 +137,6 @@ tags: [ai-fundamentals, interview]
 > **Why** — Q-learning estimates a greedy continuation while collecting experience under a potentially exploratory policy. This separation does not repair missing coverage when an action is never sampled.
 >
 > **Learn it** — [[AI Reinforcement Learning#Explore without confusing the target]]
+
+> [!lesson-nav] AI Fundamentals Interview · 2 of 6
+> [[AI Fundamentals Interview - Search and Reasoning|← Previous]] · [[_AI Fundamentals Interview|Interview map]] · [[AI Fundamentals Interview - Learning from Data|Next → Learning from Data]]

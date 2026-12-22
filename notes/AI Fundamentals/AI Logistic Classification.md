@@ -90,3 +90,6 @@ Expect `[True, False] [0.313, 1.313]`. Raising the threshold to 0.8 suppresses t
 
 [^1]: [[src 2026-12-22 google ml framing and regression]] — sigmoid, log odds, log loss and thresholding.
 [^2]: [[src 2026-12-22 google ml evaluation and fairness]] — threshold metrics and error trade-offs.
+
+> [!lesson-nav] AI Fundamentals · 9 of 20
+> [[AI Linear Regression|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Clustering|Next → AI Clustering]]

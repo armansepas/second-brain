@@ -40,7 +40,7 @@ The **derivative** measures the local rate of change. Move from $b$ to $b+h$ and
 At $b=0$ the slope is −12. Increasing the prediction a little lowers the loss. **Gradient descent** subtracts the slope times a positive **learning rate** $\eta$. With $\eta=0.25$, the next prediction is $0-0.25(-12)=3$.[^1]
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Predict"] --> B["Measure loss"]
   B --> C["Find slopes"]
   C --> D["Update weights"]
@@ -100,3 +100,6 @@ A flat training curve can mean convergence or tiny steps. Check how much the par
 
 [^1]: [[src 2026-12-22 google ml training and validation]] — gradient descent, training controls and normalization.
 [^2]: [[src 2026-12-22 google ml framing and regression]] — loss definitions and least squares.
+
+> [!lesson-nav] AI Fundamentals · 11 of 20
+> [[AI Clustering|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Generalization and Overfitting|Next → AI Generalization and Overfitting]]

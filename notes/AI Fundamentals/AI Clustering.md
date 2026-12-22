@@ -93,3 +93,6 @@ K-means favors compact groups. A ring around a dense central group illustrates t
 
 [^1]: [[src 2026-12-22 google and sklearn clustering]] — k-means objective, initialization, preparation and diagnostics.
 [^2]: [[src 2026-12-22 google ml training and validation]] — normalization and train-only preprocessing.
+
+> [!lesson-nav] AI Fundamentals · 10 of 20
+> [[AI Logistic Classification|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Loss and Optimization|Next → AI Loss and Optimization]]

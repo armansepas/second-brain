@@ -56,7 +56,7 @@ $$
 The **prior** is 2% before seeing the warning. The **likelihood** for a clash is the chance of this evidence if a clash exists. The **posterior** is the revised 15.5%. The warning multiplies the odds of a clash by nine, yet an actual clash is still the minority outcome.[^1]
 
 ```mermaid
-flowchart LR
+flowchart TB
   C["Clash · 2%"] -->|90% warn| A["1.8% of attempts"]
   N["Clear · 98%"] -->|10% warn| B["9.8% of attempts"]
   A --> W["11.6% warned"]
@@ -102,3 +102,6 @@ Suppose clash status is the only parent of each of two warnings. The graph says 
 
 [^1]: [[src 2026-12-22 berkeley cs188 reasoning]] · 6.1 Probability rundown, chain rule and independence
 [^2]: [[src 2026-12-22 berkeley cs188 reasoning]] · 6.2–6.3 Inference and Bayesian network representation
+
+> [!lesson-nav] AI Fundamentals · 4 of 20
+> [[AI Logic and Constraints|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Decisions and Markov Decision Processes|Next → AI Decisions and Markov Decision Processes]]

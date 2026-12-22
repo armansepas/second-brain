@@ -139,3 +139,6 @@ questions: 12
 ## Related
 
 [[_AI Fundamentals Interview|AI Fundamentals interview bank]] · [[_AI Fundamentals|AI Fundamentals]]
+
+> [!lesson-nav] AI Fundamentals Interview · 3 of 6
+> [[AI Fundamentals Interview - Decisions under Uncertainty|← Previous]] · [[_AI Fundamentals Interview|Interview map]] · [[AI Fundamentals Interview - Training and Evaluation|Next → Training and Evaluation]]

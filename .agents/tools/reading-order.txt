@@ -554,6 +554,36 @@ _SQLAlchemy Interview
 SQLAlchemy Interview - Mapping and Transactions
 SQLAlchemy Interview - Queries and Concurrency
 
+_AI Fundamentals
+AI Agents and Environments
+AI Search and Heuristics
+AI Logic and Constraints
+AI Probability and Bayes
+AI Decisions and Markov Decision Processes
+AI Reinforcement Learning
+AI Learning from Data
+AI Linear Regression
+AI Logistic Classification
+AI Clustering
+AI Loss and Optimization
+AI Generalization and Overfitting
+AI Evaluation and Bias
+AI Neural Networks
+AI Backpropagation
+AI Embeddings and Similarity
+AI Tokens and Language Models
+AI Attention and Transformers
+AI Post-Training and Preferences
+AI Retrieval and Failure Analysis
+
+_AI Fundamentals Interview
+AI Fundamentals Interview - Search and Reasoning
+AI Fundamentals Interview - Decisions under Uncertainty
+AI Fundamentals Interview - Learning from Data
+AI Fundamentals Interview - Training and Evaluation
+AI Fundamentals Interview - Neural Networks and Embeddings
+AI Fundamentals Interview - Language Models and Retrieval
+
 _FastAPI
 FastAPI First Route
 FastAPI RAG Local Lab

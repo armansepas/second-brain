@@ -97,3 +97,6 @@ Concatenating passages into one prompt, as in the experiment, implements a commo
 
 [^1]: [[src 2026-12-22 slp chapter 11]]
 [^2]: [[src 2026-12-22 ai rag paper]]
+
+> [!lesson-nav] AI Fundamentals · 20 of 20
+> [[AI Post-Training and Preferences|← Previous]] · [[_AI Fundamentals|Topic map]] · [[_AI Fundamentals Interview|Next → AI Fundamentals Interview]]

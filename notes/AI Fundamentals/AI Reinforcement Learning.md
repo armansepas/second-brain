@@ -25,7 +25,7 @@ An **episode** is a sequence of interactions ending in a terminal state. Each ex
 > One check costs 1, finds a ready room and leads to a booking worth 8. Another costs 1, finds a blocked room and leads to a switch worth 2. At discount 0.9, the two returns from checking are $-1+0.9(8)=6.2$ and $-1+0.9(2)=0.8$.
 
 ```mermaid
-flowchart LR
+flowchart TB
   S["Observe state"] --> A["Choose action"]
   A --> R["Reward and next state"]
   R --> U["Update estimate"]
@@ -99,3 +99,6 @@ A separate table entry for each room and hour cannot transfer learning to an uns
 [^1]: [[src 2026-12-22 berkeley cs188 reasoning]] · 5.1–5.2 Experiences and model-based learning
 [^2]: [[src 2026-12-22 berkeley cs188 reasoning]] · 5.3 Model-free learning, Q-learning and approximation
 [^3]: [[src 2026-12-22 berkeley cs188 reasoning]] · 5.4 Exploration and exploitation
+
+> [!lesson-nav] AI Fundamentals · 6 of 20
+> [[AI Decisions and Markov Decision Processes|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Learning from Data|Next → AI Learning from Data]]

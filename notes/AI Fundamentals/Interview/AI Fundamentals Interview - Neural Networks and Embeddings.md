@@ -126,3 +126,6 @@ tags: ["ai", "interview", "enriched"]
 > **Why** — Local derivatives need the forward values. Reproducing them exactly saves storage at the cost of additional computation.
 >
 > **Learn it** — [[AI Backpropagation#Shared paths]]
+
+> [!lesson-nav] AI Fundamentals Interview · 5 of 6
+> [[AI Fundamentals Interview - Training and Evaluation|← Previous]] · [[_AI Fundamentals Interview|Interview map]] · [[AI Fundamentals Interview - Language Models and Retrieval|Next → Language Models and Retrieval]]

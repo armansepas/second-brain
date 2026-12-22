@@ -100,3 +100,6 @@ That reasoning depends on preserving the cheaper route. In graph search, store t
 [^1]: [[src 2026-12-22 berkeley cs188 reasoning]] · 1.2 State spaces and search problems
 [^2]: [[src 2026-12-22 berkeley cs188 reasoning]] · 1.3 Uninformed search
 [^3]: [[src 2026-12-22 berkeley cs188 reasoning]] · 1.4 Informed search, admissibility and repeated states
+
+> [!lesson-nav] AI Fundamentals · 2 of 20
+> [[AI Agents and Environments|← Previous]] · [[_AI Fundamentals|Topic map]] · [[AI Logic and Constraints|Next → AI Logic and Constraints]]
