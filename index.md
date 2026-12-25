@@ -31,6 +31,7 @@ The human-facing live dashboard is [[Home]].
 - [[_Python|Python]] — 53 lessons from [[Python Setup with uv|a first program]] to concurrency, packages, HTTP, CLI and data processing, plus [[Python What Is New|updates]] and [[_Python Interview|120 interview questions]]
 - [[_Pydantic|Pydantic]] — 4 lessons on typed input, validators, serialization and settings, plus [[Pydantic What Is New|updates]] and [[_Pydantic Interview|12 interview questions]]
 - [[_SQLAlchemy|SQLAlchemy]] — 8 lessons on the async ORM, Psycopg, Alembic, transaction boundaries and concurrency, plus [[SQLAlchemy What Is New|updates]] and [[_SQLAlchemy Interview|24 interview questions]]
+- [[_AI Fundamentals|AI Fundamentals]] — 20 lessons and 20 Python experiments from planning and probability to neural networks, transformers and retrieval, [[_AI Fundamentals#Coverage|coverage]] and [[_AI Fundamentals Interview|72 interview questions]]
 - [[_FastAPI|FastAPI]] — 24 lessons with a [[FastAPI RAG Local Lab|multi-agent RAG application]], a companion Job Board, [[FastAPI What Is New|updates]] and [[_FastAPI Interview|72 interview questions]]
 - [[_LangChain|LangChain]] — 6 lessons on retrieval, vector search, tool calls, model providers and citations, plus [[LangChain What Is New|updates]] and [[_LangChain Interview|12 interview questions]]
 - [[_LangGraph|LangGraph]] — 4 lessons on parallel agents, state, answer assembly and recovery, plus [[LangGraph What Is New|updates]] and [[_LangGraph Interview|12 interview questions]]

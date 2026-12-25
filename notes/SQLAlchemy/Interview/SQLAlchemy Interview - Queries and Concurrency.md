@@ -144,4 +144,4 @@ questions: 12
 [[_SQLAlchemy Interview]] · [[_SQLAlchemy]]
 
 > [!lesson-nav] SQLAlchemy Interview · 2 of 2
-> [[SQLAlchemy Interview - Mapping and Transactions|← Previous]] · [[_SQLAlchemy Interview|Interview map]] · [[_FastAPI|Next → FastAPI]]
+> [[SQLAlchemy Interview - Mapping and Transactions|← Previous]] · [[_SQLAlchemy Interview|Interview map]] · [[_AI Fundamentals|Next → AI Fundamentals]]
